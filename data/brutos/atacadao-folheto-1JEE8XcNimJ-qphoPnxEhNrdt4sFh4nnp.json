@@ -25,20 +25,20 @@
     "lon": null
    },
    {
-    "id": 292,
-    "nome": "Goytacazes Santo Amaro",
-    "bairro": "Parque Santo Amaro",
-    "cidade": "Campos dos Goytacazes",
-    "lat": -21.7653,
-    "lon": -41.34492
-   },
-   {
     "id": 102,
     "nome": "Goytacazes Guarus",
     "bairro": "Parque Guarus",
     "cidade": "Campos dos Goytacazes",
     "lat": -21.71022,
     "lon": -41.30951
+   },
+   {
+    "id": 292,
+    "nome": "Goytacazes Santo Amaro",
+    "bairro": "Parque Santo Amaro",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.7653,
+    "lon": -41.34492
    },
    {
     "id": 174,
@@ -113,46 +113,6 @@
     "lon": null
    },
    {
-    "id": 699,
-    "nome": "Bangu",
-    "bairro": "Bangu",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.8765669,
-    "lon": -43.46765093
-   },
-   {
-    "id": 294,
-    "nome": "Barra",
-    "bairro": "Barra da Tijuca",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.99032122,
-    "lon": -43.36344795
-   },
-   {
-    "id": 210,
-    "nome": "Jacarepaguá",
-    "bairro": "Jacarepaguá",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
-   },
-   {
-    "id": 691,
-    "nome": "Pilares",
-    "bairro": "Cachambi",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
-   },
-   {
-    "id": 136,
-    "nome": "Santa Cruz",
-    "bairro": "Santa Cruz",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.89213,
-    "lon": -43.67765
-   },
-   {
     "id": 247,
     "nome": "Realengo",
     "bairro": "Realengo",
@@ -167,6 +127,14 @@
     "cidade": "Rio de Janeiro",
     "lat": -22.88012767,
     "lon": -43.23904053
+   },
+   {
+    "id": 210,
+    "nome": "Jacarepaguá",
+    "bairro": "Jacarepaguá",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
    },
    {
     "id": 275,
@@ -201,12 +169,36 @@
     "lon": -43.37572
    },
    {
-    "id": 681,
-    "nome": "Manilha",
-    "bairro": "Neves",
-    "cidade": "São Gonçalo",
-    "lat": -22.85264227,
-    "lon": -43.10065268
+    "id": 136,
+    "nome": "Santa Cruz",
+    "bairro": "Santa Cruz",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.89213,
+    "lon": -43.67765
+   },
+   {
+    "id": 294,
+    "nome": "Barra",
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.99032122,
+    "lon": -43.36344795
+   },
+   {
+    "id": 691,
+    "nome": "Pilares",
+    "bairro": "Cachambi",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 699,
+    "nome": "Bangu",
+    "bairro": "Bangu",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.8765669,
+    "lon": -43.46765093
    },
    {
     "id": 202,
@@ -215,6 +207,14 @@
     "cidade": "São Gonçalo",
     "lat": null,
     "lon": null
+   },
+   {
+    "id": 681,
+    "nome": "Manilha",
+    "bairro": "Neves",
+    "cidade": "São Gonçalo",
+    "lat": -22.85264227,
+    "lon": -43.10065268
    },
    {
     "id": 157,
