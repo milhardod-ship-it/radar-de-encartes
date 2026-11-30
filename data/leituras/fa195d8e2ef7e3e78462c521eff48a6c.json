@@ -1,0 +1,675 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-11-30",
+ "validade": null,
+ "itens": [
+  {
+   "nome": "Farinha de Trigo Farina",
+   "marcas": [],
+   "tamanho": "1kg",
+   "preco": 2.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Farinha Panko Kodilar",
+   "marcas": [],
+   "tamanho": "1kg",
+   "preco": 18.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Massas Sacciali Ovos Tagliatelle/Talharim 500g e Pappardelle",
+   "marcas": [
+    "Sacciali"
+   ],
+   "tamanho": "400g",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Tamanhos: talharim/tagliatelle 500g e pappardelle 400g"
+  },
+  {
+   "nome": "Caldo Carne / Galinha",
+   "marcas": [
+    "Maggi"
+   ],
+   "tamanho": "152g",
+   "preco": 3.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Tempero (sabores) Meu Segredo",
+   "marcas": [
+    "Maggi"
+   ],
+   "tamanho": "49g",
+   "preco": 2.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Salsicha",
+   "marcas": [
+    "Bordon"
+   ],
+   "tamanho": "180g",
+   "preco": 2.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Molho Passata Rustica",
+   "marcas": [
+    "Sacciali"
+   ],
+   "tamanho": "300g",
+   "preco": 2.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Ketchup Trad",
+   "marcas": [
+    "Etti"
+   ],
+   "tamanho": "380g",
+   "preco": 3.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bisc Champ",
+   "marcas": [
+    "Ninfa"
+   ],
+   "tamanho": "150g",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bisc Rosq (sabores)",
+   "marcas": [
+    "Mabel"
+   ],
+   "tamanho": "300g",
+   "preco": 3.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cápsula Café c/10 (tipos)",
+   "marcas": [
+    "União"
+   ],
+   "tamanho": "52g",
+   "preco": 9.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Café Tradicional/Extra Forte",
+   "marcas": [
+    "Bom Dia"
+   ],
+   "tamanho": "500g",
+   "preco": 15.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Geleia Mocotó (sabores)",
+   "marcas": [
+    "Arisco"
+   ],
+   "tamanho": "220g",
+   "preco": 3.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Achocolatado em Pó Sachê",
+   "marcas": [
+    "Chocky Italac"
+   ],
+   "tamanho": "1kg",
+   "preco": 12.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Farinha Láctea",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "180g",
+   "preco": 5.29,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Granola (sabores)",
+   "marcas": [
+    "Barano"
+   ],
+   "tamanho": "500g",
+   "preco": 9.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Aveia Flocos",
+   "marcas": [
+    "Barano"
+   ],
+   "tamanho": "500g",
+   "preco": 8.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Leite Coco GF",
+   "marcas": [
+    "Yuka"
+   ],
+   "tamanho": "500ml",
+   "preco": 3.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Leite Coco GF",
+   "marcas": [
+    "Yuka"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Doce de Goiabada",
+   "marcas": [
+    "Predilecta"
+   ],
+   "tamanho": "300g",
+   "preco": 3.69,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pipoca",
+   "marcas": [
+    "Kerus"
+   ],
+   "tamanho": "80g",
+   "preco": 1.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Beb Mista Fruit Shoot (sabores)",
+   "marcas": [
+    "Maguary"
+   ],
+   "tamanho": "150ml",
+   "preco": 1.09,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Refresco Pó (sabores)",
+   "marcas": [
+    "Frisco"
+   ],
+   "tamanho": "18g",
+   "preco": 0.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Suco Integral Seleção Uva",
+   "marcas": [
+    "Maguary"
+   ],
+   "tamanho": "950ml",
+   "preco": 8.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Suco Concentrado Caju",
+   "marcas": [
+    "Jandaia"
+   ],
+   "tamanho": "1L",
+   "preco": 4.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 500ml sai a 2,49",
+   "duvida": null
+  },
+  {
+   "nome": "Xarope Guaraplus",
+   "marcas": [
+    "Guaraplus"
+   ],
+   "tamanho": "2L",
+   "preco": 9.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade; nesta embalagem 1L sai a 4,99",
+   "duvida": null
+  },
+  {
+   "nome": "Água Mineral s/gás",
+   "marcas": [
+    "Santa Fé"
+   ],
+   "tamanho": "510ml",
+   "preco": 0.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Água Mineral s/gás",
+   "marcas": [
+    "Santa Fé"
+   ],
+   "tamanho": "1,5L",
+   "preco": 1.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Refrigerante (sabores)",
+   "marcas": [
+    "Guaraplus"
+   ],
+   "tamanho": "2L",
+   "preco": 2.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Pilsen Puro Malte",
+   "marcas": [
+    "Selecta"
+   ],
+   "tamanho": "473ml",
+   "preco": 3.29,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade, lata",
+   "duvida": "Marca não nítida"
+  },
+  {
+   "nome": "VH Frisante Pink Moon",
+   "marcas": [],
+   "tamanho": "275ml",
+   "preco": 4.19,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Vinho Port Anta da Serra / Port Vinha D'Ossa / Port Castelo Juromenha tinto",
+   "marcas": [],
+   "tamanho": "750ml",
+   "preco": 19.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lava Roupa Líquido",
+   "marcas": [
+    "Odd"
+   ],
+   "tamanho": "3L",
+   "preco": 19.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Amaciante Concentrado Sachê",
+   "marcas": [
+    "Downy"
+   ],
+   "tamanho": "750ml",
+   "preco": 14.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 500ml sai a 9,98",
+   "duvida": null
+  },
+  {
+   "nome": "Alvejante em Gel Sachê",
+   "marcas": [
+    "Vanish"
+   ],
+   "tamanho": "500ml",
+   "preco": 6.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Limpador Perfumado 20% desc",
+   "marcas": [
+    "UAU"
+   ],
+   "tamanho": "1,8L",
+   "preco": 9.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 500ml sai a 2,77",
+   "duvida": null
+  },
+  {
+   "nome": "Limpador Multiuso 10% desc Lavanda",
+   "marcas": [
+    "UAU"
+   ],
+   "tamanho": "500ml",
+   "preco": 3.19,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabão Pasta Ultra Limp",
+   "marcas": [],
+   "tamanho": "500g",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Purificador Ar Aero Puro Ar (fragrâncias)",
+   "marcas": [
+    "Puro Ar"
+   ],
+   "tamanho": "500ml",
+   "preco": 9.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Tab",
+   "marcas": [
+    "Albany"
+   ],
+   "tamanho": "85g",
+   "preco": 1.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Pack",
+   "marcas": [
+    "Above"
+   ],
+   "tamanho": "75g",
+   "preco": 10.62,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "leve 6 pague 4; nesta promo a un. sai a 1,77",
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Tab c/8",
+   "marcas": [
+    "Protex"
+   ],
+   "tamanho": "85g",
+   "preco": 21.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "leve 8 pague menos; nesta emb. a un. sai a 2,75",
+   "duvida": null
+  },
+  {
+   "nome": "Kit Shampoo 375ml + Condicionador 170ml (fragrâncias)",
+   "marcas": [
+    "OX"
+   ],
+   "tamanho": "",
+   "preco": 26.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Shampoo Anticaspa",
+   "marcas": [
+    "Above"
+   ],
+   "tamanho": "600ml",
+   "preco": 19.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Desodorante Ext Black/Cream",
+   "marcas": [
+    "Above"
+   ],
+   "tamanho": "250ml",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 150ml sai a 4,79",
+   "duvida": null
+  },
+  {
+   "nome": "Desodorante",
+   "marcas": [
+    "Dryon"
+   ],
+   "tamanho": "250ml",
+   "preco": 13.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 150ml sai a 8,39",
+   "duvida": null
+  },
+  {
+   "nome": "Desodorante Aerosol",
+   "marcas": [
+    "Bozzano",
+    "Monange"
+   ],
+   "tamanho": "200ml",
+   "preco": 8.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 150ml sai a 6,74",
+   "duvida": null
+  },
+  {
+   "nome": "Papel Higiênico Folha Dupla 30m L16P15",
+   "marcas": [
+    "Carinho"
+   ],
+   "tamanho": "",
+   "preco": 19.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Fralda",
+   "marcas": [
+    "Cremer",
+    "Turma da Mônica"
+   ],
+   "tamanho": "",
+   "preco": 49.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Tamanho/quantidade não nítido"
+  },
+  {
+   "nome": "Toalha Umedecida Hidrate",
+   "marcas": [
+    "Piquitucho"
+   ],
+   "tamanho": "c/140 un",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Absorvente Gel Proteção Segura",
+   "marcas": [
+    "Intimus"
+   ],
+   "tamanho": "c/32un",
+   "preco": 12.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Hidratante Labial",
+   "marcas": [
+    "Carmed"
+   ],
+   "tamanho": "10g",
+   "preco": 20,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "3 por 20,00; a un. sai a 6,66",
+   "duvida": null
+  }
+ ]
+}

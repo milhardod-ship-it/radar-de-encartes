@@ -1,0 +1,496 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-11-30",
+ "validade": {
+  "inicio": "2026-11-30",
+  "fim": "2026-12-02"
+ },
+ "itens": [
+  {
+   "nome": "Contra Filé Bovino do Chef (peça)",
+   "marcas": [
+    "Chef"
+   ],
+   "tamanho": "kg",
+   "preco": 57.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Jerked Beef Dianteiro",
+   "marcas": [
+    "Fribói"
+   ],
+   "tamanho": "2,5kg",
+   "preco": 129.75,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 1kg sai a 51,90",
+   "duvida": "Marca lida como Fribói (logo Friboi)"
+  },
+  {
+   "nome": "Almôndega Mista Chuletão",
+   "marcas": [
+    "Chuletão"
+   ],
+   "tamanho": "1kg",
+   "preco": 12.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Hambúrguer Misto Faroeste",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "36x56g",
+   "preco": 34.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem a un. sai a 0,97",
+   "duvida": null
+  },
+  {
+   "nome": "Hambúrguer Grã Filé Misto",
+   "marcas": [],
+   "tamanho": "48x56g",
+   "preco": 40.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem a un. sai a 0,85",
+   "duvida": null
+  },
+  {
+   "nome": "Frango Pass IQF",
+   "marcas": [
+    "Pioneiro"
+   ],
+   "tamanho": "2kg",
+   "preco": 23.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 1kg sai a 11,99",
+   "duvida": null
+  },
+  {
+   "nome": "Empanado de Frango",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "1kg",
+   "preco": 26.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Peixe Filé Tilápia",
+   "marcas": [
+    "Copacol"
+   ],
+   "tamanho": "2kg",
+   "preco": 89.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 400g sai a 17,99",
+   "duvida": null
+  },
+  {
+   "nome": "Batata Palito MC 7mm",
+   "marcas": [
+    "McCain"
+   ],
+   "tamanho": "1,5kg",
+   "preco": 23.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Requeijão Cremoso Trad. Bisnaga",
+   "marcas": [
+    "Scala"
+   ],
+   "tamanho": "1,5kg",
+   "preco": 49.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Margarina BD 50% Lip",
+   "marcas": [
+    "Claybom"
+   ],
+   "tamanho": "14kg",
+   "preco": 112.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Farinha de Trigo 5kg Pizza",
+   "marcas": [
+    "Nita"
+   ],
+   "tamanho": "5kg",
+   "preco": 15.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Farinha de Trigo 5kg Pastel",
+   "marcas": [
+    "Nita"
+   ],
+   "tamanho": "5kg",
+   "preco": 17.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Ervilha LT",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "1,7kg",
+   "preco": 19.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Caldo Galinha/Carne",
+   "marcas": [
+    "Chinezinho"
+   ],
+   "tamanho": "1,01kg",
+   "preco": 10.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Molho de Tomate Sachê",
+   "marcas": [
+    "Salsaretti"
+   ],
+   "tamanho": "3,1kg",
+   "preco": 19.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Maionese/Ketchup 7g, Mostarda 5g Sachê",
+   "marcas": [
+    "Predilecta"
+   ],
+   "tamanho": "c/144un.",
+   "preco": 12.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Batata Palha",
+   "marcas": [
+    "Ruback"
+   ],
+   "tamanho": "900g",
+   "preco": 21.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Doce de Goiabada",
+   "marcas": [
+    "Predilecta"
+   ],
+   "tamanho": "1,01kg",
+   "preco": 11.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Doce Paçoca Mini",
+   "marcas": [
+    "Paçoquita"
+   ],
+   "tamanho": "216g c/12un.",
+   "preco": 10.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bala Goma Gomet's",
+   "marcas": [
+    "Gomets"
+   ],
+   "tamanho": "1kg",
+   "preco": 20.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Coco Ralado Umid Adoc",
+   "marcas": [
+    "Coco do Vale"
+   ],
+   "tamanho": "500g",
+   "preco": 21.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cobert Choc Conf Blend",
+   "marcas": [
+    "Harald"
+   ],
+   "tamanho": "1,01kg",
+   "preco": 29.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Doce Leite Trad",
+   "marcas": [
+    "Souvenir"
+   ],
+   "tamanho": "4,8kg",
+   "preco": 79.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bombom Serenata de Amor",
+   "marcas": [
+    "Garoto"
+   ],
+   "tamanho": "825g",
+   "preco": 49.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Lava Louça Líquido Neutro Pro",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "7L",
+   "preco": 29.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 500ml sai a 2,14",
+   "duvida": null
+  },
+  {
+   "nome": "Água Sanitária",
+   "marcas": [
+    "Safi",
+    "Limpadua"
+   ],
+   "tamanho": "5L",
+   "preco": 9.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 2L sai a 3,99",
+   "duvida": null
+  },
+  {
+   "nome": "Lava Roupa em Pó Sachê Primavera",
+   "marcas": [
+    "Tixan"
+   ],
+   "tamanho": "4kg",
+   "preco": 34.95,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 1,6kg sai a 13,98",
+   "duvida": null
+  },
+  {
+   "nome": "Embalagem p/ Pizza Delivery N25 C/25",
+   "marcas": [],
+   "tamanho": "25cm",
+   "preco": 35.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Embalagem p/ Pizza Delivery N30 C/25",
+   "marcas": [],
+   "tamanho": "30cm",
+   "preco": 42.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Embalagem p/ Pizza Delivery N35 C/25",
+   "marcas": [],
+   "tamanho": "35cm",
+   "preco": 47.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Emb Batata Frita VS Tamanho P",
+   "marcas": [],
+   "tamanho": "c/50un",
+   "preco": 9.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "pacote",
+   "duvida": null
+  },
+  {
+   "nome": "Emb Batata Frita VS Tamanho M",
+   "marcas": [],
+   "tamanho": "c/50un",
+   "preco": 11.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "pacote",
+   "duvida": null
+  },
+  {
+   "nome": "Guardanapo Face a Face 20x22,5 C/50, Bom Pety 20x22 BCO C/50",
+   "marcas": [
+    "Face a Face",
+    "Bom Pety"
+   ],
+   "tamanho": "c/50",
+   "preco": 1.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Papel Toalha C/2 50 Folhas",
+   "marcas": [
+    "Yuri",
+    "Pety"
+   ],
+   "tamanho": "c/2",
+   "preco": 3.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Papel Higiênico Max Pure 30M C/40, Hig Cotton 30M FD C/40",
+   "marcas": [
+    "Max Pure",
+    "Cotton"
+   ],
+   "tamanho": "c/40",
+   "preco": 46.6,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 12 un. sai a 13,98",
+   "duvida": "Marcas lidas das embalagens"
+  },
+  {
+   "nome": "Copo Descartável 200ml C/100",
+   "marcas": [
+    "Copo Rio"
+   ],
+   "tamanho": "200ml c/100",
+   "preco": 6.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Copo Americano 190ml",
+   "marcas": [
+    "Nadir"
+   ],
+   "tamanho": "190ml",
+   "preco": 1.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "preço unitário; caixa c/24 unidades 30,96, nesta promo a un. sai a 1,29",
+   "duvida": "Caixa c/24 por 30,96 também aparece"
+  }
+ ]
+}
