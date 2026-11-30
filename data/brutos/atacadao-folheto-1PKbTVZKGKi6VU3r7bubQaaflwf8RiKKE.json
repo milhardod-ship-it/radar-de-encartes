@@ -25,20 +25,20 @@
     "lon": null
    },
    {
-    "id": 102,
-    "nome": "Goytacazes Guarus",
-    "bairro": "Parque Guarus",
-    "cidade": "Campos dos Goytacazes",
-    "lat": -21.71022,
-    "lon": -41.30951
-   },
-   {
     "id": 292,
     "nome": "Goytacazes Santo Amaro",
     "bairro": "Parque Santo Amaro",
     "cidade": "Campos dos Goytacazes",
     "lat": -21.7653,
     "lon": -41.34492
+   },
+   {
+    "id": 102,
+    "nome": "Goytacazes Guarus",
+    "bairro": "Parque Guarus",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.71022,
+    "lon": -41.30951
    },
    {
     "id": 174,
@@ -129,44 +129,12 @@
     "lon": -43.23904053
    },
    {
-    "id": 210,
-    "nome": "Jacarepaguá",
-    "bairro": "Jacarepaguá",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
-   },
-   {
-    "id": 699,
-    "nome": "Bangu",
-    "bairro": "Bangu",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.8765669,
-    "lon": -43.46765093
-   },
-   {
     "id": 294,
     "nome": "Barra",
     "bairro": "Barra da Tijuca",
     "cidade": "Rio de Janeiro",
     "lat": -22.99032122,
     "lon": -43.36344795
-   },
-   {
-    "id": 275,
-    "nome": "Bonsucesso",
-    "bairro": "Bonsucesso",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
-   },
-   {
-    "id": 278,
-    "nome": "Mendanha",
-    "bairro": "Campo Grande",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
    },
    {
     "id": 136,
@@ -185,6 +153,14 @@
     "lon": -43.3106037
    },
    {
+    "id": 699,
+    "nome": "Bangu",
+    "bairro": "Bangu",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.8765669,
+    "lon": -43.46765093
+   },
+   {
     "id": 65,
     "nome": "Guadalupe",
     "bairro": "Guadalupe",
@@ -201,10 +177,26 @@
     "lon": null
    },
    {
-    "id": 202,
-    "nome": "São Gonçalo",
-    "bairro": "Alcântara",
-    "cidade": "São Gonçalo",
+    "id": 210,
+    "nome": "Jacarepaguá",
+    "bairro": "Jacarepaguá",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 275,
+    "nome": "Bonsucesso",
+    "bairro": "Bonsucesso",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 278,
+    "nome": "Mendanha",
+    "bairro": "Campo Grande",
+    "cidade": "Rio de Janeiro",
     "lat": null,
     "lon": null
    },
@@ -215,6 +207,14 @@
     "cidade": "São Gonçalo",
     "lat": -22.85264227,
     "lon": -43.10065268
+   },
+   {
+    "id": 202,
+    "nome": "São Gonçalo",
+    "bairro": "Alcântara",
+    "cidade": "São Gonçalo",
+    "lat": null,
+    "lon": null
    },
    {
     "id": 157,
