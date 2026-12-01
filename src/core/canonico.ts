@@ -48,7 +48,8 @@ export function singular(w: string): string {
 /** Palavras que identificam o produto (sem marca, sem embalagem, sem números). */
 export function palavrasDoProduto(nome: string, marca: string): string[] {
   const daMarca = new Set(normalizar(marca).split(' ').flatMap((w) => [w, singular(w)]));
-  const t = normalizar(nome)
+  // "(Exc. grão)", "(exceto granulado)" dizem o que NÃO está na oferta: não fazem parte do nome do produto.
+  const t = normalizar(nome.replace(/\(\s*(exc\.?|exceto)[^)]*\)/gi, ' '))
     .replace(/\bextra virgem\b/g, 'extra-virgem')
     .replace(/\bcontra file\b/g, 'contra-file')
     .replace(/\blava roupas?\b/g, 'lava-roupas')
@@ -174,6 +175,8 @@ const VARIACOES = new Set([
   // Cortes e partes: "Alcatra" × "Coração da Alcatra", "Peito" × "Filé de Peito" são produtos diferentes (dono, 26/11).
   'coracao', 'miolo', 'ponta', 'file', 'filezinho', 'maminha', 'fraldinha', 'bife', 'isca', 'cubo', 'moida', 'posta',
   'asa', 'coxinha', 'coxa', 'sobrecoxa', 'peito', 'lombo', 'costela', 'pernil', 'paleta', 'mignon', 'contra-file',
+  // Tipos de café: "Café Tradicional" (moído) ≠ "Café em Grãos" ≠ solúvel/cápsula (dono, 01/12).
+  'grao', 'moido', 'soluvel', 'capsula', 'cafeteria', 'descafeinado', 'expresso', 'espresso',
   'defumado', 'defumada', 'waffle', 'pipoquinha', 'lanche', 'levinho', 'ovinho', 'condicionador', 'supreme', 'maltado',
 ]);
 

@@ -121,6 +121,14 @@ describe('unificarProdutos', () => {
     expect(r[0].produto).not.toBe(r[1].produto);
   });
 
+  it('não junta café moído com café em grãos', () => {
+    const r = unificarProdutos([
+      { ...o('guanabara', 'Café Tradicional', 'Pilão', 500), tamanho: { valor: 500, unidade: 'g' as const } },
+      { ...o('mundial', 'Café Café em Grãos', 'Pilão', 500), tamanho: { valor: 500, unidade: 'g' as const } },
+    ]);
+    expect(r[0].produto).not.toBe(r[1].produto);
+  });
+
   it('entende plural e sinônimos simples', () => {
     const r = unificarProdutos([
       o('guanabara', 'Bombons Sortidos', 'Garoto', 220),
