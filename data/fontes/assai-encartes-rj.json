@@ -1,14 +1,89 @@
 {
- "fonte": "ofertas_assai.json do site do Assaí, aberto pelo dono no celular em 25/11/2026. Só as campanhas do RJ (cluster 538 = as 41 lojas do RJ). O robô baixa as páginas (imagens no CloudFront, fora do escudo anti-robô) e lê com IA.",
+ "fonte": "ofertas_assai.json do site do Assaí, enviado pelo dono em 01/12/2026. Desde dez/2026 o RJ tem 3 encartes (origem 'site', imagens em assai.com.br), cada um para um grupo de lojas. Cópias das imagens em data/recebidos/.",
  "encartes": [
-  {"campanha": "176546-538", "inicio": "2026-11-23", "fim": "2026-11-26", "paginas": ["https://d2q57q7k4hzryv.cloudfront.net/RPA/v3/176546/campanha-176546-cluster-538-pagina-1.jpeg"]},
-  {"campanha": "176547-538", "inicio": "2026-11-23", "fim": "2026-11-26", "paginas": [
-   "https://d2q57q7k4hzryv.cloudfront.net/RPA/v3/176547/campanha-176547-cluster-538-pagina-1.jpeg",
-   "https://d2q57q7k4hzryv.cloudfront.net/RPA/v3/176547/campanha-176547-cluster-538-pagina-2.jpeg",
-   "https://d2q57q7k4hzryv.cloudfront.net/RPA/v3/176547/campanha-176547-cluster-538-pagina-3.jpeg",
-   "https://d2q57q7k4hzryv.cloudfront.net/RPA/v3/176547/campanha-176547-cluster-538-pagina-4.jpeg"]},
-  {"campanha": "176697-538", "inicio": "2026-11-25", "fim": "2026-11-26", "paginas": [
-   "https://d2q57q7k4hzryv.cloudfront.net/RPA/v3/176697/campanha-176697-cluster-538-pagina-1.jpeg",
-   "https://d2q57q7k4hzryv.cloudfront.net/RPA/v3/176697/campanha-176697-cluster-538-pagina-2.jpeg"]}
+  {
+   "campanha": "38480",
+   "titulo": "Encarte Assaí Grande Rio",
+   "inicio": "2026-12-01",
+   "fim": "2026-12-04",
+   "lojas": [
+    332,
+    340,
+    338,
+    286,
+    133,
+    245,
+    55,
+    294,
+    37,
+    316,
+    42,
+    202,
+    231,
+    131,
+    219,
+    28,
+    302,
+    29,
+    160,
+    65,
+    36,
+    30,
+    291,
+    142,
+    128,
+    136,
+    201,
+    217,
+    54,
+    150
+   ],
+   "paginas": [
+    "https://www.assai.com.br/sites/default/files/grande_rj_pag_1.jpg",
+    "https://www.assai.com.br/sites/default/files/grande_rj_pag_2.jpg",
+    "https://www.assai.com.br/sites/default/files/grande_rj_pag_3.jpg",
+    "https://www.assai.com.br/sites/default/files/grande_rj_pag_4.jpg"
+   ]
+  },
+  {
+   "campanha": "38481",
+   "titulo": "Encarte Assaí Niterói e São Gonçalo",
+   "inicio": "2026-12-01",
+   "fim": "2026-12-04",
+   "lojas": [
+    35,
+    41,
+    292,
+    293,
+    211,
+    266,
+    248
+   ],
+   "paginas": [
+    "https://www.assai.com.br/sites/default/files/niteroi_e_sg_pag_1.jpg",
+    "https://www.assai.com.br/sites/default/files/niteroi_e_sg2_pag_2.jpg",
+    "https://www.assai.com.br/sites/default/files/niteroi_e_sg3_pag_3.jpg",
+    "https://www.assai.com.br/sites/default/files/niteroi_e_sg4_pag_4.jpg"
+   ]
+  },
+  {
+   "campanha": "38482",
+   "titulo": "Encarte Assaí Araruama, Cabo Frio, Campos, Petrópolis e Macaé",
+   "inicio": "2026-12-01",
+   "fim": "2026-12-04",
+   "lojas": [
+    221,
+    82,
+    188,
+    232,
+    181
+   ],
+   "paginas": [
+    "https://www.assai.com.br/sites/default/files/interior_pagina_1.jpg",
+    "https://www.assai.com.br/sites/default/files/interior_pagina_2.jpg",
+    "https://www.assai.com.br/sites/default/files/interior_pagina_3.jpg",
+    "https://www.assai.com.br/sites/default/files/interior_pagina_4.jpg"
+   ]
+  }
  ]
 }

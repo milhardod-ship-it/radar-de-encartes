@@ -43,5 +43,5 @@
   {"loja_id": 150, "nome": "Tijuca Mariz e Barros", "cidade": "Rio de Janeiro", "lat": -22.915, "lon": -43.217},
   {"loja_id": 248, "nome": "Tribobó", "cidade": "São Gonçalo", "lat": -22.85, "lon": -43.01}
  ],
- "foraDoEncarte": "Assaí Tijuca (loja_id 54) aparece na lista do site, mas não está em nenhum encarte do RJ: provavelmente fechada. Não cadastrada."
+ "foraDoEncarte": "Assaí Tijuca (loja_id 54): em 25/11 não estava em nenhum encarte; em 01/12 voltou a aparecer no encarte do Grande Rio. Sem coordenada conhecida: não cadastrada até confirmar onde fica."
 }

@@ -180,7 +180,7 @@ async function assai(cliente: ReturnType<typeof criarCliente>, gastoAte: number)
   console.log('Assaí…');
   const fonte = JSON.parse(readFileSync(join(RAIZ, 'data/fontes/assai-encartes-rj.json'), 'utf8'));
   let gasto = gastoAte;
-  for (const e of fonte.encartes as { campanha: string; inicio: string; fim: string; paginas: string[] }[]) {
+  for (const e of fonte.encartes as { campanha: string; titulo?: string; lojas?: number[]; inicio: string; fim: string; paginas: string[] }[]) {
     const id = `assai-ia-${e.campanha}`;
     if (e.fim < hojeRio) { console.log(`  ${e.campanha}: venceu em ${e.fim}; pulei`); continue; }
     if (existsSync(join(CURADORIA, `${id}.json`)) && !TESTE) { console.log(`  ${e.campanha}: já lido; pulei`); continue; }
@@ -201,7 +201,7 @@ async function assai(cliente: ReturnType<typeof criarCliente>, gastoAte: number)
         else baixarArquivo(url, original, { pagina: 'https://www.assai.com.br/ofertas/rio-de-janeiro' });
         // Mesmo tamanho das páginas do Guanabara (lado maior 1568 px): a IA lê bem e custa menos.
         execFileSync('convert', [original, '-resize', '1568x1568>', '-quality', '85', arq]);
-        const r = await lerComReaproveitamento(cliente, arq, `Encarte do Assaí Atacadista (Rio de Janeiro), válido de ${e.inicio} a ${e.fim}, página ${i + 1} de ${e.paginas.length}. O app do Assaí se chama "Meu Assaí". Atacarejo: preços de atacado ("a partir de X unidades") são condição, não o preço normal.`);
+        const r = await lerComReaproveitamento(cliente, arq, `${e.titulo ?? 'Encarte do Assaí Atacadista (Rio de Janeiro)'}, válido de ${e.inicio} a ${e.fim}, página ${i + 1} de ${e.paginas.length}. O app do Assaí se chama "Meu Assaí". Atacarejo: preços de atacado ("a partir de X unidades") são condição, não o preço normal.`);
         gasto += r.custo;
         salvarPagina(id, i + 1, arq);
         console.log(`  ${e.campanha} página ${i + 1}: ${r.itens.length} ofertas · ${r.info}`);
@@ -217,7 +217,7 @@ async function assai(cliente: ReturnType<typeof criarCliente>, gastoAte: number)
         mercado: 'assai',
         programaClube: 'meu-assai',
         nomeClube: 'app Meu Assaí',
-        encarteInfo: { id, mercado: 'assai', titulo: 'Encarte Assaí RJ', inicio: e.inicio, fim: e.fim, lojas: [], fonte: `imagens do encarte do Assaí (lista enviada pelo dono), lidas por IA (${modelo}) em ${hojeRio}` },
+        encarteInfo: { id, mercado: 'assai', titulo: e.titulo ?? 'Encarte Assaí RJ', inicio: e.inicio, fim: e.fim, lojas: [], ...(e.lojas?.length ? { lojasIds: e.lojas.map((l) => `assai-${l}`) } : {}), fonte: `imagens do encarte do Assaí (lista enviada pelo dono), lidas por IA (${modelo}) em ${hojeRio}` },
         observacao: `Lido por IA (${modelo}); custo aproximado US$ ${(gasto - inicioGasto).toFixed(2)}. Não revisado.`,
         itens,
       };
