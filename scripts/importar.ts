@@ -357,8 +357,14 @@ if (USAR_LISTA_DO_SITE_GUANABARA) {
         marcas,
         original: `${nomeLimpo} ${it.detalhe}`.trim(),
         textoTamanho: `${it.detalhe} ${nomeLimpo}`,
-        precos: [{ valor: it.preco, exige: [] }],
-        precoDe: it.precoDe ?? undefined,
+        // Os 2 preços do Prezunic são "SEM CLUBE" (esq., maior) e "COM CLUBE" (dir.) — confirmado em 01/12 ("ofertas
+        // exclusivas para clientes Clube Prezunic"). Antes eram tratados como "de/por" (errado).
+        precos: it.precoDe
+          ? [
+              { valor: it.precoDe, exige: [] },
+              { valor: it.preco, exige: ['clube-prezunic'], condicao: 'no Clube Prezunic' },
+            ]
+          : [{ valor: it.preco, exige: [] }],
         limite: it.limite ? it.limite.replace(/^Limite/, 'limite') : undefined,
       });
     }
@@ -443,6 +449,13 @@ for (const arq of readdirSync(join(RAIZ, 'data/curadoria')).filter((f) => f.ends
       precos.push({ valor: it.clube, exige: [c.programaClube], condicao: doClube ? condicao! : `no ${c.nomeClube ?? 'clube'}` });
     if (it.app && c.programaApp)
       precos.push({ valor: it.app, exige: [c.programaApp], condicao: 'ativando a oferta no app' });
+    // Atacadão lido por IA: o 3º preço (app + cartão Atacadão/Carrefour/Sam's Club) vem escrito na condição.
+    if (c.mercado === 'atacadao' && condicao) {
+      const m = condicao.match(/cart[aã]o[^0-9]{0,80}?(\d+,\d{2})/i);
+      const v = m ? Number(m[1].replace(',', '.')) : 0;
+      if (v && v < (it.clube ?? it.preco))
+        precos.push({ valor: v, exige: ['meu-atacadao', 'cartao-atacadao'], condicao: 'app Meu Atacadão + cartão Atacadão, Carrefour ou Sam’s Club' });
+    }
     adicionar({
       mercado: c.mercado,
       encarte: c.encarte,

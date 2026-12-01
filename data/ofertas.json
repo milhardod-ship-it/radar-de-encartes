@@ -4673,6 +4673,14 @@
      "meu-atacadao"
     ],
     "condicao": "Preço varejo/atacado. Com oferta ativada no APP: 52,90. Com oferta ativada no APP pagando com Cartão Atacadão, Carrefour ou Sam's Club: 47,90. Consulte o limite máximo de unidades por cliente no APP e cartão."
+   },
+   {
+    "valor": 47.9,
+    "exige": [
+     "meu-atacadao",
+     "cartao-atacadao"
+    ],
+    "condicao": "app Meu Atacadão + cartão Atacadão, Carrefour ou Sam’s Club"
    }
   ],
   "precoDe": 59.9,
@@ -4704,6 +4712,14 @@
      "meu-atacadao"
     ],
     "condicao": "Preço varejo/atacado. Com oferta ativada no APP: 15,99. Com oferta ativada no APP pagando com Cartão Atacadão, Carrefour ou Sam's Club: 14,99. Consulte o limite máximo de un. por cliente no APP e cartão"
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "meu-atacadao",
+     "cartao-atacadao"
+    ],
+    "condicao": "app Meu Atacadão + cartão Atacadão, Carrefour ou Sam’s Club"
    }
   ],
   "precoDe": 18.9,
@@ -4734,6 +4750,14 @@
      "meu-atacadao"
     ],
     "condicao": "Preço varejo/atacado. Com oferta ativada no APP: 15,99. Com oferta ativada no APP pagando com Cartão Atacadão, Carrefour ou Sam's Club: 14,99. Consulte o limite máximo de un. por cliente no APP e cartão"
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "meu-atacadao",
+     "cartao-atacadao"
+    ],
+    "condicao": "app Meu Atacadão + cartão Atacadão, Carrefour ou Sam’s Club"
    }
   ],
   "precoDe": 18.9,
@@ -4764,6 +4788,14 @@
      "meu-atacadao"
     ],
     "condicao": "Preço varejo/atacado. Com oferta ativada no APP: 15,99. Com oferta ativada no APP pagando com Cartão Atacadão, Carrefour ou Sam's Club: 14,99. Consulte o limite máximo de un. por cliente no APP e cartão"
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "meu-atacadao",
+     "cartao-atacadao"
+    ],
+    "condicao": "app Meu Atacadão + cartão Atacadão, Carrefour ou Sam’s Club"
    }
   ],
   "precoDe": 18.9,
@@ -4794,6 +4826,14 @@
      "meu-atacadao"
     ],
     "condicao": "Preço por quilo na peça; preço varejo/atacado. Com oferta ativada no APP 16,99; pagando com cartão Atacadão, Carrefour ou Sam's Club 15,29. Consulte o limite máximo por kg por cliente no APP e cartão"
+   },
+   {
+    "valor": 15.29,
+    "exige": [
+     "meu-atacadao",
+     "cartao-atacadao"
+    ],
+    "condicao": "app Meu Atacadão + cartão Atacadão, Carrefour ou Sam’s Club"
    }
   ],
   "precoDe": 20.99,
@@ -4825,6 +4865,14 @@
      "meu-atacadao"
     ],
     "condicao": "Preço com oferta ativada no APP: 27,90. Pagando no APP com cartão Atacadão, Carrefour ou Sam's Club: 26,90. Consulte o limite máximo de unidades por cliente no APP e cartão."
+   },
+   {
+    "valor": 26.9,
+    "exige": [
+     "meu-atacadao",
+     "cartao-atacadao"
+    ],
+    "condicao": "app Meu Atacadão + cartão Atacadão, Carrefour ou Sam’s Club"
    }
   ],
   "precoDe": 29.9,
@@ -4855,6 +4903,14 @@
      "meu-atacadao"
     ],
     "condicao": "Preço com oferta ativada no APP: 4,49. Pagando com Cartão Atacadão, Carrefour ou Sam's Club no APP: 3,99. Consulte o limite máximo de unidades por cliente no APP e cartão"
+   },
+   {
+    "valor": 3.99,
+    "exige": [
+     "meu-atacadao",
+     "cartao-atacadao"
+    ],
+    "condicao": "app Meu Atacadão + cartão Atacadão, Carrefour ou Sam’s Club"
    }
   ],
   "precoDe": 4.99,
@@ -4885,6 +4941,14 @@
      "meu-atacadao"
     ],
     "condicao": "Preço varejo/atacado; com oferta ativada no APP 18,90; pagando com Cartão Atacadão, Carrefour ou Sam's Club no APP 16,90. Consulte o limite máximo de unidades por cliente no APP e cartão"
+   },
+   {
+    "valor": 16.9,
+    "exige": [
+     "meu-atacadao",
+     "cartao-atacadao"
+    ],
+    "condicao": "app Meu Atacadão + cartão Atacadão, Carrefour ou Sam’s Club"
    }
   ],
   "precoDe": 24.9,
@@ -4915,6 +4979,14 @@
      "meu-atacadao"
     ],
     "condicao": "Preço varejo/atacado 3,59; com oferta ativada no APP 3,19; com oferta ativada no APP pagando com Cartão Atacadão, Carrefour ou Sam's Club 2,89. Consulte o limite máximo de unidades por cliente no APP e cartão"
+   },
+   {
+    "valor": 2.89,
+    "exige": [
+     "meu-atacadao",
+     "cartao-atacadao"
+    ],
+    "condicao": "app Meu Atacadão + cartão Atacadão, Carrefour ou Sam’s Club"
    }
   ],
   "precoDe": 4.09,
@@ -4946,6 +5018,14 @@
      "meu-atacadao"
     ],
     "condicao": "Preço varejo/atacado 42,90; com oferta ativada no APP 40,90; com oferta ativada no APP pagando com Cartão Atacadão, Carrefour ou Sam's Club 36,90. Consulte o limite máximo de un. por cliente no APP e cartão"
+   },
+   {
+    "valor": 36.9,
+    "exige": [
+     "meu-atacadao",
+     "cartao-atacadao"
+    ],
+    "condicao": "app Meu Atacadão + cartão Atacadão, Carrefour ou Sam’s Club"
    }
   ],
   "precoDe": 47.9,
@@ -74110,11 +74190,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 679.9,
+    "valor": 849.9,
     "exige": []
+   },
+   {
+    "valor": 679.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 849.9,
   "revisado": false
  },
  {
@@ -74133,11 +74219,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 599.9,
+    "valor": 749.9,
     "exige": []
+   },
+   {
+    "valor": 599.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 749.9,
   "revisado": false
  },
  {
@@ -74156,11 +74248,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 398.97,
+    "valor": 499.9,
     "exige": []
+   },
+   {
+    "valor": 398.97,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 499.9,
   "revisado": false
  },
  {
@@ -74179,11 +74277,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 398.97,
+    "valor": 499.9,
     "exige": []
+   },
+   {
+    "valor": 398.97,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 499.9,
   "revisado": false
  },
  {
@@ -74224,11 +74328,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 343.9,
+    "valor": 429.9,
     "exige": []
+   },
+   {
+    "valor": 343.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 429.9,
   "revisado": false
  },
  {
@@ -74247,11 +74357,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 359.9,
+    "valor": 449.9,
     "exige": []
+   },
+   {
+    "valor": 359.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 449.9,
   "revisado": false
  },
  {
@@ -74270,11 +74386,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 279.5,
+    "valor": 349.9,
     "exige": []
+   },
+   {
+    "valor": 279.5,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 349.9,
   "revisado": false
  },
  {
@@ -74293,11 +74415,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 229.89,
+    "valor": 289.9,
     "exige": []
+   },
+   {
+    "valor": 229.89,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 289.9,
   "revisado": false
  },
  {
@@ -74316,11 +74444,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 204.8,
+    "valor": 259.9,
     "exige": []
+   },
+   {
+    "valor": 204.8,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 259.9,
   "revisado": false
  },
  {
@@ -74339,11 +74473,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 159.9,
+    "valor": 199.9,
     "exige": []
+   },
+   {
+    "valor": 159.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 199.9,
   "revisado": false
  },
  {
@@ -74362,11 +74502,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 159.9,
+    "valor": 199.9,
     "exige": []
+   },
+   {
+    "valor": 159.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 199.9,
   "revisado": false
  },
  {
@@ -74385,11 +74531,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 127.6,
+    "valor": 159.9,
     "exige": []
+   },
+   {
+    "valor": 127.6,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 159.9,
   "revisado": false
  },
  {
@@ -74408,11 +74560,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 150.59,
+    "valor": 189.9,
     "exige": []
+   },
+   {
+    "valor": 150.59,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 189.9,
   "revisado": false
  },
  {
@@ -74431,11 +74589,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 118.29,
+    "valor": 149.9,
     "exige": []
+   },
+   {
+    "valor": 118.29,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 149.9,
   "revisado": false
  },
  {
@@ -74454,11 +74618,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 127.9,
+    "valor": 159.9,
     "exige": []
+   },
+   {
+    "valor": 127.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 159.9,
   "revisado": false
  },
  {
@@ -74477,11 +74647,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 135.92,
+    "valor": 169.9,
     "exige": []
+   },
+   {
+    "valor": 135.92,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 169.9,
   "revisado": false
  },
  {
@@ -74500,11 +74676,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 150.59,
+    "valor": 189.9,
     "exige": []
+   },
+   {
+    "valor": 150.59,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 189.9,
   "revisado": false
  },
  {
@@ -74523,11 +74705,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 159.92,
+    "valor": 199.9,
     "exige": []
+   },
+   {
+    "valor": 159.92,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 199.9,
   "revisado": false
  },
  {
@@ -74546,11 +74734,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 119.9,
+    "valor": 149.9,
     "exige": []
+   },
+   {
+    "valor": 119.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 149.9,
   "revisado": false
  },
  {
@@ -74569,11 +74763,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 119.9,
+    "valor": 149.9,
     "exige": []
+   },
+   {
+    "valor": 119.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 149.9,
   "revisado": false
  },
  {
@@ -74592,11 +74792,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 119.9,
+    "valor": 149.9,
     "exige": []
+   },
+   {
+    "valor": 119.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 149.9,
   "revisado": false
  },
  {
@@ -74615,11 +74821,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 111.9,
+    "valor": 139.9,
     "exige": []
+   },
+   {
+    "valor": 111.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 139.9,
   "revisado": false
  },
  {
@@ -74638,11 +74850,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 103.79,
+    "valor": 129.9,
     "exige": []
+   },
+   {
+    "valor": 103.79,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 129.9,
   "revisado": false
  },
  {
@@ -74661,11 +74879,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 111.9,
+    "valor": 139.9,
     "exige": []
+   },
+   {
+    "valor": 111.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 139.9,
   "revisado": false
  },
  {
@@ -74684,11 +74908,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 95.9,
+    "valor": 119.9,
     "exige": []
+   },
+   {
+    "valor": 95.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 119.9,
   "revisado": false
  },
  {
@@ -74707,11 +74937,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 79.9,
+    "valor": 99.9,
     "exige": []
+   },
+   {
+    "valor": 79.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 99.9,
   "revisado": false
  },
  {
@@ -74730,11 +74966,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 79.9,
+    "valor": 99.9,
     "exige": []
+   },
+   {
+    "valor": 79.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 99.9,
   "revisado": false
  },
  {
@@ -74753,11 +74995,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 79.9,
+    "valor": 99.9,
     "exige": []
+   },
+   {
+    "valor": 79.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 99.9,
   "revisado": false
  },
  {
@@ -74776,11 +75024,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 71.9,
+    "valor": 89.9,
     "exige": []
+   },
+   {
+    "valor": 71.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 89.9,
   "revisado": false
  },
  {
@@ -74799,11 +75053,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 67.9,
+    "valor": 84.9,
     "exige": []
+   },
+   {
+    "valor": 67.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 84.9,
   "revisado": false
  },
  {
@@ -74822,11 +75082,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 59.7,
+    "valor": 74.9,
     "exige": []
+   },
+   {
+    "valor": 59.7,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 74.9,
   "revisado": false
  },
  {
@@ -74845,11 +75111,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 71.9,
+    "valor": 89.9,
     "exige": []
+   },
+   {
+    "valor": 71.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 89.9,
   "revisado": false
  },
  {
@@ -74868,11 +75140,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 71.9,
+    "valor": 89.9,
     "exige": []
+   },
+   {
+    "valor": 71.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 89.9,
   "revisado": false
  },
  {
@@ -74891,11 +75169,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 71.9,
+    "valor": 89.9,
     "exige": []
+   },
+   {
+    "valor": 71.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 89.9,
   "revisado": false
  },
  {
@@ -74914,11 +75198,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 67.9,
+    "valor": 84.9,
     "exige": []
+   },
+   {
+    "valor": 67.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 84.9,
   "revisado": false
  },
  {
@@ -74937,11 +75227,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 63.99,
+    "valor": 79.99,
     "exige": []
+   },
+   {
+    "valor": 63.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 79.99,
   "revisado": false
  },
  {
@@ -74960,11 +75256,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 63.9,
+    "valor": 79.9,
     "exige": []
+   },
+   {
+    "valor": 63.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 79.9,
   "revisado": false
  },
  {
@@ -74983,11 +75285,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 63.6,
+    "valor": 79.9,
     "exige": []
+   },
+   {
+    "valor": 63.6,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 79.9,
   "revisado": false
  },
  {
@@ -75006,11 +75314,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 59.99,
+    "valor": 74.99,
     "exige": []
+   },
+   {
+    "valor": 59.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 74.99,
   "revisado": false
  },
  {
@@ -75029,11 +75343,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 55.5,
+    "valor": 69.9,
     "exige": []
+   },
+   {
+    "valor": 55.5,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 69.9,
   "revisado": false
  },
  {
@@ -75052,11 +75372,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 47.99,
+    "valor": 59.99,
     "exige": []
+   },
+   {
+    "valor": 47.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 59.99,
   "revisado": false
  },
  {
@@ -75075,11 +75401,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 55.9,
+    "valor": 69.9,
     "exige": []
+   },
+   {
+    "valor": 55.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 69.9,
   "revisado": false
  },
  {
@@ -75098,11 +75430,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 59.7,
+    "valor": 74.9,
     "exige": []
+   },
+   {
+    "valor": 59.7,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 74.9,
   "revisado": false
  },
  {
@@ -75121,11 +75459,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 55.9,
+    "valor": 69.9,
     "exige": []
+   },
+   {
+    "valor": 55.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 69.9,
   "revisado": false
  },
  {
@@ -75144,11 +75488,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 50.19,
+    "valor": 62.9,
     "exige": []
+   },
+   {
+    "valor": 50.19,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 62.9,
   "revisado": false
  },
  {
@@ -75167,11 +75517,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 47.9,
+    "valor": 59.9,
     "exige": []
+   },
+   {
+    "valor": 47.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 59.9,
   "revisado": false
  },
  {
@@ -75190,11 +75546,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 47.9,
+    "valor": 59.9,
     "exige": []
+   },
+   {
+    "valor": 47.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 59.9,
   "revisado": false
  },
  {
@@ -75213,11 +75575,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.9,
+    "valor": 33.9,
     "exige": []
+   },
+   {
+    "valor": 25.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 33.9,
   "revisado": false
  },
  {
@@ -75236,11 +75604,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 45.99,
+    "valor": 49.99,
     "exige": []
+   },
+   {
+    "valor": 45.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 49.99,
   "revisado": false
  },
  {
@@ -75259,11 +75633,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 49.99,
+    "valor": 59.99,
     "exige": []
+   },
+   {
+    "valor": 49.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 59.99,
   "revisado": false
  },
  {
@@ -75282,11 +75662,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 69.99,
+    "valor": 89.99,
     "exige": []
+   },
+   {
+    "valor": 69.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 89.99,
   "revisado": false
  },
  {
@@ -75305,11 +75691,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 139.9,
+    "valor": 159.9,
     "exige": []
+   },
+   {
+    "valor": 139.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 159.9,
   "revisado": false
  },
  {
@@ -75328,11 +75720,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 129.9,
+    "valor": 149.9,
     "exige": []
+   },
+   {
+    "valor": 129.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 149.9,
   "revisado": false
  },
  {
@@ -75351,11 +75749,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 22.99,
+    "valor": 27.99,
     "exige": []
+   },
+   {
+    "valor": 22.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 27.99,
   "revisado": false
  },
  {
@@ -75374,11 +75778,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 119.9,
+    "valor": 139.9,
     "exige": []
+   },
+   {
+    "valor": 119.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 139.9,
   "revisado": false
  },
  {
@@ -75397,11 +75807,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 26.99,
+    "valor": 31.99,
     "exige": []
+   },
+   {
+    "valor": 26.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 31.99,
   "revisado": false
  },
  {
@@ -75420,11 +75836,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 32.99,
+    "valor": 42.99,
     "exige": []
+   },
+   {
+    "valor": 32.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 42.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -75444,11 +75866,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 37.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 37.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -75468,11 +75896,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 26.99,
+    "valor": 32.99,
     "exige": []
+   },
+   {
+    "valor": 26.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -75492,11 +75926,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 36.98,
+    "valor": 42.99,
     "exige": []
+   },
+   {
+    "valor": 36.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 42.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -75516,11 +75956,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.98,
+    "valor": 22.99,
     "exige": []
+   },
+   {
+    "valor": 16.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.99,
   "limite": "limite por cliente de",
   "revisado": false
  },
@@ -75540,11 +75986,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 26.9,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 26.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -75564,11 +76016,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 26.9,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 26.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -75588,11 +76046,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.59,
+    "valor": 5.99,
     "exige": []
+   },
+   {
+    "valor": 4.59,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 5.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -75612,11 +76076,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 15.99,
+    "valor": 20.99,
     "exige": []
+   },
+   {
+    "valor": 15.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 20.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -75636,11 +76106,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 15.99,
+    "valor": 20.99,
     "exige": []
+   },
+   {
+    "valor": 15.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 20.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -75660,11 +76136,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.98,
+    "valor": 32.98,
     "exige": []
+   },
+   {
+    "valor": 25.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.98,
   "limite": "limite por cliente de",
   "revisado": false
  },
@@ -75684,11 +76166,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.98,
+    "valor": 32.98,
     "exige": []
+   },
+   {
+    "valor": 25.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.98,
   "limite": "limite por cliente de",
   "revisado": false
  },
@@ -75708,11 +76196,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.98,
+    "valor": 32.98,
     "exige": []
+   },
+   {
+    "valor": 25.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.98,
   "limite": "limite por cliente de",
   "revisado": false
  },
@@ -75729,11 +76223,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.99,
+    "valor": 32.99,
     "exige": []
+   },
+   {
+    "valor": 25.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -75753,11 +76253,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -75777,11 +76283,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 14.98,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 14.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -75800,11 +76312,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 7.98,
+    "valor": 8.99,
     "exige": []
+   },
+   {
+    "valor": 7.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.99,
   "revisado": false
  },
  {
@@ -75823,11 +76341,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 19.98,
+    "valor": 23.99,
     "exige": []
+   },
+   {
+    "valor": 19.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 23.99,
   "revisado": false
  },
  {
@@ -75846,11 +76370,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -75869,11 +76399,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.99,
+    "valor": 17.99,
     "exige": []
+   },
+   {
+    "valor": 13.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 17.99,
   "revisado": false
  },
  {
@@ -75892,11 +76428,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -75915,11 +76457,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.49,
+    "valor": 5.39,
     "exige": []
+   },
+   {
+    "valor": 4.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 5.39,
   "revisado": false
  },
  {
@@ -75938,11 +76486,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.99,
+    "valor": 9.99,
     "exige": []
+   },
+   {
+    "valor": 7.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.99,
   "revisado": false
  },
  {
@@ -75961,11 +76515,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 10.49,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 10.49,
   "revisado": false
  },
  {
@@ -75984,11 +76544,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 6.49,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 6.49,
   "revisado": false
  },
  {
@@ -76007,11 +76573,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 19.98,
+    "valor": 24.98,
     "exige": []
+   },
+   {
+    "valor": 19.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 24.98,
   "revisado": false
  },
  {
@@ -76030,11 +76602,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.69,
+    "valor": 7.29,
     "exige": []
+   },
+   {
+    "valor": 6.69,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.29,
   "revisado": false
  },
  {
@@ -76053,11 +76631,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 6.99,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 6.99,
   "revisado": false
  },
  {
@@ -76076,11 +76660,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.89,
+    "valor": 4.39,
     "exige": []
+   },
+   {
+    "valor": 3.89,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.39,
   "revisado": false
  },
  {
@@ -76099,11 +76689,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.99,
+    "valor": 5.99,
     "exige": []
+   },
+   {
+    "valor": 4.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 5.99,
   "revisado": false
  },
  {
@@ -76122,11 +76718,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 6.99,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 6.99,
   "revisado": false
  },
  {
@@ -76145,11 +76747,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 18.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 18.99,
   "revisado": false
  },
  {
@@ -76168,11 +76776,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.49,
+    "valor": 6.99,
     "exige": []
+   },
+   {
+    "valor": 5.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 6.99,
   "revisado": false
  },
  {
@@ -76191,11 +76805,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 1.99,
+    "valor": 2.29,
     "exige": []
+   },
+   {
+    "valor": 1.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 2.29,
   "revisado": false
  },
  {
@@ -76214,11 +76834,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 10.99,
+    "valor": 12.99,
     "exige": []
+   },
+   {
+    "valor": 10.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.99,
   "revisado": false
  },
  {
@@ -76237,11 +76863,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 10.99,
+    "valor": 12.99,
     "exige": []
+   },
+   {
+    "valor": 10.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.99,
   "revisado": false
  },
  {
@@ -76260,11 +76892,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.98,
+    "valor": 5.98,
     "exige": []
+   },
+   {
+    "valor": 4.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 5.98,
   "revisado": false
  },
  {
@@ -76283,11 +76921,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 19.99,
+    "valor": 22.99,
     "exige": []
+   },
+   {
+    "valor": 19.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.99,
   "revisado": false
  },
  {
@@ -76306,11 +76950,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.99,
+    "valor": 4.99,
     "exige": []
+   },
+   {
+    "valor": 3.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.99,
   "revisado": false
  },
  {
@@ -76329,11 +76979,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.99,
+    "valor": 4.99,
     "exige": []
+   },
+   {
+    "valor": 3.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.99,
   "revisado": false
  },
  {
@@ -76352,11 +77008,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 28.99,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 28.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "revisado": false
  },
  {
@@ -76375,11 +77037,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 7.99,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.99,
   "revisado": false
  },
  {
@@ -76398,11 +77066,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 6.49,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 6.49,
   "revisado": false
  },
  {
@@ -76421,11 +77095,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 7.99,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.99,
   "revisado": false
  },
  {
@@ -76444,11 +77124,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.99,
+    "valor": 4.99,
     "exige": []
+   },
+   {
+    "valor": 3.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.99,
   "revisado": false
  },
  {
@@ -76467,11 +77153,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.49,
+    "valor": 7.49,
     "exige": []
+   },
+   {
+    "valor": 6.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.49,
   "revisado": false
  },
  {
@@ -76490,11 +77182,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.9,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 12.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -76513,11 +77211,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 13.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 13.99,
   "revisado": false
  },
  {
@@ -76536,11 +77240,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 1.79,
+    "valor": 1.99,
     "exige": []
+   },
+   {
+    "valor": 1.79,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 1.99,
   "revisado": false
  },
  {
@@ -76559,11 +77269,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 10.89,
+    "valor": 14.99,
     "exige": []
+   },
+   {
+    "valor": 10.89,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 14.99,
   "revisado": false
  },
  {
@@ -76582,11 +77298,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.99,
+    "valor": 3.69,
     "exige": []
+   },
+   {
+    "valor": 2.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.69,
   "revisado": false
  },
  {
@@ -76605,11 +77327,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 10.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 10.99,
   "revisado": false
  },
  {
@@ -76628,11 +77356,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.99,
+    "valor": 4.19,
     "exige": []
+   },
+   {
+    "valor": 2.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.19,
   "revisado": false
  },
  {
@@ -76651,11 +77385,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.99,
+    "valor": 6.49,
     "exige": []
+   },
+   {
+    "valor": 4.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 6.49,
   "revisado": false
  },
  {
@@ -76674,11 +77414,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.49,
+    "valor": 8.49,
     "exige": []
+   },
+   {
+    "valor": 7.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.49,
   "revisado": false
  },
  {
@@ -76697,11 +77443,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.49,
+    "valor": 5.49,
     "exige": []
+   },
+   {
+    "valor": 4.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 5.49,
   "revisado": false
  },
  {
@@ -76720,11 +77472,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.99,
+    "valor": 3.99,
     "exige": []
+   },
+   {
+    "valor": 2.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.99,
   "revisado": false
  },
  {
@@ -76743,11 +77501,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.99,
+    "valor": 3.99,
     "exige": []
+   },
+   {
+    "valor": 2.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.99,
   "revisado": false
  },
  {
@@ -76766,11 +77530,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 17.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 17.99,
   "revisado": false
  },
  {
@@ -76789,11 +77559,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 19.9,
+    "valor": 22.9,
     "exige": []
+   },
+   {
+    "valor": 19.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.9,
   "revisado": false
  },
  {
@@ -76812,11 +77588,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 32.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.99,
   "revisado": false
  },
  {
@@ -76835,11 +77617,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 45.99,
+    "valor": 49.99,
     "exige": []
+   },
+   {
+    "valor": 45.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 49.99,
   "revisado": false
  },
  {
@@ -76858,11 +77646,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 32.99,
+    "valor": 39.99,
     "exige": []
+   },
+   {
+    "valor": 32.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 39.99,
   "revisado": false
  },
  {
@@ -76881,11 +77675,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 33.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 33.99,
   "revisado": false
  },
  {
@@ -76904,11 +77704,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 39.9,
+    "valor": 45.9,
     "exige": []
+   },
+   {
+    "valor": 39.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 45.9,
   "revisado": false
  },
  {
@@ -76927,11 +77733,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 37.9,
+    "valor": 42.9,
     "exige": []
+   },
+   {
+    "valor": 37.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 42.9,
   "revisado": false
  },
  {
@@ -76950,11 +77762,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 34.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 34.99,
   "revisado": false
  },
  {
@@ -76973,11 +77791,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 45.99,
+    "valor": 49.99,
     "exige": []
+   },
+   {
+    "valor": 45.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 49.99,
   "revisado": false
  },
  {
@@ -76996,11 +77820,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.98,
+    "valor": 18.99,
     "exige": []
+   },
+   {
+    "valor": 14.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 18.99,
   "revisado": false
  },
  {
@@ -77019,11 +77849,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 9.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.99,
   "revisado": false
  },
  {
@@ -77042,11 +77878,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 10.98,
+    "valor": 13.99,
     "exige": []
+   },
+   {
+    "valor": 10.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 13.99,
   "revisado": false
  },
  {
@@ -77065,11 +77907,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.98,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 13.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -77088,11 +77936,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.98,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 13.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -77111,11 +77965,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -77134,11 +77994,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 26.99,
+    "valor": 32.99,
     "exige": []
+   },
+   {
+    "valor": 26.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.99,
   "revisado": false
  },
  {
@@ -77157,11 +78023,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 11.99,
+    "valor": 14.99,
     "exige": []
+   },
+   {
+    "valor": 11.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 14.99,
   "revisado": false
  },
  {
@@ -77180,11 +78052,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 11.99,
+    "valor": 14.99,
     "exige": []
+   },
+   {
+    "valor": 11.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 14.99,
   "revisado": false
  },
  {
@@ -77203,11 +78081,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 7.49,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.49,
   "revisado": false
  },
  {
@@ -77226,11 +78110,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 21.98,
+    "valor": 28.99,
     "exige": []
+   },
+   {
+    "valor": 21.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 28.99,
   "revisado": false
  },
  {
@@ -77249,11 +78139,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.9,
+    "valor": 22.99,
     "exige": []
+   },
+   {
+    "valor": 17.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.99,
   "revisado": false
  },
  {
@@ -77272,11 +78168,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 35.98,
+    "valor": 39.99,
     "exige": []
+   },
+   {
+    "valor": 35.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 39.99,
   "revisado": false
  },
  {
@@ -77295,11 +78197,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.9,
+    "valor": 9.9,
     "exige": []
+   },
+   {
+    "valor": 8.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.9,
   "revisado": false
  },
  {
@@ -77318,11 +78226,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 8.99,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.99,
   "revisado": false
  },
  {
@@ -77341,11 +78255,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.99,
+    "valor": 21.99,
     "exige": []
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.99,
   "revisado": false
  },
  {
@@ -77364,11 +78284,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.69,
+    "valor": 3.49,
     "exige": []
+   },
+   {
+    "valor": 2.69,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.49,
   "revisado": false
  },
  {
@@ -77387,11 +78313,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 18.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 18.99,
   "revisado": false
  },
  {
@@ -77410,11 +78342,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -77433,11 +78371,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -77456,11 +78400,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 17.9,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 17.9,
   "revisado": false
  },
  {
@@ -77479,11 +78429,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 11.9,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.9,
   "revisado": false
  },
  {
@@ -77502,11 +78458,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 7.99,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.99,
   "revisado": false
  },
  {
@@ -77525,11 +78487,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 21.75,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.75,
   "revisado": false
  },
  {
@@ -77548,11 +78516,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 12.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.99,
   "revisado": false
  },
  {
@@ -77571,11 +78545,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.99,
+    "valor": 21.99,
     "exige": []
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.99,
   "revisado": false
  },
  {
@@ -77594,11 +78574,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 18.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 18.99,
   "revisado": false
  },
  {
@@ -77617,11 +78603,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 11.99,
+    "valor": 13.99,
     "exige": []
+   },
+   {
+    "valor": 11.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 13.99,
   "revisado": false
  },
  {
@@ -77640,11 +78632,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -77663,11 +78661,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.98,
+    "valor": 34.99,
     "exige": []
+   },
+   {
+    "valor": 29.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 34.99,
   "revisado": false
  },
  {
@@ -77686,11 +78690,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 21.99,
+    "valor": 28.99,
     "exige": []
+   },
+   {
+    "valor": 21.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 28.99,
   "revisado": false
  },
  {
@@ -77709,11 +78719,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 12.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.99,
   "revisado": false
  },
  {
@@ -77732,11 +78748,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.99,
+    "valor": 7.49,
     "exige": []
+   },
+   {
+    "valor": 4.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.49,
   "revisado": false
  },
  {
@@ -77755,11 +78777,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.99,
+    "valor": 4.99,
     "exige": []
+   },
+   {
+    "valor": 3.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.99,
   "revisado": false
  },
  {
@@ -77778,11 +78806,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.98,
+    "valor": 9.99,
     "exige": []
+   },
+   {
+    "valor": 6.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.99,
   "revisado": false
  },
  {
@@ -77801,11 +78835,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 21.49,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.49,
   "revisado": false
  },
  {
@@ -77824,11 +78864,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.49,
+    "valor": 5.89,
     "exige": []
+   },
+   {
+    "valor": 5.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 5.89,
   "revisado": false
  },
  {
@@ -77847,11 +78893,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 10.99,
+    "valor": 13.99,
     "exige": []
+   },
+   {
+    "valor": 10.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 13.99,
   "revisado": false
  },
  {
@@ -77867,11 +78919,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 18.99,
+    "valor": 21.99,
     "exige": []
+   },
+   {
+    "valor": 18.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.99,
   "revisado": false
  },
  {
@@ -77890,11 +78948,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 6.99,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 6.99,
   "revisado": false
  },
  {
@@ -77913,11 +78977,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 6.99,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 6.99,
   "revisado": false
  },
  {
@@ -77936,11 +79006,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.39,
+    "valor": 3.99,
     "exige": []
+   },
+   {
+    "valor": 3.39,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.99,
   "revisado": false
  },
  {
@@ -77959,11 +79035,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -77982,11 +79064,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.49,
+    "valor": 4.49,
     "exige": []
+   },
+   {
+    "valor": 3.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.49,
   "revisado": false
  },
  {
@@ -78005,11 +79093,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -78028,11 +79122,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -78051,11 +79151,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 53.88,
+    "valor": 55.08,
     "exige": []
+   },
+   {
+    "valor": 53.88,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 55.08,
   "revisado": false
  },
  {
@@ -78074,11 +79180,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 15.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 15.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -78097,11 +79209,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.98,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 13.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -78120,11 +79238,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.98,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 9.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -78143,11 +79267,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -78166,11 +79296,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 8.99,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.99,
   "revisado": false
  },
  {
@@ -78189,11 +79325,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.99,
+    "valor": 3.99,
     "exige": []
+   },
+   {
+    "valor": 2.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.99,
   "revisado": false
  },
  {
@@ -78212,11 +79354,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.99,
+    "valor": 5.49,
     "exige": []
+   },
+   {
+    "valor": 4.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 5.49,
   "revisado": false
  },
  {
@@ -78235,11 +79383,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 74.9,
+    "valor": 99.9,
     "exige": []
+   },
+   {
+    "valor": 74.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 99.9,
   "revisado": false
  },
  {
@@ -78258,11 +79412,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 15.98,
+    "valor": 21.19,
     "exige": []
+   },
+   {
+    "valor": 15.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.19,
   "revisado": false
  },
  {
@@ -78281,11 +79441,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 21.99,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 21.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "revisado": false
  },
  {
@@ -78304,11 +79470,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -78327,11 +79499,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -78350,11 +79528,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 20.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 20.99,
   "revisado": false
  },
  {
@@ -78373,11 +79557,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.99,
+    "valor": 14.99,
     "exige": []
+   },
+   {
+    "valor": 12.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 14.99,
   "revisado": false
  },
  {
@@ -78393,11 +79583,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 15.98,
+    "valor": 19.98,
     "exige": []
+   },
+   {
+    "valor": 15.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.98,
   "revisado": false
  },
  {
@@ -78416,11 +79612,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.99,
+    "valor": 14.99,
     "exige": []
+   },
+   {
+    "valor": 13.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 14.99,
   "revisado": false
  },
  {
@@ -78439,11 +79641,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 22.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.99,
   "revisado": false
  },
  {
@@ -78462,11 +79670,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.99,
+    "valor": 17.99,
     "exige": []
+   },
+   {
+    "valor": 13.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 17.99,
   "revisado": false
  },
  {
@@ -78485,11 +79699,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 18.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 18.99,
   "revisado": false
  },
  {
@@ -78508,11 +79728,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.59,
+    "valor": 9.59,
     "exige": []
+   },
+   {
+    "valor": 8.59,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.59,
   "revisado": false
  },
  {
@@ -78531,11 +79757,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.99,
+    "valor": 8.99,
     "exige": []
+   },
+   {
+    "valor": 7.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.99,
   "revisado": false
  },
  {
@@ -78554,11 +79786,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.99,
+    "valor": 8.99,
     "exige": []
+   },
+   {
+    "valor": 7.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.99,
   "revisado": false
  },
  {
@@ -78577,11 +79815,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.99,
+    "valor": 21.99,
     "exige": []
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.99,
   "revisado": false
  },
  {
@@ -78600,11 +79844,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 28.99,
+    "valor": 29.9,
     "exige": []
+   },
+   {
+    "valor": 28.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.9,
   "revisado": false
  },
  {
@@ -78623,11 +79873,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.99,
+    "valor": 9.09,
     "exige": []
+   },
+   {
+    "valor": 7.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.09,
   "revisado": false
  },
  {
@@ -78646,11 +79902,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 9.99,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.99,
   "revisado": false
  },
  {
@@ -78669,11 +79931,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.99,
+    "valor": 24.99,
     "exige": []
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 24.99,
   "revisado": false
  },
  {
@@ -78692,11 +79960,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -78715,11 +79989,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.49,
+    "valor": 7.49,
     "exige": []
+   },
+   {
+    "valor": 6.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.49,
   "revisado": false
  },
  {
@@ -78738,11 +80018,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -78761,11 +80047,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -78784,11 +80076,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.89,
+    "valor": 4.49,
     "exige": []
+   },
+   {
+    "valor": 3.89,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.49,
   "revisado": false
  },
  {
@@ -78807,11 +80105,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.69,
+    "valor": 7.29,
     "exige": []
+   },
+   {
+    "valor": 6.69,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.29,
   "revisado": false
  },
  {
@@ -78830,11 +80134,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 34.9,
+    "valor": 44.9,
     "exige": []
+   },
+   {
+    "valor": 34.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 44.9,
   "revisado": false
  },
  {
@@ -78853,11 +80163,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 21.99,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 21.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "revisado": false
  },
  {
@@ -78876,11 +80192,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 34.99,
+    "valor": 39.99,
     "exige": []
+   },
+   {
+    "valor": 34.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 39.99,
   "revisado": false
  },
  {
@@ -78899,11 +80221,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.98,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 13.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -78922,11 +80250,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.98,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 13.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -78945,11 +80279,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 10.98,
+    "valor": 13.99,
     "exige": []
+   },
+   {
+    "valor": 10.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 13.99,
   "revisado": false
  },
  {
@@ -78968,11 +80308,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.98,
+    "valor": 34.99,
     "exige": []
+   },
+   {
+    "valor": 25.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 34.99,
   "revisado": false
  },
  {
@@ -78991,11 +80337,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 10.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 10.99,
   "revisado": false
  },
  {
@@ -79014,11 +80366,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 35.98,
+    "valor": 39.99,
     "exige": []
+   },
+   {
+    "valor": 35.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 39.99,
   "revisado": false
  },
  {
@@ -79037,11 +80395,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 79.9,
+    "valor": 89.9,
     "exige": []
+   },
+   {
+    "valor": 79.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 89.9,
   "revisado": false
  },
  {
@@ -79060,11 +80424,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 18.99,
+    "valor": 22.99,
     "exige": []
+   },
+   {
+    "valor": 18.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.99,
   "revisado": false
  },
  {
@@ -79083,11 +80453,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 89.9,
+    "valor": 109.9,
     "exige": []
+   },
+   {
+    "valor": 89.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 109.9,
   "revisado": false
  },
  {
@@ -79106,11 +80482,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 8.9,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.9,
   "revisado": false
  },
  {
@@ -79129,11 +80511,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.99,
+    "valor": 21.99,
     "exige": []
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.99,
   "revisado": false
  },
  {
@@ -79152,11 +80540,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 10.9,
+    "valor": 12.9,
     "exige": []
+   },
+   {
+    "valor": 10.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.9,
   "revisado": false
  },
  {
@@ -79175,11 +80569,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 45.99,
+    "valor": 49.99,
     "exige": []
+   },
+   {
+    "valor": 45.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 49.99,
   "revisado": false
  },
  {
@@ -79198,11 +80598,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -79221,11 +80627,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 19.9,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.9,
   "revisado": false
  },
  {
@@ -79244,11 +80656,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 21.98,
+    "valor": 24.99,
     "exige": []
+   },
+   {
+    "valor": 21.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 24.99,
   "revisado": false
  },
  {
@@ -79267,11 +80685,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 26.99,
+    "valor": 32.99,
     "exige": []
+   },
+   {
+    "valor": 26.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.99,
   "revisado": false
  },
  {
@@ -79290,11 +80714,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -79313,11 +80743,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -79336,11 +80772,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -79359,11 +80801,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.59,
+    "valor": 12.9,
     "exige": []
+   },
+   {
+    "valor": 9.59,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.9,
   "revisado": false
  },
  {
@@ -79382,11 +80830,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 32.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.99,
   "revisado": false
  },
  {
@@ -79405,11 +80859,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.89,
+    "valor": 3.49,
     "exige": []
+   },
+   {
+    "valor": 2.89,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.49,
   "revisado": false
  },
  {
@@ -79428,11 +80888,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 10.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 10.99,
   "revisado": false
  },
  {
@@ -79451,11 +80917,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.99,
+    "valor": 4.99,
     "exige": []
+   },
+   {
+    "valor": 3.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.99,
   "revisado": false
  },
  {
@@ -79474,11 +80946,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.99,
+    "valor": 8.9,
     "exige": []
+   },
+   {
+    "valor": 7.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.9,
   "revisado": false
  },
  {
@@ -79497,11 +80975,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.99,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 13.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -79520,11 +81004,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 18.99,
+    "valor": 23.99,
     "exige": []
+   },
+   {
+    "valor": 18.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 23.99,
   "revisado": false
  },
  {
@@ -79543,11 +81033,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 18.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 18.99,
   "revisado": false
  },
  {
@@ -79566,11 +81062,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -79589,11 +81091,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 10.49,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 10.49,
   "revisado": false
  },
  {
@@ -79612,11 +81120,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 11.99,
+    "valor": 13.99,
     "exige": []
+   },
+   {
+    "valor": 11.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 13.99,
   "revisado": false
  },
  {
@@ -79635,11 +81149,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -79658,11 +81178,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 18.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 18.99,
   "revisado": false
  },
  {
@@ -79681,11 +81207,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 32.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.99,
   "revisado": false
  },
  {
@@ -79704,11 +81236,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 45.99,
+    "valor": 49.99,
     "exige": []
+   },
+   {
+    "valor": 45.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 49.99,
   "revisado": false
  },
  {
@@ -79727,11 +81265,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 19.9,
+    "valor": 22.9,
     "exige": []
+   },
+   {
+    "valor": 19.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.9,
   "revisado": false
  },
  {
@@ -79750,11 +81294,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.99,
+    "valor": 14.99,
     "exige": []
+   },
+   {
+    "valor": 13.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 14.99,
   "revisado": false
  },
  {
@@ -79773,11 +81323,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 32.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.99,
   "revisado": false
  },
  {
@@ -79796,11 +81352,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 32.99,
+    "valor": 39.99,
     "exige": []
+   },
+   {
+    "valor": 32.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 39.99,
   "revisado": false
  },
  {
@@ -79819,11 +81381,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.98,
+    "valor": 34.99,
     "exige": []
+   },
+   {
+    "valor": 29.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 34.99,
   "revisado": false
  },
  {
@@ -79842,11 +81410,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.99,
+    "valor": 5.29,
     "exige": []
+   },
+   {
+    "valor": 3.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 5.29,
   "revisado": false
  },
  {
@@ -79865,11 +81439,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -79888,11 +81468,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.49,
+    "valor": 8.99,
     "exige": []
+   },
+   {
+    "valor": 7.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.99,
   "revisado": false
  },
  {
@@ -79911,11 +81497,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 11.99,
+    "valor": 12.99,
     "exige": []
+   },
+   {
+    "valor": 11.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.99,
   "revisado": false
  },
  {
@@ -79934,11 +81526,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.59,
+    "valor": 4.49,
     "exige": []
+   },
+   {
+    "valor": 3.59,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.49,
   "revisado": false
  },
  {
@@ -79957,11 +81555,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.99,
+    "valor": 18.59,
     "exige": []
+   },
+   {
+    "valor": 13.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 18.59,
   "revisado": false
  },
  {
@@ -79980,11 +81584,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 10.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 10.99,
   "revisado": false
  },
  {
@@ -80003,11 +81613,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 39.9,
+    "valor": 45.9,
     "exige": []
+   },
+   {
+    "valor": 39.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 45.9,
   "revisado": false
  },
  {
@@ -80026,11 +81642,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 34.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 34.99,
   "revisado": false
  },
  {
@@ -80049,11 +81671,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 37.9,
+    "valor": 42.9,
     "exige": []
+   },
+   {
+    "valor": 37.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 42.9,
   "revisado": false
  },
  {
@@ -80072,11 +81700,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 21.99,
+    "valor": 28.99,
     "exige": []
+   },
+   {
+    "valor": 21.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 28.99,
   "revisado": false
  },
  {
@@ -80095,11 +81729,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 6.99,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 6.99,
   "revisado": false
  },
  {
@@ -80118,11 +81758,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.99,
+    "valor": 8.99,
     "exige": []
+   },
+   {
+    "valor": 4.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.99,
   "revisado": false
  },
  {
@@ -80138,11 +81784,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 18.99,
+    "valor": 21.99,
     "exige": []
+   },
+   {
+    "valor": 18.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.99,
   "revisado": false
  },
  {
@@ -80161,11 +81813,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 45.99,
+    "valor": 49.99,
     "exige": []
+   },
+   {
+    "valor": 45.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 49.99,
   "revisado": false
  },
  {
@@ -80184,11 +81842,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.39,
+    "valor": 3.99,
     "exige": []
+   },
+   {
+    "valor": 3.39,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.99,
   "revisado": false
  },
  {
@@ -80207,11 +81871,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 12.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.99,
   "revisado": false
  },
  {
@@ -80230,11 +81900,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.99,
+    "valor": 3.99,
     "exige": []
+   },
+   {
+    "valor": 2.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.99,
   "revisado": false
  },
  {
@@ -80253,11 +81929,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 33.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 33.99,
   "revisado": false
  },
  {
@@ -80276,11 +81958,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 12.49,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.49,
   "revisado": false
  },
  {
@@ -80296,11 +81984,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 19.99,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 19.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "revisado": false
  },
  {
@@ -80319,11 +82013,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.49,
+    "valor": 7.49,
     "exige": []
+   },
+   {
+    "valor": 6.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.49,
   "revisado": false
  },
  {
@@ -80342,11 +82042,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 8.99,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.99,
   "revisado": false
  },
  {
@@ -80365,11 +82071,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -80388,11 +82100,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.49,
+    "valor": 2.99,
     "exige": []
+   },
+   {
+    "valor": 2.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 2.99,
   "revisado": false
  },
  {
@@ -80411,11 +82129,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 10.99,
+    "valor": 13.99,
     "exige": []
+   },
+   {
+    "valor": 10.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 13.99,
   "revisado": false
  },
  {
@@ -80434,11 +82158,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 10.9,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 10.9,
   "revisado": false
  },
  {
@@ -80457,11 +82187,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 15.99,
+    "valor": 17.99,
     "exige": []
+   },
+   {
+    "valor": 15.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 17.99,
   "revisado": false
  },
  {
@@ -80480,11 +82216,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 8.99,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.99,
   "revisado": false
  },
  {
@@ -80503,11 +82245,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 8.49,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.49,
   "revisado": false
  },
  {
@@ -80548,11 +82296,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 8.99,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.99,
   "revisado": false
  },
  {
@@ -80571,11 +82325,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.99,
+    "valor": 7.69,
     "exige": []
+   },
+   {
+    "valor": 4.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.69,
   "revisado": false
  },
  {
@@ -80594,11 +82354,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.99,
+    "valor": 3.99,
     "exige": []
+   },
+   {
+    "valor": 2.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.99,
   "revisado": false
  },
  {
@@ -80617,11 +82383,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.99,
+    "valor": 3.99,
     "exige": []
+   },
+   {
+    "valor": 2.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.99,
   "revisado": false
  },
  {
@@ -80640,11 +82412,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 99.99,
+    "valor": 159.99,
     "exige": []
+   },
+   {
+    "valor": 99.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 159.99,
   "revisado": false
  },
  {
@@ -80663,11 +82441,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 9.99,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.99,
   "revisado": false
  },
  {
@@ -80686,11 +82470,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.99,
+    "valor": 3.99,
     "exige": []
+   },
+   {
+    "valor": 2.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.99,
   "revisado": false
  },
  {
@@ -80709,11 +82499,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.49,
+    "valor": 14.49,
     "exige": []
+   },
+   {
+    "valor": 13.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 14.49,
   "revisado": false
  },
  {
@@ -80754,11 +82550,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 19.99,
+    "valor": 23.99,
     "exige": []
+   },
+   {
+    "valor": 19.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 23.99,
   "revisado": false
  },
  {
@@ -80777,11 +82579,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.99,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 25.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "revisado": false
  },
  {
@@ -80800,11 +82608,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.99,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 12.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -80823,11 +82637,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 10.89,
+    "valor": 14.99,
     "exige": []
+   },
+   {
+    "valor": 10.89,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 14.99,
   "revisado": false
  },
  {
@@ -80846,11 +82666,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 12.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.99,
   "revisado": false
  },
  {
@@ -80869,11 +82695,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 8.99,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.99,
   "revisado": false
  },
  {
@@ -80892,11 +82724,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 7.49,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.49,
   "revisado": false
  },
  {
@@ -80915,11 +82753,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 17.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 17.99,
   "revisado": false
  },
  {
@@ -80938,11 +82782,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 10.99,
+    "valor": 16.49,
     "exige": []
+   },
+   {
+    "valor": 10.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.49,
   "revisado": false
  },
  {
@@ -80961,11 +82811,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 8.99,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.99,
   "revisado": false
  },
  {
@@ -80984,11 +82840,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 19.99,
+    "valor": 21.99,
     "exige": []
+   },
+   {
+    "valor": 19.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.99,
   "revisado": false
  },
  {
@@ -81007,11 +82869,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 18.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 18.99,
   "revisado": false
  },
  {
@@ -81030,11 +82898,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.49,
+    "valor": 8.69,
     "exige": []
+   },
+   {
+    "valor": 6.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.69,
   "revisado": false
  },
  {
@@ -81053,11 +82927,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.79,
+    "valor": 3.49,
     "exige": []
+   },
+   {
+    "valor": 2.79,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.49,
   "revisado": false
  },
  {
@@ -81076,11 +82956,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.79,
+    "valor": 3.49,
     "exige": []
+   },
+   {
+    "valor": 2.79,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.49,
   "revisado": false
  },
  {
@@ -81099,11 +82985,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 10.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 10.99,
   "revisado": false
  },
  {
@@ -81122,11 +83014,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 22.99,
+    "valor": 24.99,
     "exige": []
+   },
+   {
+    "valor": 22.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 24.99,
   "revisado": false
  },
  {
@@ -81145,11 +83043,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.99,
+    "valor": 4.39,
     "exige": []
+   },
+   {
+    "valor": 3.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.39,
   "revisado": false
  },
  {
@@ -81168,11 +83072,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 22.99,
+    "valor": 26.99,
     "exige": []
+   },
+   {
+    "valor": 22.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 26.99,
   "revisado": false
  },
  {
@@ -81213,11 +83123,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.99,
+    "valor": 4.99,
     "exige": []
+   },
+   {
+    "valor": 3.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.99,
   "revisado": false
  },
  {
@@ -81236,11 +83152,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.49,
+    "valor": 5.89,
     "exige": []
+   },
+   {
+    "valor": 5.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 5.89,
   "revisado": false
  },
  {
@@ -81259,11 +83181,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.99,
+    "valor": 17.99,
     "exige": []
+   },
+   {
+    "valor": 13.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 17.99,
   "revisado": false
  },
  {
@@ -81282,11 +83210,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 39.9,
+    "valor": 59.9,
     "exige": []
+   },
+   {
+    "valor": 39.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 59.9,
   "revisado": false
  },
  {
@@ -81305,11 +83239,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 7.99,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.99,
   "revisado": false
  },
  {
@@ -81328,11 +83268,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 44.9,
+    "valor": 69.9,
     "exige": []
+   },
+   {
+    "valor": 44.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 69.9,
   "revisado": false
  },
  {
@@ -81351,11 +83297,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 8.29,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.29,
   "revisado": false
  },
  {
@@ -81374,11 +83326,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.59,
+    "valor": 4.99,
     "exige": []
+   },
+   {
+    "valor": 4.59,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.99,
   "revisado": false
  },
  {
@@ -81397,11 +83355,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 89.9,
+    "valor": 109.9,
     "exige": []
+   },
+   {
+    "valor": 89.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 109.9,
   "revisado": false
  },
  {
@@ -81420,11 +83384,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.99,
+    "valor": 3.99,
     "exige": []
+   },
+   {
+    "valor": 2.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.99,
   "revisado": false
  },
  {
@@ -81443,11 +83413,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 28.99,
+    "valor": 39.99,
     "exige": []
+   },
+   {
+    "valor": 28.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 39.99,
   "revisado": false
  },
  {
@@ -81466,11 +83442,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 79.9,
+    "valor": 94.9,
     "exige": []
+   },
+   {
+    "valor": 79.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 94.9,
   "revisado": false
  },
  {
@@ -81489,11 +83471,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.99,
+    "valor": 5.49,
     "exige": []
+   },
+   {
+    "valor": 4.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 5.49,
   "revisado": false
  },
  {
@@ -81512,11 +83500,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 79.9,
+    "valor": 89.99,
     "exige": []
+   },
+   {
+    "valor": 79.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 89.99,
   "revisado": false
  },
  {
@@ -81532,11 +83526,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 219.9,
+    "valor": 299.9,
     "exige": []
+   },
+   {
+    "valor": 219.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 299.9,
   "revisado": false
  },
  {
@@ -81555,11 +83555,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 53.88,
+    "valor": 55.08,
     "exige": []
+   },
+   {
+    "valor": 53.88,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 55.08,
   "revisado": false
  },
  {
@@ -81578,11 +83584,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 99,
+    "valor": 119.9,
     "exige": []
+   },
+   {
+    "valor": 99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 119.9,
   "revisado": false
  },
  {
@@ -81601,11 +83613,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.99,
+    "valor": 4.99,
     "exige": []
+   },
+   {
+    "valor": 3.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.99,
   "revisado": false
  },
  {
@@ -81624,11 +83642,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 8.49,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.49,
   "revisado": false
  },
  {
@@ -81647,11 +83671,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 109.9,
+    "valor": 139.9,
     "exige": []
+   },
+   {
+    "valor": 109.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 139.9,
   "revisado": false
  },
  {
@@ -81670,11 +83700,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.98,
+    "valor": 9.99,
     "exige": []
+   },
+   {
+    "valor": 6.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.99,
   "revisado": false
  },
  {
@@ -81693,11 +83729,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 17.49,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 17.49,
   "revisado": false
  },
  {
@@ -81716,11 +83758,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 18.99,
+    "valor": 24.99,
     "exige": []
+   },
+   {
+    "valor": 18.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 24.99,
   "revisado": false
  },
  {
@@ -81739,11 +83787,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.98,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 9.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -81762,11 +83816,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 22.69,
+    "valor": 26.99,
     "exige": []
+   },
+   {
+    "valor": 22.69,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 26.99,
   "revisado": false
  },
  {
@@ -81785,11 +83845,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.95,
+    "valor": 22.99,
     "exige": []
+   },
+   {
+    "valor": 17.95,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.99,
   "revisado": false
  },
  {
@@ -81808,11 +83874,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.99,
+    "valor": 24.99,
     "exige": []
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 24.99,
   "revisado": false
  },
  {
@@ -81831,11 +83903,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 15.98,
+    "valor": 21.19,
     "exige": []
+   },
+   {
+    "valor": 15.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.19,
   "revisado": false
  },
  {
@@ -81854,11 +83932,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 26.9,
+    "valor": 33.99,
     "exige": []
+   },
+   {
+    "valor": 26.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 33.99,
   "revisado": false
  },
  {
@@ -81877,11 +83961,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 18.99,
+    "valor": 23.99,
     "exige": []
+   },
+   {
+    "valor": 18.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 23.99,
   "revisado": false
  },
  {
@@ -81900,11 +83990,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.6,
+    "valor": 37.99,
     "exige": []
+   },
+   {
+    "valor": 29.6,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 37.99,
   "revisado": false
  },
  {
@@ -81923,11 +84019,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 19.98,
+    "valor": 23.99,
     "exige": []
+   },
+   {
+    "valor": 19.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 23.99,
   "revisado": false
  },
  {
@@ -81946,11 +84048,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 32.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.99,
   "revisado": false
  },
  {
@@ -81969,11 +84077,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 21.49,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.49,
   "revisado": false
  },
  {
@@ -81992,11 +84106,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.98,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 14.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -82015,11 +84135,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 27.99,
+    "valor": 35.99,
     "exige": []
+   },
+   {
+    "valor": 27.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 35.99,
   "revisado": false
  },
  {
@@ -82038,11 +84164,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 10.99,
+    "valor": 13.99,
     "exige": []
+   },
+   {
+    "valor": 10.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 13.99,
   "revisado": false
  },
  {
@@ -82061,11 +84193,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 10.99,
+    "valor": 13.99,
     "exige": []
+   },
+   {
+    "valor": 10.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 13.99,
   "revisado": false
  },
  {
@@ -82084,11 +84222,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 32.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.99,
   "revisado": false
  },
  {
@@ -82107,11 +84251,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -82127,11 +84277,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 22.99,
+    "valor": 25.99,
     "exige": []
+   },
+   {
+    "valor": 22.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 25.99,
   "revisado": false
  },
  {
@@ -82150,11 +84306,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -82170,11 +84332,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.99,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 25.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "revisado": false
  },
  {
@@ -82193,11 +84361,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 14.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 14.99,
   "revisado": false
  },
  {
@@ -82216,11 +84390,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 18.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 18.99,
   "revisado": false
  },
  {
@@ -82239,11 +84419,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.99,
+    "valor": 21.99,
     "exige": []
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.99,
   "revisado": false
  },
  {
@@ -82262,11 +84448,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 21.99,
+    "valor": 25.99,
     "exige": []
+   },
+   {
+    "valor": 21.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 25.99,
   "revisado": false
  },
  {
@@ -82285,11 +84477,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 34.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 34.99,
   "revisado": false
  },
  {
@@ -82308,11 +84506,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.99,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 12.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -82334,6 +84538,13 @@
     "valor": 11.99,
     "exige": [],
     "condicao": "Limite por cliente de 5 cartelas"
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
   "revisado": false
@@ -82357,6 +84568,13 @@
     "valor": 22.99,
     "exige": [],
     "condicao": "Limite por cliente de 10 kg"
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
   "revisado": false
@@ -82380,6 +84598,13 @@
     "valor": 7.99,
     "exige": [],
     "condicao": "Limite por cliente de 10 kg"
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
   "revisado": false
@@ -82403,6 +84628,13 @@
     "valor": 9.99,
     "exige": [],
     "condicao": "Limite por cliente de 10 kg"
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
   "revisado": false
@@ -82426,6 +84658,13 @@
     "valor": 12.99,
     "exige": [],
     "condicao": "Limite por cliente de 10 kg"
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
   "duvida": "Pêssego vendido por kg e ameixa em bandeja de 500g, com um único preço",
@@ -82450,6 +84689,13 @@
     "valor": 10.99,
     "exige": [],
     "condicao": "Limite por cliente de 10 kg"
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
   "revisado": false
@@ -82473,6 +84719,13 @@
     "valor": 42.99,
     "exige": [],
     "condicao": "Limite por cliente de 10 kg"
+   },
+   {
+    "valor": 36.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
   "revisado": false
@@ -82496,6 +84749,13 @@
     "valor": 14.99,
     "exige": [],
     "condicao": "Limite por cliente de 10 kg"
+   },
+   {
+    "valor": 9.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
   "revisado": false
@@ -82519,6 +84779,13 @@
     "valor": 16.99,
     "exige": [],
     "condicao": "Limite por cliente de 10 kg"
+   },
+   {
+    "valor": 13.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
   "revisado": false
@@ -82542,6 +84809,13 @@
     "valor": 16.99,
     "exige": [],
     "condicao": "Limite por cliente de 10 un."
+   },
+   {
+    "valor": 12.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
   "revisado": false
@@ -82565,6 +84839,13 @@
     "valor": 19.99,
     "exige": [],
     "condicao": "Limite por cliente de 10 un."
+   },
+   {
+    "valor": 16.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
   "revisado": false
@@ -82588,6 +84869,13 @@
     "valor": 11.99,
     "exige": [],
     "condicao": "Limite por cliente de 10 kg"
+   },
+   {
+    "valor": 7.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
   "revisado": false
@@ -82611,6 +84899,13 @@
     "valor": 17.99,
     "exige": [],
     "condicao": "Limite por cliente de 10 un."
+   },
+   {
+    "valor": 12.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
   "revisado": false
@@ -82634,6 +84929,13 @@
     "valor": 8.79,
     "exige": [],
     "condicao": "Limite por cliente de 10 un."
+   },
+   {
+    "valor": 7.89,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
   "revisado": false
@@ -82657,6 +84959,13 @@
     "valor": 8.79,
     "exige": [],
     "condicao": "Limite por cliente de 10 un."
+   },
+   {
+    "valor": 7.89,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
   "revisado": false
@@ -82677,11 +84986,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.99,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 13.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -82701,11 +85016,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 17.99,
+    "valor": 22.99,
     "exige": []
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -82725,11 +85046,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 9.99,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -82749,11 +85076,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 13.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 13.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -82773,11 +85106,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 7.99,
+    "valor": 12.99,
     "exige": []
+   },
+   {
+    "valor": 7.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -82797,11 +85136,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 9.99,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -82821,11 +85166,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 36.98,
+    "valor": 42.99,
     "exige": []
+   },
+   {
+    "valor": 36.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 42.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -82845,11 +85196,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 52.98,
+    "valor": 62.99,
     "exige": []
+   },
+   {
+    "valor": 52.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 62.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -82869,11 +85226,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.98,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 13.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -82893,11 +85256,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.98,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 12.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -82917,11 +85286,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.98,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 12.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -82941,11 +85316,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.98,
+    "valor": 23.99,
     "exige": []
+   },
+   {
+    "valor": 16.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 23.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -82965,11 +85346,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.98,
+    "valor": 23.99,
     "exige": []
+   },
+   {
+    "valor": 16.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 23.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -82989,11 +85376,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.98,
+    "valor": 23.99,
     "exige": []
+   },
+   {
+    "valor": 16.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 23.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -83013,11 +85406,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.99,
+    "valor": 17.99,
     "exige": []
+   },
+   {
+    "valor": 13.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 17.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -83037,11 +85436,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -83061,11 +85466,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.99,
+    "valor": 6.49,
     "exige": []
+   },
+   {
+    "valor": 4.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 6.49,
   "limite": "limite por cliente de 12 UN.",
   "revisado": false
  },
@@ -83085,11 +85496,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.99,
+    "valor": 6.49,
     "exige": []
+   },
+   {
+    "valor": 4.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 6.49,
   "limite": "limite por cliente de 12 UN.",
   "revisado": false
  },
@@ -83109,11 +85526,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.99,
+    "valor": 6.49,
     "exige": []
+   },
+   {
+    "valor": 4.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 6.49,
   "limite": "limite por cliente de 12 UN.",
   "revisado": false
  },
@@ -83133,11 +85556,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.98,
+    "valor": 32.98,
     "exige": []
+   },
+   {
+    "valor": 25.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.98,
   "limite": "limite por cliente de 12 UN.",
   "revisado": false
  },
@@ -83157,11 +85586,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.98,
+    "valor": 32.98,
     "exige": []
+   },
+   {
+    "valor": 25.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.98,
   "limite": "limite por cliente de 12 UN.",
   "revisado": false
  },
@@ -83181,11 +85616,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.98,
+    "valor": 32.98,
     "exige": []
+   },
+   {
+    "valor": 25.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.98,
   "limite": "limite por cliente de 12 UN.",
   "revisado": false
  },
@@ -83205,11 +85646,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 19.99,
+    "valor": 25.99,
     "exige": []
+   },
+   {
+    "valor": 19.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 25.99,
   "revisado": false
  },
  {
@@ -83228,11 +85675,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 21.99,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 21.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "revisado": false
  },
  {
@@ -83251,11 +85704,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 37.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 37.99,
   "revisado": false
  },
  {
@@ -83274,11 +85733,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 34.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 34.99,
   "revisado": false
  },
  {
@@ -83297,11 +85762,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 31.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 31.99,
   "revisado": false
  },
  {
@@ -83320,11 +85791,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.99,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 25.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "revisado": false
  },
  {
@@ -83343,11 +85820,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 32.99,
+    "valor": 36.99,
     "exige": []
+   },
+   {
+    "valor": 32.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 36.99,
   "revisado": false
  },
  {
@@ -83366,11 +85849,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 32.99,
+    "valor": 36.99,
     "exige": []
+   },
+   {
+    "valor": 32.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 36.99,
   "revisado": false
  },
  {
@@ -83386,11 +85875,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 32.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.99,
   "revisado": false
  },
  {
@@ -83409,11 +85904,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.9,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 12.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -83432,11 +85933,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.99,
+    "valor": 14.99,
     "exige": []
+   },
+   {
+    "valor": 12.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 14.99,
   "revisado": false
  },
  {
@@ -83455,11 +85962,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.99,
+    "valor": 4.49,
     "exige": []
+   },
+   {
+    "valor": 2.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.49,
   "revisado": false
  },
  {
@@ -83478,11 +85991,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.99,
+    "valor": 14.99,
     "exige": []
+   },
+   {
+    "valor": 12.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 14.99,
   "revisado": false
  },
  {
@@ -83501,11 +86020,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 36.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 36.99,
   "revisado": false
  },
  {
@@ -83524,11 +86049,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -83547,11 +86078,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 23.99,
+    "valor": 27.99,
     "exige": []
+   },
+   {
+    "valor": 23.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 27.99,
   "revisado": false
  },
  {
@@ -83570,11 +86107,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 49.9,
+    "valor": 59.99,
     "exige": []
+   },
+   {
+    "valor": 49.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 59.99,
   "revisado": false
  },
  {
@@ -83593,11 +86136,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.9,
+    "valor": 39.9,
     "exige": []
+   },
+   {
+    "valor": 29.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 39.9,
   "revisado": false
  },
  {
@@ -83616,11 +86165,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 19.9,
+    "valor": 25.99,
     "exige": []
+   },
+   {
+    "valor": 19.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 25.99,
   "revisado": false
  },
  {
@@ -83639,11 +86194,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 27.9,
+    "valor": 31.9,
     "exige": []
+   },
+   {
+    "valor": 27.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 31.9,
   "revisado": false
  },
  {
@@ -83662,11 +86223,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 7.99,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.99,
   "revisado": false
  },
  {
@@ -83685,11 +86252,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.99,
+    "valor": 9.49,
     "exige": []
+   },
+   {
+    "valor": 7.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.49,
   "revisado": false
  },
  {
@@ -83708,11 +86281,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.99,
+    "valor": 9.49,
     "exige": []
+   },
+   {
+    "valor": 7.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.49,
   "revisado": false
  },
  {
@@ -83731,11 +86310,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.99,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 13.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -83754,11 +86339,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 9.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.99,
   "revisado": false
  },
  {
@@ -83777,11 +86368,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.9,
+    "valor": 21.99,
     "exige": []
+   },
+   {
+    "valor": 17.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.99,
   "revisado": false
  },
  {
@@ -83800,11 +86397,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 12.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.99,
   "revisado": false
  },
  {
@@ -83823,11 +86426,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 32.99,
+    "valor": 38.99,
     "exige": []
+   },
+   {
+    "valor": 32.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 38.99,
   "revisado": false
  },
  {
@@ -83843,11 +86452,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -83866,11 +86481,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 89.99,
+    "valor": 129.9,
     "exige": []
+   },
+   {
+    "valor": 89.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 129.9,
   "revisado": false
  },
  {
@@ -83889,11 +86510,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 19.99,
+    "valor": 24.99,
     "exige": []
+   },
+   {
+    "valor": 19.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 24.99,
   "revisado": false
  },
  {
@@ -83912,11 +86539,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 37.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 37.99,
   "revisado": false
  },
  {
@@ -83935,11 +86568,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 34.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 34.99,
   "revisado": false
  },
  {
@@ -83958,11 +86597,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 21.9,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 21.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "revisado": false
  },
  {
@@ -83981,11 +86626,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.99,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 25.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "revisado": false
  },
  {
@@ -84004,11 +86655,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.99,
+    "valor": 14.99,
     "exige": []
+   },
+   {
+    "valor": 12.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 14.99,
   "revisado": false
  },
  {
@@ -84027,11 +86684,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -84050,11 +86713,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 32.99,
+    "valor": 36.99,
     "exige": []
+   },
+   {
+    "valor": 32.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 36.99,
   "revisado": false
  },
  {
@@ -84073,11 +86742,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 32.99,
+    "valor": 36.99,
     "exige": []
+   },
+   {
+    "valor": 32.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 36.99,
   "revisado": false
  },
  {
@@ -84096,11 +86771,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.99,
+    "valor": 14.99,
     "exige": []
+   },
+   {
+    "valor": 12.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 14.99,
   "revisado": false
  },
  {
@@ -84119,11 +86800,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -84142,11 +86829,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.9,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 12.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -84165,11 +86858,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 32.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.99,
   "revisado": false
  },
  {
@@ -84188,11 +86887,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 12.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.99,
   "revisado": false
  },
  {
@@ -84211,11 +86916,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.99,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 12.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -84234,11 +86945,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 23.99,
+    "valor": 27.99,
     "exige": []
+   },
+   {
+    "valor": 23.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 27.99,
   "revisado": false
  },
  {
@@ -84257,11 +86974,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.99,
+    "valor": 4.49,
     "exige": []
+   },
+   {
+    "valor": 2.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.49,
   "revisado": false
  },
  {
@@ -84277,11 +87000,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -84386,11 +87115,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 34.98,
+    "valor": 42.99,
     "exige": []
+   },
+   {
+    "valor": 34.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 42.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -84410,11 +87145,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.98,
+    "valor": 22.99,
     "exige": []
+   },
+   {
+    "valor": 17.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -84434,11 +87175,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -84458,11 +87205,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.99,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -84482,11 +87235,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 53.88,
+    "valor": 55.08,
     "exige": []
+   },
+   {
+    "valor": 53.88,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 55.08,
   "revisado": false
  },
  {
@@ -84505,11 +87264,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 7.29,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.29,
   "limite": "limite por cliente de 48 UN.",
   "revisado": false
  },
@@ -84529,11 +87294,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 79.9,
+    "valor": 114.9,
     "exige": []
+   },
+   {
+    "valor": 79.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 114.9,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -84553,11 +87324,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 79.9,
+    "valor": 114.9,
     "exige": []
+   },
+   {
+    "valor": 79.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 114.9,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -84577,11 +87354,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -84601,11 +87384,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 12.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -84667,11 +87456,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 34.98,
+    "valor": 42.99,
     "exige": []
+   },
+   {
+    "valor": 34.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 42.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -84691,11 +87486,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.98,
+    "valor": 22.99,
     "exige": []
+   },
+   {
+    "valor": 17.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -84715,11 +87516,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -84739,11 +87546,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.99,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -84763,11 +87576,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 53.88,
+    "valor": 55.08,
     "exige": []
+   },
+   {
+    "valor": 53.88,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 55.08,
   "revisado": false
  },
  {
@@ -84786,11 +87605,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 7.29,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.29,
   "limite": "limite por cliente de 48 UN.",
   "revisado": false
  },
@@ -84810,11 +87635,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 79.9,
+    "valor": 114.9,
     "exige": []
+   },
+   {
+    "valor": 79.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 114.9,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -84834,11 +87665,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 79.9,
+    "valor": 114.9,
     "exige": []
+   },
+   {
+    "valor": 79.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 114.9,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -84858,11 +87695,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -84882,11 +87725,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 12.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -84906,11 +87755,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 36.98,
+    "valor": 42.99,
     "exige": []
+   },
+   {
+    "valor": 36.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 42.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -84930,11 +87785,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 59.98,
+    "valor": 69.99,
     "exige": []
+   },
+   {
+    "valor": 59.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 69.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -84954,11 +87815,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 89.98,
+    "valor": 99.99,
     "exige": []
+   },
+   {
+    "valor": 89.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 99.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -84978,11 +87845,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 52.98,
+    "valor": 62.99,
     "exige": []
+   },
+   {
+    "valor": 52.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 62.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -85002,11 +87875,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.98,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 12.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -85026,11 +87905,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.98,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 12.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -85050,11 +87935,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.99,
+    "valor": 17.99,
     "exige": []
+   },
+   {
+    "valor": 13.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 17.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -85074,11 +87965,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "limite": "limite por cliente de 10 Kg",
   "revisado": false
  },
@@ -85098,11 +87995,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 28.9,
+    "valor": 33.99,
     "exige": []
+   },
+   {
+    "valor": 28.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 33.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -85122,11 +88025,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.99,
+    "valor": 8.79,
     "exige": []
+   },
+   {
+    "valor": 7.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.79,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -85146,11 +88055,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.99,
+    "valor": 8.79,
     "exige": []
+   },
+   {
+    "valor": 7.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.79,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -85170,11 +88085,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -85194,11 +88115,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.49,
+    "valor": 5.89,
     "exige": []
+   },
+   {
+    "valor": 5.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 5.89,
   "limite": "limite por cliente de 48 UN.",
   "revisado": false
  },
@@ -85218,11 +88145,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.89,
+    "valor": 4.49,
     "exige": []
+   },
+   {
+    "valor": 3.89,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.49,
   "limite": "limite por cliente de 48 UN.",
   "revisado": false
  },
@@ -85242,11 +88175,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 39.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 39.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -85263,11 +88202,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.99,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 25.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "limite": "limite por cliente de 10 UN.",
   "revisado": false
  },
@@ -85287,11 +88232,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 36.98,
+    "valor": 45.99,
     "exige": []
+   },
+   {
+    "valor": 36.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 45.99,
   "revisado": false
  },
  {
@@ -85310,11 +88261,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 99.98,
+    "valor": 109.9,
     "exige": []
+   },
+   {
+    "valor": 99.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 109.9,
   "revisado": false
  },
  {
@@ -85333,11 +88290,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.98,
+    "valor": 23.99,
     "exige": []
+   },
+   {
+    "valor": 17.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 23.99,
   "revisado": false
  },
  {
@@ -85356,11 +88319,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 59.98,
+    "valor": 69.99,
     "exige": []
+   },
+   {
+    "valor": 59.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 69.99,
   "revisado": false
  },
  {
@@ -85379,11 +88348,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 12.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.99,
   "revisado": false
  },
  {
@@ -85402,11 +88377,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 19.98,
+    "valor": 23.98,
     "exige": []
+   },
+   {
+    "valor": 19.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 23.98,
   "revisado": false
  },
  {
@@ -85425,11 +88406,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 19.98,
+    "valor": 23.98,
     "exige": []
+   },
+   {
+    "valor": 19.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 23.98,
   "revisado": false
  },
  {
@@ -85448,11 +88435,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.89,
+    "valor": 8.69,
     "exige": []
+   },
+   {
+    "valor": 7.89,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.69,
   "revisado": false
  },
  {
@@ -85471,11 +88464,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.89,
+    "valor": 8.69,
     "exige": []
+   },
+   {
+    "valor": 7.89,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.69,
   "revisado": false
  },
  {
@@ -85494,11 +88493,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 27.99,
+    "valor": 36.99,
     "exige": []
+   },
+   {
+    "valor": 27.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 36.99,
   "revisado": false
  },
  {
@@ -85517,11 +88522,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -85540,11 +88551,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.99,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 12.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -85563,11 +88580,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.99,
+    "valor": 6.99,
     "exige": []
+   },
+   {
+    "valor": 3.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 6.99,
   "revisado": false
  },
  {
@@ -85586,11 +88609,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 17.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 17.99,
   "revisado": false
  },
  {
@@ -85609,11 +88638,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 17.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 17.99,
   "revisado": false
  },
  {
@@ -85632,11 +88667,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 24.99,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 24.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "revisado": false
  },
  {
@@ -85655,11 +88696,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 24.99,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 24.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "revisado": false
  },
  {
@@ -85678,11 +88725,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 18.99,
+    "valor": 21.99,
     "exige": []
+   },
+   {
+    "valor": 18.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.99,
   "revisado": false
  },
  {
@@ -85701,11 +88754,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 18.99,
+    "valor": 21.99,
     "exige": []
+   },
+   {
+    "valor": 18.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.99,
   "revisado": false
  },
  {
@@ -85724,11 +88783,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.49,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 8.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -85747,11 +88812,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 19.99,
+    "valor": 24.99,
     "exige": []
+   },
+   {
+    "valor": 19.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 24.99,
   "revisado": false
  },
  {
@@ -85770,11 +88841,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 18.99,
+    "valor": 22.99,
     "exige": []
+   },
+   {
+    "valor": 18.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.99,
   "revisado": false
  },
  {
@@ -85793,11 +88870,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.98,
+    "valor": 32.98,
     "exige": []
+   },
+   {
+    "valor": 25.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.98,
   "revisado": false
  },
  {
@@ -85816,11 +88899,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.98,
+    "valor": 32.98,
     "exige": []
+   },
+   {
+    "valor": 25.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.98,
   "revisado": false
  },
  {
@@ -85839,11 +88928,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.98,
+    "valor": 32.98,
     "exige": []
+   },
+   {
+    "valor": 25.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.98,
   "revisado": false
  },
  {
@@ -85862,11 +88957,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 7.99,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.99,
   "revisado": false
  },
  {
@@ -85885,11 +88986,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.49,
+    "valor": 4.49,
     "exige": []
+   },
+   {
+    "valor": 3.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.49,
   "revisado": false
  },
  {
@@ -85908,11 +89015,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 9.99,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.99,
   "revisado": false
  },
  {
@@ -85931,11 +89044,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.99,
+    "valor": 4.49,
     "exige": []
+   },
+   {
+    "valor": 2.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.49,
   "revisado": false
  },
  {
@@ -85954,11 +89073,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 13.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 13.99,
   "revisado": false
  },
  {
@@ -85977,11 +89102,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 12.98,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 12.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -86000,11 +89131,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 21.98,
+    "valor": 29.99,
     "exige": []
+   },
+   {
+    "valor": 21.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 29.99,
   "revisado": false
  },
  {
@@ -86023,11 +89160,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.98,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 12.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -86046,11 +89189,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.98,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 12.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -86069,11 +89218,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 36.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 36.99,
   "revisado": false
  },
  {
@@ -86092,11 +89247,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 8.99,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.99,
   "revisado": false
  },
  {
@@ -86115,11 +89276,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.99,
+    "valor": 9.89,
     "exige": []
+   },
+   {
+    "valor": 7.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.89,
   "revisado": false
  },
  {
@@ -86138,11 +89305,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 39.98,
+    "valor": 51.99,
     "exige": []
+   },
+   {
+    "valor": 39.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 51.99,
   "revisado": false
  },
  {
@@ -86161,11 +89334,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 39.98,
+    "valor": 51.99,
     "exige": []
+   },
+   {
+    "valor": 39.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 51.99,
   "revisado": false
  },
  {
@@ -86184,11 +89363,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 39.98,
+    "valor": 51.99,
     "exige": []
+   },
+   {
+    "valor": 39.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 51.99,
   "revisado": false
  },
  {
@@ -86207,11 +89392,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 11.99,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 11.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -86230,11 +89421,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 11.99,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 11.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -86253,11 +89450,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.99,
+    "valor": 8.99,
     "exige": []
+   },
+   {
+    "valor": 6.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.99,
   "revisado": false
  },
  {
@@ -86276,11 +89479,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 29.98,
+    "valor": 39.99,
     "exige": []
+   },
+   {
+    "valor": 29.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 39.99,
   "revisado": false
  },
  {
@@ -86299,11 +89508,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 12.9,
+    "valor": 14.99,
     "exige": []
+   },
+   {
+    "valor": 12.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 14.99,
   "revisado": false
  },
  {
@@ -86322,11 +89537,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -86345,11 +89566,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -86368,11 +89595,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 19.99,
+    "valor": 25.99,
     "exige": []
+   },
+   {
+    "valor": 19.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 25.99,
   "revisado": false
  },
  {
@@ -86391,11 +89624,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 26.99,
+    "valor": 32.99,
     "exige": []
+   },
+   {
+    "valor": 26.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.99,
   "revisado": false
  },
  {
@@ -86414,11 +89653,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 89.9,
+    "valor": 99.9,
     "exige": []
+   },
+   {
+    "valor": 89.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 99.9,
   "revisado": false
  },
  {
@@ -86437,11 +89682,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 7.99,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.99,
   "revisado": false
  },
  {
@@ -86460,11 +89711,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 7.99,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.99,
   "revisado": false
  },
  {
@@ -86483,11 +89740,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.69,
+    "valor": 4.49,
     "exige": []
+   },
+   {
+    "valor": 3.69,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.49,
   "revisado": false
  },
  {
@@ -86506,11 +89769,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.49,
+    "valor": 7.99,
     "exige": []
+   },
+   {
+    "valor": 6.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.99,
   "revisado": false
  },
  {
@@ -86529,11 +89798,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 24.99,
+    "valor": 28.99,
     "exige": []
+   },
+   {
+    "valor": 24.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 28.99,
   "revisado": false
  },
  {
@@ -86552,11 +89827,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.99,
+    "valor": 3.79,
     "exige": []
+   },
+   {
+    "valor": 2.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 3.79,
   "revisado": false
  },
  {
@@ -86575,11 +89856,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 12.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 12.99,
   "revisado": false
  },
  {
@@ -86598,11 +89885,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -86621,11 +89914,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 18.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 18.99,
   "revisado": false
  },
  {
@@ -86666,11 +89965,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 18.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 18.99,
   "revisado": false
  },
  {
@@ -86689,11 +89994,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.99,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 13.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -86712,11 +90023,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 11.9,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.9,
   "revisado": false
  },
  {
@@ -86735,11 +90052,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 17.99,
+    "valor": 22.9,
     "exige": []
+   },
+   {
+    "valor": 17.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.9,
   "revisado": false
  },
  {
@@ -86758,11 +90081,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 28.99,
+    "valor": 39.99,
     "exige": []
+   },
+   {
+    "valor": 28.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 39.99,
   "revisado": false
  },
  {
@@ -86781,11 +90110,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.99,
+    "valor": 4.59,
     "exige": []
+   },
+   {
+    "valor": 3.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.59,
   "revisado": false
  },
  {
@@ -86804,11 +90139,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 8.69,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.69,
   "revisado": false
  },
  {
@@ -86827,11 +90168,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 15.99,
+    "valor": 20.99,
     "exige": []
+   },
+   {
+    "valor": 15.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 20.99,
   "revisado": false
  },
  {
@@ -86850,11 +90197,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 15.99,
+    "valor": 20.99,
     "exige": []
+   },
+   {
+    "valor": 15.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 20.99,
   "revisado": false
  },
  {
@@ -86870,11 +90223,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 15.98,
+    "valor": 22.99,
     "exige": []
+   },
+   {
+    "valor": 15.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.99,
   "revisado": false
  },
  {
@@ -86893,11 +90252,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -86916,11 +90281,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 19.99,
+    "valor": 25.99,
     "exige": []
+   },
+   {
+    "valor": 19.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 25.99,
   "revisado": false
  },
  {
@@ -86939,11 +90310,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.99,
+    "valor": 18.99,
     "exige": []
+   },
+   {
+    "valor": 13.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 18.99,
   "revisado": false
  },
  {
@@ -86962,11 +90339,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 19.9,
+    "valor": 22.9,
     "exige": []
+   },
+   {
+    "valor": 19.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.9,
   "revisado": false
  },
  {
@@ -86985,11 +90368,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 39.99,
+    "valor": 49.99,
     "exige": []
+   },
+   {
+    "valor": 39.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 49.99,
   "revisado": false
  },
  {
@@ -87008,11 +90397,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 17.49,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 17.49,
   "revisado": false
  },
  {
@@ -87031,11 +90426,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 29.9,
+    "valor": 32.99,
     "exige": []
+   },
+   {
+    "valor": 29.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.99,
   "revisado": false
  },
  {
@@ -87054,11 +90455,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 29.99,
+    "valor": 35.99,
     "exige": []
+   },
+   {
+    "valor": 29.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 35.99,
   "revisado": false
  },
  {
@@ -87077,11 +90484,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 29.9,
+    "valor": 33.99,
     "exige": []
+   },
+   {
+    "valor": 29.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 33.99,
   "revisado": false
  },
  {
@@ -87100,11 +90513,17 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 59.9,
+    "valor": 69.9,
     "exige": []
+   },
+   {
+    "valor": 59.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 69.9,
   "revisado": false
  },
  {
@@ -87120,11 +90539,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.99,
+    "valor": 5.49,
     "exige": []
+   },
+   {
+    "valor": 3.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 5.49,
   "revisado": false
  },
  {
@@ -87143,11 +90568,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 8.99,
+    "valor": 10.99,
     "exige": []
+   },
+   {
+    "valor": 8.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 10.99,
   "revisado": false
  },
  {
@@ -87166,11 +90597,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.98,
+    "valor": 10.99,
     "exige": []
+   },
+   {
+    "valor": 7.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 10.99,
   "revisado": false
  },
  {
@@ -87189,11 +90626,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 3.49,
+    "valor": 4.49,
     "exige": []
+   },
+   {
+    "valor": 3.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.49,
   "revisado": false
  },
  {
@@ -87212,11 +90655,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -87235,11 +90684,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.99,
+    "valor": 16.99,
     "exige": []
+   },
+   {
+    "valor": 9.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 16.99,
   "revisado": false
  },
  {
@@ -87258,11 +90713,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 24.99,
+    "valor": 34.99,
     "exige": []
+   },
+   {
+    "valor": 24.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 34.99,
   "revisado": false
  },
  {
@@ -87281,11 +90742,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 10.99,
+    "valor": 17.99,
     "exige": []
+   },
+   {
+    "valor": 10.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 17.99,
   "revisado": false
  },
  {
@@ -87304,11 +90771,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 14.99,
+    "valor": 21.99,
     "exige": []
+   },
+   {
+    "valor": 14.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 21.99,
   "revisado": false
  },
  {
@@ -87327,11 +90800,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 10.99,
+    "valor": 13.99,
     "exige": []
+   },
+   {
+    "valor": 10.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 13.99,
   "revisado": false
  },
  {
@@ -87350,11 +90829,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.99,
+    "valor": 8.99,
     "exige": []
+   },
+   {
+    "valor": 7.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 8.99,
   "revisado": false
  },
  {
@@ -87373,11 +90858,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 51.48,
+    "valor": 53.88,
     "exige": []
+   },
+   {
+    "valor": 51.48,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 53.88,
   "revisado": false
  },
  {
@@ -87396,11 +90887,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 5.99,
+    "valor": 6.49,
     "exige": []
+   },
+   {
+    "valor": 5.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 6.49,
   "revisado": false
  },
  {
@@ -87419,11 +90916,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.49,
+    "valor": 6.99,
     "exige": []
+   },
+   {
+    "valor": 6.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 6.99,
   "revisado": false
  },
  {
@@ -87442,11 +90945,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.49,
+    "valor": 7.29,
     "exige": []
+   },
+   {
+    "valor": 6.49,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 7.29,
   "revisado": false
  },
  {
@@ -87465,11 +90974,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 4.99,
+    "valor": 5.49,
     "exige": []
+   },
+   {
+    "valor": 4.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 5.49,
   "revisado": false
  },
  {
@@ -87488,11 +91003,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 21.99,
+    "valor": 25.99,
     "exige": []
+   },
+   {
+    "valor": 21.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 25.99,
   "revisado": false
  },
  {
@@ -87511,11 +91032,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 6.98,
+    "valor": 9.99,
     "exige": []
+   },
+   {
+    "valor": 6.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.99,
   "revisado": false
  },
  {
@@ -87534,11 +91061,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 18.99,
+    "valor": 24.99,
     "exige": []
+   },
+   {
+    "valor": 18.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 24.99,
   "revisado": false
  },
  {
@@ -87557,11 +91090,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 13.98,
+    "valor": 15.99,
     "exige": []
+   },
+   {
+    "valor": 13.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 15.99,
   "revisado": false
  },
  {
@@ -87580,11 +91119,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 9.98,
+    "valor": 11.99,
     "exige": []
+   },
+   {
+    "valor": 9.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 11.99,
   "revisado": false
  },
  {
@@ -87603,11 +91148,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 26.98,
+    "valor": 33.99,
     "exige": []
+   },
+   {
+    "valor": 26.98,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 33.99,
   "revisado": false
  },
  {
@@ -87623,11 +91174,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 25.99,
+    "valor": 32.99,
     "exige": []
+   },
+   {
+    "valor": 25.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 32.99,
   "revisado": false
  },
  {
@@ -87643,11 +91200,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 18.99,
+    "valor": 22.99,
     "exige": []
+   },
+   {
+    "valor": 18.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 22.99,
   "revisado": false
  },
  {
@@ -87666,11 +91229,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 22.99,
+    "valor": 24.99,
     "exige": []
+   },
+   {
+    "valor": 22.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 24.99,
   "revisado": false
  },
  {
@@ -87689,11 +91258,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 22.99,
+    "valor": 24.99,
     "exige": []
+   },
+   {
+    "valor": 22.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 24.99,
   "revisado": false
  },
  {
@@ -87712,11 +91287,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 34.99,
+    "valor": 39.99,
     "exige": []
+   },
+   {
+    "valor": 34.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 39.99,
   "revisado": false
  },
  {
@@ -87735,11 +91316,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.9,
+    "valor": 19.99,
     "exige": []
+   },
+   {
+    "valor": 16.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 19.99,
   "revisado": false
  },
  {
@@ -87758,11 +91345,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 7.99,
+    "valor": 9.99,
     "exige": []
+   },
+   {
+    "valor": 7.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 9.99,
   "revisado": false
  },
  {
@@ -87781,11 +91374,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 79.9,
+    "valor": 99.99,
     "exige": []
+   },
+   {
+    "valor": 79.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 99.99,
   "revisado": false
  },
  {
@@ -87804,11 +91403,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 16.99,
+    "valor": 18.99,
     "exige": []
+   },
+   {
+    "valor": 16.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 18.99,
   "revisado": false
  },
  {
@@ -87827,11 +91432,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 79.9,
+    "valor": 99.9,
     "exige": []
+   },
+   {
+    "valor": 79.9,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 99.9,
   "revisado": false
  },
  {
@@ -87850,11 +91461,17 @@
   "porKg": false,
   "precos": [
    {
-    "valor": 2.99,
+    "valor": 4.19,
     "exige": []
+   },
+   {
+    "valor": 2.99,
+    "exige": [
+     "clube-prezunic"
+    ],
+    "condicao": "no Clube Prezunic"
    }
   ],
-  "precoDe": 4.19,
   "revisado": false
  },
  {

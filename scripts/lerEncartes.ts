@@ -431,7 +431,7 @@ async function pdfsSemOfertas(cliente: ReturnType<typeof criarCliente>, gastoAte
       writeFileSync(join(CURADORIA, `${id}.json`), JSON.stringify({
         encarte: idEncarte,
         mercado,
-        ...(prezunic ? {} : { programaClube: 'meu-atacadao', nomeClube: 'app Meu Atacadão' }),
+        ...(prezunic ? { programaClube: 'clube-prezunic', nomeClube: 'Clube Prezunic' } : { programaClube: 'meu-atacadao', nomeClube: 'app Meu Atacadão' }),
         observacao: `PDF só com imagem (o leitor automático não achou ofertas); lido por IA (${modelo}) em ${hojeRio}, custo ~US$ ${(gasto - inicioGasto).toFixed(2)}. Não revisado.`,
         itens,
       }, null, 1) + '\n');

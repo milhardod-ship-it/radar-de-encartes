@@ -24,7 +24,8 @@ export type ProgramaId =
   | 'cartao-atacadao'
   | 'meu-assai'
   | 'meu-dom'
-  | 'clube-redeconomia';
+  | 'clube-redeconomia'
+  | 'clube-prezunic';
 
 /** Tamanho da embalagem já convertido para a unidade-base. */
 export interface Tamanho {

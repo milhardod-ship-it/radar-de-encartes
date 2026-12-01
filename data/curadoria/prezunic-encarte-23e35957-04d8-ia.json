@@ -145,5 +145,7 @@
    "clube": 7.89,
    "condicao": "Limite por cliente de 10 un."
   }
- ]
+ ],
+ "programaClube": "clube-prezunic",
+ "nomeClube": "Clube Prezunic"
 }

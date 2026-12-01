@@ -63,7 +63,8 @@ Carro-chefe: **lista de compras** (total por mercado, melhor mercado, quando val
   `pdfUrl` em prezunic.vtexassets.com). Validade: vale o TEXTO ("Válidas de 13 a 26/11/2026", igual ao PDF);
   `startAt/endAt` é só a janela em que o site exibe. Lojas vêm do título ("…lojas: Recreio, Barra…"; vazio = todas).
   PDFs (Smarket) têm texto sem dados estruturados: leitura pela posição das palavras (`pdftotext -bbox-layout`):
-  nome em maiúsculas acima, 2 preços grandes (esq. = "de", dir. = "por"), "Limite por cliente" abaixo; altura
+  nome em maiúsculas acima, 2 preços grandes (esq. = SEM CLUBE, dir. = COM CLUBE — corrigido em 01/12; antes tratados
+  como "de/por"), "Limite por cliente" abaixo; programa `clube-prezunic`; altura
   de referência = altura mais comum dos números da página. Em 23/11: 7 encartes RJ, 429 ofertas, 100% lidas.
 - **Dom Atacadista** (`domatacadista.net`, Next.js, sem escudo): `/hub-encartes` → lojas (`pageProps.stores`, com
   endereço); `/encartes/lojas/<slug>` → `pageProps.store.encartes[{id, description, pages[{pageNumber,url}]}]`, imagens no
