@@ -1,0 +1,23 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-01",
+ "validade": {
+  "inicio": "2026-12-01",
+  "fim": "2026-12-07"
+ },
+ "itens": [
+  {
+   "nome": "Carvão Vegetal Premium",
+   "marcas": [
+    "Bulnez"
+   ],
+   "tamanho": "5kg",
+   "preco": 42.9,
+   "de": 47.9,
+   "clube": 40.9,
+   "soClube": false,
+   "condicao": "Preço varejo/atacado 42,90; com oferta ativada no APP 40,90; com oferta ativada no APP pagando com Cartão Atacadão, Carrefour ou Sam's Club 36,90. Consulte o limite máximo de un. por cliente no APP e cartão",
+   "duvida": null
+  }
+ ]
+}

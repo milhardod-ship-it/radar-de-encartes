@@ -1,0 +1,110 @@
+{
+ "encarte": "atacadao-folheto-1IQSy2Wj8BCxGLeLg6SYlflUo7mbpSyhK",
+ "mercado": "atacadao",
+ "programaClube": "meu-atacadao",
+ "nomeClube": "app Meu Atacadão",
+ "observacao": "PDF só com imagem (o leitor automático não achou ofertas); lido por IA (claude-sonnet-5-5) em 2026-12-01, custo ~US$ 0.08. Não revisado.",
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "Bacalhau em Pedaço Congelado Dessalgado",
+   "marcas": [
+    "Bom Porto"
+   ],
+   "tamanho": "Pacote com 800g",
+   "preco": 55.9,
+   "de": 59.9,
+   "clube": 52.9,
+   "condicao": "Preço varejo/atacado. Com oferta ativada no APP: 52,90. Com oferta ativada no APP pagando com Cartão Atacadão, Carrefour ou Sam's Club: 47,90. Consulte o limite máximo de unidades por cliente no APP e cartão.",
+   "duvida": "Há três preços: 55,90 normal, 52,90 no app e 47,90 no app pagando com cartão Atacadão, Carrefour ou Sam's Club. Só o preço do app foi registrado como clube."
+  },
+  {
+   "pagina": 2,
+   "nome": "Filé de Peito de Frango Congelado",
+   "marcas": [
+    "Copacol",
+    "Sadia",
+    "Canção"
+   ],
+   "tamanho": "Bandeja com 1kg",
+   "preco": 16.99,
+   "de": 18.9,
+   "clube": 15.99,
+   "condicao": "Preço varejo/atacado. Com oferta ativada no APP: 15,99. Com oferta ativada no APP pagando com Cartão Atacadão, Carrefour ou Sam's Club: 14,99. Consulte o limite máximo de un. por cliente no APP e cartão"
+  },
+  {
+   "pagina": 3,
+   "nome": "Ave Cappone Congelada Temperada",
+   "marcas": [
+    "Nobre"
+   ],
+   "tamanho": "kg",
+   "preco": 19.99,
+   "de": 20.99,
+   "clube": 16.99,
+   "condicao": "Preço por quilo na peça; preço varejo/atacado. Com oferta ativada no APP 16,99; pagando com cartão Atacadão, Carrefour ou Sam's Club 15,29. Consulte o limite máximo por kg por cliente no APP e cartão",
+   "duvida": "Há três preços: varejo 19,99, app 16,99 e app pagando com cartão Atacadão/Carrefour/Sam's Club 15,29. Só o preço do app foi colocado em clube."
+  },
+  {
+   "pagina": 4,
+   "nome": "Azeite de Oliva Extra Virgem",
+   "marcas": [
+    "Andorinha"
+   ],
+   "tamanho": "Vidro com 500ml",
+   "preco": 28.9,
+   "de": 29.9,
+   "clube": 27.9,
+   "condicao": "Preço com oferta ativada no APP: 27,90. Pagando no APP com cartão Atacadão, Carrefour ou Sam's Club: 26,90. Consulte o limite máximo de unidades por cliente no APP e cartão."
+  },
+  {
+   "pagina": 5,
+   "nome": "Refrigerante Guaraná",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "Pet com 600ml",
+   "preco": 4.89,
+   "de": 4.99,
+   "clube": 4.49,
+   "condicao": "Preço com oferta ativada no APP: 4,49. Pagando com Cartão Atacadão, Carrefour ou Sam's Club no APP: 3,99. Consulte o limite máximo de unidades por cliente no APP e cartão"
+  },
+  {
+   "pagina": 6,
+   "nome": "Filtrado Chuva de Prata Branco/Rosé",
+   "marcas": [
+    "Chuva de Prata"
+   ],
+   "tamanho": "Garrafa com 660ml",
+   "preco": 21.9,
+   "de": 24.9,
+   "clube": 18.9,
+   "condicao": "Preço varejo/atacado; com oferta ativada no APP 18,90; pagando com Cartão Atacadão, Carrefour ou Sam's Club no APP 16,90. Consulte o limite máximo de unidades por cliente no APP e cartão"
+  },
+  {
+   "pagina": 7,
+   "nome": "Água Sanitária",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "Frasco com 1L",
+   "preco": 3.59,
+   "de": 4.09,
+   "clube": 3.19,
+   "condicao": "Preço varejo/atacado 3,59; com oferta ativada no APP 3,19; com oferta ativada no APP pagando com Cartão Atacadão, Carrefour ou Sam's Club 2,89. Consulte o limite máximo de unidades por cliente no APP e cartão",
+   "duvida": "Há três preços: 3,59 normal, 3,19 no app e 2,89 no app pagando com cartão Atacadão, Carrefour ou Sam's Club. Só o preço do app foi colocado em clube."
+  },
+  {
+   "pagina": 8,
+   "nome": "Carvão Vegetal Premium",
+   "marcas": [
+    "Bulnez"
+   ],
+   "tamanho": "5kg",
+   "preco": 42.9,
+   "de": 47.9,
+   "clube": 40.9,
+   "condicao": "Preço varejo/atacado 42,90; com oferta ativada no APP 40,90; com oferta ativada no APP pagando com Cartão Atacadão, Carrefour ou Sam's Club 36,90. Consulte o limite máximo de un. por cliente no APP e cartão"
+  }
+ ]
+}

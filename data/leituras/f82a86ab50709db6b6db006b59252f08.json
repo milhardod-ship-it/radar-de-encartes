@@ -1,0 +1,179 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-01",
+ "validade": {
+  "inicio": "2026-12-01",
+  "fim": "2026-12-02"
+ },
+ "itens": [
+  {
+   "nome": "Ovos Brancos Grandes",
+   "marcas": [],
+   "tamanho": "c/20 unidades",
+   "preco": 11.99,
+   "de": null,
+   "clube": 9.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 5 cartelas",
+   "duvida": null
+  },
+  {
+   "nome": "Alho a Granel",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 22.99,
+   "de": null,
+   "clube": 17.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Manga-Palmer, Melão-Amarelo ou Melancia Pingo Doce Vermelha",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 7.99,
+   "de": null,
+   "clube": 5.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Batata-Inglesa",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 9.99,
+   "de": null,
+   "clube": 5.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Pêssego Nacional kg ou Ameixa Nacional bandeja",
+   "marcas": [],
+   "tamanho": "500g",
+   "preco": 12.99,
+   "de": null,
+   "clube": 9.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 kg",
+   "duvida": "Pêssego vendido por kg e ameixa em bandeja de 500g, com um único preço"
+  },
+  {
+   "nome": "Uva Brasil ou Uva Vermelha",
+   "marcas": [
+    "Prezunic"
+   ],
+   "tamanho": "500g",
+   "preco": 10.99,
+   "de": null,
+   "clube": 6.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Acém Bovino (pedaço ou moído)",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 42.99,
+   "de": null,
+   "clube": 36.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Mocotó Bovino congelado",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 14.99,
+   "de": null,
+   "clube": 9.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Fígado Bovino ou Carne Moída congelada",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg/500g",
+   "preco": 16.99,
+   "de": null,
+   "clube": 13.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Sobrecoxa de Frango Assa Fácil",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "800g",
+   "preco": 16.99,
+   "de": null,
+   "clube": 12.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 un.",
+   "duvida": null
+  },
+  {
+   "nome": "Filé de Coxa e Sobrecoxa de Frango bandeja s/osso",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 19.99,
+   "de": null,
+   "clube": 16.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 un.",
+   "duvida": null
+  },
+  {
+   "nome": "Salsicha Hot Dog",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 11.99,
+   "de": null,
+   "clube": 7.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Hambúrguer congelado",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "672g",
+   "preco": 17.99,
+   "de": null,
+   "clube": 12.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 un.",
+   "duvida": null
+  },
+  {
+   "nome": "Óleo de Soja",
+   "marcas": [
+    "Liza",
+    "Soya"
+   ],
+   "tamanho": "PET 900ml",
+   "preco": 8.79,
+   "de": null,
+   "clube": 7.89,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 un.",
+   "duvida": null
+  }
+ ]
+}

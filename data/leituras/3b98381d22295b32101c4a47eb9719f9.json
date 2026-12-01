@@ -1,0 +1,23 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-01",
+ "validade": {
+  "inicio": "2026-12-01",
+  "fim": "2026-12-07"
+ },
+ "itens": [
+  {
+   "nome": "Azeite de Oliva Extra Virgem",
+   "marcas": [
+    "Andorinha"
+   ],
+   "tamanho": "Vidro com 500ml",
+   "preco": 28.9,
+   "de": 29.9,
+   "clube": 27.9,
+   "soClube": false,
+   "condicao": "Preço com oferta ativada no APP: 27,90. Pagando no APP com cartão Atacadão, Carrefour ou Sam's Club: 26,90. Consulte o limite máximo de unidades por cliente no APP e cartão.",
+   "duvida": null
+  }
+ ]
+}

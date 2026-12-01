@@ -1,0 +1,23 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-01",
+ "validade": {
+  "inicio": "2026-12-01",
+  "fim": "2026-12-07"
+ },
+ "itens": [
+  {
+   "nome": "Ave Cappone Congelada Temperada",
+   "marcas": [
+    "Nobre"
+   ],
+   "tamanho": "kg",
+   "preco": 19.99,
+   "de": 20.99,
+   "clube": 16.99,
+   "soClube": false,
+   "condicao": "Preço por quilo na peça; preço varejo/atacado. Com oferta ativada no APP 16,99; pagando com cartão Atacadão, Carrefour ou Sam's Club 15,29. Consulte o limite máximo por kg por cliente no APP e cartão",
+   "duvida": "Há três preços: varejo 19,99, app 16,99 e app pagando com cartão Atacadão/Carrefour/Sam's Club 15,29. Só o preço do app foi colocado em clube."
+  }
+ ]
+}

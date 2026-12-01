@@ -1,0 +1,23 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-01",
+ "validade": {
+  "inicio": "2026-12-01",
+  "fim": "2026-12-07"
+ },
+ "itens": [
+  {
+   "nome": "Refrigerante Guaraná",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "Pet com 600ml",
+   "preco": 4.89,
+   "de": 4.99,
+   "clube": 4.49,
+   "soClube": false,
+   "condicao": "Preço com oferta ativada no APP: 4,49. Pagando com Cartão Atacadão, Carrefour ou Sam's Club no APP: 3,99. Consulte o limite máximo de unidades por cliente no APP e cartão",
+   "duvida": null
+  }
+ ]
+}

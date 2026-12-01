@@ -1,0 +1,25 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-01",
+ "validade": {
+  "inicio": "2026-12-01",
+  "fim": "2026-12-07"
+ },
+ "itens": [
+  {
+   "nome": "Filé de Peito de Frango Congelado",
+   "marcas": [
+    "Copacol",
+    "Sadia",
+    "Canção"
+   ],
+   "tamanho": "Bandeja com 1kg",
+   "preco": 16.99,
+   "de": 18.9,
+   "clube": 15.99,
+   "soClube": false,
+   "condicao": "Preço varejo/atacado. Com oferta ativada no APP: 15,99. Com oferta ativada no APP pagando com Cartão Atacadão, Carrefour ou Sam's Club: 14,99. Consulte o limite máximo de un. por cliente no APP e cartão",
+   "duvida": null
+  }
+ ]
+}
