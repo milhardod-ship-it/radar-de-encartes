@@ -1,0 +1,991 @@
+{
+ "encarte": "assai-ia-38482",
+ "mercado": "assai",
+ "programaClube": "meu-assai",
+ "nomeClube": "app Meu Assaí",
+ "encarteInfo": {
+  "id": "assai-ia-38482",
+  "mercado": "assai",
+  "titulo": "Encarte Assaí Araruama, Cabo Frio, Campos, Petrópolis e Macaé",
+  "inicio": "2026-12-01",
+  "fim": "2026-12-04",
+  "lojas": [],
+  "lojasIds": [
+   "assai-221",
+   "assai-82",
+   "assai-188",
+   "assai-232",
+   "assai-181"
+  ],
+  "fonte": "imagens do encarte do Assaí (lista enviada pelo dono), lidas por IA (claude-sonnet-5-5) em 2026-12-01"
+ },
+ "observacao": "Lido por IA (claude-sonnet-5-5); custo aproximado US$ 0.12. Não revisado.",
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "Arroz Tipo 1",
+   "marcas": [
+    "Fantástico"
+   ],
+   "tamanho": "pacote 5kg",
+   "preco": 19.89
+  },
+  {
+   "pagina": 1,
+   "nome": "Feijão Preto",
+   "marcas": [
+    "Combrasil"
+   ],
+   "tamanho": "pacote 1kg",
+   "preco": 6.59
+  },
+  {
+   "pagina": 1,
+   "nome": "Leite Longa Vida Integral",
+   "marcas": [
+    "Piracanjuba"
+   ],
+   "tamanho": "TP 1L",
+   "preco": 4.79
+  },
+  {
+   "pagina": 1,
+   "nome": "Farinha de Trigo Especial",
+   "marcas": [
+    "Boa Sorte"
+   ],
+   "tamanho": "pacote 1kg",
+   "preco": 4.09
+  },
+  {
+   "pagina": 1,
+   "nome": "Café Tradicional ou Extraforte",
+   "marcas": [
+    "3 Corações"
+   ],
+   "tamanho": "pacote 500g",
+   "preco": 23.9
+  },
+  {
+   "pagina": 1,
+   "nome": "Leite em Pó Integral ou Integral Instantâneo",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "sachê 400g",
+   "preco": 13.89
+  },
+  {
+   "pagina": 1,
+   "nome": "Açúcar Refinado",
+   "marcas": [
+    "Guarani"
+   ],
+   "tamanho": "pacote 1kg",
+   "preco": 3.15
+  },
+  {
+   "pagina": 1,
+   "nome": "Macarrão Espaguete",
+   "marcas": [
+    "Aldente",
+    "Piraque"
+   ],
+   "tamanho": "pacote 750g",
+   "preco": 3.79,
+   "duvida": "Marca no encarte aparece como 'Aldente Piraque'; pode ser uma marca só (Aldente, da Piraquê)."
+  },
+  {
+   "pagina": 1,
+   "nome": "Molho de Tomate Refogado",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "pouch 300g",
+   "preco": 1.05
+  },
+  {
+   "pagina": 1,
+   "nome": "Azeite de Oliva Extravirgem",
+   "marcas": [
+    "Gallo"
+   ],
+   "tamanho": "vidro 500ml",
+   "preco": 25.9
+  },
+  {
+   "pagina": 1,
+   "nome": "Biscoito Maisena",
+   "marcas": [
+    "Piraque"
+   ],
+   "tamanho": "pacote 175g",
+   "preco": 2.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Biscoito Recheado Sabores",
+   "marcas": [
+    "Piraque"
+   ],
+   "tamanho": "pacote 160g",
+   "preco": 2.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Achocolatado em Pó Original",
+   "marcas": [
+    "Toddy"
+   ],
+   "tamanho": "pacote 1,02kg",
+   "preco": 20.9
+  },
+  {
+   "pagina": 1,
+   "nome": "Salsicha para Hot-Dog Congelada",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "pacote 5kg",
+   "preco": 39.95,
+   "condicao": "neste pacote, 1kg sai por R$ 7,99"
+  },
+  {
+   "pagina": 1,
+   "nome": "Margarina com ou sem Sal",
+   "marcas": [
+    "Doriana"
+   ],
+   "tamanho": "pote 1kg",
+   "preco": 13.9
+  },
+  {
+   "pagina": 1,
+   "nome": "Requeijão Cremoso",
+   "marcas": [
+    "Ipanema"
+   ],
+   "tamanho": "pote 380g",
+   "preco": 12.9
+  },
+  {
+   "pagina": 1,
+   "nome": "Queijo Tipo Muçarela",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "kg",
+   "preco": 33.9,
+   "condicao": "preço do quilo na peça"
+  },
+  {
+   "pagina": 1,
+   "nome": "Presunto Cozido sem Capa de Gordura",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 23.9,
+   "condicao": "preço por quilo na peça"
+  },
+  {
+   "pagina": 1,
+   "nome": "Paleta Bovina Resfriada",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 36.9,
+   "clube": 33.9,
+   "condicao": "preço por quilo na peça; preço de clube no app Meu Assaí válido até 25kg",
+   "duvida": "Selo 'De R$ 36,90' e 'Por R$ 33,90 no app Meu Assaí'; tratado 36,90 como preço normal."
+  },
+  {
+   "pagina": 1,
+   "nome": "Lagarto Bovino Resfriado",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 42.9,
+   "clube": 39.9,
+   "condicao": "preço por quilo na peça; preço no app Meu Assaí válido até 25kg",
+   "duvida": "Selo 'De R$ 42,90' e 'Por R$ 39,90 no app Meu Assaí'; tratado 42,90 como preço normal."
+  },
+  {
+   "pagina": 1,
+   "nome": "Filé de Peito de Frango Congelado",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "bandeja 1kg",
+   "preco": 16.49
+  },
+  {
+   "pagina": 1,
+   "nome": "Coxas de Frango Congeladas",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "embalagem 1kg",
+   "preco": 10.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Coxinha da Asa de Frango Congelada IQF",
+   "marcas": [
+    "C.Vale"
+   ],
+   "tamanho": "pacote 1kg",
+   "preco": 11.5
+  },
+  {
+   "pagina": 1,
+   "nome": "Lombo Suíno Congelado",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "kg",
+   "preco": 18.9,
+   "condicao": "preço por quilo na peça"
+  },
+  {
+   "pagina": 2,
+   "nome": "Ketchup",
+   "marcas": [
+    "Hellmann's"
+   ],
+   "tamanho": "pack 2x380g",
+   "preco": 17.9,
+   "condicao": "Leve mais, pague menos"
+  },
+  {
+   "pagina": 2,
+   "nome": "Maionese",
+   "marcas": [
+    "Hellmann's"
+   ],
+   "tamanho": "pouch 800g",
+   "preco": 13.9
+  },
+  {
+   "pagina": 2,
+   "nome": "Milho-Verde",
+   "marcas": [
+    "Fugini"
+   ],
+   "tamanho": "pouch 170g peso drenado",
+   "preco": 2.85
+  },
+  {
+   "pagina": 2,
+   "nome": "Azeitona Verde Fatiada ou sem Caroço",
+   "marcas": [
+    "Rivoli"
+   ],
+   "tamanho": "pouch 120g peso drenado",
+   "preco": 5.85
+  },
+  {
+   "pagina": 2,
+   "nome": "Farinha de Mandioca Crua ou Torrada",
+   "marcas": [
+    "Chinezinho"
+   ],
+   "tamanho": "pacote 1kg",
+   "preco": 4.65
+  },
+  {
+   "pagina": 2,
+   "nome": "Mistura para Pão Francês ou Chef",
+   "marcas": [
+    "Bem Fácil"
+   ],
+   "tamanho": "saco 25kg",
+   "preco": 71.9
+  },
+  {
+   "pagina": 2,
+   "nome": "Fubá Mimoso",
+   "marcas": [
+    "Bonomilho"
+   ],
+   "tamanho": "pacote 1kg",
+   "preco": 3.49
+  },
+  {
+   "pagina": 2,
+   "nome": "Farofa Tradicional",
+   "marcas": [
+    "Chinezinho"
+   ],
+   "tamanho": "pacote 400g",
+   "preco": 5.49
+  },
+  {
+   "pagina": 2,
+   "nome": "Milho para Pipoca",
+   "marcas": [
+    "Chinezinho"
+   ],
+   "tamanho": "pacote 400g",
+   "preco": 2.89
+  },
+  {
+   "pagina": 2,
+   "nome": "Macarrão Instantâneo Sabores",
+   "marcas": [
+    "Vilma"
+   ],
+   "tamanho": "pacote 85g",
+   "preco": 1.45
+  },
+  {
+   "pagina": 2,
+   "nome": "Batata-Palha Tradicional ou Extrafina",
+   "marcas": [
+    "Elma Chips"
+   ],
+   "tamanho": "pacote 100g",
+   "preco": 6.69
+  },
+  {
+   "pagina": 2,
+   "nome": "Mistura para Bolo Sabores",
+   "marcas": [
+    "Dona Benta"
+   ],
+   "tamanho": "pacote 450g",
+   "preco": 6.39
+  },
+  {
+   "pagina": 2,
+   "nome": "Cereal Infantil Mucilon Sabores",
+   "marcas": [
+    "Nestlé"
+   ],
+   "tamanho": "pacote 1kg",
+   "preco": 27.9
+  },
+  {
+   "pagina": 2,
+   "nome": "Bebida Láctea Sabor Chocolate Pirakids",
+   "marcas": [],
+   "tamanho": "TP 200ml",
+   "preco": 1.08,
+   "duvida": "Marca não identificada com certeza (Pirakids é o nome do produto)"
+  },
+  {
+   "pagina": 2,
+   "nome": "Biscoito Wafer Sabores",
+   "marcas": [
+    "Rancheiro"
+   ],
+   "tamanho": "pacote 78g",
+   "preco": 1.85
+  },
+  {
+   "pagina": 2,
+   "nome": "Biscoito Cream Cracker Superiore",
+   "marcas": [
+    "Richester"
+   ],
+   "tamanho": "pacote 170g",
+   "preco": 3.09
+  },
+  {
+   "pagina": 2,
+   "nome": "Iogurte Líquido Sabores",
+   "marcas": [
+    "Danone"
+   ],
+   "tamanho": "garrafa 1,25kg",
+   "preco": 13.9,
+   "condicao": "Nesta embalagem, 0,85kg sai por R$ 9,45"
+  },
+  {
+   "pagina": 2,
+   "nome": "Bebida Láctea Sabores",
+   "marcas": [
+    "Itambé"
+   ],
+   "tamanho": "bandeja 540g",
+   "preco": 4.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Pão de Forma Tradicional",
+   "marcas": [
+    "Plusvita"
+   ],
+   "tamanho": "pacote 480g",
+   "preco": 8.39,
+   "clube": 6.99,
+   "condicao": "Preço no app Meu Assaí, válido até 5un; 16% de desconto",
+   "duvida": "Preço 'De' ou normal 8,39 e preço do app 6,99"
+  },
+  {
+   "pagina": 2,
+   "nome": "Hambúrguer de Carne Bovina e Aves Congelado",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "caixa 36x56g",
+   "preco": 29.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Cerveja Long Neck",
+   "marcas": [
+    "Heineken"
+   ],
+   "tamanho": "330ml",
+   "preco": 6.69,
+   "clube": 5.99,
+   "condicao": "No app Meu Assaí, válido até 48un; 10% de desconto"
+  },
+  {
+   "pagina": 2,
+   "nome": "Bebida Energética Sabores",
+   "marcas": [
+    "Red Bull"
+   ],
+   "tamanho": "lata 250ml",
+   "preco": 9.45,
+   "clube": 8.49,
+   "condicao": "No app Meu Assaí, válido até 24un; 10% de desconto"
+  },
+  {
+   "pagina": 2,
+   "nome": "Bebida Alcoólica Mista Sabores",
+   "marcas": [
+    "Skol Beats"
+   ],
+   "tamanho": "garrafa 269ml",
+   "preco": 8.29,
+   "clube": 6.99,
+   "condicao": "No app Meu Assaí, válido até 24un; 15% de desconto"
+  },
+  {
+   "pagina": 2,
+   "nome": "Vodka Nacional",
+   "marcas": [
+    "Leonoff"
+   ],
+   "tamanho": "garrafa 900ml",
+   "preco": 15.9,
+   "clube": 13.9,
+   "condicao": "No app Meu Assaí, válido até 24un; 12% de desconto"
+  },
+  {
+   "pagina": 2,
+   "nome": "Batata Palito Congelada",
+   "marcas": [
+    "Chic Bem Brasil"
+   ],
+   "tamanho": "pacote 2kg",
+   "preco": 19.49
+  },
+  {
+   "pagina": 2,
+   "nome": "Linguiça Tipo Calabresa Defumada",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "pacote 2,5kg",
+   "preco": 42.45,
+   "condicao": "Nesta unidade, 1kg sai por R$ 16,98"
+  },
+  {
+   "pagina": 2,
+   "nome": "Linguiça Suína ou de Frango Congelada",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "embalagem 2,5kg",
+   "preco": 37.45,
+   "condicao": "Nesta unidade, o quilo sai por R$ 14,98"
+  },
+  {
+   "pagina": 2,
+   "nome": "Refrigerante Sabores",
+   "marcas": [
+    "Cliper"
+   ],
+   "tamanho": "PET 2L",
+   "preco": 2.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Cerveja",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "lata 550ml",
+   "preco": 4.59
+  },
+  {
+   "pagina": 3,
+   "nome": "Lasanha Congelada Sabores",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "600g",
+   "preco": 16.99,
+   "clube": 15.99,
+   "condicao": "5% de desconto; preço no app Meu Assaí válido para até 20 unidades"
+  },
+  {
+   "pagina": 3,
+   "nome": "Frango Empanado Mini Chicken Sabores",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "3kg",
+   "preco": 52.99,
+   "clube": 47.99,
+   "condicao": "9% de desconto; preço no app Meu Assaí válido para até 20 unidades"
+  },
+  {
+   "pagina": 3,
+   "nome": "Massa para Lasanha com Ovos",
+   "marcas": [
+    "Cadore"
+   ],
+   "tamanho": "500g",
+   "preco": 5.09
+  },
+  {
+   "pagina": 3,
+   "nome": "Mortadela Defumada Gourmet",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "kg",
+   "preco": 14.9,
+   "condicao": "preço por quilo na peça"
+  },
+  {
+   "pagina": 3,
+   "nome": "Bisteca Suína Congelada a Vácuo",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "kg",
+   "preco": 14.99,
+   "condicao": "preço por quilo na peça"
+  },
+  {
+   "pagina": 3,
+   "nome": "Água Mineral sem Gás",
+   "marcas": [
+    "Água Rara",
+    "Vitoriosa"
+   ],
+   "tamanho": "510ml",
+   "preco": 0.85
+  },
+  {
+   "pagina": 3,
+   "nome": "Chá Rei do Mate Sabores",
+   "marcas": [
+    "Leão"
+   ],
+   "tamanho": "1,5L",
+   "preco": 5.99,
+   "duvida": "Marca inferida pela embalagem (Mate Leão); o texto diz apenas Chá Rei do Mate"
+  },
+  {
+   "pagina": 3,
+   "nome": "Cerveja",
+   "marcas": [
+    "Original"
+   ],
+   "tamanho": "multipack 12x300ml",
+   "preco": 38.28
+  },
+  {
+   "pagina": 3,
+   "nome": "Suco de Caju Concentrado",
+   "marcas": [
+    "Dafruta"
+   ],
+   "tamanho": "1L",
+   "preco": 4.79
+  },
+  {
+   "pagina": 3,
+   "nome": "Refrigerante Original",
+   "marcas": [
+    "Coca-Cola"
+   ],
+   "tamanho": "600ml",
+   "preco": 4.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Bebida Energética Sabores",
+   "marcas": [
+    "Monster"
+   ],
+   "tamanho": "473ml",
+   "preco": 8.49
+  },
+  {
+   "pagina": 3,
+   "nome": "Sidra Tradicional de Maçã",
+   "marcas": [
+    "Cereser"
+   ],
+   "tamanho": "660ml",
+   "preco": 18.9
+  },
+  {
+   "pagina": 3,
+   "nome": "Espumante Tipos",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "750ml",
+   "preco": 32.9
+  },
+  {
+   "pagina": 3,
+   "nome": "Vinho Nacional Tipos",
+   "marcas": [
+    "Galiotto"
+   ],
+   "tamanho": "750ml",
+   "preco": 18.9
+  },
+  {
+   "pagina": 3,
+   "nome": "Panettone Sabores",
+   "marcas": [
+    "Romanato"
+   ],
+   "tamanho": "300g",
+   "preco": 7.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Panettone Forneria Itália Sabores",
+   "marcas": [
+    "Romanato"
+   ],
+   "tamanho": "300g",
+   "preco": 8.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Bombons Favoritos",
+   "marcas": [
+    "Lacta"
+   ],
+   "tamanho": "250,0g",
+   "preco": 12.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Creme de Avelã",
+   "marcas": [
+    "Nutella"
+   ],
+   "tamanho": "140g",
+   "preco": 11.9
+  },
+  {
+   "pagina": 3,
+   "nome": "Mistura Láctea Condensada",
+   "marcas": [
+    "Triângulo Mineiro"
+   ],
+   "tamanho": "395g",
+   "preco": 3.85
+  },
+  {
+   "pagina": 3,
+   "nome": "Mistura de Creme de Leite",
+   "marcas": [
+    "Mococa"
+   ],
+   "tamanho": "200g",
+   "preco": 1.89
+  },
+  {
+   "pagina": 3,
+   "nome": "Ave Temperada Congelada",
+   "marcas": [
+    "Canção",
+    "Itabom"
+   ],
+   "tamanho": "kg",
+   "preco": 12.9,
+   "condicao": "preço por quilo na peça"
+  },
+  {
+   "pagina": 3,
+   "nome": "Nozes com Casca",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 37.9
+  },
+  {
+   "pagina": 3,
+   "nome": "Copo Descartável Tipos",
+   "marcas": [
+    "Copomais"
+   ],
+   "tamanho": "100x180ml",
+   "preco": 5.29
+  },
+  {
+   "pagina": 3,
+   "nome": "Folha de Alumínio",
+   "marcas": [
+    "Wyda"
+   ],
+   "tamanho": "30cmx4m",
+   "preco": 3.59
+  },
+  {
+   "pagina": 3,
+   "nome": "Guardanapo de Papel",
+   "marcas": [
+    "Coquetel"
+   ],
+   "tamanho": "50 unidades",
+   "preco": 1.89
+  },
+  {
+   "pagina": 4,
+   "nome": "Amaciante Concentrado Fragrâncias",
+   "marcas": [
+    "Downy"
+   ],
+   "tamanho": "Frasco 350ml",
+   "preco": 7.49
+  },
+  {
+   "pagina": 4,
+   "nome": "Lava-Roupas Líquido Tipos",
+   "marcas": [
+    "Omo"
+   ],
+   "tamanho": "Galão 3L",
+   "preco": 32.89
+  },
+  {
+   "pagina": 4,
+   "nome": "Lava-Roupas em Pó Tipos",
+   "marcas": [
+    "Omo"
+   ],
+   "tamanho": "Caixa 1,4kg",
+   "preco": 16.79
+  },
+  {
+   "pagina": 4,
+   "nome": "Alvejante em Gel Tira-Manchas Tipos",
+   "marcas": [
+    "Vanish"
+   ],
+   "tamanho": "Pacote econômico 1,2L",
+   "preco": 16.89
+  },
+  {
+   "pagina": 4,
+   "nome": "Água Sanitária",
+   "marcas": [
+    "Cloral"
+   ],
+   "tamanho": "Galão 5L",
+   "preco": 9.89
+  },
+  {
+   "pagina": 4,
+   "nome": "Limpador Perfumado Fragrâncias",
+   "marcas": [
+    "Veja"
+   ],
+   "tamanho": "Frasco 2L",
+   "preco": 12.89
+  },
+  {
+   "pagina": 4,
+   "nome": "Limpador Multiuso Fragrâncias",
+   "marcas": [
+    "Veja"
+   ],
+   "tamanho": "Frasco 750ml",
+   "preco": 5.89
+  },
+  {
+   "pagina": 4,
+   "nome": "Papel Higiênico Folha Dupla Deluxe",
+   "marcas": [],
+   "tamanho": "Pacote com 12 rolos de 20m",
+   "preco": 8.99,
+   "duvida": "Marca Deluxe faz parte do nome do produto"
+  },
+  {
+   "pagina": 4,
+   "nome": "Absorvente Ultrafino Dia & Noite Toda Renovada",
+   "marcas": [
+    "Intimus"
+   ],
+   "tamanho": "Pacote com 28 unidades",
+   "preco": 18.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Desinfetante Fragrâncias",
+   "marcas": [
+    "Urca"
+   ],
+   "tamanho": "Galão 5L",
+   "preco": 13.89
+  },
+  {
+   "pagina": 4,
+   "nome": "Detergente Líquido Limppano Fragrâncias",
+   "marcas": [
+    "Odd"
+   ],
+   "tamanho": "Galão 5L",
+   "preco": 21.89
+  },
+  {
+   "pagina": 4,
+   "nome": "Multi-Inseticida Aerossol",
+   "marcas": [
+    "Proinset"
+   ],
+   "tamanho": "Frasco 600ml",
+   "preco": 12.89
+  },
+  {
+   "pagina": 4,
+   "nome": "Esponja Multiuso",
+   "marcas": [
+    "Bombril"
+   ],
+   "tamanho": "Pacote leve 4 e pague 3 unidades",
+   "preco": 4.89,
+   "condicao": "leve 4, pague 3"
+  },
+  {
+   "pagina": 4,
+   "nome": "Shampoo ou Condicionador Tipos",
+   "marcas": [
+    "Seda"
+   ],
+   "tamanho": "Frasco 560ml",
+   "preco": 14.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Desodorante Aerossol Fragrâncias",
+   "marcas": [
+    "Rexona"
+   ],
+   "tamanho": "Frasco 200ml",
+   "preco": 13.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Fralda Rápida Absorção",
+   "marcas": [
+    "Huggies"
+   ],
+   "tamanho": "Pacote tamanhos",
+   "preco": 46.89,
+   "duvida": "Tamanho do pacote não legível; apenas 'pacote/tamanhos'"
+  },
+  {
+   "pagina": 4,
+   "nome": "Creme Dental Natural Extracts Tipos",
+   "marcas": [
+    "Colgate"
+   ],
+   "tamanho": "Embalagem 90g",
+   "preco": 9.59
+  },
+  {
+   "pagina": 4,
+   "nome": "Sabonete Fragrâncias",
+   "marcas": [
+    "Nivea"
+   ],
+   "tamanho": "Embalagem 85g",
+   "preco": 1.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Sabonete Líquido Botanicals Fragrâncias",
+   "marcas": [
+    "Lux"
+   ],
+   "tamanho": "Refil econômico 200ml",
+   "preco": 5.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Toalha de Papel",
+   "marcas": [
+    "Coquetel"
+   ],
+   "tamanho": "Pacote com 2 rolos de 60 folhas",
+   "preco": 4.49,
+   "duvida": "Marca pode ser Coquetel/Coquetel; nome na embalagem parece Coquetel"
+  },
+  {
+   "pagina": 4,
+   "nome": "Rodo Plástico com Cabo",
+   "marcas": [
+    "Santa Maria"
+   ],
+   "tamanho": "Unidade 40cm",
+   "preco": 12.9
+  },
+  {
+   "pagina": 4,
+   "nome": "Alimento para Gatos Whiskas ou Alimento para Cães Pedigree Tipos",
+   "marcas": [
+    "Whiskas",
+    "Pedigree"
+   ],
+   "tamanho": "Saco 2,7kg",
+   "preco": 44.9
+  },
+  {
+   "pagina": 4,
+   "nome": "Carvão",
+   "marcas": [
+    "Manda Brasa"
+   ],
+   "tamanho": "Pacote 5kg",
+   "preco": 32.9
+  },
+  {
+   "pagina": 4,
+   "nome": "Ventilador de Mesa 30cm 127V",
+   "marcas": [
+    "Britânia"
+   ],
+   "tamanho": "Unidade",
+   "preco": 134.9,
+   "condicao": "No cartão Passaí 4x sem juros de R$ 33,73 cada parcela"
+  },
+  {
+   "pagina": 4,
+   "nome": "Pneu Aro 13 175/75 A5 84T XBRI",
+   "marcas": [
+    "Fastway"
+   ],
+   "tamanho": "Unidade",
+   "preco": 219.9,
+   "condicao": "No cartão Passaí 10x sem juros de R$ 21,99 cada parcela"
+  }
+ ]
+}

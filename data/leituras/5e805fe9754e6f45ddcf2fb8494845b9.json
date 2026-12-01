@@ -1,0 +1,334 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-01",
+ "validade": {
+  "inicio": "2026-12-01",
+  "fim": "2026-12-04"
+ },
+ "itens": [
+  {
+   "nome": "Amaciante Concentrado Fragrâncias",
+   "marcas": [
+    "Downy"
+   ],
+   "tamanho": "Frasco 350ml",
+   "preco": 7.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lava-Roupas Líquido Tipos",
+   "marcas": [
+    "Omo"
+   ],
+   "tamanho": "Galão 3L",
+   "preco": 32.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lava-Roupas em Pó Tipos",
+   "marcas": [
+    "Omo"
+   ],
+   "tamanho": "Caixa 1,4kg",
+   "preco": 16.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Alvejante em Gel Tira-Manchas Tipos",
+   "marcas": [
+    "Vanish"
+   ],
+   "tamanho": "Pacote econômico 1,2L",
+   "preco": 16.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Água Sanitária",
+   "marcas": [
+    "Cloral"
+   ],
+   "tamanho": "Galão 5L",
+   "preco": 9.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Limpador Perfumado Fragrâncias",
+   "marcas": [
+    "Veja"
+   ],
+   "tamanho": "Frasco 2L",
+   "preco": 12.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Limpador Multiuso Fragrâncias",
+   "marcas": [
+    "Veja"
+   ],
+   "tamanho": "Frasco 750ml",
+   "preco": 5.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Papel Higiênico Folha Dupla Deluxe",
+   "marcas": [],
+   "tamanho": "Pacote com 12 rolos de 20m",
+   "preco": 8.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Marca Deluxe faz parte do nome do produto"
+  },
+  {
+   "nome": "Absorvente Ultrafino Dia & Noite Toda Renovada",
+   "marcas": [
+    "Intimus"
+   ],
+   "tamanho": "Pacote com 28 unidades",
+   "preco": 18.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Desinfetante Fragrâncias",
+   "marcas": [
+    "Urca"
+   ],
+   "tamanho": "Galão 5L",
+   "preco": 13.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Detergente Líquido Limppano Fragrâncias",
+   "marcas": [
+    "Odd"
+   ],
+   "tamanho": "Galão 5L",
+   "preco": 21.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Multi-Inseticida Aerossol",
+   "marcas": [
+    "Proinset"
+   ],
+   "tamanho": "Frasco 600ml",
+   "preco": 12.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Esponja Multiuso",
+   "marcas": [
+    "Bombril"
+   ],
+   "tamanho": "Pacote leve 4 e pague 3 unidades",
+   "preco": 4.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "leve 4, pague 3",
+   "duvida": null
+  },
+  {
+   "nome": "Shampoo ou Condicionador Tipos",
+   "marcas": [
+    "Seda"
+   ],
+   "tamanho": "Frasco 560ml",
+   "preco": 14.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Desodorante Aerossol Fragrâncias",
+   "marcas": [
+    "Rexona"
+   ],
+   "tamanho": "Frasco 200ml",
+   "preco": 13.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Fralda Rápida Absorção",
+   "marcas": [
+    "Huggies"
+   ],
+   "tamanho": "Pacote tamanhos",
+   "preco": 46.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Tamanho do pacote não legível; apenas 'pacote/tamanhos'"
+  },
+  {
+   "nome": "Creme Dental Natural Extracts Tipos",
+   "marcas": [
+    "Colgate"
+   ],
+   "tamanho": "Embalagem 90g",
+   "preco": 9.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Fragrâncias",
+   "marcas": [
+    "Nivea"
+   ],
+   "tamanho": "Embalagem 85g",
+   "preco": 1.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Líquido Botanicals Fragrâncias",
+   "marcas": [
+    "Lux"
+   ],
+   "tamanho": "Refil econômico 200ml",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Toalha de Papel",
+   "marcas": [
+    "Coquetel"
+   ],
+   "tamanho": "Pacote com 2 rolos de 60 folhas",
+   "preco": 4.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Marca pode ser Coquetel/Coquetel; nome na embalagem parece Coquetel"
+  },
+  {
+   "nome": "Rodo Plástico com Cabo",
+   "marcas": [
+    "Santa Maria"
+   ],
+   "tamanho": "Unidade 40cm",
+   "preco": 12.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Alimento para Gatos Whiskas ou Alimento para Cães Pedigree Tipos",
+   "marcas": [
+    "Whiskas",
+    "Pedigree"
+   ],
+   "tamanho": "Saco 2,7kg",
+   "preco": 44.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Carvão",
+   "marcas": [
+    "Manda Brasa"
+   ],
+   "tamanho": "Pacote 5kg",
+   "preco": 32.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Ventilador de Mesa 30cm 127V",
+   "marcas": [
+    "Britânia"
+   ],
+   "tamanho": "Unidade",
+   "preco": 134.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "No cartão Passaí 4x sem juros de R$ 33,73 cada parcela",
+   "duvida": null
+  },
+  {
+   "nome": "Pneu Aro 13 175/75 A5 84T XBRI",
+   "marcas": [
+    "Fastway"
+   ],
+   "tamanho": "Unidade",
+   "preco": 219.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "No cartão Passaí 10x sem juros de R$ 21,99 cada parcela",
+   "duvida": null
+  }
+ ]
+}

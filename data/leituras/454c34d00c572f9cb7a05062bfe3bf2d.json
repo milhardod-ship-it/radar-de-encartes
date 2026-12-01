@@ -1,0 +1,323 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-01",
+ "validade": {
+  "inicio": "2026-12-01",
+  "fim": "2026-12-04"
+ },
+ "itens": [
+  {
+   "nome": "Arroz Branco sem Tipo Peg Já",
+   "marcas": [
+    "Peg Já"
+   ],
+   "tamanho": "pacote 5kg",
+   "preco": 15.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Feijão Preto",
+   "marcas": [
+    "da Serra"
+   ],
+   "tamanho": "pacote 1kg",
+   "preco": 5.29,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Óleo de Soja",
+   "marcas": [
+    "Vila Velha"
+   ],
+   "tamanho": "pet 900ml",
+   "preco": 7.19,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Café Tradicional",
+   "marcas": [
+    "Giro"
+   ],
+   "tamanho": "pacote almofada 500g",
+   "preco": 14.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Leite em Pó Integral Instantâneo",
+   "marcas": [
+    "Glória"
+   ],
+   "tamanho": "pacote 360g",
+   "preco": 11.69,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Açúcar Refinado",
+   "marcas": [
+    "Caravelas"
+   ],
+   "tamanho": "pacote 1kg",
+   "preco": 3.39,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Farinha de Trigo Especial",
+   "marcas": [
+    "Boa Sorte"
+   ],
+   "tamanho": "pacote 1kg",
+   "preco": 3.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Macarrão Espaguete",
+   "marcas": [
+    "Aldente",
+    "Piraquê"
+   ],
+   "tamanho": "pacote 750g",
+   "preco": 3.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Marcas Aldente e Piraquê aparecem na descrição; não está claro se são duas marcas ou uma."
+  },
+  {
+   "nome": "Molho de Tomate Refogado",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "pouch 300g",
+   "preco": 0.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Azeite de Oliva Extravirgem",
+   "marcas": [
+    "Gallo"
+   ],
+   "tamanho": "vidro 500ml",
+   "preco": 24.5,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Biscoito Maisena",
+   "marcas": [
+    "Piraquê"
+   ],
+   "tamanho": "pacote 175g",
+   "preco": 2.96,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Biscoito Recheado Sabores",
+   "marcas": [
+    "Piraquê"
+   ],
+   "tamanho": "pacote 160g",
+   "preco": 2.96,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Achocolatado em Pó Power",
+   "marcas": [
+    "Apti"
+   ],
+   "tamanho": "pacote 1kg",
+   "preco": 12.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Salsicha para Hot Dog Congelada",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "pacote 3kg",
+   "preco": 17.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "neste(a) pacote, 1kg sai por R$ 5,99",
+   "duvida": "Preço de R$ 17,97 para pacote de 3kg; etiqueta de referência por kg não usada como preço."
+  },
+  {
+   "nome": "Margarina com Sal",
+   "marcas": [
+    "Cremosy"
+   ],
+   "tamanho": "pote 500g",
+   "preco": 3.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Requeijão Cremoso",
+   "marcas": [
+    "Ipanema"
+   ],
+   "tamanho": "pote 380g",
+   "preco": 12.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Presunto Cozido sem Capa de Gordura",
+   "marcas": [
+    "Nobre"
+   ],
+   "tamanho": "kg",
+   "preco": 16.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "preço por quilo na peça",
+   "duvida": null
+  },
+  {
+   "nome": "Queijo Tipo Muçarela",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "kg",
+   "preco": 33.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "preço do quilo na peça",
+   "duvida": null
+  },
+  {
+   "nome": "Coxinha da Asa de Frango Congelada IQF",
+   "marcas": [
+    "C.Vale"
+   ],
+   "tamanho": "pacote 1kg",
+   "preco": 10.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Peito de Frango sem Pele e sem Osso Congelado",
+   "marcas": [
+    "Guibon"
+   ],
+   "tamanho": "kg",
+   "preco": 13.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "preço por quilo na peça",
+   "duvida": null
+  },
+  {
+   "nome": "Filé de Peito de Frango Congelado",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "bandeja 1kg",
+   "preco": 15.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lombo Suíno Congelado com Capa de Gordura",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "kg",
+   "preco": 18.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "preço por quilo na peça",
+   "duvida": null
+  },
+  {
+   "nome": "Paleta Bovina Resfriada",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 36.9,
+   "de": null,
+   "clube": 33.9,
+   "soClube": false,
+   "condicao": "preço por quilo na peça; preço de R$ 33,90 no app Meu Assaí, válido para até 25kg",
+   "duvida": "Etiqueta mostra 'De R$ 36,90' e 'Por R$ 33,90' (8% de desconto); 36,90 tratado como preço normal."
+  },
+  {
+   "nome": "Lagarto Bovino Resfriado",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 42.9,
+   "de": null,
+   "clube": 39.9,
+   "soClube": false,
+   "condicao": "preço por quilo na peça; preço de R$ 39,90 no app Meu Assaí, válido para até 25kg",
+   "duvida": "Etiqueta mostra 'De R$ 42,90' e 'Por R$ 39,90' (6% de desconto); 42,90 tratado como preço normal."
+  }
+ ]
+}

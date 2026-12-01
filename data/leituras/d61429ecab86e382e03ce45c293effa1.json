@@ -1,0 +1,336 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-01",
+ "validade": {
+  "inicio": "2026-12-01",
+  "fim": "2026-12-04"
+ },
+ "itens": [
+  {
+   "nome": "Amaciante Concentrado Fragrâncias",
+   "marcas": [
+    "Comfort"
+   ],
+   "tamanho": "frasco 500ml",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Água Sanitária",
+   "marcas": [
+    "Cloral"
+   ],
+   "tamanho": "galão 5L",
+   "preco": 9.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lava-Roupas Líquido Tipos",
+   "marcas": [
+    "Omo"
+   ],
+   "tamanho": "galão 3L",
+   "preco": 31.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lava-Roupas em Pó Tipos",
+   "marcas": [
+    "Surf"
+   ],
+   "tamanho": "bag 2,4kg",
+   "preco": 17.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Limpador Perfumado Fragrâncias",
+   "marcas": [
+    "Casa & Perfume"
+   ],
+   "tamanho": "frasco 500ml",
+   "preco": 3.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Limpador Multiuso Fragrâncias",
+   "marcas": [
+    "Veja"
+   ],
+   "tamanho": "frasco 750ml",
+   "preco": 5.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Papel Higiênico Folha Dupla",
+   "marcas": [
+    "Deluxe"
+   ],
+   "tamanho": "pacote com 12 rolos de 20m",
+   "preco": 8.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Absorvente Ultrafino Dia & Noite Toda Renovada",
+   "marcas": [
+    "Intimus"
+   ],
+   "tamanho": "pacote com 28 unidades",
+   "preco": 18.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Alvejante sem Cloro Tipos",
+   "marcas": [
+    "Suprema"
+   ],
+   "tamanho": "frasco 1,5L",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Desinfetante Fragrâncias",
+   "marcas": [
+    "Urca"
+   ],
+   "tamanho": "galão 5L",
+   "preco": 13.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Detergente Líquido Limppano Fragrâncias",
+   "marcas": [
+    "Odd"
+   ],
+   "tamanho": "galão 5L",
+   "preco": 21.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Multi-Inseticida Aerossol",
+   "marcas": [
+    "Proinset"
+   ],
+   "tamanho": "frasco 600ml",
+   "preco": 12.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Esponja Multiuso",
+   "marcas": [
+    "Bombril"
+   ],
+   "tamanho": "pacote leve 4 e pague 3 unidades",
+   "preco": 4.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "leve 4, pague 3",
+   "duvida": null
+  },
+  {
+   "nome": "Shampoo ou Condicionador Tipos",
+   "marcas": [
+    "Seda"
+   ],
+   "tamanho": "frasco 500ml",
+   "preco": 14.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Desodorante Aerossol Fragrâncias",
+   "marcas": [
+    "Rexona"
+   ],
+   "tamanho": "frasco 200ml",
+   "preco": 13.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Fralda Rápida Absorção",
+   "marcas": [
+    "Huggies"
+   ],
+   "tamanho": "pacote/tamanhos",
+   "preco": 46.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Creme Dental Natural Extracts Tipos",
+   "marcas": [
+    "Colgate"
+   ],
+   "tamanho": "embalagem 90g",
+   "preco": 9.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Suave Fragrâncias",
+   "marcas": [
+    "Flor de Ypê"
+   ],
+   "tamanho": "embalagem 85g",
+   "preco": 1.19,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Líquido Botanicals Refil Econômico",
+   "marcas": [
+    "Lux"
+   ],
+   "tamanho": "refil 200ml",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Toalha de Papel",
+   "marcas": [
+    "Coquetel"
+   ],
+   "tamanho": "pacote com 2 rolos de 60 folhas",
+   "preco": 4.29,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Rodo Plástico com Cabo",
+   "marcas": [
+    "Santa Maria"
+   ],
+   "tamanho": "unidade 40cm",
+   "preco": 12.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Alimento para Gatos ou Alimento para Cães Tipos",
+   "marcas": [
+    "Whiskas",
+    "Pedigree"
+   ],
+   "tamanho": "saco 2,7kg",
+   "preco": 44.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Carvão",
+   "marcas": [
+    "Manda Brasa"
+   ],
+   "tamanho": "pacote 5kg",
+   "preco": 32.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Tamanho 5kg inferido da embalagem, não do texto"
+  },
+  {
+   "nome": "Ventilador de Mesa 30cm 127V",
+   "marcas": [
+    "Britânia"
+   ],
+   "tamanho": "unidade",
+   "preco": 125.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "no cartão Passaí 4x sem juros de R$ 31,48",
+   "duvida": null
+  },
+  {
+   "nome": "Pneu Aro 13 175/75 A5 84T XBRI",
+   "marcas": [
+    "Fastway"
+   ],
+   "tamanho": "unidade",
+   "preco": 219.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "no cartão Passaí 10x sem juros de R$ 21,99",
+   "duvida": null
+  }
+ ]
+}

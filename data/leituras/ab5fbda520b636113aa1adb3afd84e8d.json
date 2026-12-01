@@ -1,0 +1,388 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-01",
+ "validade": {
+  "inicio": "2026-12-01",
+  "fim": "2026-12-04"
+ },
+ "itens": [
+  {
+   "nome": "Ketchup",
+   "marcas": [
+    "Hellmann's"
+   ],
+   "tamanho": "pack 2x380g",
+   "preco": 17.5,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "Leve mais, pague menos",
+   "duvida": null
+  },
+  {
+   "nome": "Maionese",
+   "marcas": [
+    "Hellmann's"
+   ],
+   "tamanho": "pouch 800g",
+   "preco": 13.5,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Milho-Verde",
+   "marcas": [
+    "Fugini"
+   ],
+   "tamanho": "pouch 170g peso drenado",
+   "preco": 2.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Azeitona Verde Fatiada ou sem Caroço",
+   "marcas": [
+    "Rivoli"
+   ],
+   "tamanho": "pouch 120g peso drenado",
+   "preco": 5.85,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Farinha de Mandioca Crua ou Torrada",
+   "marcas": [
+    "Chinezinho"
+   ],
+   "tamanho": "pacote 1kg",
+   "preco": 4.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Fubá Mimoso",
+   "marcas": [
+    "Bonomilho"
+   ],
+   "tamanho": "pacote 1kg",
+   "preco": 3.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Farofa Tradicional",
+   "marcas": [
+    "Chinezinho"
+   ],
+   "tamanho": "pacote 400g",
+   "preco": 5.19,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Mistura para Pão Francês",
+   "marcas": [
+    "Bem Fácil",
+    "Chef"
+   ],
+   "tamanho": "saco 25kg",
+   "preco": 69.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Milho para Pipoca",
+   "marcas": [
+    "Chinezinho"
+   ],
+   "tamanho": "pacote 400g",
+   "preco": 2.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Macarrão Instantâneo Sabores",
+   "marcas": [
+    "Vilma"
+   ],
+   "tamanho": "pacote 85g",
+   "preco": 1.39,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Batata-Palha Tradicional ou Extrafina",
+   "marcas": [
+    "Elma Chips"
+   ],
+   "tamanho": "pacote 100g",
+   "preco": 6.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cereal Infantil Mucilon Sabores",
+   "marcas": [
+    "Nestlé"
+   ],
+   "tamanho": "pacote 1kg",
+   "preco": 26.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Mistura para Bolo Sabores",
+   "marcas": [
+    "Apti"
+   ],
+   "tamanho": "pacote 380g",
+   "preco": 3.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bebida Láctea Sabor Chocolate Pirakids",
+   "marcas": [
+    "Piracanjuba"
+   ],
+   "tamanho": "TP 200ml",
+   "preco": 1.05,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Biscoito Wafer Sabores",
+   "marcas": [
+    "Rancheiro"
+   ],
+   "tamanho": "pacote 78g",
+   "preco": 1.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Biscoito Cream Cracker Superior",
+   "marcas": [
+    "Richester"
+   ],
+   "tamanho": "pacote 170g",
+   "preco": 2.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Iogurte Líquido Sabores",
+   "marcas": [
+    "Danone"
+   ],
+   "tamanho": "garrafa 1,25kg",
+   "preco": 13.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "Nesta unidade, 0,85kg sai por R$ 9,45",
+   "duvida": "Etiqueta de referência de 0,85kg não é preço de produto"
+  },
+  {
+   "nome": "Bebida Láctea Sabores",
+   "marcas": [
+    "Itambé"
+   ],
+   "tamanho": "bandeja 540g",
+   "preco": 4.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pão de Forma Tradicional",
+   "marcas": [
+    "Plusvita"
+   ],
+   "tamanho": "pacote 480g",
+   "preco": 8.39,
+   "de": null,
+   "clube": 6.99,
+   "soClube": false,
+   "condicao": "No app Meu Assaí, válido até 5un; 16% de desconto",
+   "duvida": null
+  },
+  {
+   "nome": "Hambúrguer de Carne Bovina e Aves Congelado",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "caixeta 36x56g",
+   "preco": 28.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Batata Palito Congelada",
+   "marcas": [
+    "Chic Bem Brasil"
+   ],
+   "tamanho": "pacote 2kg",
+   "preco": 18.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Linguiça Tipo Calabresa Defumada",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "pacote 2,5kg",
+   "preco": 39.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "Nesta unidade, 1kg sai por R$ 15,96",
+   "duvida": "Etiqueta de referência por kg não é preço de produto"
+  },
+  {
+   "nome": "Linguiça Suína ou de Frango Congelada",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "embalagem 2,5kg",
+   "preco": 34.95,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "Nesta unidade, o quilo sai por R$ 13,98",
+   "duvida": "Etiqueta de referência por kg não é preço de produto"
+  },
+  {
+   "nome": "Refrigerante Sabores",
+   "marcas": [
+    "Sukita"
+   ],
+   "tamanho": "garrafa 2L",
+   "preco": 4.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja",
+   "marcas": [
+    "Sulamericana"
+   ],
+   "tamanho": "lata 473ml",
+   "preco": 2.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Long Neck",
+   "marcas": [
+    "Heineken"
+   ],
+   "tamanho": "330ml",
+   "preco": 6.69,
+   "de": null,
+   "clube": 5.79,
+   "soClube": false,
+   "condicao": "No app Meu Assaí, válido até 46un; 13% de desconto",
+   "duvida": null
+  },
+  {
+   "nome": "Bebida Energética Sabores",
+   "marcas": [
+    "Red Bull"
+   ],
+   "tamanho": "lata 250ml",
+   "preco": 9.45,
+   "de": null,
+   "clube": 8.29,
+   "soClube": false,
+   "condicao": "No app Meu Assaí, válido até 24un; 12% de desconto",
+   "duvida": null
+  },
+  {
+   "nome": "Bebida Alcoólica Mista Sabores",
+   "marcas": [
+    "Skol Beats"
+   ],
+   "tamanho": "garrafa 269ml",
+   "preco": 8.29,
+   "de": null,
+   "clube": 6.99,
+   "soClube": false,
+   "condicao": "No app Meu Assaí, válido até 24un; 15% de desconto",
+   "duvida": null
+  },
+  {
+   "nome": "Vodka Nacional",
+   "marcas": [
+    "Leonoff"
+   ],
+   "tamanho": "garrafa 900ml",
+   "preco": 15.9,
+   "de": null,
+   "clube": 13.9,
+   "soClube": false,
+   "condicao": "No app Meu Assaí, válido até 24un; 12% de desconto",
+   "duvida": null
+  }
+ ]
+}

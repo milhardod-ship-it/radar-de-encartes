@@ -1,0 +1,324 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-01",
+ "validade": {
+  "inicio": "2026-12-01",
+  "fim": "2026-12-04"
+ },
+ "itens": [
+  {
+   "nome": "Arroz Branco Tipo 1",
+   "marcas": [
+    "Carreteiro"
+   ],
+   "tamanho": "5kg",
+   "preco": 21.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Feijão Preto",
+   "marcas": [
+    "Vila Nova",
+    "Caldo Carioca"
+   ],
+   "tamanho": "1kg",
+   "preco": 5.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Óleo de Soja",
+   "marcas": [
+    "Soya"
+   ],
+   "tamanho": "900ml",
+   "preco": 7.29,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Farinha de Trigo Especial",
+   "marcas": [
+    "Boa Sorte"
+   ],
+   "tamanho": "1kg",
+   "preco": 3.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Café Tradicional ou Extraforte",
+   "marcas": [
+    "Evolutto"
+   ],
+   "tamanho": "500g",
+   "preco": 18.5,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Leite em Pó Integral",
+   "marcas": [
+    "Elegê"
+   ],
+   "tamanho": "400g",
+   "preco": 14.19,
+   "de": null,
+   "clube": 12.99,
+   "soClube": false,
+   "condicao": "preço no app Meu Assaí válido para até 20un",
+   "duvida": "O 14,19 aparece com 'De' e o 12,99 como 'Por' no app; tratado como preço normal 14,19 e clube 12,99"
+  },
+  {
+   "nome": "Açúcar Refinado",
+   "marcas": [
+    "União"
+   ],
+   "tamanho": "1kg",
+   "preco": 3.69,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Macarrão Espaguete",
+   "marcas": [
+    "Aldente",
+    "Piraque"
+   ],
+   "tamanho": "750g",
+   "preco": 3.69,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Marca lida como Aldente Piraquê"
+  },
+  {
+   "nome": "Molho de Tomate Refogado",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "300g",
+   "preco": 0.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Azeite de Oliva Extravirgem",
+   "marcas": [
+    "Gallo"
+   ],
+   "tamanho": "500ml",
+   "preco": 24.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Biscoito Maisena",
+   "marcas": [
+    "Piraquê"
+   ],
+   "tamanho": "175g",
+   "preco": 2.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Biscoito Recheado Sabores",
+   "marcas": [
+    "Piraquê"
+   ],
+   "tamanho": "160g",
+   "preco": 2.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Achocolatado em Pó Original",
+   "marcas": [
+    "Toddy"
+   ],
+   "tamanho": "370g",
+   "preco": 8.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Salsicha para Hot Dog Congelada",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "3kg",
+   "preco": 17.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem de 1kg sai por R$ 5,99",
+   "duvida": "Preço 17,97 parece ser do pacote de 3kg"
+  },
+  {
+   "nome": "Margarina com ou sem Sal",
+   "marcas": [
+    "Delícia"
+   ],
+   "tamanho": "500g",
+   "preco": 6.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Requeijão Cremoso",
+   "marcas": [
+    "Ipanema"
+   ],
+   "tamanho": "380g",
+   "preco": 12.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Presunto Cozido sem Capa de Gordura",
+   "marcas": [
+    "Nobre"
+   ],
+   "tamanho": "kg",
+   "preco": 16.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "preço por quilo na peça",
+   "duvida": null
+  },
+  {
+   "nome": "Queijo Tipo Muçarela",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "kg",
+   "preco": 33.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "preço do quilo na peça",
+   "duvida": null
+  },
+  {
+   "nome": "Coxinha da Asa de Frango Congelada IQF",
+   "marcas": [
+    "C.Vale"
+   ],
+   "tamanho": "1kg",
+   "preco": 10.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Paleta Bovina Resfriada",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 36.9,
+   "de": null,
+   "clube": 33.9,
+   "soClube": false,
+   "condicao": "preço por quilo na peça; preço no app Meu Assaí válido para até 25kg",
+   "duvida": "Preço 36,90 aparece com 'De' e 33,90 como 'Por' no app"
+  },
+  {
+   "nome": "Lagarto Bovino Resfriado",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 42.9,
+   "de": null,
+   "clube": 39.9,
+   "soClube": false,
+   "condicao": "preço por quilo na peça; preço no app Meu Assaí válido para até 25kg",
+   "duvida": "Preço 42,90 aparece com 'De' e 39,90 como 'Por' no app"
+  },
+  {
+   "nome": "Filé de Peito de Frango Congelado",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 15.5,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Coxa de Frango Congelada",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 9.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lombo Suíno Congelado",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "kg",
+   "preco": 18.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "preço por quilo na peça",
+   "duvida": null
+  }
+ ]
+}
