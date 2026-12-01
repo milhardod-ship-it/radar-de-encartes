@@ -1,0 +1,31 @@
+{
+ "fonte": "prezunic-site",
+ "coletadoEm": "2026-12-01T06:53:13.964Z",
+ "encarte": {
+  "titulo": "Natal frescatto",
+  "textoValidade": "Válidas de 10 a 27/12/2026",
+  "estado": "RJ",
+  "pdf": "https://prezunic.vtexassets.com/assets/vtex.file-manager-graphql/images/c99c651e-d063-4fc4-b253-914d516defb3___f610f315612ebd77040abbe64970fe14.pdf",
+  "inicio": "2026-12-10",
+  "fim": "2026-12-27",
+  "lojas": []
+ },
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "LANÇAMENTO",
+   "detalhe": "Peixe na rotina dos pequenos ficou mais fácil. Praticidade para você. Uma refeição mais divertida para eles. Cortes ESPECIAIS Pipoca de Camarão 300g",
+   "preco": 57.99,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "AIR FRYER",
+   "detalhe": "Perfeitos para Tilápia Croc 300g",
+   "preco": 45.99,
+   "precoDe": null,
+   "limite": null
+  }
+ ]
+}

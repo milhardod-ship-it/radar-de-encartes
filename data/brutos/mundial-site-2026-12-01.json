@@ -1,6 +1,6 @@
 {
  "fonte": "mundial-site",
- "coletadoEm": "2026-11-30T15:23:32.833Z",
+ "coletadoEm": "2026-12-01T06:52:23.229Z",
  "encartes": [
   {
    "id": "61",
@@ -573,46 +573,6 @@
   },
   {
    "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 89,90",
-   "oldPrice": "R$ 99,90",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "055479",
-    "customName": "Gin",
-    "customBrand": "BOMBAY SAPPHIRE",
-    "customType": "",
-    "customWeight": "750ml",
-    "customDetail": "Inglês",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "GIN BOMBAY SAPPHIRE  750ML",
-    "group": {
-     "id": "1800080001",
-     "section": {
-      "id": "13"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/055479/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
     "id": "3",
     "name": "Mundial Total",
     "customTheme": {
@@ -647,6 +607,46 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/074822/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 89,90",
+   "oldPrice": "R$ 98,50",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "070664",
+    "customName": "Azeite",
+    "customBrand": "PROSPERATO",
+    "customType": "",
+    "customWeight": "500ml",
+    "customDetail": "",
+    "customGroup": "Arbequina/Intenso Extravirgem",
+    "customUnit": "Cada",
+    "description": "AZEITE BRASILEIRO PROSPERATO KORONEIKI/ARBEQUINA EXTRAVIRGEM 500ML",
+    "group": {
+     "id": "1200050003",
+     "section": {
+      "id": "10"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/070664/300x300.webp"
      }
     ]
    }
@@ -706,27 +706,27 @@
    "percent": 0,
    "description": null,
    "price": "R$ 89,90",
-   "oldPrice": "R$ 98,50",
+   "oldPrice": "R$ 99,90",
    "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
-    "sku": "070664",
-    "customName": "Azeite",
-    "customBrand": "PROSPERATO",
+    "sku": "055479",
+    "customName": "Gin",
+    "customBrand": "BOMBAY SAPPHIRE",
     "customType": "",
-    "customWeight": "500ml",
-    "customDetail": "",
-    "customGroup": "Arbequina/Intenso Extravirgem",
-    "customUnit": "Cada",
-    "description": "AZEITE BRASILEIRO PROSPERATO KORONEIKI/ARBEQUINA EXTRAVIRGEM 500ML",
+    "customWeight": "750ml",
+    "customDetail": "Inglês",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "GIN BOMBAY SAPPHIRE  750ML",
     "group": {
-     "id": "1200050003",
+     "id": "1800080001",
      "section": {
-      "id": "10"
+      "id": "13"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/070664/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/055479/300x300.webp"
      }
     ]
    }
@@ -2066,6 +2066,46 @@
    "percent": 0,
    "description": null,
    "price": "R$ 49,50",
+   "oldPrice": "R$ 55,90",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "054781",
+    "customName": "Bombom",
+    "customBrand": "FERRERO ROCHER",
+    "customType": "T2",
+    "customWeight": "150g",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "Bombom FERRERO ROCHER T2 150g",
+    "group": {
+     "id": "1600020002",
+     "section": {
+      "id": "12"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/054781/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 49,50",
    "oldPrice": "R$ 58,50",
    "unpublishedIn": "2026-12-06T23:59:00.000Z",
    "product": {
@@ -2105,28 +2145,28 @@
    "quantity2": 1,
    "percent": 0,
    "description": null,
-   "price": "R$ 49,50",
-   "oldPrice": "R$ 55,90",
+   "price": "R$ 48,50",
+   "oldPrice": "R$ 53,90",
    "unpublishedIn": "2026-12-06T23:59:00.000Z",
    "product": {
-    "sku": "054781",
-    "customName": "Bombom",
-    "customBrand": "FERRERO ROCHER",
-    "customType": "T2",
-    "customWeight": "150g",
-    "customDetail": "",
+    "sku": "058640",
+    "customName": "Vinho Tinto",
+    "customBrand": "MONTE BLANCO CABERNET GRAN RESERVA",
+    "customType": "",
+    "customWeight": "750ml",
+    "customDetail": "Chileno",
     "customGroup": null,
     "customUnit": "Cada",
-    "description": "Bombom FERRERO ROCHER T2 150g",
+    "description": "Vinho Chileno MONTE BLANCO Cabernet Gran Reserva 750ml",
     "group": {
-     "id": "1600020002",
+     "id": "1800020005",
      "section": {
-      "id": "12"
+      "id": "14"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/054781/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/058640/300x300.webp"
      }
     ]
    }
@@ -2213,46 +2253,6 @@
   },
   {
    "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 48,50",
-   "oldPrice": "R$ 53,80",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "054546",
-    "customName": "Espumante",
-    "customBrand": "VEUVE NOIRE",
-    "customType": "",
-    "customWeight": "750ml",
-    "customDetail": "Francês",
-    "customGroup": "Brut/Rosé",
-    "customUnit": "Cada",
-    "description": "ESPUMANTE FRANCÊS VEUVE NOIRE  750ML",
-    "group": {
-     "id": "1800010002",
-     "section": {
-      "id": "14"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/054546/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
     "id": "3",
     "name": "Mundial Total",
     "customTheme": {
@@ -2300,46 +2300,6 @@
      "textColor": "#ffa042"
     }
    },
-   "measureUnit": "KG",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 46,90",
-   "oldPrice": "R$ 49,90",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "002752",
-    "customName": "Paleta Defumada",
-    "customBrand": "JULIATTO",
-    "customType": "Inteira/Pedaços",
-    "customWeight": "kg",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "Paleta Defumada JULIATTO Inteira/Pedaços kg",
-    "group": {
-     "id": "600010006",
-     "section": {
-      "id": "5"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/002752/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
    "measureUnit": "UN",
    "quantity": 1,
    "quantity2": 1,
@@ -2367,6 +2327,46 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/071875/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 46,90",
+   "oldPrice": "R$ 49,90",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "002752",
+    "customName": "Paleta Defumada",
+    "customBrand": "JULIATTO",
+    "customType": "Inteira/Pedaços",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Paleta Defumada JULIATTO Inteira/Pedaços kg",
+    "group": {
+     "id": "600010006",
+     "section": {
+      "id": "5"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/002752/300x300.webp"
      }
     ]
    }
@@ -2466,46 +2466,6 @@
    "percent": 0,
    "description": null,
    "price": "R$ 44,90",
-   "oldPrice": "R$ 54,90",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "042687",
-    "customName": "Guarda-sol",
-    "customBrand": "MOR",
-    "customType": "Fashion",
-    "customWeight": "",
-    "customDetail": "",
-    "customGroup": "Várias Cores",
-    "customUnit": "Cada",
-    "description": "GUARDA-SOL MOR FASHION VÁRIAS CORES",
-    "group": {
-     "id": "2100160006",
-     "section": {
-      "id": "17"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/042687/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 44,90",
    "oldPrice": "R$ 59,90",
    "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
@@ -2545,28 +2505,28 @@
    "quantity2": 1,
    "percent": 0,
    "description": null,
-   "price": "R$ 41,90",
-   "oldPrice": "R$ 49,90",
+   "price": "R$ 44,90",
+   "oldPrice": "R$ 54,90",
    "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
-    "sku": "043707",
-    "customName": "Camarão 30/60 Congelado",
-    "customBrand": "BOMAR",
-    "customType": "Descascado e Cozido",
-    "customWeight": "Pacote 400g",
+    "sku": "042687",
+    "customName": "Guarda-sol",
+    "customBrand": "MOR",
+    "customType": "Fashion",
+    "customWeight": "",
     "customDetail": "",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "Camarão 30/60 Congelado BOMAR Descascado e Cozido Pacote 400g",
+    "customGroup": "Várias Cores",
+    "customUnit": "Cada",
+    "description": "GUARDA-SOL MOR FASHION VÁRIAS CORES",
     "group": {
-     "id": "700010003",
+     "id": "2100160006",
      "section": {
-      "id": "3"
+      "id": "17"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/043707/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/042687/300x300.webp"
      }
     ]
    }
@@ -2613,6 +2573,46 @@
   },
   {
    "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 41,90",
+   "oldPrice": "R$ 49,90",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "043707",
+    "customName": "Camarão 30/60 Congelado",
+    "customBrand": "BOMAR",
+    "customType": "Descascado e Cozido",
+    "customWeight": "Pacote 400g",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Camarão 30/60 Congelado BOMAR Descascado e Cozido Pacote 400g",
+    "group": {
+     "id": "700010003",
+     "section": {
+      "id": "3"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/043707/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
     "id": "2",
     "name": "Imperdível",
     "customTheme": {
@@ -2653,11 +2653,11 @@
   },
   {
    "category": {
-    "id": "3",
-    "name": "Mundial Total",
+    "id": "1",
+    "name": "Encarte",
     "customTheme": {
-     "backgroundColor": "#dff2ff",
-     "textColor": "#005dad"
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
     }
    },
    "measureUnit": "UN",
@@ -2666,67 +2666,27 @@
    "percent": 0,
    "description": null,
    "price": "R$ 39,90",
-   "oldPrice": "R$ 47,90",
-   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "oldPrice": "R$ 43,50",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
-    "sku": "073490",
-    "customName": "Panquequeira de Alumínio",
-    "customBrand": "TRAMONTINA",
-    "customType": "Turim Preta e Vermelha",
-    "customWeight": "22cm",
-    "customDetail": "",
-    "customGroup": null,
+    "sku": "062827",
+    "customName": "Bombom",
+    "customBrand": "LINDT",
+    "customType": "",
+    "customWeight": "75g",
+    "customDetail": "Importado",
+    "customGroup": "Lindor Ao Leite/Sortido",
     "customUnit": "Cada",
-    "description": "Panquequeira de Alumínio TRAMONTINA Turim Preta e Vermelha 22cm",
+    "description": "CHOCOLATE SUÍÇO LINDT MILK LINDOR AO LEITE 75G",
     "group": {
-     "id": "2100080001",
+     "id": "1600020002",
      "section": {
-      "id": "17"
+      "id": "12"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/073490/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "3",
-    "name": "Mundial Total",
-    "customTheme": {
-     "backgroundColor": "#dff2ff",
-     "textColor": "#005dad"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 39,90",
-   "oldPrice": "R$ 49,90",
-   "unpublishedIn": "2026-12-06T23:59:00.000Z",
-   "product": {
-    "sku": "055373",
-    "customName": "Azeitonas",
-    "customBrand": "VALE FÉRTIL",
-    "customType": "Verdes s/Caroço",
-    "customWeight": "Sachê 1,01 kg",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": "Cada",
-    "description": "Azeitonas VALE FÉRTIL Verdes s/Caroço Sachê 1,01 kg",
-    "group": {
-     "id": "1200010001",
-     "section": {
-      "id": "10"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/055373/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/062827/300x300.webp"
      }
     ]
    }
@@ -2780,86 +2740,6 @@
      "textColor": "#005dad"
     }
    },
-   "measureUnit": "KG",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 39,90",
-   "oldPrice": "R$ 59,90",
-   "unpublishedIn": "2026-12-06T23:59:00.000Z",
-   "product": {
-    "sku": "004417",
-    "customName": "Queijo Fresco",
-    "customBrand": "DUMONT",
-    "customType": "",
-    "customWeight": "kg",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "Queijo Fresco DUMONT  kg",
-    "group": {
-     "id": "600020001",
-     "section": {
-      "id": "5"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/004417/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 39,90",
-   "oldPrice": "R$ 43,50",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "062827",
-    "customName": "Bombom",
-    "customBrand": "LINDT",
-    "customType": "",
-    "customWeight": "75g",
-    "customDetail": "Importado",
-    "customGroup": "Lindor Ao Leite/Sortido",
-    "customUnit": "Cada",
-    "description": "CHOCOLATE SUÍÇO LINDT MILK LINDOR AO LEITE 75G",
-    "group": {
-     "id": "1600020002",
-     "section": {
-      "id": "12"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/062827/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "3",
-    "name": "Mundial Total",
-    "customTheme": {
-     "backgroundColor": "#dff2ff",
-     "textColor": "#005dad"
-    }
-   },
    "measureUnit": "UN",
    "quantity": 1,
    "quantity2": 1,
@@ -2893,11 +2773,11 @@
   },
   {
    "category": {
-    "id": "1",
-    "name": "Encarte",
+    "id": "3",
+    "name": "Mundial Total",
     "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
     }
    },
    "measureUnit": "UN",
@@ -2905,28 +2785,108 @@
    "quantity2": 1,
    "percent": 0,
    "description": null,
-   "price": "R$ 39,80",
-   "oldPrice": "R$ 44,80",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "price": "R$ 39,90",
+   "oldPrice": "R$ 49,90",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
    "product": {
-    "sku": "059230",
-    "customName": "Vinho Tinto",
-    "customBrand": "SAPERE NEGROAMARO PUGLIA/PRIMITIVO",
-    "customType": "",
-    "customWeight": "750ml",
-    "customDetail": "Italiano",
+    "sku": "055373",
+    "customName": "Azeitonas",
+    "customBrand": "VALE FÉRTIL",
+    "customType": "Verdes s/Caroço",
+    "customWeight": "Sachê 1,01 kg",
+    "customDetail": "",
     "customGroup": null,
     "customUnit": "Cada",
-    "description": "VINHO ITALIANO SAPERE NEGROAMARO PRIMITIVO/PUGLIA  750ML",
+    "description": "Azeitonas VALE FÉRTIL Verdes s/Caroço Sachê 1,01 kg",
     "group": {
-     "id": "1800020005",
+     "id": "1200010001",
      "section": {
-      "id": "14"
+      "id": "10"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/059230/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/055373/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 39,90",
+   "oldPrice": "R$ 47,90",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "073490",
+    "customName": "Panquequeira de Alumínio",
+    "customBrand": "TRAMONTINA",
+    "customType": "Turim Preta e Vermelha",
+    "customWeight": "22cm",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "Panquequeira de Alumínio TRAMONTINA Turim Preta e Vermelha 22cm",
+    "group": {
+     "id": "2100080001",
+     "section": {
+      "id": "17"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/073490/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 39,90",
+   "oldPrice": "R$ 59,90",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "004417",
+    "customName": "Queijo Fresco",
+    "customBrand": "DUMONT",
+    "customType": "",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Queijo Fresco DUMONT  kg",
+    "group": {
+     "id": "600020001",
+     "section": {
+      "id": "5"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/004417/300x300.webp"
      }
     ]
    }
@@ -2985,19 +2945,59 @@
    "quantity2": 1,
    "percent": 0,
    "description": null,
+   "price": "R$ 39,80",
+   "oldPrice": "R$ 44,80",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "059230",
+    "customName": "Vinho Tinto",
+    "customBrand": "SAPERE NEGROAMARO PUGLIA/PRIMITIVO",
+    "customType": "",
+    "customWeight": "750ml",
+    "customDetail": "Italiano",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "VINHO ITALIANO SAPERE NEGROAMARO PRIMITIVO/PUGLIA  750ML",
+    "group": {
+     "id": "1800020005",
+     "section": {
+      "id": "14"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/059230/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
    "price": "R$ 38,90",
    "oldPrice": "R$ 43,90",
    "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
-    "sku": "011175",
-    "customName": "Prosecco",
+    "sku": "004858",
+    "customName": "Espumante",
     "customBrand": "SALTON",
     "customType": "",
     "customWeight": "750ml",
     "customDetail": "Brasileiro",
-    "customGroup": "Brut/Rosé",
+    "customGroup": "Brut/Rosé/Demi-sec/Moscatel",
     "customUnit": "Cada",
-    "description": "ESPUMANTE PROSECCO SALTON BRUT/ROSÉ 750ML",
+    "description": "ESPUMANTE SALTON BRUT/DEMI-SEC/MOSCATEL 750ML",
     "group": {
      "id": "1800010001",
      "section": {
@@ -3006,7 +3006,7 @@
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/011175/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/004858/300x300.webp"
      }
     ]
    }
@@ -3053,6 +3053,46 @@
   },
   {
    "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 38,90",
+   "oldPrice": "R$ 43,90",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "011175",
+    "customName": "Prosecco",
+    "customBrand": "SALTON",
+    "customType": "",
+    "customWeight": "750ml",
+    "customDetail": "Brasileiro",
+    "customGroup": "Brut/Rosé",
+    "customUnit": "Cada",
+    "description": "ESPUMANTE PROSECCO SALTON BRUT/ROSÉ 750ML",
+    "group": {
+     "id": "1800010001",
+     "section": {
+      "id": "14"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/011175/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
     "id": "3",
     "name": "Mundial Total",
     "customTheme": {
@@ -3087,46 +3127,6 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/063832/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 38,90",
-   "oldPrice": "R$ 43,90",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "004858",
-    "customName": "Espumante",
-    "customBrand": "SALTON",
-    "customType": "",
-    "customWeight": "750ml",
-    "customDetail": "Brasileiro",
-    "customGroup": "Brut/Rosé/Demi-sec/Moscatel",
-    "customUnit": "Cada",
-    "description": "ESPUMANTE SALTON BRUT/DEMI-SEC/MOSCATEL 750ML",
-    "group": {
-     "id": "1800010001",
-     "section": {
-      "id": "14"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/004858/300x300.webp"
      }
     ]
    }
@@ -3413,46 +3413,6 @@
   },
   {
    "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 36,80",
-   "oldPrice": "R$ 44,90",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "067930",
-    "customName": "Vinho",
-    "customBrand": "VARANDA DOS REIS LOUREIRO",
-    "customType": "",
-    "customWeight": "750ml",
-    "customDetail": "Português",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "Vinho Português VARANDA DOS REIS LOUREIRO  750ml",
-    "group": {
-     "id": "1800020004",
-     "section": {
-      "id": "14"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/067930/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
     "id": "3",
     "name": "Mundial Total",
     "customTheme": {
@@ -3487,6 +3447,46 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/073028/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 36,80",
+   "oldPrice": "R$ 44,90",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "067930",
+    "customName": "Vinho",
+    "customBrand": "VARANDA DOS REIS LOUREIRO",
+    "customType": "",
+    "customWeight": "750ml",
+    "customDetail": "Português",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Vinho Português VARANDA DOS REIS LOUREIRO  750ml",
+    "group": {
+     "id": "1800020004",
+     "section": {
+      "id": "14"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/067930/300x300.webp"
      }
     ]
    }
@@ -3613,6 +3613,46 @@
   },
   {
    "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 34,90",
+   "oldPrice": "R$ 37,80",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "044467",
+    "customName": "Vinho Tinto",
+    "customBrand": "AMERIGO VESPUCCI",
+    "customType": "Merlot",
+    "customWeight": "750ml",
+    "customDetail": "Italiano",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "Vinho Tinto AMERIGO VESPUCCI Merlot 750ml",
+    "group": {
+     "id": "1800020005",
+     "section": {
+      "id": "14"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/044467/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
     "id": "1",
     "name": "Encarte",
     "customTheme": {
@@ -3647,86 +3687,6 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/071720/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 34,90",
-   "oldPrice": "R$ 38,90",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "066809",
-    "customName": "Vinho",
-    "customBrand": "PONTE DI PAULINO",
-    "customType": "",
-    "customWeight": "750ml",
-    "customDetail": "Italiano",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "VINHO ITALIANO PONTE DI PAULINO  750ML",
-    "group": {
-     "id": "1800020004",
-     "section": {
-      "id": "14"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/066809/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "3",
-    "name": "Mundial Total",
-    "customTheme": {
-     "backgroundColor": "#dff2ff",
-     "textColor": "#005dad"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 34,90",
-   "oldPrice": "R$ 39,90",
-   "unpublishedIn": "2026-12-06T23:59:00.000Z",
-   "product": {
-    "sku": "036452",
-    "customName": "Bateria Alcalina",
-    "customBrand": "DURACELL",
-    "customType": "9V",
-    "customWeight": "",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": "Cada",
-    "description": "BATERIA DURACELL ALC. 9V",
-    "group": {
-     "id": "2100130003",
-     "section": {
-      "id": "17"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/036452/300x300.webp"
      }
     ]
    }
@@ -3786,27 +3746,67 @@
    "percent": 0,
    "description": null,
    "price": "R$ 34,90",
-   "oldPrice": "R$ 37,80",
+   "oldPrice": "R$ 39,90",
    "unpublishedIn": "2026-12-06T23:59:00.000Z",
    "product": {
-    "sku": "044467",
-    "customName": "Vinho Tinto",
-    "customBrand": "AMERIGO VESPUCCI",
-    "customType": "Merlot",
+    "sku": "036452",
+    "customName": "Bateria Alcalina",
+    "customBrand": "DURACELL",
+    "customType": "9V",
+    "customWeight": "",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "BATERIA DURACELL ALC. 9V",
+    "group": {
+     "id": "2100130003",
+     "section": {
+      "id": "17"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/036452/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 34,90",
+   "oldPrice": "R$ 38,90",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "066809",
+    "customName": "Vinho",
+    "customBrand": "PONTE DI PAULINO",
+    "customType": "",
     "customWeight": "750ml",
     "customDetail": "Italiano",
     "customGroup": null,
-    "customUnit": "Cada",
-    "description": "Vinho Tinto AMERIGO VESPUCCI Merlot 750ml",
+    "customUnit": null,
+    "description": "VINHO ITALIANO PONTE DI PAULINO  750ML",
     "group": {
-     "id": "1800020005",
+     "id": "1800020004",
      "section": {
       "id": "14"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/044467/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/066809/300x300.webp"
      }
     ]
    }
@@ -3986,46 +3986,6 @@
    "percent": 0,
    "description": null,
    "price": "R$ 32,98",
-   "oldPrice": null,
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "051736",
-    "customName": "Toalhas Umedecidas",
-    "customBrand": "HUGGIES",
-    "customType": "Max Clean",
-    "customWeight": "4 pacotes c/48 Unids.",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "Toalhas Umedecidas HUGGIES Max Clean 4 pacotes c/48 Unids.",
-    "group": {
-     "id": "1900090004",
-     "section": {
-      "id": "15"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/051736/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 32,98",
    "oldPrice": "R$ 34,98",
    "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
@@ -4047,6 +4007,46 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/074873/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 32,98",
+   "oldPrice": null,
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "051736",
+    "customName": "Toalhas Umedecidas",
+    "customBrand": "HUGGIES",
+    "customType": "Max Clean",
+    "customWeight": "4 pacotes c/48 Unids.",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Toalhas Umedecidas HUGGIES Max Clean 4 pacotes c/48 Unids.",
+    "group": {
+     "id": "1900090004",
+     "section": {
+      "id": "15"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/051736/300x300.webp"
      }
     ]
    }
@@ -4106,46 +4106,6 @@
    "percent": 0,
    "description": null,
    "price": "R$ 29,90",
-   "oldPrice": "R$ 32,50",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "053713",
-    "customName": "Lambrusco",
-    "customBrand": "AMERIGO VESPUCCI",
-    "customType": "",
-    "customWeight": "750ml",
-    "customDetail": "Italiano",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "VINHO ITALIANO AMERIGO VESPUCCI LAMBRUSCO 750ML LAMBRUSCO",
-    "group": {
-     "id": "1800020004",
-     "section": {
-      "id": "14"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/053713/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 29,90",
    "oldPrice": "R$ 33,90",
    "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
@@ -4173,6 +4133,46 @@
   },
   {
    "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 29,90",
+   "oldPrice": "R$ 32,50",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "053713",
+    "customName": "Lambrusco",
+    "customBrand": "AMERIGO VESPUCCI",
+    "customType": "",
+    "customWeight": "750ml",
+    "customDetail": "Italiano",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "VINHO ITALIANO AMERIGO VESPUCCI LAMBRUSCO 750ML LAMBRUSCO",
+    "group": {
+     "id": "1800020004",
+     "section": {
+      "id": "14"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/053713/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
     "id": "3",
     "name": "Mundial Total",
     "customTheme": {
@@ -4186,27 +4186,27 @@
    "percent": 0,
    "description": null,
    "price": "R$ 29,80",
-   "oldPrice": "R$ 35,50",
+   "oldPrice": "R$ 37,90",
    "unpublishedIn": "2026-12-06T23:59:00.000Z",
    "product": {
-    "sku": "073665",
-    "customName": "Vinho Tinto",
-    "customBrand": "GUTTURNIO SUPERIORE DOC",
+    "sku": "069036",
+    "customName": "Vinho",
+    "customBrand": "QUINTA ARCHEIRA",
     "customType": "",
     "customWeight": "750ml",
-    "customDetail": "Italiano",
+    "customDetail": "Português",
     "customGroup": null,
     "customUnit": "Cada",
-    "description": "VINHO TTO ITA GUTTURNIO SUPERIORE DOC 750ML",
+    "description": "VINHO PORTUGUÊS QUINTA ARCHEIRA  750ML",
     "group": {
-     "id": "1800020005",
+     "id": "1800020004",
      "section": {
       "id": "14"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/073665/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/069036/300x300.webp"
      }
     ]
    }
@@ -4266,27 +4266,27 @@
    "percent": 0,
    "description": null,
    "price": "R$ 29,80",
-   "oldPrice": "R$ 37,90",
+   "oldPrice": "R$ 35,50",
    "unpublishedIn": "2026-12-06T23:59:00.000Z",
    "product": {
-    "sku": "069036",
-    "customName": "Vinho",
-    "customBrand": "QUINTA ARCHEIRA",
+    "sku": "073665",
+    "customName": "Vinho Tinto",
+    "customBrand": "GUTTURNIO SUPERIORE DOC",
     "customType": "",
     "customWeight": "750ml",
-    "customDetail": "Português",
+    "customDetail": "Italiano",
     "customGroup": null,
     "customUnit": "Cada",
-    "description": "VINHO PORTUGUÊS QUINTA ARCHEIRA  750ML",
+    "description": "VINHO TTO ITA GUTTURNIO SUPERIORE DOC 750ML",
     "group": {
-     "id": "1800020004",
+     "id": "1800020005",
      "section": {
       "id": "14"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/069036/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/073665/300x300.webp"
      }
     ]
    }
@@ -4386,18 +4386,18 @@
    "percent": 0,
    "description": null,
    "price": "R$ 28,90",
-   "oldPrice": "R$ 35,80",
+   "oldPrice": "R$ 32,50",
    "unpublishedIn": "2026-12-06T23:59:00.000Z",
    "product": {
-    "sku": "068958",
+    "sku": "071439",
     "customName": "Vinho",
-    "customBrand": "ORO DEL TORO",
+    "customBrand": "NUEVA HACIENDA",
     "customType": "",
     "customWeight": "750ml",
     "customDetail": "Espanhol",
     "customGroup": null,
     "customUnit": "Cada",
-    "description": "VINHO BRANCO ESPANHOL ORO DEL TORO  750ML",
+    "description": "VINHO ESPANHOL NUEVA HACIENDA  750ML",
     "group": {
      "id": "1800020004",
      "section": {
@@ -4406,7 +4406,7 @@
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/068958/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/071439/300x300.webp"
      }
     ]
    }
@@ -4429,24 +4429,24 @@
    "oldPrice": "R$ 32,50",
    "unpublishedIn": "2026-12-06T23:59:00.000Z",
    "product": {
-    "sku": "071439",
-    "customName": "Vinho",
-    "customBrand": "NUEVA HACIENDA",
+    "sku": "070838",
+    "customName": "Vinho Tinto",
+    "customBrand": "VISCONDE DE CHANCELEIROS",
     "customType": "",
     "customWeight": "750ml",
-    "customDetail": "Espanhol",
+    "customDetail": "Português",
     "customGroup": null,
     "customUnit": "Cada",
-    "description": "VINHO ESPANHOL NUEVA HACIENDA  750ML",
+    "description": "VINHO PORTUGUÊS VISCONDE DE CHANCELEIROS  750ML",
     "group": {
-     "id": "1800020004",
+     "id": "1800020005",
      "section": {
       "id": "14"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/071439/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/070838/300x300.webp"
      }
     ]
    }
@@ -4506,67 +4506,27 @@
    "percent": 0,
    "description": null,
    "price": "R$ 28,90",
-   "oldPrice": "R$ 32,50",
+   "oldPrice": "R$ 35,80",
    "unpublishedIn": "2026-12-06T23:59:00.000Z",
    "product": {
-    "sku": "070838",
-    "customName": "Vinho Tinto",
-    "customBrand": "VISCONDE DE CHANCELEIROS",
+    "sku": "068958",
+    "customName": "Vinho",
+    "customBrand": "ORO DEL TORO",
     "customType": "",
     "customWeight": "750ml",
-    "customDetail": "Português",
+    "customDetail": "Espanhol",
     "customGroup": null,
     "customUnit": "Cada",
-    "description": "VINHO PORTUGUÊS VISCONDE DE CHANCELEIROS  750ML",
+    "description": "VINHO BRANCO ESPANHOL ORO DEL TORO  750ML",
     "group": {
-     "id": "1800020005",
+     "id": "1800020004",
      "section": {
       "id": "14"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/070838/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 28,50",
-   "oldPrice": "R$ 34,90",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "057543",
-    "customName": "Vinagre de Vinho Branco",
-    "customBrand": "ORTALLI",
-    "customType": "",
-    "customWeight": "500ml",
-    "customDetail": "Italiano",
-    "customGroup": null,
-    "customUnit": "Cada",
-    "description": "VINAGRE DE VINHO BRANCO IMPORTADO ORTALLI  500ML",
-    "group": {
-     "id": "1200040001",
-     "section": {
-      "id": "10"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/057543/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/068958/300x300.webp"
      }
     ]
    }
@@ -4613,6 +4573,46 @@
   },
   {
    "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 28,50",
+   "oldPrice": "R$ 34,90",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "057543",
+    "customName": "Vinagre de Vinho Branco",
+    "customBrand": "ORTALLI",
+    "customType": "",
+    "customWeight": "500ml",
+    "customDetail": "Italiano",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "VINAGRE DE VINHO BRANCO IMPORTADO ORTALLI  500ML",
+    "group": {
+     "id": "1200040001",
+     "section": {
+      "id": "10"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/057543/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
     "id": "3",
     "name": "Mundial Total",
     "customTheme": {
@@ -4653,46 +4653,6 @@
   },
   {
    "category": {
-    "id": "3",
-    "name": "Mundial Total",
-    "customTheme": {
-     "backgroundColor": "#dff2ff",
-     "textColor": "#005dad"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 27,80",
-   "oldPrice": "R$ 29,80",
-   "unpublishedIn": "2026-12-06T23:59:00.000Z",
-   "product": {
-    "sku": "074580",
-    "customName": "Goiabada",
-    "customBrand": "ZÉLIA",
-    "customType": "",
-    "customWeight": "Lata 400g",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": "Cada",
-    "description": "GOIABADA ZELIA LT 400G",
-    "group": {
-     "id": "1500060003",
-     "section": {
-      "id": "10"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/074580/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
     "id": "2",
     "name": "Imperdível",
     "customTheme": {
@@ -4727,6 +4687,46 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/000202/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 27,80",
+   "oldPrice": "R$ 29,80",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "074580",
+    "customName": "Goiabada",
+    "customBrand": "ZÉLIA",
+    "customType": "",
+    "customWeight": "Lata 400g",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "GOIABADA ZELIA LT 400G",
+    "group": {
+     "id": "1500060003",
+     "section": {
+      "id": "10"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/074580/300x300.webp"
      }
     ]
    }
@@ -4949,15 +4949,15 @@
    "oldPrice": "R$ 28,50",
    "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
-    "sku": "071952",
-    "customName": "Vinho Tinto",
-    "customBrand": "TERRAS LUSAS",
-    "customType": "",
+    "sku": "060521",
+    "customName": "Vinho",
+    "customBrand": "LATITUDE",
+    "customType": "Alentejo",
     "customWeight": "750ml",
     "customDetail": "Português",
     "customGroup": null,
     "customUnit": null,
-    "description": "VINHO TTO POR TERRAS LUSAS GF 750ML",
+    "description": "Vinho LATITUDE Alentejo 750ml",
     "group": {
      "id": "1800020005",
      "section": {
@@ -4966,7 +4966,7 @@
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/071952/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/060521/300x300.webp"
      }
     ]
    }
@@ -4986,27 +4986,27 @@
    "percent": 0,
    "description": null,
    "price": "R$ 25,90",
-   "oldPrice": "R$ 28,90",
+   "oldPrice": "R$ 29,90",
    "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
-    "sku": "058635",
-    "customName": "Vinho",
-    "customBrand": "MONTE BLANCO",
+    "sku": "002505",
+    "customName": "Alvejante",
+    "customBrand": "VANISH",
     "customType": "",
-    "customWeight": "750ml",
-    "customDetail": "Chileno",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "VINHO CHILENO MONTE BLANCO  750ML",
+    "customWeight": "1,5 L",
+    "customDetail": "",
+    "customGroup": "Pink/White",
+    "customUnit": "Cada",
+    "description": "ALVEJANTE VANISH PINK 1500ML",
     "group": {
-     "id": "1800020005",
+     "id": "2000010002",
      "section": {
-      "id": "14"
+      "id": "16"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/058635/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/002505/300x300.webp"
      }
     ]
    }
@@ -5029,15 +5029,15 @@
    "oldPrice": "R$ 28,50",
    "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
-    "sku": "060521",
-    "customName": "Vinho",
-    "customBrand": "LATITUDE",
-    "customType": "Alentejo",
+    "sku": "071952",
+    "customName": "Vinho Tinto",
+    "customBrand": "TERRAS LUSAS",
+    "customType": "",
     "customWeight": "750ml",
     "customDetail": "Português",
     "customGroup": null,
     "customUnit": null,
-    "description": "Vinho LATITUDE Alentejo 750ml",
+    "description": "VINHO TTO POR TERRAS LUSAS GF 750ML",
     "group": {
      "id": "1800020005",
      "section": {
@@ -5046,7 +5046,7 @@
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/060521/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/071952/300x300.webp"
      }
     ]
    }
@@ -5213,46 +5213,6 @@
   },
   {
    "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 24,98",
-   "oldPrice": "R$ 29,98",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "074199",
-    "customName": "Carga",
-    "customBrand": "GILLETTE",
-    "customType": "Venus Pele Sensível",
-    "customWeight": "c/2 Unids.",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "Carga GILLETTE Venus Pele Sensível c/2 Unids.",
-    "group": {
-     "id": "1900140006",
-     "section": {
-      "id": "15"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/074199/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
     "id": "3",
     "name": "Mundial Total",
     "customTheme": {
@@ -5333,46 +5293,6 @@
   },
   {
    "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 24,98",
-   "oldPrice": "R$ 29,98",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "074200",
-    "customName": "Aparelho Depilatório",
-    "customBrand": "GILLETTE",
-    "customType": "Venus Pele Sensível",
-    "customWeight": "",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "APAR.GILLETTE DEPILATORIO VENUS PELE SENSIVEL",
-    "group": {
-     "id": "1900140007",
-     "section": {
-      "id": "15"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/074200/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
     "id": "3",
     "name": "Mundial Total",
     "customTheme": {
@@ -5420,6 +5340,166 @@
      "textColor": "#ffa042"
     }
    },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 24,98",
+   "oldPrice": "R$ 29,98",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "074200",
+    "customName": "Aparelho Depilatório",
+    "customBrand": "GILLETTE",
+    "customType": "Venus Pele Sensível",
+    "customWeight": "",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "APAR.GILLETTE DEPILATORIO VENUS PELE SENSIVEL",
+    "group": {
+     "id": "1900140007",
+     "section": {
+      "id": "15"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/074200/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 24,98",
+   "oldPrice": "R$ 29,98",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "074199",
+    "customName": "Carga",
+    "customBrand": "GILLETTE",
+    "customType": "Venus Pele Sensível",
+    "customWeight": "c/2 Unids.",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Carga GILLETTE Venus Pele Sensível c/2 Unids.",
+    "group": {
+     "id": "1900140006",
+     "section": {
+      "id": "15"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/074199/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 24,90",
+   "oldPrice": "R$ 27,90",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "067543",
+    "customName": "Saco p/Lixo",
+    "customBrand": "DOVER ROLL",
+    "customType": "Super Forte",
+    "customWeight": "",
+    "customDetail": "",
+    "customGroup": "15 L c/40 ou 30 L c/20",
+    "customUnit": "Cada",
+    "description": "SACO P/LIXO DOVER ROLL SUPER FORTE 15L C/40",
+    "group": {
+     "id": "2100040002",
+     "section": {
+      "id": "16"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/067543/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 24,90",
+   "oldPrice": "R$ 27,90",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "067544",
+    "customName": "Saco p/Lixo Superforte",
+    "customBrand": "DOVER ROLL",
+    "customType": "",
+    "customWeight": "30 L c/20 Unids. ",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "SACO P/LIXO DOVER ROLL SUPER FORTE 30L C/20",
+    "group": {
+     "id": "2100040002",
+     "section": {
+      "id": "16"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/067544/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
    "measureUnit": "KG",
    "quantity": 1,
    "quantity2": 1,
@@ -5447,46 +5527,6 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/008154/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "3",
-    "name": "Mundial Total",
-    "customTheme": {
-     "backgroundColor": "#dff2ff",
-     "textColor": "#005dad"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 24,90",
-   "oldPrice": "R$ 29,98",
-   "unpublishedIn": "2026-12-06T23:59:00.000Z",
-   "product": {
-    "sku": "070788",
-    "customName": "Café Gourmet",
-    "customBrand": "PRIMA QUALITÀ",
-    "customType": "",
-    "customWeight": "250g",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": "Cada",
-    "description": "CAFÉ GOURMET PRIMA QUALITÀ  250G",
-    "group": {
-     "id": "1300020006",
-     "section": {
-      "id": "9"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/070788/300x300.webp"
      }
     ]
    }
@@ -5546,67 +5586,27 @@
    "percent": 0,
    "description": null,
    "price": "R$ 24,90",
-   "oldPrice": "R$ 27,90",
+   "oldPrice": "R$ 29,98",
    "unpublishedIn": "2026-12-06T23:59:00.000Z",
    "product": {
-    "sku": "067544",
-    "customName": "Saco p/Lixo Superforte",
-    "customBrand": "DOVER ROLL",
+    "sku": "070788",
+    "customName": "Café Gourmet",
+    "customBrand": "PRIMA QUALITÀ",
     "customType": "",
-    "customWeight": "30 L c/20 Unids. ",
+    "customWeight": "250g",
     "customDetail": "",
     "customGroup": null,
     "customUnit": "Cada",
-    "description": "SACO P/LIXO DOVER ROLL SUPER FORTE 30L C/20",
+    "description": "CAFÉ GOURMET PRIMA QUALITÀ  250G",
     "group": {
-     "id": "2100040002",
+     "id": "1300020006",
      "section": {
-      "id": "16"
+      "id": "9"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/067544/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "3",
-    "name": "Mundial Total",
-    "customTheme": {
-     "backgroundColor": "#dff2ff",
-     "textColor": "#005dad"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 24,90",
-   "oldPrice": "R$ 27,90",
-   "unpublishedIn": "2026-12-06T23:59:00.000Z",
-   "product": {
-    "sku": "067543",
-    "customName": "Saco p/Lixo",
-    "customBrand": "DOVER ROLL",
-    "customType": "Super Forte",
-    "customWeight": "",
-    "customDetail": "",
-    "customGroup": "15 L c/40 ou 30 L c/20",
-    "customUnit": "Cada",
-    "description": "SACO P/LIXO DOVER ROLL SUPER FORTE 15L C/40",
-    "group": {
-     "id": "2100040002",
-     "section": {
-      "id": "16"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/067543/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/070788/300x300.webp"
      }
     ]
    }
@@ -5647,6 +5647,46 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/069376/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 23,90",
+   "oldPrice": "R$ 29,90",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "068061",
+    "customName": "Coquetel",
+    "customBrand": "BANANINHA",
+    "customType": "",
+    "customWeight": "950ml",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "COQUETEL BANANINHA  950ML",
+    "group": {
+     "id": "1800070001",
+     "section": {
+      "id": "13"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/068061/300x300.webp"
      }
     ]
    }
@@ -5733,11 +5773,11 @@
   },
   {
    "category": {
-    "id": "3",
-    "name": "Mundial Total",
+    "id": "1",
+    "name": "Encarte",
     "customTheme": {
-     "backgroundColor": "#dff2ff",
-     "textColor": "#005dad"
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
     }
    },
    "measureUnit": "UN",
@@ -5745,28 +5785,28 @@
    "quantity2": 1,
    "percent": 0,
    "description": null,
-   "price": "R$ 23,90",
-   "oldPrice": "R$ 29,90",
-   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "price": "R$ 23,00",
+   "oldPrice": "R$ 35,90",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
-    "sku": "068061",
-    "customName": "Coquetel",
-    "customBrand": "BANANINHA",
+    "sku": "067929",
+    "customName": "Vinho",
+    "customBrand": "VARANDA DOS REIS",
     "customType": "",
-    "customWeight": "950ml",
-    "customDetail": "",
+    "customWeight": "750ml",
+    "customDetail": "Português",
     "customGroup": null,
-    "customUnit": "Cada",
-    "description": "COQUETEL BANANINHA  950ML",
+    "customUnit": null,
+    "description": "VINHO PORTUGUÊS VARANDA DOS REIS  750ML",
     "group": {
-     "id": "1800070001",
+     "id": "1800020004",
      "section": {
-      "id": "13"
+      "id": "14"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/068061/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/067929/300x300.webp"
      }
     ]
    }
@@ -5807,46 +5847,6 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/067931/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 23,00",
-   "oldPrice": "R$ 35,90",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "067929",
-    "customName": "Vinho",
-    "customBrand": "VARANDA DOS REIS",
-    "customType": "",
-    "customWeight": "750ml",
-    "customDetail": "Português",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "VINHO PORTUGUÊS VARANDA DOS REIS  750ML",
-    "group": {
-     "id": "1800020004",
-     "section": {
-      "id": "14"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/067929/300x300.webp"
      }
     ]
    }
@@ -6133,46 +6133,6 @@
   },
   {
    "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "KG",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 19,99",
-   "oldPrice": "R$ 21,50",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "009032",
-    "customName": "Mortadela Defumada",
-    "customBrand": "SEARA",
-    "customType": "Gourmet",
-    "customWeight": "a Granel kg",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "Mortadela Defumada SEARA Gourmet a Granel kg",
-    "group": {
-     "id": "500040001",
-     "section": {
-      "id": "5"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/009032/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
     "id": "3",
     "name": "Mundial Total",
     "customTheme": {
@@ -6220,113 +6180,33 @@
      "textColor": "#ffa042"
     }
    },
-   "measureUnit": "UN",
+   "measureUnit": "KG",
    "quantity": 1,
    "quantity2": 1,
    "percent": 0,
    "description": null,
-   "price": "R$ 19,98",
-   "oldPrice": "R$ 23,98",
+   "price": "R$ 19,99",
+   "oldPrice": "R$ 21,50",
    "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
-    "sku": "062498",
-    "customName": "Absorvente",
-    "customBrand": "INTIMUS",
-    "customType": "Noturno c/Abas Seca/Suave",
-    "customWeight": "c/28/30 Unids.",
+    "sku": "009032",
+    "customName": "Mortadela Defumada",
+    "customBrand": "SEARA",
+    "customType": "Gourmet",
+    "customWeight": "a Granel kg",
     "customDetail": "",
     "customGroup": null,
-    "customUnit": "Cada",
-    "description": "Absorvente INTIMUS Noturno c/Abas Seca/Suave c/28/30 Unids.",
+    "customUnit": null,
+    "description": "Mortadela Defumada SEARA Gourmet a Granel kg",
     "group": {
-     "id": "1900110003",
+     "id": "500040001",
      "section": {
-      "id": "15"
+      "id": "5"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/062498/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "3",
-    "name": "Mundial Total",
-    "customTheme": {
-     "backgroundColor": "#dff2ff",
-     "textColor": "#005dad"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 19,98",
-   "oldPrice": "R$ 22,90",
-   "unpublishedIn": "2026-12-06T23:59:00.000Z",
-   "product": {
-    "sku": "070551",
-    "customName": "Tira-manchas",
-    "customBrand": "MON BIJOU",
-    "customType": "",
-    "customWeight": "1,5 L",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": "Cada",
-    "description": "TIRA MANCHAS MON BIJU 1,5L",
-    "group": {
-     "id": "2000010001",
-     "section": {
-      "id": "16"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/070551/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "3",
-    "name": "Mundial Total",
-    "customTheme": {
-     "backgroundColor": "#dff2ff",
-     "textColor": "#005dad"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 19,98",
-   "oldPrice": "R$ 23,98",
-   "unpublishedIn": "2026-12-06T23:59:00.000Z",
-   "product": {
-    "sku": "048638",
-    "customName": "Creme de Avelã c/Cacau",
-    "customBrand": "RITTER",
-    "customType": "",
-    "customWeight": "250g",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": "Cada",
-    "description": "CREME DE AVELA C/CACAU RITTER 250G",
-    "group": {
-     "id": "1500060002",
-     "section": {
-      "id": "10"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/048638/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/009032/300x300.webp"
      }
     ]
    }
@@ -6346,27 +6226,27 @@
    "percent": 0,
    "description": null,
    "price": "R$ 19,98",
-   "oldPrice": "R$ 21,98",
+   "oldPrice": "R$ 22,98",
    "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
-    "sku": "069337",
-    "customName": "Empanado de Frango",
-    "customBrand": "SEARA",
+    "sku": "068651",
+    "customName": "Loção Hidratante",
+    "customBrand": "NIVEA",
     "customType": "",
-    "customWeight": "Pacote 1 kg",
+    "customWeight": "400ml",
     "customDetail": "",
-    "customGroup": "Tekitos Tradicional/Queijo",
+    "customGroup": "Vários Tipos",
     "customUnit": "Cada",
-    "description": "EMPANADO SEARA TEKITOS QUEIJO PACOTE 1 KG",
+    "description": "LOÇÃO HIDRATANTE NIVEA VÁRIOS TIPOS 400ML",
     "group": {
-     "id": "300010004",
+     "id": "1900050001",
      "section": {
-      "id": "2"
+      "id": "15"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/069337/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/068651/300x300.webp"
      }
     ]
    }
@@ -6426,27 +6306,147 @@
    "percent": 0,
    "description": null,
    "price": "R$ 19,98",
-   "oldPrice": "R$ 22,98",
+   "oldPrice": "R$ 21,98",
    "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
-    "sku": "068651",
-    "customName": "Loção Hidratante",
-    "customBrand": "NIVEA",
+    "sku": "069337",
+    "customName": "Empanado de Frango",
+    "customBrand": "SEARA",
     "customType": "",
-    "customWeight": "400ml",
+    "customWeight": "Pacote 1 kg",
     "customDetail": "",
-    "customGroup": "Vários Tipos",
+    "customGroup": "Tekitos Tradicional/Queijo",
     "customUnit": "Cada",
-    "description": "LOÇÃO HIDRATANTE NIVEA VÁRIOS TIPOS 400ML",
+    "description": "EMPANADO SEARA TEKITOS QUEIJO PACOTE 1 KG",
     "group": {
-     "id": "1900050001",
+     "id": "300010004",
+     "section": {
+      "id": "2"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/069337/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 19,98",
+   "oldPrice": "R$ 23,98",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "048638",
+    "customName": "Creme de Avelã c/Cacau",
+    "customBrand": "RITTER",
+    "customType": "",
+    "customWeight": "250g",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "CREME DE AVELA C/CACAU RITTER 250G",
+    "group": {
+     "id": "1500060002",
+     "section": {
+      "id": "10"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/048638/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 19,98",
+   "oldPrice": "R$ 22,90",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "070551",
+    "customName": "Tira-manchas",
+    "customBrand": "MON BIJOU",
+    "customType": "",
+    "customWeight": "1,5 L",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "TIRA MANCHAS MON BIJU 1,5L",
+    "group": {
+     "id": "2000010001",
+     "section": {
+      "id": "16"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/070551/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 19,98",
+   "oldPrice": "R$ 23,98",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "062498",
+    "customName": "Absorvente",
+    "customBrand": "INTIMUS",
+    "customType": "Noturno c/Abas Seca/Suave",
+    "customWeight": "c/28/30 Unids.",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "Absorvente INTIMUS Noturno c/Abas Seca/Suave c/28/30 Unids.",
+    "group": {
+     "id": "1900110003",
      "section": {
       "id": "15"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/068651/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/062498/300x300.webp"
      }
     ]
    }
@@ -6546,27 +6546,27 @@
    "percent": 0,
    "description": null,
    "price": "R$ 19,90",
-   "oldPrice": "R$ 28,90",
+   "oldPrice": "R$ 23,90",
    "unpublishedIn": "2026-12-06T23:59:00.000Z",
    "product": {
-    "sku": "066511",
-    "customName": "Creme de Avelã",
-    "customBrand": "FLORMEL",
-    "customType": "",
-    "customWeight": "150g",
-    "customDetail": "Zero",
+    "sku": "065889",
+    "customName": "Vinho Tinto",
+    "customBrand": "VERZA",
+    "customType": "Suave",
+    "customWeight": "1 L",
+    "customDetail": "",
     "customGroup": null,
     "customUnit": "Cada",
-    "description": "CREME DE AVELA FLORMEL C/CACAU CROCANTE 150G",
+    "description": "Vinho Tinto VERZA Suave 1 L",
     "group": {
-     "id": "2216070001",
+     "id": "1800030004",
      "section": {
-      "id": "18"
+      "id": "14"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/066511/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/065889/300x300.webp"
      }
     ]
    }
@@ -6613,11 +6613,11 @@
   },
   {
    "category": {
-    "id": "3",
-    "name": "Mundial Total",
+    "id": "1",
+    "name": "Encarte",
     "customTheme": {
-     "backgroundColor": "#dff2ff",
-     "textColor": "#005dad"
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
     }
    },
    "measureUnit": "UN",
@@ -6626,107 +6626,27 @@
    "percent": 0,
    "description": null,
    "price": "R$ 19,90",
-   "oldPrice": "R$ 24,90",
-   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "oldPrice": "R$ 27,80",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
-    "sku": "019447",
-    "customName": "Feijão Branco",
-    "customBrand": "BONDUELLE",
-    "customType": "",
-    "customWeight": "250g",
-    "customDetail": "Importado",
-    "customGroup": null,
-    "customUnit": "Cada",
-    "description": "FEIJAO BRANCO IMP.BONDUELLE 250G",
-    "group": {
-     "id": "1200010005",
-     "section": {
-      "id": "10"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/019447/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "3",
-    "name": "Mundial Total",
-    "customTheme": {
-     "backgroundColor": "#dff2ff",
-     "textColor": "#005dad"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 19,90",
-   "oldPrice": "R$ 22,50",
-   "unpublishedIn": "2026-12-06T23:59:00.000Z",
-   "product": {
-    "sku": "027851",
-    "customName": "Vinho",
-    "customBrand": "SAINT GERMAIN",
-    "customType": "",
-    "customWeight": "750ml",
-    "customDetail": "Brasileiro",
-    "customGroup": null,
-    "customUnit": "Cada",
-    "description": "Vinho Brasileiro SAINT GERMAIN  750ml",
-    "group": {
-     "id": "1800030004",
-     "section": {
-      "id": "14"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/027851/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "3",
-    "name": "Mundial Total",
-    "customTheme": {
-     "backgroundColor": "#dff2ff",
-     "textColor": "#005dad"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 19,90",
-   "oldPrice": "R$ 22,50",
-   "unpublishedIn": "2026-12-06T23:59:00.000Z",
-   "product": {
-    "sku": "058687",
-    "customName": "Vinho Tinto",
-    "customBrand": "SAINT GERMAIN",
-    "customType": "Cabernet",
-    "customWeight": "750ml",
+    "sku": "061238",
+    "customName": "Café Solúvel",
+    "customBrand": "3 CORAÇÕES",
+    "customType": "Liofilizado",
+    "customWeight": "Vidro 100g",
     "customDetail": "",
     "customGroup": null,
-    "customUnit": "Cada",
-    "description": "Vinho Tinto SAINT GERMAIN Cabernet 750ml",
+    "customUnit": null,
+    "description": "Café Solúvel 3 CORAÇÕES Liofilizado Vidro 100g",
     "group": {
-     "id": "1800030003",
+     "id": "1300020001",
      "section": {
-      "id": "14"
+      "id": "9"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/058687/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/061238/300x300.webp"
      }
     ]
    }
@@ -6767,86 +6687,6 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/066784/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "3",
-    "name": "Mundial Total",
-    "customTheme": {
-     "backgroundColor": "#dff2ff",
-     "textColor": "#005dad"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 19,90",
-   "oldPrice": "R$ 23,90",
-   "unpublishedIn": "2026-12-06T23:59:00.000Z",
-   "product": {
-    "sku": "065889",
-    "customName": "Vinho Tinto",
-    "customBrand": "VERZA",
-    "customType": "Suave",
-    "customWeight": "1 L",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": "Cada",
-    "description": "Vinho Tinto VERZA Suave 1 L",
-    "group": {
-     "id": "1800030004",
-     "section": {
-      "id": "14"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/065889/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 19,90",
-   "oldPrice": "R$ 27,80",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "061238",
-    "customName": "Café Solúvel",
-    "customBrand": "3 CORAÇÕES",
-    "customType": "Liofilizado",
-    "customWeight": "Vidro 100g",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "Café Solúvel 3 CORAÇÕES Liofilizado Vidro 100g",
-    "group": {
-     "id": "1300020001",
-     "section": {
-      "id": "9"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/061238/300x300.webp"
      }
     ]
    }
@@ -6933,11 +6773,11 @@
   },
   {
    "category": {
-    "id": "1",
-    "name": "Encarte",
+    "id": "3",
+    "name": "Mundial Total",
     "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
     }
    },
    "measureUnit": "UN",
@@ -6945,28 +6785,148 @@
    "quantity2": 1,
    "percent": 0,
    "description": null,
-   "price": "R$ 19,80",
-   "oldPrice": "R$ 22,90",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "price": "R$ 19,90",
+   "oldPrice": "R$ 22,50",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
    "product": {
-    "sku": "018269",
-    "customName": "Alimento à Base de Glicose de Milho",
-    "customBrand": "KARO",
+    "sku": "027851",
+    "customName": "Vinho",
+    "customBrand": "SAINT GERMAIN",
     "customType": "",
-    "customWeight": "350g",
-    "customDetail": "",
+    "customWeight": "750ml",
+    "customDetail": "Brasileiro",
     "customGroup": null,
-    "customUnit": null,
-    "description": "Alimento à Base de Glicose de Milho KARO  350g",
+    "customUnit": "Cada",
+    "description": "Vinho Brasileiro SAINT GERMAIN  750ml",
     "group": {
-     "id": "1500030003",
+     "id": "1800030004",
+     "section": {
+      "id": "14"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/027851/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 19,90",
+   "oldPrice": "R$ 24,90",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "019447",
+    "customName": "Feijão Branco",
+    "customBrand": "BONDUELLE",
+    "customType": "",
+    "customWeight": "250g",
+    "customDetail": "Importado",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "FEIJAO BRANCO IMP.BONDUELLE 250G",
+    "group": {
+     "id": "1200010005",
      "section": {
       "id": "10"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/018269/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/019447/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 19,90",
+   "oldPrice": "R$ 28,90",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "066511",
+    "customName": "Creme de Avelã",
+    "customBrand": "FLORMEL",
+    "customType": "",
+    "customWeight": "150g",
+    "customDetail": "Zero",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "CREME DE AVELA FLORMEL C/CACAU CROCANTE 150G",
+    "group": {
+     "id": "2216070001",
+     "section": {
+      "id": "18"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/066511/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 19,90",
+   "oldPrice": "R$ 22,50",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "058687",
+    "customName": "Vinho Tinto",
+    "customBrand": "SAINT GERMAIN",
+    "customType": "Cabernet",
+    "customWeight": "750ml",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "Vinho Tinto SAINT GERMAIN Cabernet 750ml",
+    "group": {
+     "id": "1800030003",
+     "section": {
+      "id": "14"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/058687/300x300.webp"
      }
     ]
    }
@@ -7007,6 +6967,46 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/064013/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 19,80",
+   "oldPrice": "R$ 22,90",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "018269",
+    "customName": "Alimento à Base de Glicose de Milho",
+    "customBrand": "KARO",
+    "customType": "",
+    "customWeight": "350g",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Alimento à Base de Glicose de Milho KARO  350g",
+    "group": {
+     "id": "1500030003",
+     "section": {
+      "id": "10"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/018269/300x300.webp"
      }
     ]
    }
@@ -7146,46 +7146,6 @@
    "percent": 0,
    "description": null,
    "price": "R$ 18,98",
-   "oldPrice": "R$ 21,98",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "048668",
-    "customName": "Pão de Queijo",
-    "customBrand": "MASSA LEVE",
-    "customType": "Lanche",
-    "customWeight": "Pacotão 1 kg",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "Pão de Queijo MASSA LEVE Lanche Pacotão 1 kg",
-    "group": {
-     "id": "300020001",
-     "section": {
-      "id": "2"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/048668/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 18,98",
    "oldPrice": "R$ 20,98",
    "unpublishedIn": "2026-12-02T23:59:00.000Z",
    "product": {
@@ -7207,6 +7167,46 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/070435/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 18,98",
+   "oldPrice": "R$ 21,98",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "048668",
+    "customName": "Pão de Queijo",
+    "customBrand": "MASSA LEVE",
+    "customType": "Lanche",
+    "customWeight": "Pacotão 1 kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Pão de Queijo MASSA LEVE Lanche Pacotão 1 kg",
+    "group": {
+     "id": "300020001",
+     "section": {
+      "id": "2"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/048668/300x300.webp"
      }
     ]
    }
@@ -7293,46 +7293,6 @@
   },
   {
    "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 17,99",
-   "oldPrice": "R$ 19,18",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "074397",
-    "customName": "Lava-roupas Líquido",
-    "customBrand": "OLA",
-    "customType": "Original/Bebê",
-    "customWeight": "1 L",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": "Cada",
-    "description": "Lava-roupas Líquido OLA Original/Bebê 1 L",
-    "group": {
-     "id": "2000010004",
-     "section": {
-      "id": "16"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/074397/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
     "id": "3",
     "name": "Mundial Total",
     "customTheme": {
@@ -7367,6 +7327,46 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/067496/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 17,99",
+   "oldPrice": "R$ 19,18",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "074397",
+    "customName": "Lava-roupas Líquido",
+    "customBrand": "OLA",
+    "customType": "Original/Bebê",
+    "customWeight": "1 L",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "Lava-roupas Líquido OLA Original/Bebê 1 L",
+    "group": {
+     "id": "2000010004",
+     "section": {
+      "id": "16"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/074397/300x300.webp"
      }
     ]
    }
@@ -7666,46 +7666,6 @@
    "percent": 0,
    "description": null,
    "price": "R$ 16,99",
-   "oldPrice": "R$ 17,99",
-   "unpublishedIn": "2026-12-06T23:59:00.000Z",
-   "product": {
-    "sku": "047428",
-    "customName": "Achocolatado",
-    "customBrand": "TODDY",
-    "customType": "",
-    "customWeight": "Sachê 700g",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": "Cada",
-    "description": "ACHOC.TODDY SACHE 700G",
-    "group": {
-     "id": "1300040001",
-     "section": {
-      "id": "9"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/047428/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "3",
-    "name": "Mundial Total",
-    "customTheme": {
-     "backgroundColor": "#dff2ff",
-     "textColor": "#005dad"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 16,99",
    "oldPrice": "R$ 19,95",
    "unpublishedIn": "2026-12-06T23:59:00.000Z",
    "product": {
@@ -7727,6 +7687,46 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/071649/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 16,99",
+   "oldPrice": "R$ 21,90",
+   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "product": {
+    "sku": "060215",
+    "customName": "Sardinha Eviscerada Congelada",
+    "customBrand": "COSTA SUL",
+    "customType": "",
+    "customWeight": "Pacote 800g",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "SARDINHA EVISCERADA CONGELADA COSTA SUL  PACOTE 800G",
+    "group": {
+     "id": "700010006",
+     "section": {
+      "id": "3"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/060215/300x300.webp"
      }
     ]
    }
@@ -7773,11 +7773,11 @@
   },
   {
    "category": {
-    "id": "1",
-    "name": "Encarte",
+    "id": "3",
+    "name": "Mundial Total",
     "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
     }
    },
    "measureUnit": "UN",
@@ -7786,27 +7786,27 @@
    "percent": 0,
    "description": null,
    "price": "R$ 16,99",
-   "oldPrice": "R$ 21,90",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
+   "oldPrice": "R$ 17,99",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
    "product": {
-    "sku": "060215",
-    "customName": "Sardinha Eviscerada Congelada",
-    "customBrand": "COSTA SUL",
+    "sku": "047428",
+    "customName": "Achocolatado",
+    "customBrand": "TODDY",
     "customType": "",
-    "customWeight": "Pacote 800g",
+    "customWeight": "Sachê 700g",
     "customDetail": "",
     "customGroup": null,
-    "customUnit": null,
-    "description": "SARDINHA EVISCERADA CONGELADA COSTA SUL  PACOTE 800G",
+    "customUnit": "Cada",
+    "description": "ACHOC.TODDY SACHE 700G",
     "group": {
-     "id": "700010006",
+     "id": "1300040001",
      "section": {
-      "id": "3"
+      "id": "9"
      }
     },
     "images": [
      {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/060215/300x300.webp"
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/047428/300x300.webp"
      }
     ]
    }
@@ -8807,46 +8807,6 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/060869/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "2",
-    "name": "Imperdível",
-    "customTheme": {
-     "backgroundColor": "#feeabf",
-     "textColor": "#7b6732"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 1,
-   "quantity2": 1,
-   "percent": 0,
-   "description": null,
-   "price": "R$ 14,80",
-   "oldPrice": null,
-   "unpublishedIn": "2026-12-01T00:00:00.000Z",
-   "product": {
-    "sku": "070707",
-    "customName": "BATATA CONGELADA",
-    "customBrand": "MCCAIN",
-    "customType": "FININHAS",
-    "customWeight": "PACOTE 1,05 KG",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": "CADA",
-    "description": "BATATA CONGELADA MCCAIN FININHAS PACOTE 1,05 KG",
-    "group": {
-     "id": "300030001",
-     "section": {
-      "id": "2"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/070707/300x300.webp"
      }
     ]
    }
@@ -15367,86 +15327,6 @@
     "images": [
      {
       "url": "https://mundial-api.supermercadosmundial.com.br/products/066834/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 2,
-   "quantity2": 1,
-   "percent": 50,
-   "description": null,
-   "price": "R$ 3,44",
-   "oldPrice": "R$ 6,88",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "004665",
-    "customName": "Leite de Coco",
-    "customBrand": "SOCOCO",
-    "customType": "Tradicional",
-    "customWeight": "200ml",
-    "customDetail": "",
-    "customGroup": null,
-    "customUnit": null,
-    "description": "Leite de Coco SOCOCO Tradicional 200ml",
-    "group": {
-     "id": "1500060005",
-     "section": {
-      "id": "10"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/004665/300x300.webp"
-     }
-    ]
-   }
-  },
-  {
-   "category": {
-    "id": "1",
-    "name": "Encarte",
-    "customTheme": {
-     "backgroundColor": "#f8f1da",
-     "textColor": "#ffa042"
-    }
-   },
-   "measureUnit": "UN",
-   "quantity": 2,
-   "quantity2": 1,
-   "percent": 50,
-   "description": null,
-   "price": "R$ 3,44",
-   "oldPrice": "R$ 6,88",
-   "unpublishedIn": "2026-12-02T23:59:00.000Z",
-   "product": {
-    "sku": "017304",
-    "customName": "Coco Ralado",
-    "customBrand": "SOCOCO",
-    "customType": "",
-    "customWeight": "100g",
-    "customDetail": "",
-    "customGroup": "Tradicional/Sweet",
-    "customUnit": "Cada",
-    "description": "COCO RALADO SOCOCO TRADICIONAL/SWEET 100G",
-    "group": {
-     "id": "1500060006",
-     "section": {
-      "id": "10"
-     }
-    },
-    "images": [
-     {
-      "url": "https://mundial-api.supermercadosmundial.com.br/products/017304/300x300.webp"
      }
     ]
    }

@@ -1,0 +1,1256 @@
+{
+ "fonte": "atacadao-api",
+ "coletadoEm": "2026-12-01T06:53:11.919Z",
+ "folheto": {
+  "id": "14zY9hXecHjV1z8Wn2rVA3cYh8OhtlJKX",
+  "nome": "Ofertããão Atacadão",
+  "inicio": "2026-12-01",
+  "fim": "2026-12-07",
+  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=14zY9hXecHjV1z8Wn2rVA3cYh8OhtlJKX",
+  "lojas": [
+   {
+    "id": 679,
+    "nome": "Belford Roxo",
+    "bairro": "Centro",
+    "cidade": "Belford Roxo",
+    "lat": -22.77552679,
+    "lon": -43.39788906
+   },
+   {
+    "id": 336,
+    "nome": "Cabo Frio Tamoios 24hrs",
+    "bairro": "Unamar (Tamoios)",
+    "cidade": "Cabo Frio",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 102,
+    "nome": "Goytacazes Guarus",
+    "bairro": "Parque Guarus",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.71022,
+    "lon": -41.30951
+   },
+   {
+    "id": 292,
+    "nome": "Goytacazes Santo Amaro",
+    "bairro": "Parque Santo Amaro",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.7653,
+    "lon": -41.34492
+   },
+   {
+    "id": 174,
+    "nome": "Duque de Caxias",
+    "bairro": "Vila Actura",
+    "cidade": "Duque de Caxias",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 193,
+    "nome": "Itaboraí",
+    "bairro": "Manilha",
+    "cidade": "Itaboraí",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 130,
+    "nome": "Macaé",
+    "bairro": "São José do Barreto",
+    "cidade": "Macaé",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 319,
+    "nome": "Marica",
+    "bairro": "Flamego",
+    "cidade": "Maricá",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 259,
+    "nome": "Nova Friburgo",
+    "bairro": "Duas Pedras",
+    "cidade": "Nova Friburgo",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 291,
+    "nome": "Nova Iguaçu Comendador Soares",
+    "bairro": "Comendador Soares",
+    "cidade": "Nova Iguaçu",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 67,
+    "nome": "Nova Iguaçu Maria da Luz",
+    "bairro": "Maria da Luz",
+    "cidade": "Nova Iguaçu",
+    "lat": -22.75756013,
+    "lon": -43.43141051
+   },
+   {
+    "id": 207,
+    "nome": "Resende",
+    "bairro": "Jardim Aliança",
+    "cidade": "Resende",
+    "lat": -22.47413245,
+    "lon": -44.5078324
+   },
+   {
+    "id": 270,
+    "nome": "Rio das Ostras",
+    "bairro": "Atlantica",
+    "cidade": "Rio das Ostras",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 699,
+    "nome": "Bangu",
+    "bairro": "Bangu",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.8765669,
+    "lon": -43.46765093
+   },
+   {
+    "id": 294,
+    "nome": "Barra",
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.99032122,
+    "lon": -43.36344795
+   },
+   {
+    "id": 63,
+    "nome": "Automóvel Clube",
+    "bairro": "Vicente de Carvalho",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.85385092,
+    "lon": -43.3106037
+   },
+   {
+    "id": 247,
+    "nome": "Realengo",
+    "bairro": "Realengo",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.87611969,
+    "lon": -43.42760452
+   },
+   {
+    "id": 249,
+    "nome": "Benfica",
+    "bairro": "Manguinhos",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.88012767,
+    "lon": -43.23904053
+   },
+   {
+    "id": 136,
+    "nome": "Santa Cruz",
+    "bairro": "Santa Cruz",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.89213,
+    "lon": -43.67765
+   },
+   {
+    "id": 275,
+    "nome": "Bonsucesso",
+    "bairro": "Bonsucesso",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 278,
+    "nome": "Mendanha",
+    "bairro": "Campo Grande",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 210,
+    "nome": "Jacarepaguá",
+    "bairro": "Jacarepaguá",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 65,
+    "nome": "Guadalupe",
+    "bairro": "Guadalupe",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.84202,
+    "lon": -43.37572
+   },
+   {
+    "id": 691,
+    "nome": "Pilares",
+    "bairro": "Cachambi",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 202,
+    "nome": "São Gonçalo",
+    "bairro": "Alcântara",
+    "cidade": "São Gonçalo",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 681,
+    "nome": "Manilha",
+    "bairro": "Neves",
+    "cidade": "São Gonçalo",
+    "lat": -22.85264227,
+    "lon": -43.10065268
+   },
+   {
+    "id": 157,
+    "nome": "Cabo Frio 24hrs",
+    "bairro": "Campo Redondo",
+    "cidade": "São Pedro da Aldeia",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 289,
+    "nome": "Volta Redonda Vila Rica",
+    "bairro": "Jardim Vila Rica",
+    "cidade": "Volta Redonda",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 815,
+    "nome": "Volta Redonda São Geraldo",
+    "bairro": "São Geraldo",
+    "cidade": "Volta Redonda",
+    "lat": null,
+    "lon": null
+   }
+  ]
+ },
+ "documento": "rj (OFERTAO) 27 out a 02 nov 26 A3 4P DIG OS 975-B.indd",
+ "paginas": [
+  {
+   "pagina": 1,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Alho a granel\nQuilo",
+     "campos": {
+      "P": "R$21,90",
+      "PTER": "R$16,80",
+      "PSEG": "R$18,90",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$23,90  por:"
+     },
+     "skus": [
+      "21933"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Ovo Branco Grande\nBandeja com 20 unidades",
+     "campos": {
+      "P": "R$10,90",
+      "PTER": "R$8,99",
+      "PSEG": "R$9,90",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$11,99  por:"
+     },
+     "skus": [
+      "45984"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Batata Bolinha/ Cebola para Conserva\nQuilo",
+     "campos": {
+      "P": "R$5,99",
+      "PTER": "R$4,99",
+      "PSEG": "R$5,49",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$7,99  por:"
+     },
+     "skus": [
+      "43600"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Abacaxi\nUnidade",
+     "campos": {
+      "P": "R$7,90",
+      "PTER": "R$5,99",
+      "PSEG": "R$6,70",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$9,90  por:"
+     },
+     "skus": [
+      "01078"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Laranja-pera\nGranel\nQuilo",
+     "campos": {
+      "P": "R$3,89",
+      "PTER": "R$2,99",
+      "PSEG": "R$3,35",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$4,99  por:"
+     },
+     "skus": []
+    },
+    {
+     "numero": 6,
+     "descricao": "Banana Nanica\nQuilo",
+     "campos": {
+      "P": "R$4,99",
+      "PTER": "R$3,99",
+      "PSEG": "R$4,45",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$5,99  por:"
+     },
+     "skus": [
+      "01643"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Filé de Peixe Tilápia Copacol Congelado\nPacote com 600g",
+     "campos": {
+      "P": "R$29,90",
+      "PTER": "R$25,50",
+      "PSEG": "R$28,90",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$32,90  por:"
+     },
+     "skus": [
+      "88544"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Peixe Tilápia em Postas Copacol/ Aurora/C. Vale Congelado\nPacote com 800g",
+     "campos": {
+      "P": "R$19,98",
+      "PTER": "R$16,98",
+      "PSEG": "R$18,98",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$21,90  por:"
+     },
+     "skus": [
+      "75629"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Bisteca Suína Aurora/Frimesa Congelada\nFatiada\nPreço por quilo no pacote",
+     "campos": {
+      "P": "R$14,99",
+      "PTER": "R$12,59",
+      "PSEG": "R$13,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$15,99  por:"
+     },
+     "skus": [
+      "60956"
+     ]
+    },
+    {
+     "numero": 10,
+     "descricao": "Filé de Peito de Frango Sadia/ Lar/ C.Vale\nCongelado\nBandeja com 1kg",
+     "campos": {
+      "P": "R$16,99",
+      "PTER": "R$14,29",
+      "PSEG": "R$15,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$18,99  por:"
+     },
+     "skus": [
+      "44343"
+     ]
+    },
+    {
+     "numero": 11,
+     "descricao": "Frango à Passarinho IQF Lar Congelado\nPacote com 1kg",
+     "campos": {
+      "P": "R$9,99",
+      "PTER": "R$7,99",
+      "PSEG": "R$8,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$10,99  por:"
+     },
+     "skus": [
+      "39299"
+     ]
+    },
+    {
+     "numero": 12,
+     "descricao": "Sobrecoxa de Frango Sadia Congelada\nAssa Fácil\nPacote com 800g",
+     "campos": {
+      "P": "R$12,90",
+      "PTER": "R$10,50",
+      "PSEG": "R$11,90",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$14,90  por:"
+     },
+     "skus": [
+      "47390"
+     ]
+    },
+    {
+     "numero": 13,
+     "descricao": "Carne Bovina Contra Filé Friboi Resfriada\nPreço por quilo na peça",
+     "campos": {
+      "P": "R$49,99",
+      "PTER": "R$43,99",
+      "PSEG": "R$48,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$53,90  por:"
+     },
+     "skus": [
+      "37752"
+     ]
+    },
+    {
+     "numero": 14,
+     "descricao": "Carne Bovina Assado de Forno/Panela/ Cozido Friboi Resfriada\nPreço por quilo na peça",
+     "campos": {
+      "P": "R$27,90",
+      "PTER": "R$23,90",
+      "PSEG": "R$26,90",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$29,90  por:"
+     },
+     "skus": [
+      "17313"
+     ]
+    },
+    {
+     "numero": 15,
+     "descricao": "Auroggets Aurora Congelado\nTradicional/ Queijo\nPacote com 2kg",
+     "campos": {
+      "P": "R$35,98",
+      "PTER": "R$29,98",
+      "PSEG": "R$33,98",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$39,98  por:"
+     },
+     "skus": [
+      "91925"
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": 2,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Pão de Queijo São Geraldo\nTradicional\nPacote com 800g",
+     "campos": {
+      "P": "R$14,99",
+      "PTER": "R$11,49",
+      "PSEG": "R$12,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$15,99  por:"
+     },
+     "skus": [
+      "88896"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Batata Pré-Frita Uai Congelada\nPacote com 2kg",
+     "campos": {
+      "P": "R$19,90",
+      "PTER": "R$15,90",
+      "PSEG": "R$17,90",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$21,90  por:"
+     },
+     "skus": [
+      "71828"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Hambúrguer Grã Filé Congelado\nDe carne bovina e de frango\nCaixeta com 2,688kg",
+     "campos": {
+      "P": "R$42,90",
+      "PTER": "R$35,90",
+      "PSEG": "R$39,90",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$45,90  por:"
+     },
+     "skus": [
+      "76581"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Manteiga Imperial\nCom sal\nPote com 500g",
+     "campos": {
+      "P": "R$19,90",
+      "PTER": "R$16,90",
+      "PSEG": "R$18,90",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$22,90  por:"
+     },
+     "skus": [
+      "68051"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Hambúrguer Misto Friboi\nCaixeta com 672g",
+     "campos": {
+      "P": "R$12,99",
+      "PTER": "R$10,79",
+      "PSEG": "R$11,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$14,99  por:"
+     },
+     "skus": [
+      "90598"
+     ]
+    },
+    {
+     "numero": 6,
+     "descricao": "Queijo Mussarela Mutumilk\nF4\nPreço por quilo na peça",
+     "campos": {
+      "P": "R$34,99",
+      "PTER": "R$29,99",
+      "PSEG": "R$33,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$37,99  por:"
+     },
+     "skus": [
+      "70048"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Feijão Preto Sabor Máximo\nTipo 1\nPacote com 1kg",
+     "campos": {
+      "P": "R$6,95",
+      "PTER": "R$5,99",
+      "PSEG": "R$6,75",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$7,19  por:"
+     },
+     "skus": [
+      "11300",
+      "25435"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Óleo de Soja Soya\nPet com 900ml",
+     "campos": {
+      "P": "R$6,89",
+      "PTER": "R$5,90",
+      "PSEG": "R$6,69",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$7,19  por:"
+     },
+     "skus": [
+      "11300",
+      "42599"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Leite Longa Vida Quatá\nIntegral\nTP com 1L",
+     "campos": {
+      "P": "R$4,89",
+      "PTER": "R$4,19",
+      "PSEG": "R$4,69",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$5,19  por:"
+     },
+     "skus": [
+      "42599"
+     ]
+    },
+    {
+     "numero": 10,
+     "descricao": "Azeitona Verde Rivoli\nFatiada\nPouch com 120g",
+     "campos": {
+      "P": "R$5,69",
+      "PTER": "R$4,85",
+      "PSEG": "R$5,39",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$5,99  por:"
+     },
+     "skus": [
+      "23113"
+     ]
+    },
+    {
+     "numero": 11,
+     "descricao": "Azeite de Oliva Andorinha\nExtra Virgem\nVidro com 500ml",
+     "campos": {
+      "P": "R$28,90",
+      "PTER": "R$24,90",
+      "PSEG": "R$27,90",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$29,90  por:"
+     },
+     "skus": [
+      "23113",
+      "29901"
+     ]
+    },
+    {
+     "numero": 12,
+     "descricao": "Farinha de Mandioca Chinezinho\nTorrada/ Crua\nPacote com 1kg",
+     "campos": {
+      "P": "R$4,59",
+      "PTER": "R$3,89",
+      "PSEG": "R$4,29",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$4,99  por:"
+     },
+     "skus": [
+      "29901"
+     ]
+    },
+    {
+     "numero": 13,
+     "descricao": "Extrato de Tomate Xavante\nPouch com 300g",
+     "campos": {
+      "P": "R$1,75",
+      "PTER": "R$1,49",
+      "PSEG": "R$1,69",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$1,79  por:"
+     },
+     "skus": [
+      "04934"
+     ]
+    },
+    {
+     "numero": 14,
+     "descricao": "Sal Cisne\nChurrasco\nPacote com 1kg",
+     "campos": {
+      "P": "R$3,59",
+      "PTER": "R$3,09",
+      "PSEG": "R$3,49",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$3,79  por:"
+     },
+     "skus": [
+      "11407"
+     ]
+    },
+    {
+     "numero": 15,
+     "descricao": "Sardinha Pescador\nÓleo/ Tomate\nLata com 75g",
+     "campos": {
+      "P": "R$6,19",
+      "PTER": "R$5,39",
+      "PSEG": "R$5,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$6,69  por:"
+     },
+     "skus": [
+      "63426"
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": 3,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Alimento Nutren Kids Nestlé\nVários sabores\nLata com 350g",
+     "campos": {
+      "P": "R$34,90",
+      "PTER": "R$27,20",
+      "PSEG": "R$29,90",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$35,90  por:"
+     },
+     "skus": [
+      "43165"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Caldo Maggi\nVários sabores\nCaixeta com 57g",
+     "campos": {
+      "P": "R$1,99",
+      "PTER": "R$1,59",
+      "PSEG": "R$1,79",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$2,19  por:"
+     },
+     "skus": [
+      "59960"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Neston Vitamina\nVários sabores\nLata com 400g",
+     "campos": {
+      "P": "R$14,79",
+      "PTER": "R$12,50",
+      "PSEG": "R$13,90",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$14,90  por:"
+     },
+     "skus": [
+      "21800"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Café Nescafé\nVários sabores\nVidro com 100g",
+     "campos": {
+      "P": "R$19,90",
+      "PTER": "R$16,90",
+      "PSEG": "R$18,90",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$21,90  por:"
+     },
+     "skus": [
+      "68068"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Sopão Maggi\nVários sabores\nPacote com 200g",
+     "campos": {
+      "P": "R$8,79",
+      "PTER": "R$7,09",
+      "PSEG": "R$7,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$8,99  por:"
+     },
+     "skus": []
+    },
+    {
+     "numero": 6,
+     "descricao": "Tempero Meu Segredo Maggi\nVários sabores\nPacote com 50g",
+     "campos": {
+      "P": "R$4,49",
+      "PTER": "R$3,59",
+      "PSEG": "R$3,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$4,69  por:"
+     },
+     "skus": [
+      "03104"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Bebida Láctea Starbucks\nVários sabores\nGarrafa com 280ml",
+     "campos": {
+      "P": "R$8,99",
+      "PTER": "R$7,09",
+      "PSEG": "R$7,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$9,29  por:"
+     },
+     "skus": [
+      "03096"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Leite em Pó Ninho\nIntegral/ Integral Instantâneo\nPacote com 975g",
+     "campos": {
+      "P": "R$44,90",
+      "PTER": "R$35,90",
+      "PSEG": "R$39,90",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$45,90  por:"
+     },
+     "skus": [
+      "95627"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Chocolate Kit Kat Nestlé\nVários sabores\nUnidade com 41,5g",
+     "campos": {
+      "P": "R$4,69",
+      "PTER": "R$3,99",
+      "PSEG": "R$4,35",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$4,85  por:"
+     },
+     "skus": [
+      "57912"
+     ]
+    },
+    {
+     "numero": 10,
+     "descricao": "Doce Paçoca DaColônia\nRolha\nCaixeta com 100 unidades",
+     "campos": {
+      "P": "R$34,80",
+      "PTER": "R$28,90",
+      "PSEG": "R$31,90",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$39,90  por:"
+     },
+     "skus": [
+      "67833",
+      "89010"
+     ]
+    },
+    {
+     "numero": 11,
+     "descricao": "Salgadinho Batata Elma Chips Ruffles\nVários sabores\nTubo com 100g",
+     "campos": {
+      "P": "R$11,99",
+      "PTER": "R$9,90",
+      "PSEG": "R$10,89",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$12,50  por:"
+     },
+     "skus": []
+    },
+    {
+     "numero": 12,
+     "descricao": "Refresco Guaraplus\nGuaraná\nUnidade com 290ml",
+     "campos": {
+      "P": "R$0,79",
+      "PTER": "R$0,68",
+      "PSEG": "R$0,75",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$0,89  por:"
+     },
+     "skus": [
+      "57038"
+     ]
+    },
+    {
+     "numero": 13,
+     "descricao": "Refresco Líquido Dafruta\nVários sabores\nTP com 1L",
+     "campos": {
+      "P": "R$3,99",
+      "PTER": "R$2,89",
+      "PSEG": "R$3,49",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$4,49  por:"
+     },
+     "skus": [
+      "77836"
+     ]
+    },
+    {
+     "numero": 14,
+     "descricao": "Bebida Alcoólica Mista Smirnoff Ice\nLata com 269ml",
+     "campos": {
+      "P": "R$4,99",
+      "PTER": "R$4,49",
+      "PSEG": "R$4,79",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$5,49  por:"
+     },
+     "skus": [
+      "25486",
+      "62785"
+     ]
+    },
+    {
+     "numero": 15,
+     "descricao": "Whisky Jack Gentleman\nGarrafa com 1L",
+     "campos": {
+      "P": "R$189,99",
+      "PTER": "R$139,99",
+      "PSEG": "R$159,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$229,00  por:"
+     },
+     "skus": [
+      "69876"
+     ]
+    },
+    {
+     "numero": 16,
+     "descricao": "Energético Baly\nVários sabores\nPet com 2L",
+     "campos": {
+      "P": "R$8,99",
+      "PTER": "R$7,99",
+      "PSEG": "R$8,49",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$10,99  por:"
+     },
+     "skus": [
+      "60127"
+     ]
+    },
+    {
+     "numero": 17,
+     "descricao": "Cerveja Itaipava\nLatão com 550ml",
+     "campos": {
+      "P": "R$4,59",
+      "PTER": "R$3,79",
+      "PSEG": "R$4,19",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$4,79  por:"
+     },
+     "skus": [
+      "50978"
+     ]
+    },
+    {
+     "numero": 18,
+     "descricao": "Cerveja Amstel\nLata com 269ml",
+     "campos": {
+      "P": "R$3,19",
+      "PTER": "R$2,69",
+      "PSEG": "R$2,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$3,29  por:"
+     },
+     "skus": [
+      "54353"
+     ]
+    },
+    {
+     "numero": 19,
+     "descricao": "Refrigerante Cliper\nVários sabores\nPet com 2L",
+     "campos": {
+      "P": "R$3,59",
+      "PTER": "R$3,09",
+      "PSEG": "R$3,39",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$3,79  por:"
+     },
+     "skus": []
+    },
+    {
+     "numero": 20,
+     "descricao": "Refrigerante Guaraná Antarctica\nPet com 600ml",
+     "campos": {
+      "P": "R$4,79",
+      "PTER": "R$3,99",
+      "PSEG": "R$4,39",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$4,99  por:"
+     },
+     "skus": [
+      "19048"
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": 4,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Água Sanitária Cloral\nFrasco com 1L",
+     "campos": {
+      "P": "R$1,99",
+      "PTER": "R$1,79",
+      "PSEG": "R$1,89",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$2,15  por:"
+     },
+     "skus": [
+      "18807",
+      "39675"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Inseticida Aerossol Baygon\nAção total/ Ação Total Eucalipto\nTubo com 360ml",
+     "campos": {
+      "P": "R$14,99",
+      "PTER": "R$12,99",
+      "PSEG": "R$13,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$15,90  por:"
+     },
+     "skus": [
+      "39675",
+      "86674"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Desinfetante Búfalo\nLavanda/ Eucalipto\nBombona com 5L",
+     "campos": {
+      "P": "R$11,29",
+      "PTER": "R$9,90",
+      "PSEG": "R$10,79",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$12,49  por:"
+     },
+     "skus": []
+    },
+    {
+     "numero": 4,
+     "descricao": "Saco para Lixo Embalixo\nSuper econômico - 50L/30L/15L/100L\nRolo com 50/100/25 unidades",
+     "campos": {
+      "P": "R$7,90",
+      "PTER": "R$6,49",
+      "PSEG": "R$7,49",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$11,90  por:"
+     },
+     "skus": [
+      "63017"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Rodo de Plástico Santa Maria Esfrelux\nDuplo \n40cm\nUnidade",
+     "campos": {
+      "P": "R$14,98",
+      "PTER": "R$12,98",
+      "PSEG": "R$13,98",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$17,98  por:"
+     },
+     "skus": [
+      "20706",
+      "51358"
+     ]
+    },
+    {
+     "numero": 6,
+     "descricao": "Esponja Multiuso Tinindo\nPacote com 4 unidades",
+     "campos": {
+      "P": "R$4,29",
+      "PTER": "R$3,09",
+      "PSEG": "R$3,69",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$4,98  por:"
+     },
+     "skus": [
+      "51358"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Kit Salon Line\nShampoo + Condicionador\nVários tipos",
+     "campos": {
+      "P": "R$15,99",
+      "PTER": "R$13,99",
+      "PSEG": "R$14,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$16,99  por:"
+     },
+     "skus": [
+      "96467"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Fralda Descartável Turma da Mônica\nVários tamanhos\nPacote",
+     "campos": {
+      "P": "R$47,99",
+      "PTER": "R$45,99",
+      "PSEG": "R$46,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$51,98  por:"
+     },
+     "skus": [
+      "13930"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Papel Higiênico Max Pure\nFolha dupla 30m\nPacote com 12 rolos",
+     "campos": {
+      "P": "R$14,48",
+      "PTER": "R$12,59",
+      "PSEG": "R$13,99",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$14,98  por:"
+     },
+     "skus": [
+      "64524"
+     ]
+    },
+    {
+     "numero": 10,
+     "descricao": "Talco Antisséptico Barla\nFrasco com 140g",
+     "campos": {
+      "P": "R$7,90",
+      "PTER": "R$6,49",
+      "PSEG": "R$7,49",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$8,90  por:"
+     },
+     "skus": [
+      "05236"
+     ]
+    },
+    {
+     "numero": 11,
+     "descricao": "Absorvente Lady\nSuave com Abas\nPacote com 32 unidades",
+     "campos": {
+      "P": "R$11,90",
+      "PTER": "R$10,90",
+      "PSEG": "R$11,49",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$12,90  por:"
+     },
+     "skus": [
+      "96936"
+     ]
+    },
+    {
+     "numero": 12,
+     "descricao": "Alimento para Cães Coby\nSaco com 18kg",
+     "campos": {
+      "P": "R$89,00",
+      "PTER": "R$69,00",
+      "PSEG": "R$79,00",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$99,00  por:"
+     },
+     "skus": [
+      "25307",
+      "65802",
+      "81523"
+     ]
+    },
+    {
+     "numero": 13,
+     "descricao": "Alimento para Cães Vittamax Classic\nCarne\nPacote com 15kg",
+     "campos": {
+      "P": "R$95,00",
+      "PTER": "R$75,00",
+      "PSEG": "R$85,00",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$115,00  por:"
+     },
+     "skus": [
+      "57041",
+      "81523",
+      "89855"
+     ]
+    },
+    {
+     "numero": 14,
+     "descricao": "Óleo Desengripante Chemicolor\nOrange\nFrasco com 250ml",
+     "campos": {
+      "P": "R$5,98",
+      "PTER": "R$4,99",
+      "PSEG": "R$5,59",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$6,98  por:"
+     },
+     "skus": [
+      "89855"
+     ]
+    },
+    {
+     "numero": 15,
+     "descricao": "Papel Sulfite Report\nA4 75g\nPacote com 500 folhas",
+     "campos": {
+      "P": "R$25,90",
+      "PTER": "R$23,90",
+      "PSEG": "R$24,90",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$28,90  por:"
+     },
+     "skus": []
+    },
+    {
+     "numero": 16,
+     "descricao": "Pneu Dunlop Touring\n175/65 R14\nUnidade",
+     "campos": {
+      "P": "R$369,00",
+      "PTER": "R$309,00",
+      "PSEG": "R$349,00",
+      "QUNTSEG": "Consulte o limite máximo por cliente",
+      "QNTTER": "Desconto creditado na fatura",
+      "D": "de:  R$389,00  por:"
+     },
+     "skus": []
+    }
+   ]
+  }
+ ]
+}
