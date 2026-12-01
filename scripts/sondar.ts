@@ -30,6 +30,21 @@ function baixar(url: string): { status: string; cabecalhos: string; corpo: strin
   }
 }
 
+// PDF: mostra se o texto fala em clube (ex.: Prezunic "SEM CLUBE"/"COM CLUBE") e um trecho do texto.
+if (urls[0] === 'pdf') {
+  for (const u of urls.slice(1)) {
+    const dir = mkdtempSync(join(tmpdir(), 'pdf-'));
+    const arq = join(dir, 'a.pdf');
+    execFileSync('curl', ['-sSL', '-m', '60', '-A', AGENTE, '-o', arq, u]);
+    const texto = execFileSync('pdftotext', ['-layout', arq, '-'], { maxBuffer: 50 * 1024 * 1024 }).toString();
+    console.log(`\n=== ${u.slice(0, 120)}`);
+    console.log(`"clube": ${(texto.match(/clube/gi) ?? []).length}× · "sem clube": ${(texto.match(/sem\s+clube/gi) ?? []).length}× · "com clube": ${(texto.match(/com\s+clube/gi) ?? []).length}× · "de:"/"por:": ${(texto.match(/\b(de|por)\s*:/gi) ?? []).length}×`);
+    console.log(texto.replace(/[ \t]+/g, ' ').slice(0, 2500));
+    rmSync(dir, { recursive: true, force: true });
+  }
+  process.exit(0);
+}
+
 // Comparação especial: os encartes de TODAS as lojas do Dom Atacadista são iguais?
 if (urls[0] === 'dom-lojas') {
   const dadosDe = (url: string) => {
