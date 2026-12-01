@@ -129,6 +129,14 @@ describe('unificarProdutos', () => {
     expect(r[0].produto).not.toBe(r[1].produto);
   });
 
+  it('Antarctica (Pilsen) ≠ Antarctica Original', () => {
+    const r = unificarProdutos([
+      o('guanabara', 'Cerveja Lata', 'Antarctica', 269),
+      o('mundial', 'Cerveja Original Lata', 'Antarctica', 269),
+    ]);
+    expect(r[0].produto).not.toBe(r[1].produto);
+  });
+
   it('entende plural e sinônimos simples', () => {
     const r = unificarProdutos([
       o('guanabara', 'Bombons Sortidos', 'Garoto', 220),

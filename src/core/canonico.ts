@@ -53,6 +53,9 @@ export function palavrasDoProduto(nome: string, marca: string): string[] {
     .replace(/\bextra virgem\b/g, 'extra-virgem')
     .replace(/\bcontra file\b/g, 'contra-file')
     .replace(/\blava roupas?\b/g, 'lava-roupas')
+    // Cerveja "Original" é outra cerveja (Antarctica Original ≠ Antarctica Pilsen, dono 01/12). Fora da cerveja,
+    // "original" é só sabor tradicional (Sucrilhos Original), então só vira variação aqui.
+    .replace(/\boriginal\b(?=.*\bcerveja\b)|(?<=\bcerveja\b.*)\boriginal\b/g, 'cerveja-original')
     // "s/ casca", "sem pele" → "sem-casca", "sem-pele": "com casca" e "sem casca" são produtos diferentes.
     .replace(/\bs (?=[a-z])/g, 'sem ')
     .replace(/\bsem (\w+)/g, 'sem-$1');
@@ -176,6 +179,7 @@ const VARIACOES = new Set([
   'coracao', 'miolo', 'ponta', 'file', 'filezinho', 'maminha', 'fraldinha', 'bife', 'isca', 'cubo', 'moida', 'posta',
   'asa', 'coxinha', 'coxa', 'sobrecoxa', 'peito', 'lombo', 'costela', 'pernil', 'paleta', 'mignon', 'contra-file',
   // Tipos de café: "Café Tradicional" (moído) ≠ "Café em Grãos" ≠ solúvel/cápsula (dono, 01/12).
+  'cerveja-original',
   'grao', 'moido', 'soluvel', 'capsula', 'cafeteria', 'descafeinado', 'expresso', 'espresso',
   'defumado', 'defumada', 'waffle', 'pipoquinha', 'lanche', 'levinho', 'ovinho', 'condicionador', 'supreme', 'maltado',
 ]);
