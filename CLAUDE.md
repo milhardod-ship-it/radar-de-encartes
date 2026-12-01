@@ -85,6 +85,9 @@ Carro-chefe: **lista de compras** (total por mercado, melhor mercado, quando val
   ou parceria.
 
 ## Leitura por IA (encartes só imagem)
+- PDF do Prezunic/Atacadão SÓ COM IMAGEM (o leitor deles acha 0 ofertas): a IA lê (`pdfsSemOfertas`, no robô; modo
+  manual `pdfs-vazios`) → `data/curadoria/<id do encarte>-ia.json` (sem encarteInfo: entra no encarte do robô, com
+  validade e lojas dele). Aconteceu em 27/11 (Black Friday) e 01/12 (Prezunic "3ª e 4ª da feirinha", Ofertão).
 - `src/coleta/leitorIA.ts` + `scripts/lerEncartes.ts`, rodando no GitHub com o segredo `ANTHROPIC_API_KEY`
   (créditos pré-pagos do dono, sem recarga automática). Trava: US$ 1 por execução.
 - Modelo padrão **Sonnet 5.5** (teste 25/11, pág. 1 Guanabara: Sonnet US$ 0,037/pág, acertou tudo; Opus US$ 0,073,

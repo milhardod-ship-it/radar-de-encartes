@@ -37,7 +37,10 @@ function limparPaginasVencidas() {
   if (!existsSync(PAGINAS)) return;
   for (const dir of readdirSync(PAGINAS)) {
     const cur = join(CURADORIA, `${dir}.json`);
-    const fim = existsSync(cur) ? JSON.parse(readFileSync(cur, 'utf8')).encarteInfo?.fim : null;
+    const encartes = JSON.parse(readFileSync(join(RAIZ, 'data/encartes.json'), 'utf8')) as { id: string; fim: string }[];
+    const fim = existsSync(cur)
+      ? (JSON.parse(readFileSync(cur, 'utf8')).encarteInfo?.fim ?? encartes.find((e) => e.id === dir.replace(/-ia$/, ''))?.fim)
+      : null;
     if (!fim || fim < hojeRio) {
       rmSync(join(PAGINAS, dir), { recursive: true, force: true });
       console.log(`  imagens de ${dir} apagadas (encarte vencido)`);
@@ -377,6 +380,69 @@ async function redeconomia(cliente: ReturnType<typeof criarCliente>, gastoAte: n
   return gasto;
 }
 
+/**
+ * Prezunic e Atacadão costumam publicar PDF com texto/dados (lidos sem IA). Quando um PDF vem SÓ COM IMAGEM, o leitor
+ * deles não acha nenhuma oferta. Aqui a IA lê esses PDFs vazios (de encartes ainda válidos) e salva em
+ * data/curadoria/<id do encarte>-ia.json — as ofertas entram no MESMO encarte (mantém validade e lojas do robô).
+ */
+async function pdfsSemOfertas(cliente: ReturnType<typeof criarCliente>, gastoAte: number): Promise<number> {
+  console.log('PDFs sem ofertas lidas (Prezunic/Atacadão)…');
+  let gasto = gastoAte;
+  const brutos = readdirSync(join(RAIZ, 'data/brutos')).filter((f) => /^(prezunic-encarte|atacadao-folheto)-.*\.json$/.test(f));
+  for (const arquivo of brutos) {
+    const b = JSON.parse(readFileSync(join(RAIZ, 'data/brutos', arquivo), 'utf8'));
+    const prezunic = arquivo.startsWith('prezunic');
+    const info = prezunic ? b.encarte : b.folheto;
+    const total = prezunic ? (b.itens ?? []).length : (b.paginas ?? []).reduce((n: number, p: any) => n + (p.itens ?? []).length, 0);
+    if (total > 0 || !info?.fim || info.fim < hojeRio) continue;
+    const idEncarte = arquivo.replace('.json', '');
+    const id = `${idEncarte}-ia`;
+    if (existsSync(join(CURADORIA, `${id}.json`)) && !TESTE) continue;
+    const mercado = prezunic ? 'prezunic' : 'atacadao';
+    const titulo = prezunic ? info.titulo : info.nome;
+    console.log(`  ${mercado} "${titulo}" (${info.inicio} a ${info.fim}): nenhuma oferta lida do PDF; lendo com IA`);
+    const pasta = mkdtempSync(join(tmpdir(), 'pdf-vazio-'));
+    try {
+      const pdf = join(pasta, 'encarte.pdf');
+      baixarArquivo(prezunic ? info.pdf : info.url, pdf);
+      let paginas = paginasDoPdf(pdf, pasta);
+      if (TESTE) paginas = paginas.slice(0, 1);
+      const itens: any[] = [];
+      const inicioGasto = gasto;
+      let completo = true;
+      for (const [i, arq] of paginas.entries()) {
+        if (gasto >= LIMITE_US) { console.log(`  ! parei: limite de gasto (US$ ${LIMITE_US})`); completo = false; break; }
+        const r = await lerComReaproveitamento(
+          cliente,
+          arq,
+          `Encarte "${titulo}" do ${prezunic ? 'Prezunic' : 'Atacadão'} (Rio de Janeiro), página ${i + 1} de ${paginas.length}, válido de ${info.inicio} a ${info.fim}.` +
+            (prezunic ? '' : ' Atacarejo: preço do app Meu Atacadão vai em "clube"; preços de atacado ("a partir de X unidades") são condição.'),
+        );
+        gasto += r.custo;
+        salvarPagina(id, i + 1, arq);
+        console.log(`  página ${i + 1}: ${r.itens.length} ofertas · ${r.info}`);
+        for (const it of r.itens) itens.push({ pagina: i + 1, ...limpar(it) });
+      }
+      if (TESTE) {
+        for (const it of itens.slice(0, 40)) console.log(`  ${it.nome} | ${it.marcas.join(', ')} | ${it.tamanho} | ${it.preco}${it.clube ? ` app ${it.clube}` : ''}${it.condicao ? ` | ${it.condicao}` : ''}`);
+        continue;
+      }
+      if (!completo) return gasto;
+      writeFileSync(join(CURADORIA, `${id}.json`), JSON.stringify({
+        encarte: idEncarte,
+        mercado,
+        ...(prezunic ? {} : { programaClube: 'meu-atacadao', nomeClube: 'app Meu Atacadão' }),
+        observacao: `PDF só com imagem (o leitor automático não achou ofertas); lido por IA (${modelo}) em ${hojeRio}, custo ~US$ ${(gasto - inicioGasto).toFixed(2)}. Não revisado.`,
+        itens,
+      }, null, 1) + '\n');
+      console.log(`  salvo data/curadoria/${id}.json (${itens.length} ofertas, US$ ${(gasto - inicioGasto).toFixed(2)})`);
+    } finally {
+      rmSync(pasta, { recursive: true, force: true });
+    }
+  }
+  return gasto;
+}
+
 /** Formato da curadoria: só manda os campos preenchidos. */
 function limpar(it: any) {
   return {
@@ -464,7 +530,9 @@ const tarefas = process.argv.includes('--mundial')
       ? [dom]
       : process.argv.includes('--redeconomia')
         ? [redeconomia]
-        : [guanabara, dom]; // Redeconomia fora por decisão do dono (26/11); código mantido para depois
+        : process.argv.includes('--pdfs-vazios')
+          ? [pdfsSemOfertas]
+          : [guanabara, dom, pdfsSemOfertas]; // Redeconomia fora por decisão do dono (26/11); código mantido para depois
 for (const tarefa of tarefas) {
   try {
     gasto = await tarefa(cliente, gasto);

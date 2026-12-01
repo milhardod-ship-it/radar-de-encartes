@@ -422,7 +422,8 @@ for (const arq of readdirSync(join(RAIZ, 'data/curadoria')).filter((f) => f.ends
   for (const [indice, it] of c.itens.entries()) {
     // Painel de revisão: lista todos os itens de encartes ainda válidos, com o lugar exato no arquivo.
     if (enc && enc.fim >= HOJE_RIO) {
-      const imagem = it.pagina ? `paginas/${c.encarte}/p${it.pagina}.jpg` : undefined;
+      // As páginas ficam na pasta com o nome do ARQUIVO de curadoria (igual ao encarte, ou "<encarte>-ia").
+      const imagem = it.pagina ? `paginas/${arq.replace(/\.json$/, '')}/p${it.pagina}.jpg` : undefined;
       revisao.push({
         arquivo: arq, indice, mercado: c.mercado, encarte: c.encarte, titulo: enc.titulo, inicio: enc.inicio, fim: enc.fim,
         ...(imagem && existsSync(join(RAIZ, 'public', imagem)) ? { imagem } : {}),

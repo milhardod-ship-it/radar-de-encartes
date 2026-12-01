@@ -12,7 +12,7 @@ on:
         required: true
         default: teste
         type: choice
-        options: [teste, ler, mundial, assai, dom, dom-teste, redeconomia, redeconomia-teste]
+        options: [teste, ler, mundial, assai, dom, dom-teste, redeconomia, redeconomia-teste, pdfs-vazios]
       modelo:
         description: 'modelo da IA'
         required: true
@@ -44,7 +44,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           LEITOR_MODELO: ${{ inputs.modelo }}
-        run: npm run ler-encartes -- ${{ inputs.modo == 'teste' && '--teste' || '' }} ${{ inputs.modo == 'mundial' && '--mundial' || '' }} ${{ inputs.modo == 'assai' && '--assai' || '' }} ${{ startsWith(inputs.modo, 'dom') && '--dom' || '' }} ${{ inputs.modo == 'dom-teste' && '--teste' || '' }} ${{ startsWith(inputs.modo, 'redeconomia') && '--redeconomia' || '' }} ${{ inputs.modo == 'redeconomia-teste' && '--teste' || '' }}
+        run: npm run ler-encartes -- ${{ inputs.modo == 'teste' && '--teste' || '' }} ${{ inputs.modo == 'mundial' && '--mundial' || '' }} ${{ inputs.modo == 'assai' && '--assai' || '' }} ${{ startsWith(inputs.modo, 'dom') && '--dom' || '' }} ${{ inputs.modo == 'dom-teste' && '--teste' || '' }} ${{ startsWith(inputs.modo, 'redeconomia') && '--redeconomia' || '' }} ${{ inputs.modo == 'redeconomia-teste' && '--teste' || '' }} ${{ inputs.modo == 'pdfs-vazios' && '--pdfs-vazios' || '' }}
       - name: Importar, testar e conferir o build
         if: inputs.modo != 'teste' && inputs.modo != 'dom-teste' && inputs.modo != 'redeconomia-teste'
         run: npm run build && npm test
