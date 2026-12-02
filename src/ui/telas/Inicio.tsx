@@ -70,14 +70,14 @@ export function Inicio() {
   }, [ofertas, hoje]);
 
   const comparaveis = useMemo(() => [...produtos.values()].filter((p) => mercadosDistintos(p) > 1), [produtos]);
-  // Onde escolher o mercado faz mais diferença: maior diferença em % (mínimo R$ 1), um produto por tipo.
+  // Onde escolher o mercado faz mais diferença: maior economia em R$ (mínimo R$ 1), um produto por tipo.
   // Diferença acima de 60% costuma ser junção errada (produtos diferentes): fica de fora da vitrine.
   const maioresDiferencas = useMemo(() => {
     const vistos = new Set<string>();
     return comparaveis
       .map((p) => ({ p, d: comparacaoEntreMercados(p, PERFIL_VAZIO) }))
       .filter((x): x is { p: Produto; d: NonNullable<typeof x.d> } => !!x.d && x.d.aMais >= 1 && x.d.aMais / x.d.valor <= 0.6)
-      .sort((a, b) => b.d.aMais / b.d.valor - a.d.aMais / a.d.valor)
+      .sort((a, b) => b.d.aMais - a.d.aMais)
       .filter((x) => {
         const t = x.p.nome.toLowerCase().split(/\s+/)[0];
         return !vistos.has(t) && !!vistos.add(t);
@@ -172,7 +172,7 @@ export function Inicio() {
       {maioresDiferencas.length > 0 && (
         <section className="secao">
           <h2 className="titulo-secao">Escolher o mercado faz diferença</h2>
-          <p className="apoio">O mesmo produto, com a maior diferença de preço entre os mercados hoje.</p>
+          <p className="apoio">O mesmo produto, com a maior economia em reais escolhendo o mercado certo hoje.</p>
           {maioresDiferencas.map(({ p }) => (
             <LinhaProduto key={p.id} produto={p} />
           ))}

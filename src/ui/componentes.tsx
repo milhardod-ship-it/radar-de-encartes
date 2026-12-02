@@ -173,12 +173,12 @@ export function LinhaProduto({ produto }: { produto: Produto }) {
       {comp ? (
         <span className="faixa faixa-comparar">
           {comp.aMais >= 0.01
-            ? <>No <strong>{nomeMercado(comp.mercado)}</strong> sai até <strong>{formatarReais(comp.aMais)}</strong> mais barato que {outros}</>
+            ? <>No <strong>{nomeMercado(comp.mercado)}</strong> sai até <strong>{formatarReais(comp.aMais)} ({Math.round((comp.aMais / (comp.valor + comp.aMais)) * 100)}%)</strong> mais barato que {outros}</>
             : <>Mesmo preço em {comp.outros.length + 1} mercados</>}
         </span>
       ) : desconto >= 5 ? (
         <span className="faixa faixa-desconto">
-          <strong>−{desconto}%</strong> no encarte do {nomeMercado(melhor!.oferta.mercado)} · só nele hoje
+          <strong>−{desconto}% ({formatarReais(melhor!.oferta.precoDe! - melhor!.valor)} a menos)</strong> no encarte do {nomeMercado(melhor!.oferta.mercado)} · só nele hoje
         </span>
       ) : null}
     </button>

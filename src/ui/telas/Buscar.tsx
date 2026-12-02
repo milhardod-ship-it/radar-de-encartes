@@ -29,11 +29,11 @@ export function Buscar() {
     if (categoria) lista = lista.filter((p) => p.categoria === categoria);
     if (soComparaveis) {
       lista = lista.filter((p) => mercadosDistintos(p) > 1);
-      // Maior diferença entre mercados primeiro: é onde escolher o mercado mais pesa no bolso.
+      // Maior economia em reais primeiro: é onde escolher o mercado mais pesa no bolso.
       if (!texto.trim()) {
         const dif = (p: (typeof lista)[number]) => {
           const c = comparacaoEntreMercados(p, perfil);
-          return c ? c.aMais / c.valor : 0;
+          return c ? c.aMais : 0;
         };
         return lista.sort((a, b) => dif(b) - dif(a));
       }
