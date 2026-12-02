@@ -255,3 +255,7 @@ button.cartao.linha-produto { padding: 0; overflow: hidden; display: flex; flex-
 .faixa-comparar { background: var(--bom-claro); color: var(--bom); border-top-color: #bfe3cf; }
 .faixa-desconto { background: var(--amarelo-claro); color: var(--amarelo-texto); border-top-color: var(--amarelo-borda); }
 .escada-precos { display: flex; flex-direction: column; gap: 6px; padding: 8px 0 2px; border-top: 1px dashed var(--borda-forte); font-size: 14px; color: var(--tinta); }
+/* Menor preço com app na linha do produto (02/12): número em âmbar + etiqueta "com app". */
+.valor-app { color: #8a5200; }
+.etiqueta-app { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #8a5200; background: #fff1d6; border-radius: 6px; padding: 1px 6px; }
+.linha-sem-app { font-size: 12px; text-decoration: underline dotted; text-underline-offset: 3px; }

@@ -32,7 +32,7 @@ export function Buscar() {
       // Maior economia em reais primeiro: é onde escolher o mercado mais pesa no bolso.
       if (!texto.trim()) {
         const dif = (p: (typeof lista)[number]) => {
-          const c = comparacaoEntreMercados(p, perfil);
+          const c = comparacaoEntreMercados(p);
           return c ? c.aMais : 0;
         };
         return lista.sort((a, b) => dif(b) - dif(a));

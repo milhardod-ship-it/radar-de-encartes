@@ -5,7 +5,7 @@
 // 4. onde a diferença de preço entre mercados é maior (o que o app faz de único).
 import { useMemo, useState } from 'react';
 import { calcularLista } from '../../core/lista';
-import { PERFIL_VAZIO, descontoPercentual, ehSoHoje, precoParaTodos } from '../../core/precos';
+import { descontoPercentual, ehSoHoje, precoParaTodos } from '../../core/precos';
 import { mercadosDistintos, type Produto } from '../../core/produtos';
 import { formatarReais } from '../../core/texto';
 import { CATEGORIAS, type Oferta } from '../../core/tipos';
@@ -75,7 +75,7 @@ export function Inicio() {
   const maioresDiferencas = useMemo(() => {
     const vistos = new Set<string>();
     return comparaveis
-      .map((p) => ({ p, d: comparacaoEntreMercados(p, PERFIL_VAZIO) }))
+      .map((p) => ({ p, d: comparacaoEntreMercados(p) }))
       .filter((x): x is { p: Produto; d: NonNullable<typeof x.d> } => !!x.d && x.d.aMais >= 1 && x.d.aMais / x.d.valor <= 0.6)
       .sort((a, b) => b.d.aMais - a.d.aMais)
       .filter((x) => {
