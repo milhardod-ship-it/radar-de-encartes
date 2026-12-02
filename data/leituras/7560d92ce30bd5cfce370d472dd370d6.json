@@ -1,0 +1,191 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-02",
+ "validade": {
+  "inicio": "2026-12-02",
+  "fim": "2026-12-02"
+ },
+ "itens": [
+  {
+   "nome": "Acém Bovino (pedaço ou moído)",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 42.99,
+   "de": null,
+   "clube": 36.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Contrafilé ou Coração da Alcatra Tradicional (peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 59.99,
+   "de": null,
+   "clube": 49.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Carré Suíno ou Pernil congelado",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "kg",
+   "preco": 16.99,
+   "de": null,
+   "clube": 12.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Picanha Bovina Tradicional (peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 79.99,
+   "de": null,
+   "clube": 69.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Sobrecoxa de Frango Assa Fácil",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "800g",
+   "preco": 16.99,
+   "de": null,
+   "clube": 12.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Filé de Coxa e Sobrecoxa de Frango bandeja s/osso",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 19.99,
+   "de": null,
+   "clube": 16.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Batata Pré-Frita Rap congelada",
+   "marcas": [
+    "Newbraz"
+   ],
+   "tamanho": "2kg",
+   "preco": 22.99,
+   "de": null,
+   "clube": 18.9,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Hambúrguer congelado",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "672g",
+   "preco": 17.99,
+   "de": null,
+   "clube": 12.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Arroz Branco Original",
+   "marcas": [
+    "Palmares"
+   ],
+   "tamanho": "5kg",
+   "preco": 23.99,
+   "de": null,
+   "clube": 16.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Café em Pó (tipos)",
+   "marcas": [
+    "Pilão",
+    "Pimpinela Golden"
+   ],
+   "tamanho": "500g",
+   "preco": 32.98,
+   "de": null,
+   "clube": 24.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Antarctica Subzero latão",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "473ml",
+   "preco": 4.49,
+   "de": null,
+   "clube": 3.49,
+   "soClube": false,
+   "condicao": "Limite por cliente de 48 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Lava-Roupas Líquido 10% grátis",
+   "marcas": [
+    "Tixan Ypê"
+   ],
+   "tamanho": "3l",
+   "preco": 25.45,
+   "de": null,
+   "clube": 22.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Lava-Roupas em Pó (fragrâncias)",
+   "marcas": [
+    "Omo"
+   ],
+   "tamanho": "1,4kg",
+   "preco": 19.99,
+   "de": null,
+   "clube": 16.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Lava-Roupas Líquido lavagem perfeita/puro cuidado",
+   "marcas": [
+    "Omo"
+   ],
+   "tamanho": "3l",
+   "preco": 39.99,
+   "de": null,
+   "clube": 29.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  }
+ ]
+}

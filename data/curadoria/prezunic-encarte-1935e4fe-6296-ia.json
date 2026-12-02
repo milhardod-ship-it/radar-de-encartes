@@ -1,0 +1,162 @@
+{
+ "encarte": "prezunic-encarte-1935e4fe-6296",
+ "mercado": "prezunic",
+ "programaClube": "clube-prezunic",
+ "nomeClube": "Clube Prezunic",
+ "observacao": "PDF só com imagem (o leitor automático não achou ofertas); lido por IA (claude-sonnet-5-5) em 2026-12-02, custo ~US$ 0.02. Não revisado.",
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "Acém Bovino (pedaço ou moído)",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 42.99,
+   "clube": 36.98,
+   "condicao": "Limite por cliente de 10 kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Contrafilé ou Coração da Alcatra Tradicional (peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 59.99,
+   "clube": 49.98,
+   "condicao": "Limite por cliente de 10 kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Carré Suíno ou Pernil congelado",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "kg",
+   "preco": 16.99,
+   "clube": 12.98,
+   "condicao": "Limite por cliente de 10 kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Picanha Bovina Tradicional (peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 79.99,
+   "clube": 69.98,
+   "condicao": "Limite por cliente de 10 kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Sobrecoxa de Frango Assa Fácil",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "800g",
+   "preco": 16.99,
+   "clube": 12.98,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Filé de Coxa e Sobrecoxa de Frango bandeja s/osso",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 19.99,
+   "clube": 16.98,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Batata Pré-Frita Rap congelada",
+   "marcas": [
+    "Newbraz"
+   ],
+   "tamanho": "2kg",
+   "preco": 22.99,
+   "clube": 18.9,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Hambúrguer congelado",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "672g",
+   "preco": 17.99,
+   "clube": 12.98,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Arroz Branco Original",
+   "marcas": [
+    "Palmares"
+   ],
+   "tamanho": "5kg",
+   "preco": 23.99,
+   "clube": 16.99,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Café em Pó (tipos)",
+   "marcas": [
+    "Pilão",
+    "Pimpinela Golden"
+   ],
+   "tamanho": "500g",
+   "preco": 32.98,
+   "clube": 24.98,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Cerveja Antarctica Subzero latão",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "473ml",
+   "preco": 4.49,
+   "clube": 3.49,
+   "condicao": "Limite por cliente de 48 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Lava-Roupas Líquido 10% grátis",
+   "marcas": [
+    "Tixan Ypê"
+   ],
+   "tamanho": "3l",
+   "preco": 25.45,
+   "clube": 22.99,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Lava-Roupas em Pó (fragrâncias)",
+   "marcas": [
+    "Omo"
+   ],
+   "tamanho": "1,4kg",
+   "preco": 19.99,
+   "clube": 16.99,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Lava-Roupas Líquido lavagem perfeita/puro cuidado",
+   "marcas": [
+    "Omo"
+   ],
+   "tamanho": "3l",
+   "preco": 39.99,
+   "clube": 29.99,
+   "condicao": "Limite por cliente de 10 UN."
+  }
+ ]
+}

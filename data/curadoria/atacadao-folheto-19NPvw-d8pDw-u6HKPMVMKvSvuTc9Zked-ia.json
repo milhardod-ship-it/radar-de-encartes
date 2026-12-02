@@ -1,0 +1,50 @@
+{
+ "encarte": "atacadao-folheto-19NPvw-d8pDw-u6HKPMVMKvSvuTc9Zked",
+ "mercado": "atacadao",
+ "programaClube": "meu-atacadao",
+ "nomeClube": "app Meu Atacadão",
+ "observacao": "PDF só com imagem (o leitor automático não achou ofertas); lido por IA (claude-sonnet-5-5) em 2026-12-02, custo ~US$ 0.02. Não revisado.",
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "Cebola",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 8.99,
+   "de": 12.99,
+   "clube": 7.99,
+   "condicao": "preço do app com desconto exclusivo de 11% off; limite máximo de 5 quilos por cliente no aplicativo"
+  },
+  {
+   "pagina": 1,
+   "nome": "Bisteca Suína Fatiada Congelada",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "kg",
+   "preco": 12.99,
+   "de": 15.99,
+   "condicao": "preço por quilo no pacote"
+  },
+  {
+   "pagina": 1,
+   "nome": "Óleo de Soja",
+   "marcas": [
+    "Soya"
+   ],
+   "tamanho": "Pet com 900ml",
+   "preco": 7.39,
+   "de": 7.99
+  },
+  {
+   "pagina": 1,
+   "nome": "Linguiça Calabresa",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "Pacote com 2,5kg",
+   "preco": 37.45,
+   "de": 44.95
+  }
+ ]
+}

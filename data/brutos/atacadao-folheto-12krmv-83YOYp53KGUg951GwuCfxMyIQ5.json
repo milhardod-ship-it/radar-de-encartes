@@ -1,0 +1,481 @@
+{
+ "fonte": "atacadao-api",
+ "coletadoEm": "2026-12-02T05:47:44.316Z",
+ "folheto": {
+  "id": "12krmv-83YOYp53KGUg951GwuCfxMyIQ5",
+  "nome": "Quarta do Biscoito",
+  "inicio": "2026-12-02",
+  "fim": "2026-12-02",
+  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=12krmv-83YOYp53KGUg951GwuCfxMyIQ5",
+  "lojas": [
+   {
+    "id": 679,
+    "nome": "Belford Roxo",
+    "bairro": "Centro",
+    "cidade": "Belford Roxo",
+    "lat": -22.77552679,
+    "lon": -43.39788906
+   },
+   {
+    "id": 336,
+    "nome": "Cabo Frio Tamoios 24hrs",
+    "bairro": "Unamar (Tamoios)",
+    "cidade": "Cabo Frio",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 292,
+    "nome": "Goytacazes Santo Amaro",
+    "bairro": "Parque Santo Amaro",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.7653,
+    "lon": -41.34492
+   },
+   {
+    "id": 102,
+    "nome": "Goytacazes Guarus",
+    "bairro": "Parque Guarus",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.71022,
+    "lon": -41.30951
+   },
+   {
+    "id": 174,
+    "nome": "Duque de Caxias",
+    "bairro": "Vila Actura",
+    "cidade": "Duque de Caxias",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 193,
+    "nome": "Itaboraí",
+    "bairro": "Manilha",
+    "cidade": "Itaboraí",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 130,
+    "nome": "Macaé",
+    "bairro": "São José do Barreto",
+    "cidade": "Macaé",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 319,
+    "nome": "Marica",
+    "bairro": "Flamego",
+    "cidade": "Maricá",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 259,
+    "nome": "Nova Friburgo",
+    "bairro": "Duas Pedras",
+    "cidade": "Nova Friburgo",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 67,
+    "nome": "Nova Iguaçu Maria da Luz",
+    "bairro": "Maria da Luz",
+    "cidade": "Nova Iguaçu",
+    "lat": -22.75756013,
+    "lon": -43.43141051
+   },
+   {
+    "id": 291,
+    "nome": "Nova Iguaçu Comendador Soares",
+    "bairro": "Comendador Soares",
+    "cidade": "Nova Iguaçu",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 207,
+    "nome": "Resende",
+    "bairro": "Jardim Aliança",
+    "cidade": "Resende",
+    "lat": -22.47413245,
+    "lon": -44.5078324
+   },
+   {
+    "id": 270,
+    "nome": "Rio das Ostras",
+    "bairro": "Atlantica",
+    "cidade": "Rio das Ostras",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 699,
+    "nome": "Bangu",
+    "bairro": "Bangu",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.8765669,
+    "lon": -43.46765093
+   },
+   {
+    "id": 691,
+    "nome": "Pilares",
+    "bairro": "Cachambi",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 247,
+    "nome": "Realengo",
+    "bairro": "Realengo",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.87611969,
+    "lon": -43.42760452
+   },
+   {
+    "id": 249,
+    "nome": "Benfica",
+    "bairro": "Manguinhos",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.88012767,
+    "lon": -43.23904053
+   },
+   {
+    "id": 63,
+    "nome": "Automóvel Clube",
+    "bairro": "Vicente de Carvalho",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.85385092,
+    "lon": -43.3106037
+   },
+   {
+    "id": 294,
+    "nome": "Barra",
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.99032122,
+    "lon": -43.36344795
+   },
+   {
+    "id": 210,
+    "nome": "Jacarepaguá",
+    "bairro": "Jacarepaguá",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 65,
+    "nome": "Guadalupe",
+    "bairro": "Guadalupe",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.84202,
+    "lon": -43.37572
+   },
+   {
+    "id": 136,
+    "nome": "Santa Cruz",
+    "bairro": "Santa Cruz",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.89213,
+    "lon": -43.67765
+   },
+   {
+    "id": 275,
+    "nome": "Bonsucesso",
+    "bairro": "Bonsucesso",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 278,
+    "nome": "Mendanha",
+    "bairro": "Campo Grande",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 681,
+    "nome": "Manilha",
+    "bairro": "Neves",
+    "cidade": "São Gonçalo",
+    "lat": -22.85264227,
+    "lon": -43.10065268
+   },
+   {
+    "id": 202,
+    "nome": "São Gonçalo",
+    "bairro": "Alcântara",
+    "cidade": "São Gonçalo",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 157,
+    "nome": "Cabo Frio 24hrs",
+    "bairro": "Campo Redondo",
+    "cidade": "São Pedro da Aldeia",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 815,
+    "nome": "Volta Redonda São Geraldo",
+    "bairro": "São Geraldo",
+    "cidade": "Volta Redonda",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 289,
+    "nome": "Volta Redonda Vila Rica",
+    "bairro": "Jardim Vila Rica",
+    "cidade": "Volta Redonda",
+    "lat": null,
+    "lon": null
+   }
+  ]
+ },
+ "documento": "rj (QUA BISCOITO) 18 nov 26 A3 1P DIG OS 1630-A.indd",
+ "paginas": [
+  {
+   "pagina": 1,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Biscoito Porto Alegre\nChampagne\nPacote com 150g",
+     "campos": {},
+     "skus": [
+      "47406"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Biscoito Panco\nDeliciosos Salgadinhos/ Salgado\nPacote com 500g",
+     "campos": {
+      "P": "R$6,99"
+     },
+     "skus": [
+      "26253",
+      "26257"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Biscoito Richester\nCream Cracker\nPacote com 350g",
+     "campos": {
+      "P": "R$4,97"
+     },
+     "skus": [
+      "75676"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Biscoito Gameleira\nCoquinho\nPacote com 300g",
+     "campos": {},
+     "skus": [
+      "95635"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Biscoito Rosquinha Rancheiro\nVários sabores \nPacote com 300g",
+     "campos": {
+      "P": "R$2,99"
+     },
+     "skus": [
+      "69119",
+      "81854",
+      "95012"
+     ]
+    },
+    {
+     "numero": 6,
+     "descricao": "Biscoito Recheado Oreo\nVários sabores \nPacote com 75,2g/90g",
+     "campos": {
+      "P": "R$2,99"
+     },
+     "skus": [
+      "17055",
+      "17902",
+      "49265",
+      "52081",
+      "78115"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Biscoito Recheado Piraquê\nVários sabores \nPacote com 160g",
+     "campos": {
+      "P": "R$2,97"
+     },
+     "skus": [
+      "92601",
+      "92602",
+      "92603",
+      "92604",
+      "92605"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Biscoito Piraquê\nMaizena\nPacote com 175g",
+     "campos": {
+      "P": "R$2,97"
+     },
+     "skus": [
+      "86939"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Biscoito Piraquê\nVários sabores \nPacote com 132g",
+     "campos": {
+      "P": "R$2,97"
+     },
+     "skus": [
+      "17043",
+      "17049",
+      "17135",
+      "88775"
+     ]
+    },
+    {
+     "numero": 10,
+     "descricao": "Biscoito Piraquê\nVários sabores \nPacote com 100g",
+     "campos": {
+      "P": "R$2,85"
+     },
+     "skus": [
+      "39032",
+      "39033",
+      "39034"
+     ]
+    },
+    {
+     "numero": 11,
+     "descricao": "Biscoito Marilan\nMaizena/ Cream Cracker\nPacote com 140g",
+     "campos": {},
+     "skus": [
+      "12291",
+      "12307"
+     ]
+    },
+    {
+     "numero": 12,
+     "descricao": "Biscoito Kerus LeGusto\nCoberto de Chocolate\nPacote com 80g",
+     "campos": {
+      "P": "R$2,50"
+     },
+     "skus": [
+      "86522"
+     ]
+    },
+    {
+     "numero": 13,
+     "descricao": "Biscoito Rosquinha Kerus\nVários sabores \nPacote com 300g",
+     "campos": {
+      "P": "R$2,49"
+     },
+     "skus": [
+      "17053",
+      "87701",
+      "87702"
+     ]
+    },
+    {
+     "numero": 14,
+     "descricao": "Biscoito Wafer Panco\nVários sabores \nPacote com 112g",
+     "campos": {
+      "P": "R$2,49"
+     },
+     "skus": [
+      "05407",
+      "96906",
+      "96908",
+      "96911"
+     ]
+    },
+    {
+     "numero": 15,
+     "descricao": "Biscoito Recheado Panco\nVários sabores \nPacote com 140g",
+     "campos": {
+      "P": "R$1,99"
+     },
+     "skus": [
+      "87272",
+      "87273",
+      "87274",
+      "87275"
+     ]
+    },
+    {
+     "numero": 16,
+     "descricao": "Biscoito Recheado Nestlé Passatempo\nChocolate 10% Grátis\nPacote com 130g",
+     "campos": {
+      "P": "R$1,79"
+     },
+     "skus": [
+      "13837"
+     ]
+    },
+    {
+     "numero": 17,
+     "descricao": "Biscoito Salgado Tuc’s\nVários sabores \nPacote com 100g",
+     "campos": {
+      "P": "R$1,59"
+     },
+     "skus": [
+      "14734",
+      "14748",
+      "14749",
+      "44345",
+      "67927",
+      "67928"
+     ]
+    },
+    {
+     "numero": 18,
+     "descricao": "Biscoito Marilan Teens\nVários sabores \nPacote com 30g",
+     "campos": {
+      "P": "R$1,29"
+     },
+     "skus": [
+      "10398",
+      "64015",
+      "67499"
+     ]
+    },
+    {
+     "numero": 19,
+     "descricao": "Biscoito Recheado Tortuguita\nChocolate/ Morango\nPacote com 86g",
+     "campos": {
+      "P": "R$1,29"
+     },
+     "skus": [
+      "57811",
+      "57812"
+     ]
+    },
+    {
+     "numero": 20,
+     "descricao": "Biscoito Tortini Triunfo\nMorango/ Chocolate\nPacote com 90g",
+     "campos": {
+      "P": "R$1,19"
+     },
+     "skus": [
+      "59228",
+      "59229"
+     ]
+    }
+   ]
+  }
+ ]
+}

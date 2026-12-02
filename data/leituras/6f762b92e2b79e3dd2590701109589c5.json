@@ -1,0 +1,60 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-02",
+ "validade": {
+  "inicio": "2026-12-02",
+  "fim": "2026-12-02"
+ },
+ "itens": [
+  {
+   "nome": "Cebola",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 8.99,
+   "de": 12.99,
+   "clube": 7.99,
+   "soClube": false,
+   "condicao": "preço do app com desconto exclusivo de 11% off; limite máximo de 5 quilos por cliente no aplicativo",
+   "duvida": null
+  },
+  {
+   "nome": "Bisteca Suína Fatiada Congelada",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "kg",
+   "preco": 12.99,
+   "de": 15.99,
+   "clube": null,
+   "soClube": false,
+   "condicao": "preço por quilo no pacote",
+   "duvida": null
+  },
+  {
+   "nome": "Óleo de Soja",
+   "marcas": [
+    "Soya"
+   ],
+   "tamanho": "Pet com 900ml",
+   "preco": 7.39,
+   "de": 7.99,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Linguiça Calabresa",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "Pacote com 2,5kg",
+   "preco": 37.45,
+   "de": 44.95,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  }
+ ]
+}
