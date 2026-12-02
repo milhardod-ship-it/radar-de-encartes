@@ -5,6 +5,10 @@
 name: Ler encartes com IA
 
 on:
+  # Encarte enviado pelo painel (aba "Enviar encarte") cai em data/recebidos/ e dispara a leitura sozinho.
+  push:
+    branches: [main]
+    paths: ['data/recebidos/**/info.json']
   workflow_dispatch:
     inputs:
       modo:
@@ -12,7 +16,7 @@ on:
         required: true
         default: teste
         type: choice
-        options: [teste, ler, mundial, assai, dom, dom-teste, redeconomia, redeconomia-teste, pdfs-vazios]
+        options: [teste, ler, mundial, assai, dom, dom-teste, redeconomia, redeconomia-teste, pdfs-vazios, recebidos]
       modelo:
         description: 'modelo da IA'
         required: true
@@ -43,8 +47,8 @@ jobs:
       - name: Ler encartes
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          LEITOR_MODELO: ${{ inputs.modelo }}
-        run: npm run ler-encartes -- ${{ inputs.modo == 'teste' && '--teste' || '' }} ${{ inputs.modo == 'mundial' && '--mundial' || '' }} ${{ inputs.modo == 'assai' && '--assai' || '' }} ${{ startsWith(inputs.modo, 'dom') && '--dom' || '' }} ${{ inputs.modo == 'dom-teste' && '--teste' || '' }} ${{ startsWith(inputs.modo, 'redeconomia') && '--redeconomia' || '' }} ${{ inputs.modo == 'redeconomia-teste' && '--teste' || '' }} ${{ inputs.modo == 'pdfs-vazios' && '--pdfs-vazios' || '' }}
+          LEITOR_MODELO: ${{ inputs.modelo || 'claude-sonnet-5-5' }}
+        run: npm run ler-encartes -- ${{ (github.event_name == 'push' || inputs.modo == 'recebidos') && '--recebidos' || '' }} ${{ inputs.modo == 'teste' && '--teste' || '' }} ${{ inputs.modo == 'mundial' && '--mundial' || '' }} ${{ inputs.modo == 'assai' && '--assai' || '' }} ${{ startsWith(inputs.modo, 'dom') && '--dom' || '' }} ${{ inputs.modo == 'dom-teste' && '--teste' || '' }} ${{ startsWith(inputs.modo, 'redeconomia') && '--redeconomia' || '' }} ${{ inputs.modo == 'redeconomia-teste' && '--teste' || '' }} ${{ inputs.modo == 'pdfs-vazios' && '--pdfs-vazios' || '' }}
       - name: Importar, testar e conferir o build
         if: inputs.modo != 'teste' && inputs.modo != 'dom-teste' && inputs.modo != 'redeconomia-teste'
         run: npm run build && npm test

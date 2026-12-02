@@ -80,7 +80,12 @@ Carro-chefe: **lista de compras** (total por mercado, melhor mercado, quando val
 - Coordenadas do Dom: `npm run geocodificar` (workflow "Geocodificar lojas") pelo endereço do site via
   OpenStreetMap/Nominatim, aceitando só resultado na cidade certa e a até 3 km do bairro. Bangu, Belford Roxo e
   Duque de Caxias ficaram "a conferir"; Búzios, Santa Cruz da Serra, Maricá e Teresópolis aproximadas.
-- **Supermarket**: site `www.redesupermarket.com.br` (da SAERJ, associação de supermercados independentes; cada
+- **Supermarket (02/12)**: entra por FOTO/PDF enviado pelo dono no painel (aba "Enviar"): cada loja associada tem o
+  próprio encarte, então a loja é obrigatória no envio. Commit único em `data/recebidos/<pasta>/` + `info.json` →
+  workflow "Ler encartes com IA" dispara sozinho (push em `data/recebidos/**/info.json`, modo `recebidos`) →
+  `data/curadoria/recebido-<pasta>.json` (validade lida do encarte; sem validade: 7 dias + "a confirmar"). Sem
+  coordenadas ainda: o encarte aparece para todas as regiões, com o nome da loja. Preço "só clube" sem programa cadastrado não entra.
+- **Supermarket (situação anterior)**: site `www.redesupermarket.com.br` (da SAERJ, associação de supermercados independentes; cada
   loja associada pode ter encarte próprio). Em 23/11: escudo anti-robô do Cloudflare ("Just a moment…", bloqueia
   até o robots.txt). Mesma decisão do Assaí: NÃO contornar. Caminho: dono manda o encarte + leitor por IA,
   ou parceria.

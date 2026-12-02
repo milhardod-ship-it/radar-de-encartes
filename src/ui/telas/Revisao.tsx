@@ -6,6 +6,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { formatarReais } from '../../core/texto';
 import { nomeMercado } from '../../dados';
 import type { MercadoId } from '../../core/tipos';
+import { RevisaoEnviar } from './RevisaoEnviar';
 import { RevisaoJuncoes } from './RevisaoJuncoes';
 
 const REPO = 'milhardod-ship-it/radar-de-encartes';
@@ -148,7 +149,7 @@ export function Revisao() {
   const [editando, setEditando] = useState<string | null>(null);
   const [enviando, setEnviando] = useState(false);
   const [mensagem, setMensagem] = useState<string | null>(null);
-  const [aba, setAba] = useState<'ofertas' | 'juncoes'>('ofertas');
+  const [aba, setAba] = useState<'ofertas' | 'juncoes' | 'enviar'>('ofertas');
 
   useEffect(() => {
     // Carregado só aqui: os clientes do app nunca baixam este arquivo.
@@ -225,10 +226,13 @@ export function Revisao() {
 
       <div className="abas-revisao" role="tablist">
         <button role="tab" aria-selected={aba === 'ofertas'} onClick={() => setAba('ofertas')}>Ofertas</button>
-        <button role="tab" aria-selected={aba === 'juncoes'} onClick={() => setAba('juncoes')}>Juntar produtos</button>
+        <button role="tab" aria-selected={aba === 'juncoes'} onClick={() => setAba('juncoes')}>Juntar</button>
+        <button role="tab" aria-selected={aba === 'enviar'} onClick={() => setAba('enviar')}>Enviar</button>
       </div>
 
-      {aba === 'juncoes' ? (
+      {aba === 'enviar' ? (
+        <RevisaoEnviar token={token} />
+      ) : aba === 'juncoes' ? (
         <section className="secao">
           <RevisaoJuncoes enviarArquivo={(arquivo, mudar, msg) => gravarArquivoDados(token, arquivo, mudar, msg)} />
         </section>

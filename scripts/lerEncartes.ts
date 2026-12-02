@@ -443,6 +443,91 @@ async function pdfsSemOfertas(cliente: ReturnType<typeof criarCliente>, gastoAte
   return gasto;
 }
 
+/**
+ * Encartes enviados pelo dono no painel (aba "Enviar encarte"): data/recebidos/<pasta>/ com fotos e/ou PDF + info.json
+ * ({ mercado, loja, endereco?, enviadoEm }). Para redes cujo site bloqueia robôs (Supermarket, 02/12) ou que não
+ * publicam encarte no site. Cada pasta vira data/curadoria/recebido-<pasta>.json; pasta já lida é pulada.
+ * A validade vem do próprio encarte (IA); sem validade impressa: 7 dias e tudo "a confirmar".
+ */
+async function recebidos(cliente: ReturnType<typeof criarCliente>, gastoAte: number): Promise<number> {
+  console.log('Encartes recebidos pelo painel…');
+  const RECEBIDOS = join(RAIZ, 'data/recebidos');
+  let gasto = gastoAte;
+  const pastas = existsSync(RECEBIDOS)
+    ? readdirSync(RECEBIDOS, { withFileTypes: true }).filter((d) => d.isDirectory() && existsSync(join(RECEBIDOS, d.name, 'info.json')))
+    : [];
+  for (const d of pastas) {
+    const id = `recebido-${d.name}`;
+    if (existsSync(join(CURADORIA, `${id}.json`)) && !TESTE) continue;
+    const info = JSON.parse(readFileSync(join(RECEBIDOS, d.name, 'info.json'), 'utf8')) as { mercado: string; loja?: string; endereco?: string };
+    const nomeMercado = ({ supermarket: 'Supermarket', assai: 'Assaí', zonasul: 'Zona Sul' } as Record<string, string>)[info.mercado] ?? info.mercado;
+    const arquivos = readdirSync(join(RECEBIDOS, d.name)).filter((f) => /\.(jpe?g|png|webp|pdf)$/i.test(f)).sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
+    if (!arquivos.length) { console.log(`  ${d.name}: sem fotos nem PDF; pulei`); continue; }
+    const pasta = mkdtempSync(join(tmpdir(), 'recebido-'));
+    try {
+      // Todas as páginas viram JPEG de até 1568 px (PDF: uma imagem por página).
+      const paginas: string[] = [];
+      for (const [i, f] of arquivos.entries()) {
+        const origem = join(RECEBIDOS, d.name, f);
+        if (/\.pdf$/i.test(f)) {
+          const sub = join(pasta, `pdf${i}`);
+          mkdirSync(sub);
+          paginas.push(...paginasDoPdf(origem, sub));
+        } else {
+          const arq = join(pasta, `f${String(i).padStart(3, '0')}.jpg`);
+          execFileSync('convert', [origem, '-auto-orient', '-resize', '1568x1568>', '-quality', '85', arq]);
+          paginas.push(arq);
+        }
+      }
+      const itens: any[] = [];
+      const inicioGasto = gasto;
+      let completo = true;
+      let validade: { inicio: string; fim: string } | null = null;
+      const loja = [info.loja, info.endereco].filter(Boolean).join(' — ');
+      for (const [i, arq] of (TESTE ? paginas.slice(0, 1) : paginas).entries()) {
+        if (gasto >= LIMITE_US) { console.log(`  ! parei: limite de gasto (US$ ${LIMITE_US})`); completo = false; break; }
+        const r = await lerComReaproveitamento(
+          cliente,
+          arq,
+          `Encarte do supermercado ${nomeMercado}${loja ? ` (loja ${loja})` : ''}, no Rio de Janeiro. Página ${i + 1} de ${paginas.length}. ` +
+            'Pode ser foto tirada com celular (torta, com reflexo ou cortada): leia só o que dá para ler com certeza e marque dúvida no resto. ' +
+            'A validade costuma estar impressa no encarte: devolva-a em "validade".',
+        );
+        gasto += r.custo;
+        validade ??= r.validade;
+        salvarPagina(id, i + 1, arq);
+        console.log(`  ${d.name} página ${i + 1}: ${r.itens.length} ofertas · ${r.info}${r.validade ? ` · validade ${r.validade.inicio} a ${r.validade.fim}` : ''}`);
+        for (const it of r.itens) itens.push({ pagina: i + 1, ...limpar(it) });
+      }
+      if (TESTE) {
+        for (const it of itens.slice(0, 60)) console.log(`  ${it.nome} | ${it.marcas.join(', ')} | ${it.tamanho} | ${it.preco}${it.duvida ? ` | DÚVIDA: ${it.duvida}` : ''}`);
+        return gasto;
+      }
+      if (!completo) return gasto;
+      const semValidade = !validade || !/^\d{4}-\d{2}-\d{2}$/.test(validade.inicio) || !/^\d{4}-\d{2}-\d{2}$/.test(validade.fim);
+      const inicio = semValidade ? hojeRio : validade!.inicio;
+      const fim = semValidade ? new Date(Date.parse(hojeRio) + 6 * 86400000).toISOString().slice(0, 10) : validade!.fim;
+      if (semValidade) for (const it of itens) it.duvida = it.duvida ?? 'validade não encontrada no encarte';
+      const arquivo = {
+        encarte: id,
+        mercado: info.mercado,
+        encarteInfo: {
+          id, mercado: info.mercado, titulo: `Encarte ${nomeMercado}${info.loja ? ` — ${info.loja}` : ''}`, inicio, fim,
+          lojas: loja ? [loja] : [],
+          fonte: `encarte enviado pelo dono no painel (${arquivos.length} arquivo(s)), lido por IA (${modelo}) em ${hojeRio}`,
+        },
+        observacao: `Lido por IA (${modelo}); custo aproximado US$ ${(gasto - inicioGasto).toFixed(2)}.${semValidade ? ' VALIDADE NÃO ENCONTRADA (7 dias).' : ''} Não revisado.`,
+        itens,
+      };
+      writeFileSync(join(CURADORIA, `${id}.json`), JSON.stringify(arquivo, null, 1) + '\n');
+      console.log(`  salvo data/curadoria/${id}.json (${itens.length} ofertas, ${inicio} a ${fim}, US$ ${(gasto - inicioGasto).toFixed(2)})`);
+    } finally {
+      rmSync(pasta, { recursive: true, force: true });
+    }
+  }
+  return gasto;
+}
+
 /** Formato da curadoria: só manda os campos preenchidos. */
 function limpar(it: any) {
   return {
@@ -532,7 +617,9 @@ const tarefas = process.argv.includes('--mundial')
         ? [redeconomia]
         : process.argv.includes('--pdfs-vazios')
           ? [pdfsSemOfertas]
-          : [guanabara, dom, pdfsSemOfertas]; // Redeconomia fora por decisão do dono (26/11); código mantido para depois
+          : process.argv.includes('--recebidos')
+            ? [recebidos]
+            : [guanabara, dom, pdfsSemOfertas, recebidos]; // Redeconomia fora por decisão do dono (26/11); código mantido para depois
 for (const tarefa of tarefas) {
   try {
     gasto = await tarefa(cliente, gasto);

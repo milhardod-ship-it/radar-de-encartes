@@ -438,6 +438,8 @@ for (const arq of readdirSync(join(RAIZ, 'data/curadoria')).filter((f) => f.ends
       });
     }
     if (it.removido) continue;
+    // Preço só de clube numa rede sem programa cadastrado (ex.: Supermarket): não vira preço para todos.
+    if (it.soClube && !c.programaClube) continue;
     // A leitura por IA às vezes põe na "condição" só a embalagem ("cada", "Pote 1kg", "garrafa"): isso não é condição.
     const condicao = it.condicao && !condicaoSoEmbalagem(it.condicao) ? it.condicao : undefined;
     // Se a condição fala do clube/app, ela vale para o preço do clube, não para o preço de todo mundo.

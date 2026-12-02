@@ -58,7 +58,7 @@ export function Encartes() {
 
       <section className="secao">
         <h2>Ainda não incluídos</h2>
-        <p className="apoio">Supermarket e Carrefour bloqueiam a leitura automática do site; entram quando houver outro caminho.</p>
+        <p className="apoio">Supermarket: cada loja tem seu encarte, enviado por foto e lido por IA. Carrefour e Zona Sul ainda não.</p>
       </section>
     </>
   );
