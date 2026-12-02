@@ -233,3 +233,16 @@ label.opcao input { width: 22px; height: 22px; margin: 0; accent-color: var(--ma
 /* Fotos: as padronizadas pelo robô já vêm sem fundo e no mesmo tamanho; nas originais (fundo branco), o
    "multiply" faz o branco assumir a cor do fundo do cartão. */
 .foto-produto { mix-blend-mode: multiply; }
+
+/* Início (02/12): vitrines roláveis para o lado, atalhos de categoria e selo de diferença entre mercados. */
+.carrossel { display: grid; grid-auto-flow: column; grid-auto-columns: 168px; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -16px; padding: 2px 16px 6px; scroll-padding: 0 16px; scrollbar-width: none; }
+.carrossel::-webkit-scrollbar { display: none; }
+.carrossel > * { scroll-snap-align: start; }
+.carrossel .cartao-oferta .preco { font-size: 22px; }
+.rolagem-h { margin: 0 -16px; padding-left: 16px; padding-right: 16px; }
+.atalho-categoria { flex: 0 0 auto; width: 86px; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 16px; border: 1px solid var(--borda); background: #fff; color: var(--marinho); font: inherit; font-weight: 600; font-size: 12px; text-align: center; line-height: 1.15; box-shadow: var(--sombra); }
+button.link { border: 0; background: none; padding: 6px 0; font: inherit; font-weight: 700; font-size: 14px; color: var(--azul); white-space: nowrap; }
+.botao.botao-claro { background: #fff; border-color: #fff; color: var(--marinho); }
+.com-selo { display: flex; flex-direction: column; }
+.com-selo > .cartao { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.selo-diferenca { background: var(--amarelo-claro); border: 1px solid var(--amarelo-borda); border-top: 0; color: var(--amarelo-texto); font-size: 13px; font-weight: 600; padding: 6px 14px; border-radius: 0 0 var(--raio) var(--raio); }

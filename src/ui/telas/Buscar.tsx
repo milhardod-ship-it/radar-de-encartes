@@ -9,12 +9,15 @@ const SUGESTOES = ['arroz', 'feijão', 'café', 'leite', 'frango', 'azeite', 'ce
 const LIMITE = 60;
 
 export function Buscar() {
-  const { produtos, perfil, categoriaBusca, focarBusca } = useApp();
-  const [texto, setTexto] = useState('');
+  const { produtos, perfil, categoriaBusca, focarBusca, textoBusca } = useApp();
+  const [texto, setTexto] = useState(textoBusca?.texto ?? '');
   const [categoria, setCategoria] = useState<Categoria | null>(categoriaBusca);
   const campo = useRef<HTMLInputElement>(null);
 
   useEffect(() => setCategoria(categoriaBusca), [categoriaBusca]);
+  useEffect(() => {
+    if (textoBusca) setTexto(textoBusca.texto);
+  }, [textoBusca]);
   useEffect(() => {
     if (focarBusca) campo.current?.focus();
   }, [focarBusca]);

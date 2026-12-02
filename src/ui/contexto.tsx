@@ -38,8 +38,10 @@ interface Contexto {
   remover: (produto: string) => void;
   limparLista: () => void;
   aba: Aba;
-  irPara: (aba: Aba, opcoes?: { categoria?: Categoria | null; focarBusca?: boolean }) => void;
+  irPara: (aba: Aba, opcoes?: { categoria?: Categoria | null; focarBusca?: boolean; texto?: string }) => void;
   categoriaBusca: Categoria | null;
+  /** Texto já preenchido na busca (atalhos do Início). */
+  textoBusca: { texto: string; vez: number } | null;
   focarBusca: boolean;
   produtoAberto: string | null;
   abrirProduto: (id: string) => void;
@@ -108,6 +110,7 @@ export function ProvedorApp({ children }: { children: ReactNode }) {
   const [aba, setAba] = useState<Aba>('inicio');
   const [categoriaBusca, setCategoriaBusca] = useState<Categoria | null>(null);
   const [focarBusca, setFocarBusca] = useState(false);
+  const [textoBusca, setTextoBusca] = useState<{ texto: string; vez: number } | null>(null);
   const [produtoAberto, setProdutoAberto] = useState<string | null>(null);
   const [aviso, setAviso] = useState<string | null>(null);
   const historicoOk = useRef(false);
@@ -175,10 +178,12 @@ export function ProvedorApp({ children }: { children: ReactNode }) {
       setAba(novaAba);
       setCategoriaBusca(opcoes?.categoria ?? null);
       setFocarBusca(!!opcoes?.focarBusca);
+      setTextoBusca(opcoes?.texto ? { texto: opcoes.texto, vez: Date.now() } : null);
       setProdutoAberto(null);
       scrollTo(0, 0);
     },
     categoriaBusca,
+    textoBusca,
     focarBusca,
     produtoAberto,
     abrirProduto: (id) => {
