@@ -1,20 +1,22 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { buscar, menorPrecoDoProduto, mercadosDistintos } from '../../core/produtos';
 import { CATEGORIAS, type Categoria } from '../../core/tipos';
-import { LinhaProduto, Topo } from '../componentes';
+import { LinhaProduto, Topo, comparacaoEntreMercados } from '../componentes';
 import { useApp } from '../contexto';
 import { Icone } from '../Icone';
 
 const SUGESTOES = ['arroz', 'feijão', 'café', 'leite', 'frango', 'azeite', 'cerveja', 'sabão'];
-const LIMITE = 60;
+const LIMITE = 120;
 
 export function Buscar() {
-  const { produtos, perfil, categoriaBusca, focarBusca, textoBusca } = useApp();
+  const { produtos, perfil, categoriaBusca, focarBusca, textoBusca, compararBusca } = useApp();
+  const [soComparaveis, setSoComparaveis] = useState(compararBusca);
   const [texto, setTexto] = useState(textoBusca?.texto ?? '');
   const [categoria, setCategoria] = useState<Categoria | null>(categoriaBusca);
   const campo = useRef<HTMLInputElement>(null);
 
   useEffect(() => setCategoria(categoriaBusca), [categoriaBusca]);
+  useEffect(() => setSoComparaveis(compararBusca), [compararBusca]);
   useEffect(() => {
     if (textoBusca) setTexto(textoBusca.texto);
   }, [textoBusca]);
@@ -25,6 +27,17 @@ export function Buscar() {
   const resultados = useMemo(() => {
     let lista = texto.trim() ? buscar(produtos.values(), texto, perfil) : [...produtos.values()];
     if (categoria) lista = lista.filter((p) => p.categoria === categoria);
+    if (soComparaveis) {
+      lista = lista.filter((p) => mercadosDistintos(p) > 1);
+      // Maior diferença entre mercados primeiro: é onde escolher o mercado mais pesa no bolso.
+      if (!texto.trim()) {
+        const dif = (p: (typeof lista)[number]) => {
+          const c = comparacaoEntreMercados(p, perfil);
+          return c ? c.aMais / c.valor : 0;
+        };
+        return lista.sort((a, b) => dif(b) - dif(a));
+      }
+    }
     if (!texto.trim()) {
       // Sem texto: produtos comparáveis primeiro, depois os mais baratos.
       lista.sort(
@@ -34,9 +47,9 @@ export function Buscar() {
       );
     }
     return lista;
-  }, [produtos, texto, categoria, perfil]);
+  }, [produtos, texto, categoria, perfil, soComparaveis]);
 
-  const mostrarResultados = texto.trim() || categoria;
+  const mostrarResultados = texto.trim() || categoria || soComparaveis;
 
   return (
     <>
@@ -56,7 +69,10 @@ export function Buscar() {
       </Topo>
 
       <div className="rolagem-h" role="group" aria-label="Categoria">
-        <button className="filtro" aria-pressed={categoria === null} onClick={() => setCategoria(null)}>
+        <button className="filtro" aria-pressed={soComparaveis} onClick={() => setSoComparaveis((v) => !v)}>
+          ⚖️ Dá para comparar
+        </button>
+        <button className="filtro" aria-pressed={categoria === null && !soComparaveis} onClick={() => { setCategoria(null); setSoComparaveis(false); }}>
           Todas
         </button>
         {CATEGORIAS.map((c) => (

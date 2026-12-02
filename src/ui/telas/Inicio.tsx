@@ -176,7 +176,7 @@ export function Inicio() {
           {maioresDiferencas.map(({ p }) => (
             <LinhaProduto key={p.id} produto={p} />
           ))}
-          <button className="botao bloco" onClick={() => irPara('buscar', { categoria: null })}>
+          <button className="botao bloco" onClick={() => irPara('buscar', { comparar: true })}>
             Ver os {comparaveis.length} produtos que dá para comparar
           </button>
         </section>
