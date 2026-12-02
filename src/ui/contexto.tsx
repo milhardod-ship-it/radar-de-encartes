@@ -44,7 +44,9 @@ interface Contexto {
   textoBusca: { texto: string; vez: number } | null;
   focarBusca: boolean;
   produtoAberto: string | null;
-  abrirProduto: (id: string) => void;
+  /** Aba em que o produto abre: 'app' quando a pessoa tocou no preço com app da linha. */
+  modoProduto: 'todos' | 'app' | null;
+  abrirProduto: (id: string, modo?: 'todos' | 'app') => void;
   fecharProduto: () => void;
   avisar: (texto: string) => void;
   aviso: string | null;
@@ -112,6 +114,7 @@ export function ProvedorApp({ children }: { children: ReactNode }) {
   const [focarBusca, setFocarBusca] = useState(false);
   const [textoBusca, setTextoBusca] = useState<{ texto: string; vez: number } | null>(null);
   const [produtoAberto, setProdutoAberto] = useState<string | null>(null);
+  const [modoProduto, setModoProduto] = useState<'todos' | 'app' | null>(null);
   const [aviso, setAviso] = useState<string | null>(null);
   const historicoOk = useRef(false);
 
@@ -186,7 +189,9 @@ export function ProvedorApp({ children }: { children: ReactNode }) {
     textoBusca,
     focarBusca,
     produtoAberto,
-    abrirProduto: (id) => {
+    modoProduto,
+    abrirProduto: (id, modo) => {
+      setModoProduto(modo ?? null);
       try {
         history.pushState({ produto: id }, '');
         historicoOk.current = true;

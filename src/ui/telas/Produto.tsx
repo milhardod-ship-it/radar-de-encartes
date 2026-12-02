@@ -3,18 +3,22 @@ import { PERFIL_VAZIO, fimDaOferta, melhorPreco } from '../../core/precos';
 import { similaresMaisBaratos } from '../../core/produtos';
 import { formatarKm } from '../../core/locais';
 import { formatarPorMedida, formatarReais, formatarTamanho } from '../../core/texto';
-import type { MercadoId, Oferta, Preco } from '../../core/tipos';
+import type { MercadoId, Oferta, Perfil, Preco, ProgramaId } from '../../core/tipos';
 import { MAPA_ENCARTES, PROGRAMAS, nomeMercado } from '../../dados';
 import { FotoProduto, LinhaProduto, Topo, dataCurta } from '../componentes';
 import { useApp } from '../contexto';
 import { Icone } from '../Icone';
 
+/** Todos os apps, clubes e cartões: a aba "Com app" mostra o preço de cada mercado com o programa dele. */
+const TODOS_PROGRAMAS: Perfil = { programas: Object.keys(PROGRAMAS) as ProgramaId[] };
+
 export function Produto({ id }: { id: string }) {
-  const { produtos, perfil, ofertas, lista, adicionar, mudarQuantidade, irPara, lojaPerto } = useApp();
+  const { produtos, perfil, ofertas, lista, adicionar, mudarQuantidade, lojaPerto, modoProduto, alternarPrograma, avisar } = useApp();
   const produto = produtos.get(id);
   const temApps = perfil.programas.length > 0;
-  const [modo, setModo] = useState<'todos' | 'meus'>(temApps ? 'meus' : 'todos');
-  const perfilUsado = modo === 'meus' ? perfil : PERFIL_VAZIO;
+  // Abre em "Com app" se a pessoa tocou no preço com app, ou se ela já marcou algum app no Perfil.
+  const [modo, setModo] = useState<'todos' | 'app'>(modoProduto ?? (temApps ? 'app' : 'todos'));
+  const perfilUsado = modo === 'app' ? TODOS_PROGRAMAS : PERFIL_VAZIO;
 
   const linhas = useMemo(() => {
     if (!produto) return [];
@@ -79,20 +83,13 @@ export function Produto({ id }: { id: string }) {
 
       <div>
         <div className="segmentado" role="group" aria-label="Qual preço mostrar">
-          <button aria-pressed={modo === 'todos'} onClick={() => setModo('todos')}>Preço para todos</button>
-          <button aria-pressed={modo === 'meus'} onClick={() => setModo('meus')}>Com meus apps</button>
+          <button aria-pressed={modo === 'todos'} onClick={() => setModo('todos')}>Sem app</button>
+          <button aria-pressed={modo === 'app'} onClick={() => setModo('app')}>Com app</button>
         </div>
         <p className="apoio" style={{ marginTop: 8 }}>
-          {modo === 'todos' ? (
-            'O que qualquer pessoa paga no caixa, sem app nem cartão.'
-          ) : temApps ? (
-            `Usando o que você marcou: ${perfil.programas.map((p) => PROGRAMAS[p].nome).join(', ')}.`
-          ) : (
-            <>
-              Você ainda não marcou nenhum app ou cartão.{' '}
-              <button className="filtro" style={{ height: 32 }} onClick={() => irPara('perfil')}>Marcar no perfil</button>
-            </>
-          )}
+          {modo === 'todos'
+            ? 'O que qualquer pessoa paga no caixa, sem app, clube nem cartão.'
+            : 'Preço usando o app, clube ou cartão de cada mercado. Toque em “Tenho esse app” para a sua lista usar esse preço.'}
         </p>
       </div>
 
@@ -121,11 +118,30 @@ export function Produto({ id }: { id: string }) {
                   <strong>Preço a confirmar:</strong> {oferta.duvida}.
                 </span>
               )}
-              {preco.condicao && <span className="chip com-app" style={{ alignSelf: 'flex-start' }}>{preco.condicao}</span>}
+              {preco.exige.length > 0 && (
+                <div className="linha" style={{ flexWrap: 'wrap', gap: 6 }}>
+                  <span className="chip com-app" style={{ whiteSpace: "normal" }}>com {preco.exige.map((x) => PROGRAMAS[x].nome).join(' + ')}</span>
+                  {preco.exige.every((x) => perfil.programas.includes(x)) ? (
+                    <span className="chip comparar">✓ você tem</span>
+                  ) : (
+                    <button
+                      className="filtro"
+                      style={{ height: 30, fontSize: 13 }}
+                      onClick={() => {
+                        for (const x of preco.exige) if (!perfil.programas.includes(x)) alternarPrograma(x);
+                        avisar('Anotado: sua lista vai usar o preço com esse app');
+                      }}
+                    >
+                      Tenho esse app
+                    </button>
+                  )}
+                </div>
+              )}
+              {preco.condicao && preco.exige.length === 0 && <span className="chip com-app" style={{ alignSelf: 'flex-start' }}>{preco.condicao}</span>}
               {extras.map((p, i) => (
-                <span key={i} className="apoio">
-                  {formatarReais(p.valor)} {p.condicao ?? `com ${p.exige.map((x) => PROGRAMAS[x].nome).join(' + ')}`}
-                </span>
+                <button key={i} className="preco-app" style={{ alignSelf: 'flex-start', cursor: 'pointer' }} onClick={() => setModo('app')}>
+                  <strong>{formatarReais(p.valor)}</strong> com {p.exige.map((x) => PROGRAMAS[x].nome).join(' + ') || p.condicao}
+                </button>
               ))}
               <span className="apoio">
                 {enc?.titulo} · até {dataCurta(fimDaOferta(oferta, MAPA_ENCARTES))}

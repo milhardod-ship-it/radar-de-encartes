@@ -104,36 +104,47 @@ export function LinhaProduto({ produto }: { produto: Produto }) {
   const { perfil, abrirProduto } = useApp();
   const melhor = melhorOfertaDoProduto(produto, perfil);
   const n = mercadosDistintos(produto);
-  const menorComApp = Math.min(...produto.ofertas.map((o) => menorPrecoPossivel(o)?.valor ?? Infinity));
+  // Menor preço com app/clube/cartão (de qualquer programa) e de qual mercado ele é.
+  let comApp: { valor: number; mercado: Oferta['mercado'] } | null = null;
+  for (const o of produto.ofertas) {
+    const p = menorPrecoPossivel(o);
+    if (p && p.exige.length > 0 && (!comApp || p.valor < comApp.valor)) comApp = { valor: p.valor, mercado: o.mercado };
+  }
+  const mostrarApp = comApp && (!melhor || comApp.valor < melhor.valor - 0.001);
   return (
-    <button className="cartao linha" onClick={() => abrirProduto(produto.id)}>
+    <button
+      className="cartao linha linha-produto"
+      // Tocar no preço com app abre o produto já na aba "Com app".
+      onClick={(e) => abrirProduto(produto.id, (e.target as HTMLElement).closest('.preco-app') ? 'app' : undefined)}
+    >
       <span className="miniatura">
         <FotoProduto src={produto.imagem} categoria={produto.categoria} tamanhoIcone={28} />
       </span>
-      <span className="cresce" style={{ display: 'flex', flexDirection: 'column', gap: 3 }}>
+      <span className="cresce" style={{ display: 'flex', flexDirection: 'column', gap: 3, minWidth: 0 }}>
         <span style={{ fontWeight: 600 }}>{produto.nome}</span>
         <span className="apoio">{descricaoCurta(produto)}</span>
         {n > 1 && <span className="chip comparar" style={{ alignSelf: 'flex-start' }}>compare em {n} mercados</span>}
-      </span>
-      {!melhor && Number.isFinite(menorComApp) && (
-        <span style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 3 }}>
-          <span className="numero" style={{ fontSize: 17 }}>{formatarReais(menorComApp)}</span>
-          <span className="chip com-app">só com clube/app</span>
-        </span>
-      )}
-      {melhor && (
-        <span style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 3 }}>
-          <span className="numero" style={{ fontSize: 17 }}>{formatarReais(melhor.valor)}</span>
-          <span className="apoio" style={{ fontSize: 12 }}>{formatarPorMedida(melhor.valor, produto.tamanho)}</span>
-          <span className={melhor.comApp ? 'chip com-app' : 'chip'}>
-            {nomeMercado(melhor.oferta.mercado)}
-            {melhor.comApp ? ' · app' : ''}
+        {mostrarApp && (
+          <span className="preco-app" style={{ alignSelf: 'flex-start' }}>
+            <strong>{formatarReais(comApp!.valor)}</strong> com app
+            {(!melhor || melhor.oferta.mercado !== comApp!.mercado) && ` · ${nomeMercado(comApp!.mercado)}`}
           </span>
-          {!melhor.comApp && menorComApp < melhor.valor - 0.001 && (
-            <span className="apoio" style={{ fontSize: 12 }}>{formatarReais(menorComApp)} com app</span>
-          )}
-        </span>
-      )}
+        )}
+      </span>
+      <span style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 3, flexShrink: 0 }}>
+        {melhor ? (
+          <>
+            <span className="numero" style={{ fontSize: 17 }}>{formatarReais(melhor.valor)}</span>
+            <span className="apoio" style={{ fontSize: 12 }}>{formatarPorMedida(melhor.valor, produto.tamanho)}</span>
+            <span className={melhor.comApp ? 'chip com-app' : 'chip'}>
+              {nomeMercado(melhor.oferta.mercado)}
+              {melhor.comApp ? ' · app' : ''}
+            </span>
+          </>
+        ) : (
+          <span className="apoio" style={{ fontSize: 12, textAlign: 'right' }}>sem preço<br />para todos</span>
+        )}
+      </span>
     </button>
   );
 }
