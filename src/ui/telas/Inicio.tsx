@@ -5,12 +5,12 @@
 // 4. onde a diferença de preço entre mercados é maior (o que o app faz de único).
 import { useMemo, useState } from 'react';
 import { calcularLista } from '../../core/lista';
-import { descontoPercentual, ehSoHoje, precoParaTodos } from '../../core/precos';
+import { PERFIL_VAZIO, descontoPercentual, ehSoHoje, precoParaTodos } from '../../core/precos';
 import { mercadosDistintos, type Produto } from '../../core/produtos';
 import { formatarReais } from '../../core/texto';
 import { CATEGORIAS, type Oferta } from '../../core/tipos';
 import { MAPA_ENCARTES, nomeMercado } from '../../dados';
-import { CartaoOferta, LinhaProduto, Topo, dataCurta } from '../componentes';
+import { CartaoOferta, LinhaProduto, Topo, comparacaoEntreMercados, dataCurta } from '../componentes';
 import { useApp } from '../contexto';
 import { Icone, IconeCategoria } from '../Icone';
 import { ChipRegiao } from '../Regiao';
@@ -45,20 +45,6 @@ function variadas<T extends { o: Oferta }>(lista: T[], limite: number): T[] {
   return escolhidas;
 }
 
-/** Diferença entre o mercado mais caro e o mais barato (preço para todos), por produto. */
-function diferencaEntreMercados(p: Produto): { barato: Oferta; valor: number; aMais: number } | null {
-  const porMercado = new Map<string, { o: Oferta; v: number }>();
-  for (const o of p.ofertas) {
-    const v = precoParaTodos(o)?.valor;
-    if (v == null) continue;
-    const atual = porMercado.get(o.mercado);
-    if (!atual || v < atual.v) porMercado.set(o.mercado, { o, v });
-  }
-  if (porMercado.size < 2) return null;
-  const ordem = [...porMercado.values()].sort((a, b) => a.v - b.v);
-  return { barato: ordem[0].o, valor: ordem[0].v, aMais: ordem[ordem.length - 1].v - ordem[0].v };
-}
-
 export function Inicio() {
   const { hoje, ofertas, produtos, irPara, lista, perfil } = useApp();
   const [todasDeHoje, setTodasDeHoje] = useState(false);
@@ -89,7 +75,7 @@ export function Inicio() {
   const maioresDiferencas = useMemo(() => {
     const vistos = new Set<string>();
     return comparaveis
-      .map((p) => ({ p, d: diferencaEntreMercados(p) }))
+      .map((p) => ({ p, d: comparacaoEntreMercados(p, PERFIL_VAZIO) }))
       .filter((x): x is { p: Produto; d: NonNullable<typeof x.d> } => !!x.d && x.d.aMais >= 1 && x.d.aMais / x.d.valor <= 0.6)
       .sort((a, b) => b.d.aMais / b.d.valor - a.d.aMais / a.d.valor)
       .filter((x) => {
@@ -187,13 +173,8 @@ export function Inicio() {
         <section className="secao">
           <h2 className="titulo-secao">Escolher o mercado faz diferença</h2>
           <p className="apoio">O mesmo produto, com a maior diferença de preço entre os mercados hoje.</p>
-          {maioresDiferencas.map(({ p, d }) => (
-            <div key={p.id} className="com-selo">
-              <LinhaProduto produto={p} />
-              <span className="selo-diferenca">
-                até {formatarReais(d.aMais)} mais caro fora do {nomeMercado(d.barato.mercado)}
-              </span>
-            </div>
+          {maioresDiferencas.map(({ p }) => (
+            <LinhaProduto key={p.id} produto={p} />
           ))}
           <button className="botao bloco" onClick={() => irPara('buscar', { categoria: null })}>
             Ver os {comparaveis.length} produtos que dá para comparar

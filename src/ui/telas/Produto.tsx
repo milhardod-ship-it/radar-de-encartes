@@ -96,7 +96,8 @@ export function Produto({ id }: { id: string }) {
       <section className="secao">
         {linhas.map(({ oferta, preco }) => {
           const melhor = preco.valor === menor && linhas.length > 1;
-          const extras = oferta.precos.filter((p) => p.valor < preco.valor - 0.001);
+          // Os outros preços da mesma oferta (sem app e cada nível de app/cartão), para ver tudo num lugar só.
+          const extras = oferta.precos.filter((p) => p !== preco && Math.abs(p.valor - preco.valor) > 0.001).sort((a, b) => b.valor - a.valor);
           const enc = MAPA_ENCARTES.get(oferta.encarte);
           return (
             <article
@@ -138,11 +139,19 @@ export function Produto({ id }: { id: string }) {
                 </div>
               )}
               {preco.condicao && preco.exige.length === 0 && <span className="chip com-app" style={{ alignSelf: 'flex-start' }}>{preco.condicao}</span>}
-              {extras.map((p, i) => (
-                <button key={i} className="preco-app" style={{ alignSelf: 'flex-start', cursor: 'pointer' }} onClick={() => setModo('app')}>
-                  <strong>{formatarReais(p.valor)}</strong> com {p.exige.map((x) => PROGRAMAS[x].nome).join(' + ') || p.condicao}
-                </button>
-              ))}
+              {extras.length > 0 && (
+                <div className="escada-precos">
+                  {extras.map((p, i) =>
+                    p.exige.length === 0 ? (
+                      <span key={i}>Sem app: <strong>{formatarReais(p.valor)}</strong></span>
+                    ) : (
+                      <button key={i} className="preco-app" style={{ alignSelf: 'flex-start', cursor: 'pointer', whiteSpace: 'normal', textAlign: 'left' }} onClick={() => setModo('app')}>
+                        <span><strong>{formatarReais(p.valor)}</strong> com {p.exige.map((x) => PROGRAMAS[x].nome).join(' + ')}</span>
+                      </button>
+                    ),
+                  )}
+                </div>
+              )}
               <span className="apoio">
                 {enc?.titulo} · até {dataCurta(fimDaOferta(oferta, MAPA_ENCARTES))}
                 {enc && enc.lojas.length > 0 ? ` · ${enc.lojas.length} lojas` : ''}

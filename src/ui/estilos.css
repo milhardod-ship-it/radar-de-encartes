@@ -249,3 +249,9 @@ button.link { border: 0; background: none; padding: 6px 0; font: inherit; font-w
 /* Preço com app na linha do produto (02/12): etiqueta amarela tocável, abre o produto na aba "Com app". */
 .preco-app { display: inline-flex; align-items: center; gap: 4px; background: #fff1d6; color: #7a4a00; border: 1px solid #f2d28f; border-radius: 999px; padding: 3px 10px; font-size: 12px; white-space: nowrap; }
 .preco-app strong { font-size: 13px; }
+/* Linha de produto padrão (02/12): conteúdo em cima, faixa de decisão embaixo. */
+button.cartao.linha-produto { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.faixa { display: block; padding: 8px 14px; font-size: 13px; line-height: 1.35; border-top: 1px solid var(--borda); }
+.faixa-comparar { background: var(--bom-claro); color: var(--bom); border-top-color: #bfe3cf; }
+.faixa-desconto { background: var(--amarelo-claro); color: var(--amarelo-texto); border-top-color: var(--amarelo-borda); }
+.escada-precos { display: flex; flex-direction: column; gap: 6px; padding: 8px 0 2px; border-top: 1px dashed var(--borda-forte); font-size: 14px; color: var(--tinta); }
