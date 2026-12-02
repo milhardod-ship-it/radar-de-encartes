@@ -1,0 +1,216 @@
+{
+ "geradoEm": "2026-12-02",
+ "erros": [],
+ "alertas": [
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "whisky__jim-beam__1000ml",
+   "ofertas": [
+    "dom-ia-364#2193",
+    "mundial-site-2026-12-02#23"
+   ],
+   "detalhe": "Whisky Vários Tipos Jim Beam: R$ 79,90 (dom) × R$ 129,90 (mundial)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "mortadela-defumada__sadia__1000g",
+   "ofertas": [
+    "assai-ia-38481#1846",
+    "mundial-site-2026-12-02#209"
+   ],
+   "detalhe": "Mortadela Defumada Sadia: R$ 12,90 (assai) × R$ 21,50 (mundial)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "waffle__waaw__210g",
+   "ofertas": [
+    "guanabara-ia-2026-11-26#2672",
+    "mundial-site-2026-12-02#288"
+   ],
+   "detalhe": "Waffle Tipo Americano !waaw!: R$ 7,90 (guanabara) × R$ 12,90 (mundial)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "limpador-cloro-ativo__uau__500ml",
+   "ofertas": [
+    "mundial-site-2026-12-02#353",
+    "prezunic-encarte-8c6576b0-e267#1070"
+   ],
+   "detalhe": "Limpador Cloro Ativo Uau: R$ 5,99 (mundial) × R$ 12,99 (prezunic)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "manga-palmer__sem-marca__1000g",
+   "ofertas": [
+    "assai-ia-176697-538#1640",
+    "mundial-site-2026-12-02#358"
+   ],
+   "detalhe": "Manga Palmer : R$ 3,99 (assai) × R$ 6,45 (mundial)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "bolo__ana-maria__70g",
+   "ofertas": [
+    "dom-ia-364#2137",
+    "mundial-site-2026-12-02#394"
+   ],
+   "detalhe": "Bolo Ana Maria: R$ 2,99 (dom) × R$ 4,98 (mundial)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "biscoito-recheado__trakinas__126g",
+   "ofertas": [
+    "dom-ia-386#2521",
+    "prezunic-encarte-8c6576b0-e267#1087"
+   ],
+   "detalhe": "Biscoito Recheado Trakinas: R$ 2,49 (dom) × R$ 4,19 (prezunic)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "abacaxi__sem-marca__sem-tamanho",
+   "ofertas": [
+    "atacadao-folheto-1K-q5-vLpmV-31MiIlzBLVhfDXZeoc7fc#682",
+    "dom-ia-368#2273"
+   ],
+   "detalhe": "Abacaxi : R$ 4,99 (atacadao) × R$ 9,99 (dom)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "achocolatado__nescau__350g",
+   "ofertas": [
+    "atacadao-folheto-1PKbTVZKGKi6VU3r7bubQaaflwf8RiKKE#752",
+    "prezunic-encarte-fffc2168-dfca#1480"
+   ],
+   "detalhe": "Achocolatado em Pó Nescau: R$ 9,99 (atacadao) × R$ 16,99 (prezunic)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "margarina__claybom__500g",
+   "ofertas": [
+    "atacadao-folheto-1jfWFiMwsB4UyqdNTE_DT4sbUuIPKkTPx#887",
+    "prezunic-encarte-fffc2168-dfca#1408"
+   ],
+   "detalhe": "Margarina Claybom: R$ 2,99 (atacadao) × R$ 6,99 (prezunic)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "whisky__johnnie-walker__1000ml",
+   "ofertas": [
+    "atacadao-folheto-1jfWFiMwsB4UyqdNTE_DT4sbUuIPKkTPx#892",
+    "guanabara-ia-2026-11-26#2777"
+   ],
+   "detalhe": "Whisky Johnnie Walker: R$ 79,90 (atacadao) × R$ 139,90 (guanabara)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "waffle__mr-bey__180g",
+   "ofertas": [
+    "assai-ia-176697-538#1677",
+    "prezunic-encarte-653274e2-af45#1046"
+   ],
+   "detalhe": "Waffle Mr. Bey: R$ 7,49 (assai) × R$ 12,99 (prezunic)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "bombom__garoto__220g",
+   "ofertas": [
+    "dom-ia-364#2067",
+    "prezunic-encarte-8c6576b0-e267#1093"
+   ],
+   "detalhe": "Bombom Sortido Garoto: R$ 9,79 (dom) × R$ 17,99 (prezunic)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "iogurte-liquido__itambe__1150g",
+   "ofertas": [
+    "dom-ia-364#2140",
+    "prezunic-encarte-8c6576b0-e267#1123"
+   ],
+   "detalhe": "Iogurte Líquido Itambé: R$ 10,99 (dom) × R$ 17,90 (prezunic)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "absorvente-gel__intimus__32un",
+   "ofertas": [
+    "dom-ia-382#2465",
+    "prezunic-encarte-8c6576b0-e267#1138"
+   ],
+   "detalhe": "Absorvente Gel Intimus: R$ 12,99 (dom) × R$ 21,49 (prezunic)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "coracao-frango__perdigao__500g",
+   "ofertas": [
+    "guanabara-ia-2026-11-26#2689",
+    "prezunic-encarte-9f34d0a6-39f5#1189"
+   ],
+   "detalhe": "Coração de Frango Na Brasa Perdigão: R$ 19,98 (guanabara) × R$ 34,99 (prezunic)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "doce-leite__italac__350g",
+   "ofertas": [
+    "dom-ia-364#2068",
+    "prezunic-encarte-9f34d0a6-39f5#1252"
+   ],
+   "detalhe": "Doce de Leite Italac: R$ 7,99 (dom) × R$ 13,99 (prezunic)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "azeitona-verde__vale-fertil__120g",
+   "ofertas": [
+    "assai-ia-176547-538#1557",
+    "prezunic-encarte-9f34d0a6-39f5#1282"
+   ],
+   "detalhe": "Azeitona Verde Vale Fértil: R$ 5,49 (assai) × R$ 10,99 (prezunic)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "creme-dental__sensodyne__90g",
+   "ofertas": [
+    "dom-ia-364#2230",
+    "prezunic-encarte-9f34d0a6-39f5#1308"
+   ],
+   "detalhe": "Creme Dental Sensodyne: R$ 9,98 (dom) × R$ 17,49 (prezunic)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "shampoo__dove__350ml",
+   "ofertas": [
+    "dom-ia-382#2353",
+    "prezunic-encarte-9f34d0a6-39f5#1315"
+   ],
+   "detalhe": "Shampoo Dove: R$ 19,98 (dom) × R$ 33,99 (prezunic)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "banana-prata__sem-marca__1000g",
+   "ofertas": [
+    "assai-ia-176697-538#1644",
+    "prezunic-encarte-fffc2168-dfca#1423"
+   ],
+   "detalhe": "Banana-prata : R$ 5,90 (assai) × R$ 9,99 (prezunic)"
+  }
+ ]
+}

@@ -1,9 +1,10 @@
 import { useMemo, useState } from 'react';
 import { PERFIL_VAZIO, fimDaOferta, melhorPreco } from '../../core/precos';
 import { similaresMaisBaratos } from '../../core/produtos';
+import { precosPorMercado } from '../../core/resumo';
 import { formatarKm } from '../../core/locais';
 import { formatarPorMedida, formatarReais, formatarTamanho } from '../../core/texto';
-import type { MercadoId, Oferta, Perfil, Preco, ProgramaId } from '../../core/tipos';
+import type { Perfil, ProgramaId } from '../../core/tipos';
 import { MAPA_ENCARTES, PROGRAMAS, nomeMercado } from '../../dados';
 import { FotoProduto, LinhaProduto, Topo, dataCurta } from '../componentes';
 import { useApp } from '../contexto';
@@ -20,17 +21,8 @@ export function Produto({ id }: { id: string }) {
   const [modo, setModo] = useState<'todos' | 'app'>(modoProduto ?? (temApps ? 'app' : 'todos'));
   const perfilUsado = modo === 'app' ? TODOS_PROGRAMAS : PERFIL_VAZIO;
 
-  const linhas = useMemo(() => {
-    if (!produto) return [];
-    const porMercado = new Map<MercadoId, { oferta: Oferta; preco: Preco }>();
-    for (const o of produto.ofertas) {
-      const preco = melhorPreco(o, perfilUsado);
-      if (!preco) continue;
-      const atual = porMercado.get(o.mercado);
-      if (!atual || preco.valor < atual.preco.valor) porMercado.set(o.mercado, { oferta: o, preco });
-    }
-    return [...porMercado.values()].sort((a, b) => a.preco.valor - b.preco.valor);
-  }, [produto, perfilUsado]);
+  // Mesma conta da linha do produto (core/resumo): um preço por mercado, do mais barato ao mais caro.
+  const linhas = useMemo(() => (produto ? precosPorMercado(produto, perfilUsado) : []), [produto, perfilUsado]);
 
   const similares = useMemo(
     () => (produto ? similaresMaisBaratos(produto, produtos.values(), perfilUsado) : []),
@@ -94,7 +86,7 @@ export function Produto({ id }: { id: string }) {
       </div>
 
       <section className="secao">
-        {linhas.map(({ oferta, preco }) => {
+        {linhas.map(({ oferta, preco, outras }) => {
           const melhor = preco.valor === menor && linhas.length > 1;
           // Os outros preços da mesma oferta (sem app e cada nível de app/cartão), para ver tudo num lugar só.
           const extras = oferta.precos.filter((p) => p !== preco && Math.abs(p.valor - preco.valor) > 0.001).sort((a, b) => b.valor - a.valor);
@@ -165,6 +157,18 @@ export function Produto({ id }: { id: string }) {
                 ) : null;
               })()}
               {oferta.limite && <span className="apoio">{oferta.limite}</span>}
+              {outras.length > 0 && (
+                <div className="escada-precos">
+                  <span className="apoio">Em outros encartes deste mercado:</span>
+                  {outras.map((x) => (
+                    <span key={x.oferta.id} style={{ fontSize: 14 }}>
+                      <strong>{formatarReais(x.preco.valor)}</strong>
+                      {x.preco.exige.length > 0 ? ` com ${x.preco.exige.map((e) => PROGRAMAS[e].nome).join(' + ')}` : ''} ·{' '}
+                      {MAPA_ENCARTES.get(x.oferta.encarte)?.titulo} · até {dataCurta(fimDaOferta(x.oferta, MAPA_ENCARTES))}
+                    </span>
+                  ))}
+                </div>
+              )}
               <span className="apoio" style={{ fontSize: 12 }}>No encarte: “{oferta.original}”</span>
             </article>
           );

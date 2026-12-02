@@ -46,9 +46,11 @@ export function extrairTamanho(texto: string): { tamanho: Tamanho | null; porKg:
   const simples = t.match(/(\d+(?:\.\d+)?)\s*(kg|g|ml|litros|litro|l)\b/);
   if (simples) {
     const f = FATOR[simples[2]];
-    // "Cerveja 350ml Pack c/18 unidades" → 18 × 350 ml
-    const pack = t.match(/\bpack\s*(?:c|com)?\s*(\d+)\b/);
-    if (pack) return { tamanho: { valor: arred(Number(pack[1]) * numero(simples[1]) * f.fator), unidade: f.unidade }, porKg: false };
+    // "Cerveja 350ml Pack c/18 unidades" → 18 × 350 ml; "Lata 473ml c/12 Unids." → 12 × 473 ml (02/12: o pack
+    // de 12 estava sendo comparado com a lata avulsa).
+    const pack = t.match(/\bpack\s*(?:c|com)?\s*(\d+)\b/) ?? t.match(/\b(?:c|com)\s*(\d+)\s*(?:unidades|unids|unid|un)\b/);
+    if (pack && Number(pack[1]) > 1)
+      return { tamanho: { valor: arred(Number(pack[1]) * numero(simples[1]) * f.fator), unidade: f.unidade }, porKg: false };
     return { tamanho: { valor: arred(numero(simples[1]) * f.fator), unidade: f.unidade }, porKg: false };
   }
 

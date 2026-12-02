@@ -120,6 +120,19 @@ Carro-chefe: **lista de compras** (total por mercado, melhor mercado, quando val
   junção automática. O importador gera `data/juncoes-sugestoes.json` (mesma marca+tamanho, ainda separados; e os já
   juntos com nomes diferentes), carregado só no painel.
 
+## Preços na tela: fonte única e auditoria (02/12)
+- `src/core/resumo.ts` é a ÚNICA conta dos preços de um produto: `precosPorMercado` (tela do produto: 1 preço por
+  mercado + `outras` ofertas do mesmo mercado com preço diferente) e `resumoLinha` (linha: menor preço com app, preço
+  sem app, faixa de comparação em R$, desconto "de" sobre o preço sem app). A UI não calcula preço por conta própria.
+- Linha do produto (decisão do dono): mostra o MENOR preço possível; se for com app, número em âmbar + "COM APP" e
+  linha discreta "Sem app: R$ X no mercado". Percentual nunca aparece (só ordena). Lista continua pelo Perfil.
+- `src/core/auditoria.ts`, rodando no importador: oferta com erro (preço ≤0, app mais caro que sem app, "de" ≤ "por")
+  sai do app; `separarConflitos` separa produto com 2 preços no MESMO encarte (variações que o nome não separou) e
+  preço 2,2× fora da mediana (kit/pack junto com avulso); alertas (diferença >1,6×) em `data/auditoria.json`.
+  Juntar no painel (`juncoes.json`) libera a comparação. Pack "473ml c/12 Unids." vira 12×473 ml.
+- `tests/consistencia.test.ts` roda com os dados reais em todos os dias com encarte: linha = tela do produto, todo
+  preço das vitrines aparece na tela do produto, sem erros de auditoria. Se falhar, o build não vai ao ar.
+
 ## Fotos dos produtos
 - Só o Mundial publica foto. `npm run fotos` (no robô de coleta, antes de importar) baixa cada foto nova, tira o fundo
   branco que encosta na borda (ImageMagick floodfill, fuzz 8%), corta a sobra e centraliza em 256×256 transparente →

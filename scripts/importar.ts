@@ -13,6 +13,7 @@ import type { ColetaAtacadao } from '../src/coleta/atacadao';
 import type { ColetaGuanabara } from '../src/coleta/guanabara';
 import type { ColetaPrezunic } from '../src/coleta/prezunic';
 import type { ColetaMundial } from '../src/coleta/mundial';
+import { auditar, separarConflitos } from '../src/core/auditoria';
 import { aplicarJuncoes, assinatura, etiquetaTamanho, idProduto, palavrasDoProduto, unificarProdutos, type Juncoes } from '../src/core/canonico';
 import { normalizar } from '../src/core/texto';
 import { categorizar } from '../src/core/categorias';
@@ -479,6 +480,19 @@ ofertas = unificarProdutos(ofertas);
 // Decisões do dono no painel ("são o mesmo" / "são diferentes") vêm por cima da regra automática.
 const juncoes: Juncoes = existsSync(join(RAIZ, 'data/juncoes.json')) ? ler('data/juncoes.json') : { juntar: [], diferentes: [] };
 ofertas = aplicarJuncoes(ofertas, juncoes);
+// Trava contra comparação errada (core/auditoria): produtos que se contradizem são separados.
+const assinaturasJuntadas = new Set(juncoes.juntar.flat());
+const confirmados = new Set(ofertas.filter((o) => assinaturasJuntadas.has(assinatura(o))).map((o) => o.produto));
+const separadas = separarConflitos(ofertas, confirmados);
+const nSeparadas = separadas.filter((o, i) => o.produto !== ofertas[i].produto).length;
+ofertas = separadas;
+// Auditoria: oferta com erro (preço impossível) NÃO entra no app; alertas ficam em data/auditoria.json.
+const auditoria = auditar(ofertas);
+const comErro = new Set(auditoria.erros.flatMap((a) => a.ofertas));
+ofertas = ofertas.filter((o) => !comErro.has(o.id));
+writeFileSync(join(RAIZ, 'data/auditoria.json'), JSON.stringify({ geradoEm: new Date().toISOString().slice(0, 10), ...auditoria }, null, 1) + '\n');
+console.log(`Auditoria: ${auditoria.erros.length} erro(s) (ofertas retiradas), ${auditoria.alertas.length} alerta(s), ${nSeparadas} oferta(s) separadas por conflito`);
+for (const a of auditoria.erros) console.log(`  ERRO ${a.regra}: ${a.detalhe}`);
 const depois = new Set(ofertas.map((o) => o.produto)).size;
 
 // ---------------------------------------------------------------- Saída

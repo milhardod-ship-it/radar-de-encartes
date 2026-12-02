@@ -1,6 +1,7 @@
 import { useState, type ReactNode } from 'react';
-import { PERFIL_VAZIO, melhorPreco, menorPrecoPossivel } from '../core/precos';
+import { melhorPreco } from '../core/precos';
 import { type Produto } from '../core/produtos';
+import { resumoLinha } from '../core/resumo';
 import { formatarPorMedida, formatarReais, formatarTamanho } from '../core/texto';
 import type { Categoria, Oferta, Perfil } from '../core/tipos';
 import { PROGRAMAS, nomeMercado } from '../dados';
@@ -102,27 +103,11 @@ export function Topo({ titulo, subtitulo, marca, voltar, children }: { titulo?: 
 /** Todos os apps, clubes e cartões: a vitrine mostra o menor preço possível (com app, avisando). Decisão do dono, 02/12. */
 export const TODOS_PROGRAMAS: Perfil = { programas: Object.keys(PROGRAMAS) as Perfil['programas'] };
 
-/**
- * Comparação entre mercados pelo menor preço de cada um (com app, se houver): o mais barato e quanto os outros
- * cobram a mais. `comApp` diz se o preço vencedor exige app/clube/cartão.
- */
+/** Comparação entre mercados (menor preço possível de cada um). Vem de core/resumo, a mesma conta da tela do produto. */
 export function comparacaoEntreMercados(p: Produto): { mercado: Oferta['mercado']; valor: number; comApp: boolean; aMais: number; outros: Oferta['mercado'][] } | null {
-  const porMercado = new Map<Oferta['mercado'], { v: number; app: boolean }>();
-  for (const o of p.ofertas) {
-    const preco = menorPrecoPossivel(o);
-    if (!preco) continue;
-    const atual = porMercado.get(o.mercado);
-    if (!atual || preco.valor < atual.v) porMercado.set(o.mercado, { v: preco.valor, app: preco.exige.length > 0 });
-  }
-  if (porMercado.size < 2) return null;
-  const ordem = [...porMercado.entries()].sort((a, b) => a[1].v - b[1].v);
-  return {
-    mercado: ordem[0][0],
-    valor: ordem[0][1].v,
-    comApp: ordem[0][1].app,
-    aMais: ordem[ordem.length - 1][1].v - ordem[0][1].v,
-    outros: ordem.slice(1).map(([m]) => m),
-  };
+  const r = resumoLinha(p, TODOS_PROGRAMAS);
+  if (!r.comparacao || !r.melhor) return null;
+  return { mercado: r.melhor.mercado, valor: r.melhor.preco.valor, comApp: r.melhorComApp, aMais: r.comparacao.aMais, outros: r.comparacao.outros };
 }
 
 /**
@@ -130,21 +115,21 @@ export function comparacaoEntreMercados(p: Produto): { mercado: Oferta['mercado'
  * em cima, nome + MENOR preço (com app, se for o caso, marcado em âmbar com "com app") e o mercado;
  * embaixo, uma faixa: verde = comparação entre mercados em R$; amarela = desconto do encarte em R$.
  * Quando o menor preço é com app, uma linha discreta mostra o preço sem app (tocar nela abre a aba "Sem app").
+ * Todos os números vêm de resumoLinha (core/resumo.ts), a mesma fonte da tela do produto.
  */
 export function LinhaProduto({ produto }: { produto: Produto }) {
   const { abrirProduto } = useApp();
-  const melhor = melhorOfertaDoProduto(produto, TODOS_PROGRAMAS);
-  const semApp = melhorOfertaDoProduto(produto, PERFIL_VAZIO);
-  const mostrarSemApp = melhor?.comApp && semApp;
-  const comp = comparacaoEntreMercados(produto);
-  const economiaDesconto = melhor?.oferta.precoDe && melhor.oferta.precoDe > melhor.valor ? melhor.oferta.precoDe - melhor.valor : 0;
+  const r = resumoLinha(produto, TODOS_PROGRAMAS);
+  const melhor = r.melhor;
+  const comp = r.comparacao;
+  const mostrarSemApp = r.melhorComApp && r.semApp;
   const outros = comp ? (comp.outros.length === 1 ? `no ${nomeMercado(comp.outros[0])}` : `nos outros ${comp.outros.length} mercados`) : '';
 
   return (
     <button
       className="cartao linha-produto"
       onClick={(e) =>
-        abrirProduto(produto.id, (e.target as HTMLElement).closest('.linha-sem-app') ? 'todos' : melhor?.comApp ? 'app' : 'todos')
+        abrirProduto(produto.id, (e.target as HTMLElement).closest('.linha-sem-app') ? 'todos' : r.melhorComApp ? 'app' : 'todos')
       }
     >
       <span className="linha" style={{ padding: 14, alignItems: 'center' }}>
@@ -156,42 +141,39 @@ export function LinhaProduto({ produto }: { produto: Produto }) {
           <span className="apoio">{descricaoCurta(produto)}</span>
           {mostrarSemApp && (
             <span className="apoio linha-sem-app">
-              Sem app: {formatarReais(semApp!.valor)} no {nomeMercado(semApp!.oferta.mercado)}
+              Sem app: {formatarReais(r.semApp!.preco.valor)} no {nomeMercado(r.semApp!.mercado)}
             </span>
           )}
         </span>
         <span style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 3, flexShrink: 0 }}>
           {melhor && (
             <>
-              {melhor.oferta.precoDe && melhor.oferta.precoDe > melhor.valor && (
-                <span className="preco-de" style={{ fontSize: 12 }}>{formatarReais(melhor.oferta.precoDe)}</span>
-              )}
-              <span className={melhor.comApp ? 'numero valor-app' : 'numero'} style={{ fontSize: 18 }}>{formatarReais(melhor.valor)}</span>
-              {melhor.comApp ? (
+              {r.economiaDesconto > 0 && <span className="preco-de" style={{ fontSize: 12 }}>{formatarReais(melhor.oferta.precoDe!)}</span>}
+              <span className={r.melhorComApp ? 'numero valor-app' : 'numero'} style={{ fontSize: 18 }}>{formatarReais(melhor.preco.valor)}</span>
+              {r.melhorComApp ? (
                 <span className="etiqueta-app">com app</span>
               ) : (
-                <span className="apoio" style={{ fontSize: 12 }}>{formatarPorMedida(melhor.valor, produto.tamanho)}</span>
+                <span className="apoio" style={{ fontSize: 12 }}>{formatarPorMedida(melhor.preco.valor, produto.tamanho)}</span>
               )}
-              <span className={melhor.comApp ? 'chip com-app' : 'chip'}>{nomeMercado(melhor.oferta.mercado)}</span>
+              <span className={r.melhorComApp ? 'chip com-app' : 'chip'}>{nomeMercado(melhor.mercado)}</span>
             </>
           )}
         </span>
       </span>
-      {comp ? (
+      {comp && melhor ? (
         <span className="faixa faixa-comparar">
           {comp.aMais >= 0.01 ? (
             <>
-              No <strong>{nomeMercado(comp.mercado)}</strong>
-              {comp.comApp ? ' (com app)' : ''} sai até <strong>{formatarReais(comp.aMais)}</strong> mais barato que {outros}
+              No <strong>{nomeMercado(melhor.mercado)}</strong>
+              {r.melhorComApp ? ' (com app)' : ''} sai até <strong>{formatarReais(comp.aMais)}</strong> mais barato que {outros}
             </>
           ) : (
             <>Mesmo preço em {comp.outros.length + 1} mercados</>
           )}
         </span>
-      ) : economiaDesconto >= 0.5 ? (
+      ) : r.economiaDesconto >= 0.5 && melhor ? (
         <span className="faixa faixa-desconto">
-          <strong>{formatarReais(economiaDesconto)} a menos</strong> no encarte do {nomeMercado(melhor!.oferta.mercado)}
-          {melhor!.comApp ? ' (com app)' : ''} · só nele hoje
+          <strong>{formatarReais(r.economiaDesconto)} a menos</strong> no encarte do {nomeMercado(melhor.mercado)} · só nele hoje
         </span>
       ) : null}
     </button>
