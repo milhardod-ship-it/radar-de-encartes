@@ -56,20 +56,20 @@ async function lerComReaproveitamento(
   cliente: ReturnType<typeof criarCliente>,
   arq: string,
   contexto: string,
-): Promise<{ itens: ItemLido[]; validade: { inicio: string; fim: string } | null; custo: number; reaproveitada: boolean; info: string }> {
+): Promise<{ itens: ItemLido[]; validade: { inicio: string; fim: string } | null; lojas: string[]; custo: number; reaproveitada: boolean; info: string }> {
   const img = readFileSync(arq);
   const hash = createHash('sha256').update(img).digest('hex').slice(0, 32);
   const cache = join(LEITURAS, `${hash}.json`);
   if (existsSync(cache)) {
     const c = JSON.parse(readFileSync(cache, 'utf8'));
-    return { itens: c.itens, validade: c.validade ?? null, custo: 0, reaproveitada: true, info: `reaproveitada (lida antes por ${c.modelo})` };
+    return { itens: c.itens, validade: c.validade ?? null, lojas: c.lojas ?? [], custo: 0, reaproveitada: true, info: `reaproveitada (lida antes por ${c.modelo})` };
   }
   const r = await lerPagina(cliente, img, 'image/jpeg', contexto, modelo);
   if (!TESTE) {
     mkdirSync(LEITURAS, { recursive: true });
-    writeFileSync(cache, JSON.stringify({ modelo, lidaEm: hojeRio, validade: r.validade, itens: r.itens }, null, 1) + '\n');
+    writeFileSync(cache, JSON.stringify({ modelo, lidaEm: hojeRio, validade: r.validade, lojas: r.lojas, itens: r.itens }, null, 1) + '\n');
   }
-  return { itens: r.itens, validade: r.validade, custo: r.custoUS, reaproveitada: false, info: `${r.tokensEntrada} + ${r.tokensSaida} tokens · US$ ${r.custoUS.toFixed(4)}` };
+  return { itens: r.itens, validade: r.validade, lojas: r.lojas ?? [], custo: r.custoUS, reaproveitada: false, info: `${r.tokensEntrada} + ${r.tokensSaida} tokens · US$ ${r.custoUS.toFixed(4)}` };
 }
 
 function jaExiste(mercado: string, inicio: string, fim: string): string | null {
@@ -459,7 +459,8 @@ async function recebidos(cliente: ReturnType<typeof criarCliente>, gastoAte: num
   for (const d of pastas) {
     const id = `recebido-${d.name}`;
     if (existsSync(join(CURADORIA, `${id}.json`)) && !TESTE) continue;
-    const info = JSON.parse(readFileSync(join(RECEBIDOS, d.name, 'info.json'), 'utf8')) as { mercado: string; loja?: string; endereco?: string };
+    const info = JSON.parse(readFileSync(join(RECEBIDOS, d.name, 'info.json'), 'utf8')) as { mercado: string; loja?: string; endereco?: string; todaRede?: boolean };
+    const lojasLidas = new Set<string>();
     const nomeMercado = ({ supermarket: 'Supermarket', assai: 'Assaí', zonasul: 'Zona Sul' } as Record<string, string>)[info.mercado] ?? info.mercado;
     const arquivos = readdirSync(join(RECEBIDOS, d.name)).filter((f) => /\.(jpe?g|png|webp|pdf)$/i.test(f)).sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
     if (!arquivos.length) { console.log(`  ${d.name}: sem fotos nem PDF; pulei`); continue; }
@@ -491,10 +492,11 @@ async function recebidos(cliente: ReturnType<typeof criarCliente>, gastoAte: num
           arq,
           `Encarte do supermercado ${nomeMercado}${loja ? ` (loja ${loja})` : ''}, no Rio de Janeiro. Página ${i + 1} de ${paginas.length}. ` +
             'Pode ser foto tirada com celular (torta, com reflexo ou cortada): leia só o que dá para ler com certeza e marque dúvida no resto. ' +
-            'A validade costuma estar impressa no encarte: devolva-a em "validade".',
+            'A validade costuma estar impressa no encarte: devolva-a em "validade". Se o encarte listar as lojas participantes, devolva-as em "lojas".',
         );
         gasto += r.custo;
         validade ??= r.validade;
+        for (const l of r.lojas) lojasLidas.add(l.trim());
         salvarPagina(id, i + 1, arq);
         console.log(`  ${d.name} página ${i + 1}: ${r.itens.length} ofertas · ${r.info}${r.validade ? ` · validade ${r.validade.inicio} a ${r.validade.fim}` : ''}`);
         for (const it of r.itens) itens.push({ pagina: i + 1, ...limpar(it) });
@@ -512,8 +514,9 @@ async function recebidos(cliente: ReturnType<typeof criarCliente>, gastoAte: num
         encarte: id,
         mercado: info.mercado,
         encarteInfo: {
-          id, mercado: info.mercado, titulo: `Encarte ${nomeMercado}${info.loja ? ` — ${info.loja}` : ''}`, inicio, fim,
-          lojas: loja ? [loja] : [],
+          id, mercado: info.mercado, titulo: `Encarte ${nomeMercado}${info.loja ? ` — ${info.loja}` : ' (rede)'}`, inicio, fim,
+          // Loja informada no envio; senão, as lojas participantes impressas no encarte; senão, toda a rede.
+          lojas: loja ? [loja] : [...lojasLidas].filter(Boolean),
           fonte: `encarte enviado pelo dono no painel (${arquivos.length} arquivo(s)), lido por IA (${modelo}) em ${hojeRio}`,
         },
         observacao: `Lido por IA (${modelo}); custo aproximado US$ ${(gasto - inicioGasto).toFixed(2)}.${semValidade ? ' VALIDADE NÃO ENCONTRADA (7 dias).' : ''} Não revisado.`,

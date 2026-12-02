@@ -43,12 +43,13 @@ async function prepararArquivo(f: File): Promise<{ nome: string; base64: string 
 export function RevisaoEnviar({ token }: { token: string }) {
   const [mercado, setMercado] = useState<string>('supermarket');
   const [loja, setLoja] = useState('');
+  const [todaRede, setTodaRede] = useState(true);
   const [endereco, setEndereco] = useState('');
   const [arquivos, setArquivos] = useState<File[]>([]);
   const [estado, setEstado] = useState<string | null>(null);
   const [enviando, setEnviando] = useState(false);
 
-  const precisaLoja = mercado === 'supermarket';
+  const precisaLoja = mercado === 'supermarket' && !todaRede;
   const pronto = arquivos.length > 0 && (!precisaLoja || loja.trim().length > 1);
 
   async function enviar() {
@@ -65,7 +66,7 @@ export function RevisaoEnviar({ token }: { token: string }) {
         const blob = await api(token, '/git/blobs', { method: 'POST', body: JSON.stringify({ content: base64, encoding: 'base64' }) });
         arvore.push({ path: `data/recebidos/${pasta}/${String(i + 1).padStart(2, '0')}.${nome}`, mode: '100644', type: 'blob', sha: blob.sha });
       }
-      const info = { mercado, loja: loja.trim() || undefined, endereco: endereco.trim() || undefined, enviadoEm: agora.toISOString() };
+      const info = { mercado, todaRede: todaRede || undefined, loja: todaRede ? undefined : loja.trim() || undefined, endereco: endereco.trim() || undefined, enviadoEm: agora.toISOString() };
       const blobInfo = await api(token, '/git/blobs', {
         method: 'POST',
         body: JSON.stringify({ content: base64DeBytes(new TextEncoder().encode(JSON.stringify(info, null, 1) + '\n')), encoding: 'base64' }),
@@ -106,15 +107,26 @@ export function RevisaoEnviar({ token }: { token: string }) {
         </select>
       </label>
 
-      <label className="campo-form">
-        <span>Loja {precisaLoja ? '(obrigatório: cada Supermarket tem seu encarte)' : '(opcional)'}</span>
-        <input value={loja} onChange={(e) => setLoja(e.target.value)} placeholder="Ex.: Supermarket Tijuca" />
+      <label className="opcao cartao">
+        <input type="checkbox" checked={todaRede} onChange={(e) => setTodaRede(e.target.checked)} />
+        <span style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
+          <span style={{ fontWeight: 600 }}>Encarte da rede (vale em várias lojas)</span>
+          <span className="apoio">Se o encarte listar as lojas participantes, a IA lê a lista. Desmarque se for de uma loja só.</span>
+        </span>
       </label>
 
-      <label className="campo-form">
-        <span>Endereço da loja (opcional, ajuda a mostrar para quem mora perto)</span>
-        <input value={endereco} onChange={(e) => setEndereco(e.target.value)} placeholder="Ex.: Rua Conde de Bonfim, 500" />
-      </label>
+      {!todaRede && (
+        <>
+          <label className="campo-form">
+            <span>Loja</span>
+            <input value={loja} onChange={(e) => setLoja(e.target.value)} placeholder="Ex.: Supermarket Tijuca" />
+          </label>
+          <label className="campo-form">
+            <span>Endereço da loja (opcional, ajuda a mostrar para quem mora perto)</span>
+            <input value={endereco} onChange={(e) => setEndereco(e.target.value)} placeholder="Ex.: Rua Conde de Bonfim, 500" />
+          </label>
+        </>
+      )}
 
       <label className="campo-form">
         <span>Páginas do encarte</span>

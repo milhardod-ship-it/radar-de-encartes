@@ -81,7 +81,7 @@ Carro-chefe: **lista de compras** (total por mercado, melhor mercado, quando val
   OpenStreetMap/Nominatim, aceitando só resultado na cidade certa e a até 3 km do bairro. Bangu, Belford Roxo e
   Duque de Caxias ficaram "a conferir"; Búzios, Santa Cruz da Serra, Maricá e Teresópolis aproximadas.
 - **Supermarket (02/12)**: entra por FOTO/PDF enviado pelo dono no painel (aba "Enviar"): cada loja associada tem o
-  próprio encarte, então a loja é obrigatória no envio. Commit único em `data/recebidos/<pasta>/` + `info.json` →
+  próprio encarte OU encarte da rede (opção padrão no envio: a IA lê as lojas participantes impressas; sem lista = toda a rede). Commit único em `data/recebidos/<pasta>/` + `info.json` →
   workflow "Ler encartes com IA" dispara sozinho (push em `data/recebidos/**/info.json`, modo `recebidos`) →
   `data/curadoria/recebido-<pasta>.json` (validade lida do encarte; sem validade: 7 dias + "a confirmar"). Sem
   coordenadas ainda: o encarte aparece para todas as regiões, com o nome da loja. Preço "só clube" sem programa cadastrado não entra.
