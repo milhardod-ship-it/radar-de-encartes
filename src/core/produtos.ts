@@ -55,21 +55,48 @@ export function menorPrecoDoProduto(produto: Produto, perfil: Perfil): number | 
 export function buscar(produtos: Iterable<Produto>, texto: string, perfil: Perfil): Produto[] {
   const termos = normalizar(texto).split(' ').filter(Boolean);
   if (termos.length === 0) return [];
-  const achados: { p: Produto; nomeComeca: boolean }[] = [];
+  const achados: { p: Produto; nomeComeca: boolean; exato: boolean }[] = [];
   for (const p of produtos) {
-    const palavras = normalizar(`${p.nome} ${p.marca} ${p.categoria} ${p.ofertas[0].original}`).split(' ');
-    if (termos.every((t) => palavras.some((w) => w.startsWith(t)))) {
-      achados.push({ p, nomeComeca: normalizar(p.nome).startsWith(termos[0]) });
+    const palavras = normalizar(`${p.nome} ${p.marca} ${p.categoria} ${p.ofertas[0].original}`).split(' ').map(sem2);
+    if (termos.every((t) => palavras.some((w) => bate(sem2(t), w)))) {
+      // Achados por aproximação (erro de digitação) vêm depois dos exatos.
+      const exato = termos.every((t) => palavras.some((w) => w.startsWith(sem2(t))));
+      achados.push({ p, nomeComeca: normalizar(p.nome).startsWith(termos[0]), exato });
     }
   }
   return achados
     .sort(
       (a, b) =>
+        Number(b.exato) - Number(a.exato) ||
         Number(b.nomeComeca) - Number(a.nomeComeca) ||
         mercadosDistintos(b.p) - mercadosDistintos(a.p) ||
         (menorPrecoDoProduto(a.p, perfil) ?? Infinity) - (menorPrecoDoProduto(b.p, perfil) ?? Infinity),
     )
     .map((x) => x.p);
+}
+
+/** "maturatta" = "maturata", "massa" = "masa": letras dobradas não atrapalham a busca. */
+function sem2(w: string): string {
+  return w.replace(/(.)\1+/g, '$1');
+}
+
+/** A palavra começa com o termo, aceitando 1 letra errada em termos de 5+ letras ("picanah", "requeijao"→"requijao"). */
+function bate(termo: string, palavra: string): boolean {
+  if (palavra.startsWith(termo)) return true;
+  if (termo.length < 5) return false;
+  return distancia(termo, palavra.slice(0, termo.length)) <= 1 || distancia(termo, palavra.slice(0, termo.length + 1)) <= 1;
+}
+
+function distancia(a: string, b: string): number {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++)
+    for (let j = 1; j <= b.length; j++) {
+      d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      // Duas letras trocadas de lugar ("picanah") contam como 1 erro.
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+    }
+  return d[a.length][b.length];
 }
 
 export function mercadosDistintos(p: Produto): number {

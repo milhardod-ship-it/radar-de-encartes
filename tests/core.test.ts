@@ -221,3 +221,12 @@ describe('busca e similares', () => {
     expect(s.map((p) => p.id)).toEqual(['arroz-ouro']);
   });
 });
+
+describe('busca tolera erro de digitação', () => {
+  const o = (nome: string, marca: string): Oferta =>
+    ({ id: nome, mercado: 'guanabara', encarte: 'e', produto: nome, nome, marca, original: `${nome} ${marca}`, categoria: 'Açougue', tamanho: null, porKg: true, precos: [{ valor: 79.98, exige: [] }], revisado: false }) as Oferta;
+  const produtos = agruparProdutos([o('Picanha Bovina a Vácuo Maturatta', 'Friboi'), o('Requeijão Cremoso', 'Itambé'), o('Pão de Queijo', 'Forno de Minas')]);
+  it.each([['maturata', 1], ['picanah maturatta', 1], ['requijao', 1], ['pao', 1], ['pai', 0]])('%s', (texto, n) => {
+    expect(buscar(produtos.values(), texto, { programas: [] }).length).toBe(n);
+  });
+});
