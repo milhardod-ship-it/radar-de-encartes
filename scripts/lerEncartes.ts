@@ -83,6 +83,30 @@ function jaExiste(mercado: string, inicio: string, fim: string): string | null {
   return null;
 }
 
+/**
+ * Validade lida pela IA, página a página. Corrige o ano quando a leitura sai no passado (03/12: o Dom imprimiu
+ * "03/12 a 06/12" e a IA leu 2025 numa página e 2026 noutra; o encarte inteiro "venceu" e sumiu do app).
+ * Fica com a 1ª validade plausível: termina hoje ou depois e não começa mais de 60 dias no futuro.
+ */
+function corrigirAno(v: { inicio: string; fim: string }): { inicio: string; fim: string } {
+  const ano = Number(hojeRio.slice(0, 4));
+  let { inicio, fim } = v;
+  for (const delta of [0, 1, -1]) {
+    const i = `${ano + delta}${inicio.slice(4)}`;
+    const f = `${ano + delta + (fim.slice(5) < inicio.slice(5) ? 1 : 0)}${fim.slice(4)}`;
+    const dias = (Date.parse(i) - Date.parse(hojeRio)) / 86400000;
+    if (f >= hojeRio && dias <= 60) return { inicio: i, fim: f };
+  }
+  return { inicio, fim };
+}
+function escolherValidade(atual: { inicio: string; fim: string } | null, nova: { inicio: string; fim: string } | null) {
+  const ok = (v: { inicio: string; fim: string } | null) => !!v && /^\d{4}-\d{2}-\d{2}$/.test(v.inicio) && /^\d{4}-\d{2}-\d{2}$/.test(v.fim);
+  if (ok(atual) && atual!.fim >= hojeRio) return atual;
+  if (!ok(nova)) return atual;
+  const corrigida = corrigirAno(nova!);
+  return corrigida.fim >= hojeRio || !ok(atual) ? corrigida : atual;
+}
+
 /** Converte cada página do PDF numa imagem JPEG (lado maior 1568 px, o tamanho que a IA usa). */
 function paginasDoPdf(pdf: string, pasta: string): string[] {
   execFileSync('pdftoppm', ['-jpeg', '-jpegopt', 'quality=85', '-scale-to', '1568', pdf, join(pasta, 'p')]);
@@ -269,7 +293,7 @@ async function dom(cliente: ReturnType<typeof criarCliente>, gastoAte: number): 
             'A validade costuma estar impressa no encarte: devolva-a em "validade".',
         );
         gasto += r.custo;
-        validade ??= r.validade;
+        validade = escolherValidade(validade, r.validade);
         salvarPagina(id, i + 1, arq);
         console.log(`  ${e.id} ${e.descricao} página ${i + 1}: ${r.itens.length} ofertas · ${r.info}${r.validade ? ` · validade ${r.validade.inicio} a ${r.validade.fim}` : ''}`);
         for (const it of r.itens) itens.push({ pagina: i + 1, ...limpar(it) });
@@ -351,7 +375,7 @@ async function redeconomia(cliente: ReturnType<typeof criarCliente>, gastoAte: n
             'A validade costuma estar impressa no encarte: devolva-a em "validade".',
         );
         gasto += r.custo;
-        validade ??= r.validade;
+        validade = escolherValidade(validade, r.validade);
         salvarPagina(id, i + 1, arq);
         console.log(`  página ${i + 1}: ${r.itens.length} ofertas · ${r.info}${r.validade ? ` · validade ${r.validade.inicio} a ${r.validade.fim}` : ''}`);
         for (const it of r.itens) itens.push({ pagina: i + 1, ...limpar(it) });
@@ -495,7 +519,7 @@ async function recebidos(cliente: ReturnType<typeof criarCliente>, gastoAte: num
             'A validade costuma estar impressa no encarte: devolva-a em "validade". Se o encarte listar as lojas participantes, devolva-as em "lojas".',
         );
         gasto += r.custo;
-        validade ??= r.validade;
+        validade = escolherValidade(validade, r.validade);
         for (const l of r.lojas) lojasLidas.add(l.trim());
         salvarPagina(id, i + 1, arq);
         console.log(`  ${d.name} página ${i + 1}: ${r.itens.length} ofertas · ${r.info}${r.validade ? ` · validade ${r.validade.inicio} a ${r.validade.fim}` : ''}`);
