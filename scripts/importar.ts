@@ -14,6 +14,7 @@ import type { ColetaGuanabara } from '../src/coleta/guanabara';
 import type { ColetaPrezunic } from '../src/coleta/prezunic';
 import type { ColetaMundial } from '../src/coleta/mundial';
 import { auditar, separarConflitos } from '../src/core/auditoria';
+import { fotoDaOferta, indexarCatalogo, type FotoCatalogo } from '../src/core/fotos';
 import { aplicarJuncoes, assinatura, etiquetaTamanho, idProduto, palavrasDoProduto, unificarProdutos, type Juncoes } from '../src/core/canonico';
 import { normalizar } from '../src/core/texto';
 import { categorizar } from '../src/core/categorias';
@@ -473,6 +474,26 @@ for (const arq of readdirSync(join(RAIZ, 'data/curadoria')).filter((f) => f.ends
       duvida: it.revisado ? undefined : it.duvida,
       revisado: it.revisado,
     });
+  }
+}
+
+// ---------------------------------------------------------------- Fotos do catálogo (03/12)
+// Oferta sem foto procura a foto oficial do MESMO produto no catálogo (src/core/fotos.ts; montado por npm run fotos).
+{
+  const arq = join(RAIZ, 'data/fotos-catalogo.json');
+  if (existsSync(arq)) {
+    const catalogo = indexarCatalogo(
+      (JSON.parse(readFileSync(arq, 'utf8')).fotos as FotoCatalogo[]).filter((f) => existsSync(join(RAIZ, 'public/fotos', f.arquivo))),
+    );
+    let comFoto = 0;
+    ofertas = ofertas.map((o) => {
+      if (o.imagem) return o;
+      const f = fotoDaOferta(o, catalogo);
+      if (!f) return o;
+      comFoto++;
+      return { ...o, imagem: `/fotos/${f.arquivo}` };
+    });
+    console.log(`Fotos do catálogo: ${comFoto} ofertas ganharam foto (catálogo com ${catalogo.length})`);
   }
 }
 

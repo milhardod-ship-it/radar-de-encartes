@@ -5,6 +5,7 @@ import { calcularLista } from '../src/core/lista';
 import { descontoPercentual, ehSoHoje, estaValida, melhorPreco, precoParaTodos } from '../src/core/precos';
 import { agruparProdutos, buscar, similaresMaisBaratos } from '../src/core/produtos';
 import { extrairTamanho, formatarPorMedida, formatarReais } from '../src/core/texto';
+import { fotoDaOferta, indexarCatalogo } from '../src/core/fotos';
 import type { Encarte, MercadoId, Oferta, Perfil } from '../src/core/tipos';
 
 describe('extrairTamanho', () => {
@@ -229,4 +230,19 @@ describe('busca tolera erro de digitação', () => {
   it.each([['maturata', 1], ['picanah maturatta', 1], ['requijao', 1], ['pao', 1], ['pai', 0]])('%s', (texto, n) => {
     expect(buscar(produtos.values(), texto, { programas: [] }).length).toBe(n);
   });
+});
+
+describe('foto do catálogo só para o mesmo produto', () => {
+  const cat = indexarCatalogo([
+    { texto: 'Arroz Camil 5kg', url: 'a', arquivo: 'a.webp', origem: 'guanabara' },
+    { texto: 'Arroz Integral Camil 5kg', url: 'b', arquivo: 'b.webp', origem: 'guanabara' },
+    { texto: 'Leite UHT Integral Piracanjuba Litro', url: 'c', arquivo: 'c.webp', origem: 'guanabara' },
+    { texto: 'Steak de Frango Lar 100g', url: 'd', arquivo: 'd.webp', origem: 'guanabara' },
+  ]);
+  const o = (nome: string, marca: string, texto: string) => ({ nome, marca, ...extrairTamanho(texto) });
+  it('mesma marca, tamanho e nome', () => expect(fotoDaOferta(o('Arroz', 'Camil', '5kg'), cat)?.arquivo).toBe('a.webp'));
+  it('variação a mais (integral) não serve', () => expect(fotoDaOferta(o('Arroz Branco', 'Camil', '5kg'), cat)).toBeNull());
+  it('tamanho diferente não serve', () => expect(fotoDaOferta(o('Arroz', 'Camil', '1kg'), cat)).toBeNull());
+  it('integral acha a integral', () => expect(fotoDaOferta(o('Arroz Integral', 'Camil', '5kg'), cat)?.arquivo).toBe('b.webp'));
+  it('sem marca não pega foto de marca', () => expect(fotoDaOferta(o('Steak de Frango', '', '100g'), cat)).toBeNull());
 });

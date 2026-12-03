@@ -170,7 +170,7 @@ export function unificarProdutos(ofertas: Oferta[]): Oferta[] {
 }
 
 // Palavras que mudam o produto: se só um dos nomes tem, não é o mesmo produto.
-const VARIACOES = new Set([
+export const VARIACOES = new Set([
   'integral', 'desnatado', 'semidesnatado', 'zero', 'light', 'diet', 'lactose', 'spray', 'refil', 'parboilizado',
   'branco', 'preto', 'carioca', 'vermelho', 'extra', 'forte', 'gourmet', 'premium', 'kids', 'infantil', 'baby',
   'masculino', 'feminino', 'noturno', 'concentrado', 'liquido', 'pastoso', 'gel', 'aerossol', 'roll',
