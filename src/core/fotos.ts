@@ -23,6 +23,17 @@ interface Indexada {
   tamanho: string;
 }
 
+/**
+ * Palavras que a foto do catálogo pode ter A MAIS sem mudar o produto (abreviações e embalagem). Qualquer outra palavra
+ * a mais barra a foto: linha de produto ("Maturatta", "Black Label", "Napolitano", "Folha Dupla"…) é outro produto
+ * (dono, 03/12: Coração da Alcatra Friboi estava com a foto do Coração da Alcatra Maturatta).
+ */
+const NEUTRAS = new Set([
+  'bov', 'bovino', 'bovina', 'suino', 'suina', 'uht', 'lt', 'trad', 'tradicional', 'esp', 'especial', 'tp', 'pet',
+  'pacote', 'pct', 'bandeja', 'peca', 'vacuo', 'embalagem', 'sache', 'garrafa', 'lata', 'caixa', 'cx', 'unidade', 'un',
+  'cada', 'kg', 'litro', 'congelado', 'congelada', 'resfriado', 'resfriada', 'nacional',
+]);
+
 const chaveTamanho = (t: { valor: number; unidade: string } | null, porKg: boolean) =>
   porKg ? 'kg' : t ? `${t.valor}${t.unidade}` : '';
 
@@ -35,6 +46,8 @@ export function indexarCatalogo(fotos: FotoCatalogo[]): Indexada[] {
 
 /** Foto do catálogo para a oferta, ou null se não houver uma (e só uma) que seja claramente o mesmo produto. */
 export function fotoDaOferta(o: Pick<Oferta, 'nome' | 'marca' | 'tamanho' | 'porKg'>, catalogo: Indexada[]): FotoCatalogo | null {
+  // "Alcatra ou Coração da Alcatra": a oferta vale para mais de um produto; uma foto só seria de um deles.
+  if (/\bou\b/i.test(o.nome)) return null;
   const doNome = palavrasDoProduto(o.nome, o.marca);
   const daMarca = palavrasDoProduto(o.marca, '');
   if (!doNome.length) return null;
@@ -47,7 +60,7 @@ export function fotoDaOferta(o: Pick<Oferta, 'nome' | 'marca' | 'tamanho' | 'por
     if (!tamanhosOk.has(c.tamanho)) continue;
     if (![...precisa].every((w) => c.palavras.has(w))) continue;
     const extras = [...c.palavras].filter((w) => !precisa.has(w));
-    if (extras.some((w) => VARIACOES.has(w))) continue;
+    if (extras.some((w) => VARIACOES.has(w) || !NEUTRAS.has(w))) continue;
     const sobra = extras.length;
     // Oferta sem marca ("Steak de Frango"): só aceita foto sem nenhuma palavra a mais (senão pode ser de outra marca).
     if (!daMarca.length && sobra > 0) continue;

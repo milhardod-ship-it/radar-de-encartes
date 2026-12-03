@@ -238,11 +238,16 @@ describe('foto do catálogo só para o mesmo produto', () => {
     { texto: 'Arroz Integral Camil 5kg', url: 'b', arquivo: 'b.webp', origem: 'guanabara' },
     { texto: 'Leite UHT Integral Piracanjuba Litro', url: 'c', arquivo: 'c.webp', origem: 'guanabara' },
     { texto: 'Steak de Frango Lar 100g', url: 'd', arquivo: 'd.webp', origem: 'guanabara' },
+    { texto: 'Coração da Alcatra Maturatta Friboi (Peça) Kg', url: 'e', arquivo: 'e.webp', origem: 'guanabara' },
+    { texto: 'Alcatra Bov Friboi a Vácuo Kg (peça)', url: 'f', arquivo: 'f.webp', origem: 'guanabara' },
   ]);
   const o = (nome: string, marca: string, texto: string) => ({ nome, marca, ...extrairTamanho(texto) });
   it('mesma marca, tamanho e nome', () => expect(fotoDaOferta(o('Arroz', 'Camil', '5kg'), cat)?.arquivo).toBe('a.webp'));
   it('variação a mais (integral) não serve', () => expect(fotoDaOferta(o('Arroz Branco', 'Camil', '5kg'), cat)).toBeNull());
   it('tamanho diferente não serve', () => expect(fotoDaOferta(o('Arroz', 'Camil', '1kg'), cat)).toBeNull());
   it('integral acha a integral', () => expect(fotoDaOferta(o('Arroz Integral', 'Camil', '5kg'), cat)?.arquivo).toBe('b.webp'));
+  it('linha de produto a mais (Maturatta) não serve', () => expect(fotoDaOferta(o('Coração da Alcatra', 'Friboi', 'kg'), cat)).toBeNull());
+  it('abreviação e embalagem a mais servem', () => expect(fotoDaOferta(o('Alcatra Bovina a Vácuo (Peça)', 'Friboi', 'kg'), cat)?.arquivo).toBe('f.webp'));
+  it('oferta "X ou Y" fica sem foto', () => expect(fotoDaOferta(o('Alcatra ou Coração da Alcatra', 'Friboi', 'kg'), cat)).toBeNull());
   it('sem marca não pega foto de marca', () => expect(fotoDaOferta(o('Steak de Frango', '', '100g'), cat)).toBeNull());
 });

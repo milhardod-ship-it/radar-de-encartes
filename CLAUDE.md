@@ -141,7 +141,7 @@ Carro-chefe: **lista de compras** (total por mercado, melhor mercado, quando val
 ## Fotos dos produtos
 - 03/12: CATÁLOGO de fotos oficiais (`data/fotos-catalogo.json`, só cresce): ofertas do Mundial + lista de produtos do
   site do Guanabara (429 fotos). `src/core/fotos.ts` (`fotoDaOferta`): oferta sem foto pega a do MESMO produto (mesma
-  marca, mesmo tamanho — "kg" = "1 kg" —, todas as palavras do nome, nenhuma VARIAÇÃO a mais; oferta sem marca só com
+  marca, mesmo tamanho — "kg" = "1 kg" —, todas as palavras do nome; a foto só pode ter a mais palavras NEUTRAS (embalagem/abreviação: bov, peça, vácuo, uht…), nada de linha de produto como "Maturatta" (dono, 03/12); oferta "X ou Y" fica sem foto; oferta sem marca só com
   nome idêntico; empate entre fotos diferentes = sem foto). Serve para todos os mercados. Arquivos `guanabara-<sha1>.webp`.
 - Antes (26/11): só o Mundial publica foto. `npm run fotos` (no robô de coleta, antes de importar) baixa cada foto nova, tira o fundo
   branco que encosta na borda (ImageMagick floodfill, fuzz 8%), corta a sobra e centraliza em 256×256 transparente →
