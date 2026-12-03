@@ -1,0 +1,180 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-03",
+ "validade": {
+  "inicio": "2026-12-03",
+  "fim": "2026-12-03"
+ },
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Alcatra ou Coração da Alcatra",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 49.99,
+   "de": null,
+   "clube": 38.99,
+   "soClube": false,
+   "condicao": "peça; limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Acém Bovino",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 42.99,
+   "de": null,
+   "clube": 35.98,
+   "soClube": false,
+   "condicao": "pedaço ou moído; limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Contrafilé Bovino",
+   "marcas": [
+    "Maturatta"
+   ],
+   "tamanho": "kg",
+   "preco": 69.99,
+   "de": null,
+   "clube": 59.98,
+   "soClube": false,
+   "condicao": "peça; limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Filé ou Filezinho de Peito de Frango",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 23.99,
+   "de": null,
+   "clube": 15.98,
+   "soClube": false,
+   "condicao": "bdj/iqf/zip cong.; limite por cliente de 10 un.",
+   "duvida": null
+  },
+  {
+   "nome": "Posta de Bacalhau dessalgado cong.",
+   "marcas": [
+    "Riberalves"
+   ],
+   "tamanho": "800g",
+   "preco": 109.9,
+   "de": null,
+   "clube": 99.98,
+   "soClube": false,
+   "condicao": "limite por cliente de 10 un.",
+   "duvida": null
+  },
+  {
+   "nome": "Ovos Brancos Grandes",
+   "marcas": [],
+   "tamanho": "c/20 unidades",
+   "preco": 12.99,
+   "de": null,
+   "clube": 8.99,
+   "soClube": false,
+   "condicao": "limite por cliente de 5 cartelas",
+   "duvida": null
+  },
+  {
+   "nome": "Linguiça de Pernil",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 19.99,
+   "de": null,
+   "clube": 14.99,
+   "soClube": false,
+   "condicao": "limite por cliente de 10 kg",
+   "duvida": null
+  },
+  {
+   "nome": "Azeite de Oliva Extravirgem",
+   "marcas": [
+    "Filippo Berio",
+    "Rafael Salgado",
+    "O-Live"
+   ],
+   "tamanho": "500ml/450ml",
+   "preco": 29.99,
+   "de": null,
+   "clube": 19.99,
+   "soClube": false,
+   "condicao": "limite por cliente de 10 un.",
+   "duvida": null
+  },
+  {
+   "nome": "Leite UHT",
+   "marcas": [
+    "Glória"
+   ],
+   "tamanho": "1L",
+   "preco": 6.49,
+   "de": null,
+   "clube": 4.89,
+   "soClube": false,
+   "condicao": "tipos; limite por cliente de 12 un.",
+   "duvida": null
+  },
+  {
+   "nome": "Óleo de Soja",
+   "marcas": [
+    "Liza",
+    "Soya"
+   ],
+   "tamanho": "900ml",
+   "preco": 8.69,
+   "de": null,
+   "clube": 6.99,
+   "soClube": false,
+   "condicao": "PET; limite por cliente de 10 un.",
+   "duvida": null
+  },
+  {
+   "nome": "Café em Pó",
+   "marcas": [
+    "Pilão",
+    "Pimpinela Golden"
+   ],
+   "tamanho": "500g",
+   "preco": 32.98,
+   "de": null,
+   "clube": 23.98,
+   "soClube": false,
+   "condicao": "tipos; limite por cliente de 10 un.",
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Antarctica Subzero",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "lata 473ml",
+   "preco": 4.49,
+   "de": null,
+   "clube": 3.49,
+   "soClube": false,
+   "condicao": "limite por cliente de 48 un.",
+   "duvida": null
+  },
+  {
+   "nome": "Lava-roupas em Pó",
+   "marcas": [
+    "Omo"
+   ],
+   "tamanho": "1,4kg",
+   "preco": 19.99,
+   "de": null,
+   "clube": 16.99,
+   "soClube": false,
+   "condicao": "fragrâncias; limite por cliente de 10 un.",
+   "duvida": null
+  }
+ ]
+}

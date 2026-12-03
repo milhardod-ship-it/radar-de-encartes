@@ -1,0 +1,110 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-03",
+ "validade": {
+  "inicio": "2026-12-03",
+  "fim": "2026-12-06"
+ },
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Ovos Vermelhos",
+   "marcas": [],
+   "tamanho": "c/20",
+   "preco": 14.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Abacate",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 4.99,
+   "de": null,
+   "clube": 3.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Mamão Formosa",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 11.98,
+   "de": null,
+   "clube": 10.98,
+   "soClube": false,
+   "condicao": "preço único para Mamão Formosa e Pêssego Importado",
+   "duvida": "Um único preço aparece para dois produtos (mamão formosa e pêssego importado)."
+  },
+  {
+   "nome": "Pêssego Importado",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 11.98,
+   "de": null,
+   "clube": 10.98,
+   "soClube": false,
+   "condicao": "preço único para Mamão Formosa e Pêssego Importado",
+   "duvida": "Um único preço aparece para dois produtos (mamão formosa e pêssego importado)."
+  },
+  {
+   "nome": "Melão Amarelo",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 5.99,
+   "de": null,
+   "clube": 4.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Um único preço aparece para dois produtos (melão amarelo kg e maçã pacote 850g); não está claro se o preço vale para ambos."
+  },
+  {
+   "nome": "Maçã Pacote",
+   "marcas": [],
+   "tamanho": "850g",
+   "preco": 5.99,
+   "de": null,
+   "clube": 4.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Um único preço aparece para dois produtos (melão amarelo kg e maçã pacote 850g); não está claro se o preço vale para ambos."
+  },
+  {
+   "nome": "Abacaxi",
+   "marcas": [],
+   "tamanho": "un",
+   "preco": 9.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Um único preço aparece para dois produtos (abacaxi un e maçã gala kg)."
+  },
+  {
+   "nome": "Maçã Gala",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 9.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Um único preço aparece para dois produtos (abacaxi un e maçã gala kg)."
+  },
+  {
+   "nome": "Pepino Comum",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 3.99,
+   "de": null,
+   "clube": 2.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  }
+ ]
+}

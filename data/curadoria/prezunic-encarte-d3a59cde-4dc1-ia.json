@@ -1,0 +1,152 @@
+{
+ "encarte": "prezunic-encarte-d3a59cde-4dc1",
+ "mercado": "prezunic",
+ "programaClube": "clube-prezunic",
+ "nomeClube": "Clube Prezunic",
+ "observacao": "PDF só com imagem (o leitor automático não achou ofertas); lido por IA (claude-sonnet-5-5) em 2026-12-03, custo ~US$ 0.02. Não revisado.",
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "Alcatra ou Coração da Alcatra",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 49.99,
+   "clube": 38.99,
+   "condicao": "peça; limite por cliente de 10 kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Acém Bovino",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 42.99,
+   "clube": 35.98,
+   "condicao": "pedaço ou moído; limite por cliente de 10 kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Contrafilé Bovino",
+   "marcas": [
+    "Maturatta"
+   ],
+   "tamanho": "kg",
+   "preco": 69.99,
+   "clube": 59.98,
+   "condicao": "peça; limite por cliente de 10 kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Filé ou Filezinho de Peito de Frango",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 23.99,
+   "clube": 15.98,
+   "condicao": "bdj/iqf/zip cong.; limite por cliente de 10 un."
+  },
+  {
+   "pagina": 1,
+   "nome": "Posta de Bacalhau dessalgado cong.",
+   "marcas": [
+    "Riberalves"
+   ],
+   "tamanho": "800g",
+   "preco": 109.9,
+   "clube": 99.98,
+   "condicao": "limite por cliente de 10 un."
+  },
+  {
+   "pagina": 1,
+   "nome": "Ovos Brancos Grandes",
+   "marcas": [],
+   "tamanho": "c/20 unidades",
+   "preco": 12.99,
+   "clube": 8.99,
+   "condicao": "limite por cliente de 5 cartelas"
+  },
+  {
+   "pagina": 1,
+   "nome": "Linguiça de Pernil",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 19.99,
+   "clube": 14.99,
+   "condicao": "limite por cliente de 10 kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Azeite de Oliva Extravirgem",
+   "marcas": [
+    "Filippo Berio",
+    "Rafael Salgado",
+    "O-Live"
+   ],
+   "tamanho": "500ml/450ml",
+   "preco": 29.99,
+   "clube": 19.99,
+   "condicao": "limite por cliente de 10 un."
+  },
+  {
+   "pagina": 1,
+   "nome": "Leite UHT",
+   "marcas": [
+    "Glória"
+   ],
+   "tamanho": "1L",
+   "preco": 6.49,
+   "clube": 4.89,
+   "condicao": "tipos; limite por cliente de 12 un."
+  },
+  {
+   "pagina": 1,
+   "nome": "Óleo de Soja",
+   "marcas": [
+    "Liza",
+    "Soya"
+   ],
+   "tamanho": "900ml",
+   "preco": 8.69,
+   "clube": 6.99,
+   "condicao": "PET; limite por cliente de 10 un."
+  },
+  {
+   "pagina": 1,
+   "nome": "Café em Pó",
+   "marcas": [
+    "Pilão",
+    "Pimpinela Golden"
+   ],
+   "tamanho": "500g",
+   "preco": 32.98,
+   "clube": 23.98,
+   "condicao": "tipos; limite por cliente de 10 un."
+  },
+  {
+   "pagina": 1,
+   "nome": "Cerveja Antarctica Subzero",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "lata 473ml",
+   "preco": 4.49,
+   "clube": 3.49,
+   "condicao": "limite por cliente de 48 un."
+  },
+  {
+   "pagina": 1,
+   "nome": "Lava-roupas em Pó",
+   "marcas": [
+    "Omo"
+   ],
+   "tamanho": "1,4kg",
+   "preco": 19.99,
+   "clube": 16.99,
+   "condicao": "fragrâncias; limite por cliente de 10 un."
+  }
+ ]
+}

@@ -1,0 +1,636 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-03",
+ "validade": null,
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Abacate",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 4.99,
+   "de": null,
+   "clube": 3.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Melão Amarelo / Maçã Pacote 850g",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 5.99,
+   "de": null,
+   "clube": 4.99,
+   "soClube": false,
+   "condicao": "Melão amarelo por kg; maçã pacote 850g",
+   "duvida": "Preço único para dois produtos com unidades diferentes (kg e pacote 850g)"
+  },
+  {
+   "nome": "Mamão Formosa / Pêssego Import",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 11.98,
+   "de": null,
+   "clube": 10.98,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Morango BDJ",
+   "marcas": [],
+   "tamanho": "250g",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Ovos Vermelhos",
+   "marcas": [],
+   "tamanho": "c/20",
+   "preco": 14.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Fígado Bovino",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "peça kg",
+   "preco": 15.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Unidade pode ser peça ou kg"
+  },
+  {
+   "nome": "Moela de Frango Congelada",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 13.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Filé de Peito de Frango BDJ",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 17.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Filé Coxa Sobrecoxa de Frango BDJ Congelado",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 17.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Coxinha da Asa de Frango IQF Congelada",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 13.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Frango Passarinho IQF",
+   "marcas": [
+    "Pioneiro"
+   ],
+   "tamanho": "2kg",
+   "preco": 22.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 1kg sai a 11,49",
+   "duvida": null
+  },
+  {
+   "nome": "Coxa de Frango IQF",
+   "marcas": [
+    "Pioneiro"
+   ],
+   "tamanho": "2kg",
+   "preco": 21.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 1kg sai a 10,99",
+   "duvida": null
+  },
+  {
+   "nome": "Coração de Frango BDJ",
+   "marcas": [
+    "Copacol"
+   ],
+   "tamanho": "1kg",
+   "preco": 38.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Preço parece alto para 1kg, mas é o impresso"
+  },
+  {
+   "nome": "Filé de Peito de Frango Moído",
+   "marcas": [
+    "Copacol"
+   ],
+   "tamanho": "400g",
+   "preco": 8.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Carne Moída Bovina",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "500g",
+   "preco": 16.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bisteca Suína",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "kg",
+   "preco": 15.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Filé Mignon Suíno Temperado Congelado",
+   "marcas": [
+    "Sulita"
+   ],
+   "tamanho": "kg",
+   "preco": 29.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Filezinho Sassami",
+   "marcas": [
+    "Pioneiro",
+    "Perdigão"
+   ],
+   "tamanho": "2kg",
+   "preco": 35.96,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 1kg sai a 17,98",
+   "duvida": "Marcas lidas como Pioneiro e Perdigão, IQF/Cong"
+  },
+  {
+   "nome": "Linguiça Suína na Brasa / Churrasco",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "700g",
+   "preco": 17.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Linguiça na Brasa",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "600g",
+   "preco": 19.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Peixe Filé de Polaca Congelado",
+   "marcas": [
+    "Seara",
+    "Do Chef"
+   ],
+   "tamanho": "500g",
+   "preco": 17.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Filé de Tilápia 400g / Posta de Tilápia 800g",
+   "marcas": [
+    "Mania de Pescados"
+   ],
+   "tamanho": "400g | 800g",
+   "preco": 19.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Preço único para dois tamanhos/produtos"
+  },
+  {
+   "nome": "Peixe Filé Panga",
+   "marcas": [
+    "Buona Pesca"
+   ],
+   "tamanho": "800g",
+   "preco": 22.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Peixe Salgado Saithe",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 84.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Presunto",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "peça/kg",
+   "preco": 22.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Unidade peça ou kg"
+  },
+  {
+   "nome": "Empanado de Frango Queijo / Tradicional",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "900g",
+   "preco": 16.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Empanado de Frango Big Chicken",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "1kg",
+   "preco": 27.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Hambúrguer (sabores)",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "672g",
+   "preco": 13.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lasanha (sabores)",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "600g",
+   "preco": 13.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lasanha (sabores)",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "600g",
+   "preco": 14.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pizza (sabores)",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "460g",
+   "preco": 14.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pizza (sabores)",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "460g",
+   "preco": 17.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bolinho de Bacalhau",
+   "marcas": [
+    "Saboreah!"
+   ],
+   "tamanho": "600g",
+   "preco": 23.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pão de Queijo",
+   "marcas": [
+    "Tino"
+   ],
+   "tamanho": "800g",
+   "preco": 10.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sorvete Tradicional (sabores)",
+   "marcas": [
+    "Nestlé"
+   ],
+   "tamanho": "1,5L",
+   "preco": 19.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Manteiga com Sal",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "500g",
+   "preco": 19.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pão de Alho Bag Tradicional",
+   "marcas": [
+    "Maturatta"
+   ],
+   "tamanho": "300g",
+   "preco": 13.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Massa Pastel / Massa Leve",
+   "marcas": [
+    "Ingrid"
+   ],
+   "tamanho": "400g",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Marca da massa pastel pode ser Massa Leve"
+  },
+  {
+   "nome": "Requeijão Tradicional / Light",
+   "marcas": [
+    "Elegê"
+   ],
+   "tamanho": "400g",
+   "preco": 14.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Manteiga Tablete c/Sal / Pote c/Sal / Pote s/Sal",
+   "marcas": [
+    "President"
+   ],
+   "tamanho": "200g",
+   "preco": 12.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Queijo Muçarela Fatiado Tradicional",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "150g",
+   "preco": 9.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Queijo Muçarela Fatiado Tradicional",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "500g",
+   "preco": 24.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Queijo Muçarela Fatiado / Zero Lactose",
+   "marcas": [
+    "Bom Destino",
+    "Bom Prato"
+   ],
+   "tamanho": "150g",
+   "preco": 9.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pão de Forma",
+   "marcas": [
+    "Seven Boys"
+   ],
+   "tamanho": "450g",
+   "preco": 5.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Leite Fermentado",
+   "marcas": [
+    "Elegê"
+   ],
+   "tamanho": "480g",
+   "preco": 6.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sobremesa Chocolate",
+   "marcas": [
+    "Chandelle"
+   ],
+   "tamanho": "540g",
+   "preco": 13.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Petit Suisse",
+   "marcas": [
+    "Danoninho"
+   ],
+   "tamanho": "480g",
+   "preco": 13.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "Leve 12 pague 10; nesta embalagem 320g sai a 9,33",
+   "duvida": "Condição do leve/pague parcialmente legível"
+  },
+  {
+   "nome": "Iogurte Líquido Zero",
+   "marcas": [
+    "Itambé"
+   ],
+   "tamanho": "1150g",
+   "preco": 14.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bebida Láctea Proteica (sabores)",
+   "marcas": [
+    "Piracanjuba"
+   ],
+   "tamanho": "250ml",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  }
+ ]
+}

@@ -1,0 +1,514 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-03",
+ "validade": null,
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Fígado Bovino Peça",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 15.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Carne Moída Bovina",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "500g",
+   "preco": 16.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Almôndega Bovina",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "500g",
+   "preco": 16.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Hambúrguer Bovino Costela",
+   "marcas": [
+    "Maturatta"
+   ],
+   "tamanho": "180g",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "Leve 5 pague 3, nesta promo. a un. sai a 4,79",
+   "duvida": null
+  },
+  {
+   "nome": "Coxinha da Asa de Frango Congelada IQF",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 13.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Coxinha da Asa Congelada Temperada",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 19.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "File Coxa e Sobrecoxa de Frango Temperado",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 22.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Filezinho de Frango Temperado",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 23.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Charque Jerked Beef Suíno",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "400g",
+   "preco": 13.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Costela Suína Congelada",
+   "marcas": [
+    "Saudali"
+   ],
+   "tamanho": "kg",
+   "preco": 19.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lombo Suíno Peça",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "kg",
+   "preco": 21.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bisteca Suína IQF",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "800g",
+   "preco": 13.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pernil Suíno",
+   "marcas": [
+    "Friganso"
+   ],
+   "tamanho": "kg",
+   "preco": 12.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pernil Suíno Temperado Congelado",
+   "marcas": [
+    "Sulita"
+   ],
+   "tamanho": "kg",
+   "preco": 21.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Fraldinha Suína Temperada Congelada",
+   "marcas": [
+    "Apreciatta"
+   ],
+   "tamanho": "kg",
+   "preco": 22.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Peixe Salgado Saithe",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 84.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Peixe TP Bacalhau Saithe Salgado",
+   "marcas": [
+    "Oceani"
+   ],
+   "tamanho": "kg",
+   "preco": 94.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bacalhau Morhua Salgado",
+   "marcas": [
+    "Oceani"
+   ],
+   "tamanho": "kg",
+   "preco": 179.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bacalhau Macro Salgado sem Pele sem Espinha",
+   "marcas": [
+    "Oceani"
+   ],
+   "tamanho": "kg",
+   "preco": 219.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Peixe Filé Polaca Congelado",
+   "marcas": [
+    "Seara",
+    "Do Chef"
+   ],
+   "tamanho": "500g",
+   "preco": 17.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "Filé de Polaca do Alasca IQF",
+   "duvida": null
+  },
+  {
+   "nome": "Peixe Filé Panga",
+   "marcas": [
+    "Buona Pesca"
+   ],
+   "tamanho": "800g",
+   "preco": 22.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Filé de Tilápia",
+   "marcas": [
+    "Mania de Pescados"
+   ],
+   "tamanho": "800g",
+   "preco": 36.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Empanado de Frango Tradicional ou com Queijo",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "900g",
+   "preco": 16.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Empanado de Frango Big Chicken",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "1kg",
+   "preco": 27.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Hambúrguer Costela Na Brasa/Picanha",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "150g",
+   "preco": 6.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Linguiça Suína Na Brasa/Churrasco",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "700g",
+   "preco": 17.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Linguiça Na Brasa",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "600g",
+   "preco": 23.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lasanha (sabores)",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "600g",
+   "preco": 15.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pizza (sabores)",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "460g/440g",
+   "preco": 17.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Mac Fettuccine Bolonhesa/Branco",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "300g",
+   "preco": 9.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Mini Lasanha Bolonhesa",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "350g",
+   "preco": 9.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lasanha (sabores)",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "600g",
+   "preco": 13.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pizza (sabores)",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "460g",
+   "preco": 14.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Empadão Calabresa/Cream Cheese, Frango/Bacon",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "500g",
+   "preco": 19.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Linguiça Suína Congelada",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "600g",
+   "preco": 12.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Linguiça Congelada (Toscana/Pernil)",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "600g",
+   "preco": 13.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lasanha Air Fryer (sabores)",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "300g",
+   "preco": 10.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pizza Air Fryer",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "220/250g",
+   "preco": 11.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lasanha (sabores)",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "600g",
+   "preco": 14.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  }
+ ]
+}

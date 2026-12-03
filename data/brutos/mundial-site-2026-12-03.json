@@ -1,0 +1,1582 @@
+{
+ "fonte": "mundial-site",
+ "coletadoEm": "2026-12-03T07:11:18.657Z",
+ "encartes": [
+  {
+   "id": "63",
+   "descricao": "Lâmina de Bebidas - Ofertas 03.12 a 17.12.2026",
+   "pdf": "https://mundial-api.supermercadosmundial.com.br/encartes/63.pdf",
+   "publicadoEm": "2026-12-03T03:42:00.000Z",
+   "despublicadoEm": "2026-12-18T01:00:00.000Z"
+  },
+  {
+   "id": "62",
+   "descricao": "Encarte - Ofertas 03.12 a 17.12.2026",
+   "pdf": "https://mundial-api.supermercadosmundial.com.br/encartes/62.pdf",
+   "publicadoEm": "2026-12-03T03:40:00.000Z",
+   "despublicadoEm": "2026-12-18T01:00:00.000Z"
+  }
+ ],
+ "ofertas": [
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 165,00",
+   "oldPrice": "R$ 178,00",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "003697",
+    "customName": "Presunto Parma",
+    "customBrand": "SADIA",
+    "customType": "Inteiro/Pedaços",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Presunto Parma SADIA Inteiro/Pedaços kg",
+    "group": {
+     "id": "500050001",
+     "section": {
+      "id": "5"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/003697/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "2",
+    "name": "Imperdível",
+    "customTheme": {
+     "backgroundColor": "#feeabf",
+     "textColor": "#7b6732"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 159,80",
+   "oldPrice": null,
+   "unpublishedIn": "2026-12-03T23:59:00.000Z",
+   "product": {
+    "sku": "009020",
+    "customName": "BACALHAU",
+    "customBrand": "",
+    "customType": "MORHUA LEGÍTIMO",
+    "customWeight": "KG",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "BACALHAU PORTO MORHUA KG",
+    "group": {
+     "id": "400050001",
+     "section": {
+      "id": "4"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/009020/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 139,00",
+   "oldPrice": "R$ 145,00",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "004068",
+    "customName": "Pistache",
+    "customBrand": "",
+    "customType": "",
+    "customWeight": "a Granel kg",
+    "customDetail": "Importado",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "PISTACHE IMPORTADO A GRANEL KG A GRANEL",
+    "group": {
+     "id": "600110001",
+     "section": {
+      "id": "8"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/004068/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 105,90",
+   "oldPrice": "R$ 129,90",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "003126",
+    "customName": "Nozes s/Casca",
+    "customBrand": "",
+    "customType": "",
+    "customWeight": "a Granel kg",
+    "customDetail": "Importadas",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "NOZES S/CASCA IMPORTADO  A GRANEL KG",
+    "group": {
+     "id": "600110001",
+     "section": {
+      "id": "8"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/003126/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 105,90",
+   "oldPrice": "R$ 129,80",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "003129",
+    "customName": "Amêndoas s/Casca",
+    "customBrand": "",
+    "customType": "",
+    "customWeight": "a Granel kg",
+    "customDetail": "Importadas",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "AMÊNDOA S/CASCA IMPORTADA  A GRANEL KG",
+    "group": {
+     "id": "600110001",
+     "section": {
+      "id": "8"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/003129/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 79,90",
+   "oldPrice": "R$ 89,90",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "004706",
+    "customName": "Picanha Bovina Congelada",
+    "customBrand": "LAS PIEDRAS",
+    "customType": "Fatiada",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Picanha Bovina Congelada LAS PIEDRAS Fatiada kg",
+    "group": {
+     "id": "100030001",
+     "section": {
+      "id": "1"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/004706/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 69,80",
+   "oldPrice": "R$ 79,90",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "003996",
+    "customName": "Ameixas Secas s/Caroço",
+    "customBrand": "",
+    "customType": "",
+    "customWeight": "a Granel kg",
+    "customDetail": "Importadas",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "AMEIXA SECA IMPORTADA S/CAROÇO A GRANEL KG",
+    "group": {
+     "id": "600110001",
+     "section": {
+      "id": "8"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/003996/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 69,80",
+   "oldPrice": "R$ 79,90",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "003416",
+    "customName": "Salame",
+    "customBrand": "MAJESTADE",
+    "customType": "",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "SALAME MAJESTADE  A GRANEL KG",
+    "group": {
+     "id": "500050001",
+     "section": {
+      "id": "5"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/003416/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 65,80",
+   "oldPrice": "R$ 72,50",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "002396",
+    "customName": "Queijo de Coalho",
+    "customBrand": "SERTANORTE",
+    "customType": "",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": "Vários Tipos",
+    "customUnit": null,
+    "description": "QUEIJO COALHO SERTANORTE VÁRIOS TIPOS KG",
+    "group": {
+     "id": "600020001",
+     "section": {
+      "id": "5"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/002396/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 59,90",
+   "oldPrice": "R$ 69,90",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "000614",
+    "customName": "Ossobuco Bovino Congelado",
+    "customBrand": "BASSI",
+    "customType": "",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "OSSO BUCO BOV.CG BASSI KG",
+    "group": {
+     "id": "100030001",
+     "section": {
+      "id": "1"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/000614/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 58,90",
+   "oldPrice": "R$ 69,50",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "001593",
+    "customName": "Mix de Castanhas e Frutas Secas",
+    "customBrand": "",
+    "customType": "",
+    "customWeight": "a Granel kg",
+    "customDetail": "Importadas",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "MIX CASTANHA/FRUTAS SECAS EMB KG",
+    "group": {
+     "id": "600110001",
+     "section": {
+      "id": "8"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/001593/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 58,50",
+   "oldPrice": "R$ 69,90",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "000258",
+    "customName": "Tâmara s/Caroço",
+    "customBrand": "",
+    "customType": "",
+    "customWeight": "a Granel kg",
+    "customDetail": "Importada",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "TÂMARAS IMPORTADA S/CAROÇO A GRANEL KG",
+    "group": {
+     "id": "600110002",
+     "section": {
+      "id": "8"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/000258/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 56,90",
+   "oldPrice": "R$ 59,80",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "002216",
+    "customName": "Azeitona Preta Azapa",
+    "customBrand": "",
+    "customType": "",
+    "customWeight": "a Granel kg",
+    "customDetail": "Importada",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "AZEITONA PRETA AZAPA  A GRANEL KG",
+    "group": {
+     "id": "600130001",
+     "section": {
+      "id": "10"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/002216/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 53,80",
+   "oldPrice": "R$ 57,90",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "003188",
+    "customName": "Azeitona",
+    "customBrand": "",
+    "customType": "",
+    "customWeight": "a Granel kg",
+    "customDetail": "Portuguesa",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "AZEITONA PORTUGUESA  A GRANEL KG",
+    "group": {
+     "id": "600130001",
+     "section": {
+      "id": "10"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/003188/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 49,90",
+   "oldPrice": "R$ 52,60",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "002007",
+    "customName": "Lombo de Suíno Temperado",
+    "customBrand": "SADIA",
+    "customType": "",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Lombo Suíno SADIA Temperado kg",
+    "group": {
+     "id": "200040005",
+     "section": {
+      "id": "1"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/002007/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 46,90",
+   "oldPrice": "R$ 49,90",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "002752",
+    "customName": "Paleta Defumada",
+    "customBrand": "JULIATTO",
+    "customType": "Inteira/Pedaços",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Paleta Defumada JULIATTO Inteira/Pedaços kg",
+    "group": {
+     "id": "600010006",
+     "section": {
+      "id": "5"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/002752/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "2",
+    "name": "Imperdível",
+    "customTheme": {
+     "backgroundColor": "#feeabf",
+     "textColor": "#7b6732"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 45,80",
+   "oldPrice": null,
+   "unpublishedIn": "2026-12-03T23:59:00.000Z",
+   "product": {
+    "sku": "071104",
+    "customName": "VINHO ",
+    "customBrand": "PORCA DE MURÇA",
+    "customType": "",
+    "customWeight": "750ML",
+    "customDetail": "PORTUGUÊS",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "VINHO ROSE PORCA DE MURCA DOC GF 750ML",
+    "group": {
+     "id": "1800020002",
+     "section": {
+      "id": "14"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/071104/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "2",
+    "name": "Imperdível",
+    "customTheme": {
+     "backgroundColor": "#feeabf",
+     "textColor": "#7b6732"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 45,80",
+   "oldPrice": null,
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "015286",
+    "customName": "Vinho",
+    "customBrand": "PORCA DE MURÇA",
+    "customType": "",
+    "customWeight": "750ML",
+    "customDetail": "Português",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "VINHO PORTUGUÊS PORCA DE MURÇA  750ML",
+    "group": {
+     "id": "1800020004",
+     "section": {
+      "id": "14"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/015286/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 44,98",
+   "oldPrice": "R$ 46,50",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "002854",
+    "customName": "Pernil Suíno",
+    "customBrand": "SADIA",
+    "customType": "Desossado Temperado",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Pernil Suíno SADIA Desossado Temperado kg",
+    "group": {
+     "id": "200040005",
+     "section": {
+      "id": "1"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/002854/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 39,95",
+   "oldPrice": "R$ 45,80",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "001768",
+    "customName": "Queijo Minas Fresco",
+    "customBrand": "VITÓRIA",
+    "customType": "",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Queijo Minas Fresco VITÓRIA  kg",
+    "group": {
+     "id": "500120002",
+     "section": {
+      "id": "5"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/001768/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 39,90",
+   "oldPrice": "R$ 59,90",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "004417",
+    "customName": "Queijo Fresco",
+    "customBrand": "DUMONT",
+    "customType": "",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Queijo Fresco DUMONT  kg",
+    "group": {
+     "id": "600020001",
+     "section": {
+      "id": "5"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/004417/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 38,80",
+   "oldPrice": "R$ 47,50",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "002985",
+    "customName": "Peito de Frango Defumado",
+    "customBrand": "SEARA",
+    "customType": "",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "PEITO SEARA FRANGO DEFUMADO GRANEL KG",
+    "group": {
+     "id": "500030001",
+     "section": {
+      "id": "5"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/002985/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 37,70",
+   "oldPrice": "R$ 39,00",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "001546",
+    "customName": "Lombo Suíno",
+    "customBrand": "AURORA",
+    "customType": "Temperado",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Lombo Suíno AURORA Temperado kg",
+    "group": {
+     "id": "200040005",
+     "section": {
+      "id": "1"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/001546/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 37,50",
+   "oldPrice": "R$ 39,80",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "005369",
+    "customName": "Passas Escuras s/Sementes",
+    "customBrand": "",
+    "customType": "",
+    "customWeight": "a Granel kg",
+    "customDetail": "Importadas",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "PASSAS S/SEMENTES ESCURAS IMPORTADAS A GRANEL KG",
+    "group": {
+     "id": "600110001",
+     "section": {
+      "id": "8"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/005369/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "2",
+    "name": "Imperdível",
+    "customTheme": {
+     "backgroundColor": "#feeabf",
+     "textColor": "#7b6732"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 35,90",
+   "oldPrice": null,
+   "unpublishedIn": "2026-12-03T23:59:00.000Z",
+   "product": {
+    "sku": "061563",
+    "customName": "CAMARÃO CINZA ",
+    "customBrand": "",
+    "customType": "",
+    "customWeight": "PACOTE 1 KG",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": "CADA",
+    "description": "CAMARAO CINZA CONG.C.SUL PCT 1KG",
+    "group": {
+     "id": "700010003",
+     "section": {
+      "id": "3"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/061563/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 33,60",
+   "oldPrice": "R$ 36,00",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "001548",
+    "customName": "Pernil Suíno",
+    "customBrand": "AURORA",
+    "customType": "Desossado Temperado",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Pernil Suíno AURORA Desossado Temperado kg",
+    "group": {
+     "id": "200040005",
+     "section": {
+      "id": "1"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/001548/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 32,50",
+   "oldPrice": "R$ 34,90",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "000847",
+    "customName": "Amendoim Salgado Descascado",
+    "customBrand": "",
+    "customType": "",
+    "customWeight": "a Granel kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "AMENDOIM DESCASCADO SALGADO A GRANEL KG",
+    "group": {
+     "id": "600110001",
+     "section": {
+      "id": "8"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/000847/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 24,80",
+   "oldPrice": "R$ 28,98",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "001912",
+    "customName": "Geleia",
+    "customBrand": "QUEENSBERRY",
+    "customType": "",
+    "customWeight": "310g/320g",
+    "customDetail": "",
+    "customGroup": "Vários Sabores",
+    "customUnit": "Cada",
+    "description": "Geleia  QUEENSBERRY Vários Sabores 310g/320g",
+    "group": {
+     "id": "1500070001",
+     "section": {
+      "id": "9"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/001912/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 22,80",
+   "oldPrice": "R$ 23,60",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "001086",
+    "customName": "Ave Briscker Temperada",
+    "customBrand": "REZENDE",
+    "customType": "",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Ave Brisker Temperada RESENDE  kg",
+    "group": {
+     "id": "200010003",
+     "section": {
+      "id": "1"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/001086/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 22,40",
+   "oldPrice": "R$ 23,90",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "003922",
+    "customName": "Filé-mignon Suíno",
+    "customBrand": "SEARA",
+    "customType": "",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "FILÉ-MIGNON SUÍNO SEARA  KG",
+    "group": {
+     "id": "200040001",
+     "section": {
+      "id": "1"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/003922/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 19,50",
+   "oldPrice": "R$ 21,50",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "002522",
+    "customName": "Mortadela Defumada",
+    "customBrand": "SADIA",
+    "customType": "",
+    "customWeight": "kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "MORTADELA DEFUMADA SADIA A GRANEL KG",
+    "group": {
+     "id": "500040001",
+     "section": {
+      "id": "5"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/002522/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 18,90",
+   "oldPrice": "R$ 19,90",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "002654",
+    "customName": "Linguiça",
+    "customBrand": "SADIA",
+    "customType": "Tipo Calabresa/Fina",
+    "customWeight": "a Granel kg",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Linguiça SADIA Tipo Calabresa/Fina a Granel kg",
+    "group": {
+     "id": "400030001",
+     "section": {
+      "id": "4"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/002654/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 12,80",
+   "oldPrice": "R$ 14,58",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "000560",
+    "customName": "Pêssegos em Calda",
+    "customBrand": "GB/OLÉ",
+    "customType": "",
+    "customWeight": "450g",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "Pêssego em Caldas GB Especial 450ml",
+    "group": {
+     "id": "1500060004",
+     "section": {
+      "id": "10"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/000560/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "2",
+    "name": "Imperdível",
+    "customTheme": {
+     "backgroundColor": "#feeabf",
+     "textColor": "#7b6732"
+    }
+   },
+   "measureUnit": "KG",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 12,80",
+   "oldPrice": null,
+   "unpublishedIn": "2026-12-03T23:59:00.000Z",
+   "product": {
+    "sku": "002596",
+    "customName": "PÊSSEGO OU AMEIXA NACIONAL",
+    "customBrand": "",
+    "customType": "",
+    "customWeight": "KG",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "AMEIXA NACIONAL GRANEL KG",
+    "group": {
+     "id": "900020010",
+     "section": {
+      "id": "8"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/002596/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "2",
+    "name": "Imperdível",
+    "customTheme": {
+     "backgroundColor": "#feeabf",
+     "textColor": "#7b6732"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 9,50",
+   "oldPrice": null,
+   "unpublishedIn": "2026-12-03T23:59:00.000Z",
+   "product": {
+    "sku": "069343",
+    "customName": "FRANGO A PASSARINHO",
+    "customBrand": "C.VALE",
+    "customType": "",
+    "customWeight": "PACOTE 1 KG",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "FRANGO A PASSARINHO C.VALE  ZIP 1 KG",
+    "group": {
+     "id": "200020016",
+     "section": {
+      "id": "1"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/069343/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 8,99",
+   "oldPrice": "R$ 9,50",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "003127",
+    "customName": "Margarina",
+    "customBrand": "DELÍCIA",
+    "customType": "c/Creme de Leite c/Sal",
+    "customWeight": "500g",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Margarina DELÍCIA c/Creme de Leite c/Sal 500g",
+    "group": {
+     "id": "600050001",
+     "section": {
+      "id": "5"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/003127/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 8,99",
+   "oldPrice": "R$ 9,50",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "003127",
+    "customName": "Margarina",
+    "customBrand": "DELÍCIA",
+    "customType": "c/Creme de Leite c/Sal",
+    "customWeight": "500g",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Margarina DELÍCIA c/Creme de Leite c/Sal 500g",
+    "group": {
+     "id": "600050001",
+     "section": {
+      "id": "5"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/003127/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "3",
+    "name": "Mundial Total",
+    "customTheme": {
+     "backgroundColor": "#dff2ff",
+     "textColor": "#005dad"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 6,98",
+   "oldPrice": "R$ 7,98",
+   "unpublishedIn": "2026-12-06T23:59:00.000Z",
+   "product": {
+    "sku": "001861",
+    "customName": "Talco",
+    "customBrand": "BARLA",
+    "customType": "Grande",
+    "customWeight": "140g",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": "Cada",
+    "description": "Talco BARLA Grande 140g",
+    "group": {
+     "id": "1900040001",
+     "section": {
+      "id": "15"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/001861/300x300.webp"
+     }
+    ]
+   }
+  },
+  {
+   "category": {
+    "id": "1",
+    "name": "Encarte",
+    "customTheme": {
+     "backgroundColor": "#f8f1da",
+     "textColor": "#ffa042"
+    }
+   },
+   "measureUnit": "UN",
+   "quantity": 1,
+   "quantity2": 1,
+   "percent": 0,
+   "description": null,
+   "price": "R$ 6,89",
+   "oldPrice": "R$ 7,19",
+   "unpublishedIn": "2026-12-17T23:59:00.000Z",
+   "product": {
+    "sku": "004665",
+    "customName": "Leite de Coco",
+    "customBrand": "SOCOCO",
+    "customType": "Tradicional",
+    "customWeight": "200ml",
+    "customDetail": "",
+    "customGroup": null,
+    "customUnit": null,
+    "description": "Leite de Coco SOCOCO Tradicional 200ml",
+    "group": {
+     "id": "1500060005",
+     "section": {
+      "id": "10"
+     }
+    },
+    "images": [
+     {
+      "url": "https://mundial-api.supermercadosmundial.com.br/products/004665/300x300.webp"
+     }
+    ]
+   }
+  }
+ ]
+}

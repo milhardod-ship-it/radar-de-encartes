@@ -1,0 +1,208 @@
+{
+ "encarte": "dom-ia-394",
+ "mercado": "dom",
+ "programaClube": "meu-dom",
+ "nomeClube": "app Meu Dom",
+ "encarteInfo": {
+  "id": "dom-ia-394",
+  "mercado": "dom",
+  "titulo": "Feirinha",
+  "inicio": "2026-12-03",
+  "fim": "2026-12-06",
+  "lojas": [],
+  "fonte": "site do Dom Atacadista (imagens do encarte), lido por IA (claude-sonnet-5-5) em 2026-12-03"
+ },
+ "observacao": "Lido por IA (claude-sonnet-5-5); custo aproximado US$ 0.04. Não revisado.",
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "Ovos Brancos",
+   "marcas": [
+    "Mantiqueira"
+   ],
+   "tamanho": "c/20",
+   "preco": 8.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Ovos Brancos",
+   "marcas": [
+    "Mantiqueira"
+   ],
+   "tamanho": "c/30",
+   "preco": 13.47
+  },
+  {
+   "pagina": 1,
+   "nome": "Alho à Granel",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 16.9,
+   "condicao": "acima de 10kg, kg sai a 14,90"
+  },
+  {
+   "pagina": 1,
+   "nome": "Chuchu",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 2.99,
+   "duvida": "Um único preço para chuchu kg, coco verde un e laranja pera rio kg; itens agrupados na mesma oferta."
+  },
+  {
+   "pagina": 1,
+   "nome": "Coco Verde",
+   "marcas": [],
+   "tamanho": "un",
+   "preco": 2.99,
+   "duvida": "Um único preço para chuchu kg, coco verde un e laranja pera rio kg; itens agrupados na mesma oferta."
+  },
+  {
+   "pagina": 1,
+   "nome": "Laranja Pera Rio",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 2.99,
+   "duvida": "Um único preço para chuchu kg, coco verde un e laranja pera rio kg; itens agrupados na mesma oferta."
+  },
+  {
+   "pagina": 1,
+   "nome": "Ameixa BDJ",
+   "marcas": [],
+   "tamanho": "",
+   "preco": 7.99,
+   "duvida": "Preço único para ameixa, uva Tompson sem semente 500g e uva Crimson sem semente 500g; tamanho da ameixa não informado."
+  },
+  {
+   "pagina": 1,
+   "nome": "Uva Tompson sem semente BDJ",
+   "marcas": [],
+   "tamanho": "500g",
+   "preco": 7.99,
+   "duvida": "Preço único compartilhado com ameixa e uva Crimson."
+  },
+  {
+   "pagina": 1,
+   "nome": "Uva Crimson sem semente BDJ",
+   "marcas": [],
+   "tamanho": "500g",
+   "preco": 7.99,
+   "duvida": "Preço único compartilhado com ameixa e uva Tompson."
+  },
+  {
+   "pagina": 1,
+   "nome": "Morango BDJ",
+   "marcas": [],
+   "tamanho": "250g",
+   "preco": 7.99
+  },
+  {
+   "pagina": 1,
+   "nome": "Batata Doce Roxa",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 4.99,
+   "duvida": "Preço único para batata doce roxa, manga Palmer, manga Tommy e banana dágua."
+  },
+  {
+   "pagina": 1,
+   "nome": "Manga Palmer",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 4.99,
+   "duvida": "Preço único compartilhado com os outros itens do grupo."
+  },
+  {
+   "pagina": 1,
+   "nome": "Manga Tommy",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 4.99,
+   "duvida": "Preço único compartilhado com os outros itens do grupo."
+  },
+  {
+   "pagina": 1,
+   "nome": "Banana Dágua",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 4.99,
+   "duvida": "Preço único compartilhado com os outros itens do grupo."
+  },
+  {
+   "pagina": 2,
+   "nome": "Ovos Vermelhos",
+   "marcas": [],
+   "tamanho": "c/20",
+   "preco": 14.98
+  },
+  {
+   "pagina": 2,
+   "nome": "Abacate",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 4.99,
+   "clube": 3.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Mamão Formosa",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 11.98,
+   "clube": 10.98,
+   "condicao": "preço único para Mamão Formosa e Pêssego Importado",
+   "duvida": "Um único preço aparece para dois produtos (mamão formosa e pêssego importado)."
+  },
+  {
+   "pagina": 2,
+   "nome": "Pêssego Importado",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 11.98,
+   "clube": 10.98,
+   "condicao": "preço único para Mamão Formosa e Pêssego Importado",
+   "duvida": "Um único preço aparece para dois produtos (mamão formosa e pêssego importado)."
+  },
+  {
+   "pagina": 2,
+   "nome": "Melão Amarelo",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 5.99,
+   "clube": 4.99,
+   "duvida": "Um único preço aparece para dois produtos (melão amarelo kg e maçã pacote 850g); não está claro se o preço vale para ambos."
+  },
+  {
+   "pagina": 2,
+   "nome": "Maçã Pacote",
+   "marcas": [],
+   "tamanho": "850g",
+   "preco": 5.99,
+   "clube": 4.99,
+   "duvida": "Um único preço aparece para dois produtos (melão amarelo kg e maçã pacote 850g); não está claro se o preço vale para ambos."
+  },
+  {
+   "pagina": 2,
+   "nome": "Abacaxi",
+   "marcas": [],
+   "tamanho": "un",
+   "preco": 9.98,
+   "duvida": "Um único preço aparece para dois produtos (abacaxi un e maçã gala kg)."
+  },
+  {
+   "pagina": 2,
+   "nome": "Maçã Gala",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 9.98,
+   "duvida": "Um único preço aparece para dois produtos (abacaxi un e maçã gala kg)."
+  },
+  {
+   "pagina": 2,
+   "nome": "Pepino Comum",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 3.99,
+   "clube": 2.99
+  }
+ ]
+}

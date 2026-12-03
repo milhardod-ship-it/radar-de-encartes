@@ -1,0 +1,523 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-03",
+ "validade": {
+  "inicio": "2026-12-03",
+  "fim": "2026-12-06"
+ },
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Lava Roupa Minuano",
+   "marcas": [
+    "Minuano"
+   ],
+   "tamanho": "1,6kg Cartucho",
+   "preco": 13.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lava Roupa Líquido",
+   "marcas": [
+    "Odd"
+   ],
+   "tamanho": "3L",
+   "preco": 22.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Amaciante de Roupa (fragrâncias)",
+   "marcas": [
+    "Urca"
+   ],
+   "tamanho": "5L",
+   "preco": 11.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem de 2L sai a 4,79",
+   "duvida": null
+  },
+  {
+   "nome": "Água Sanitária",
+   "marcas": [
+    "Safi",
+    "Limpadux"
+   ],
+   "tamanho": "5L",
+   "preco": 9.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem de 2L sai a 3,99",
+   "duvida": null
+  },
+  {
+   "nome": "Limpador Perfumado 20% desconto",
+   "marcas": [
+    "Uau"
+   ],
+   "tamanho": "1,8L",
+   "preco": 9.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem de 500ml sai a 2,77",
+   "duvida": null
+  },
+  {
+   "nome": "Limpador Multiuso 10% desconto",
+   "marcas": [
+    "Uau"
+   ],
+   "tamanho": "500ml Lavanda",
+   "preco": 3.19,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Kit Limpeza Pesada Uau 500ml c/2 + Esponja c/ Atrito + Gratis 1 Multiuso",
+   "marcas": [
+    "Uau"
+   ],
+   "tamanho": "c/2",
+   "preco": 10.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Descrição do kit parcialmente legível"
+  },
+  {
+   "nome": "Lava Louça Líquido",
+   "marcas": [
+    "Odd"
+   ],
+   "tamanho": "500ml",
+   "preco": 2.19,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabão Pasta",
+   "marcas": [
+    "Ultra Limp"
+   ],
+   "tamanho": "500g",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Esponja Multiuso L4P3",
+   "marcas": [
+    "Brilhex"
+   ],
+   "tamanho": "",
+   "preco": 1.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "leve 4 pague 3",
+   "duvida": null
+  },
+  {
+   "nome": "Desodorante Aerosol Ext Black/Cream",
+   "marcas": [
+    "Above"
+   ],
+   "tamanho": "250ml",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem de 150ml sai a 4,79",
+   "duvida": null
+  },
+  {
+   "nome": "Purificador de Ar Aero Puro Ar (fragrâncias)",
+   "marcas": [
+    "Puro Ar"
+   ],
+   "tamanho": "500ml",
+   "preco": 10.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Inseticida Aero Pro Inset Multi",
+   "marcas": [
+    "Pro Inset"
+   ],
+   "tamanho": "630ml",
+   "preco": 13.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Vassoura Girassol c/ Cabo",
+   "marcas": [
+    "Brilhex"
+   ],
+   "tamanho": "und",
+   "preco": 8.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Saco p/ Lixo Power Econômico",
+   "marcas": [
+    "Baglixo"
+   ],
+   "tamanho": "100L/50L/30L/15L",
+   "preco": 6.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Preço único para várias versões, ambíguo"
+  },
+  {
+   "nome": "Desodorante Aerosol 250ml & Desodorante Super 250ml (fragrâncias)",
+   "marcas": [
+    "Dryon"
+   ],
+   "tamanho": "250ml",
+   "preco": 13.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem de 150ml sai a 8,39",
+   "duvida": null
+  },
+  {
+   "nome": "Desodorante Roll",
+   "marcas": [
+    "Dryon"
+   ],
+   "tamanho": "85ml",
+   "preco": 6.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Pack Leve 6 Pague 4",
+   "marcas": [
+    "Above"
+   ],
+   "tamanho": "75g",
+   "preco": 10.62,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "leve 6 pague 4; nesta promoção a unidade sai a 1,77",
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Tablete",
+   "marcas": [
+    "Protex"
+   ],
+   "tamanho": "85g c/8",
+   "preco": 21.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "leve 8 pague menos; nesta embalagem a unidade sai a 2,75",
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Tablete",
+   "marcas": [
+    "Albany"
+   ],
+   "tamanho": "85g",
+   "preco": 1.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Shampoo/Condicionador",
+   "marcas": [
+    "Seda"
+   ],
+   "tamanho": "560ml",
+   "preco": 15.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem de 325ml sai a 9,23",
+   "duvida": null
+  },
+  {
+   "nome": "Kit Shampoo 375ml + Condicionador 170ml",
+   "marcas": [
+    "OX"
+   ],
+   "tamanho": "",
+   "preco": 26.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Kit Shampoo 400ml + Condicionador 175ml / Kit Shampoo 375ml + Condicionador 170ml (fragrâncias)",
+   "marcas": [
+    "Pantene",
+    "Elseve"
+   ],
+   "tamanho": "",
+   "preco": 29.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Shampoo Bond Intense",
+   "marcas": [
+    "Dove"
+   ],
+   "tamanho": "350ml",
+   "preco": 19.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Shampoo + Condicionador Anticaspa",
+   "marcas": [
+    "Above"
+   ],
+   "tamanho": "600ml",
+   "preco": 19.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Descrição L600P500ML"
+  },
+  {
+   "nome": "Hidratante Labial",
+   "marcas": [
+    "Carmed"
+   ],
+   "tamanho": "10g",
+   "preco": 20,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "3 por 20,00; a unidade sai a 6,66",
+   "duvida": null
+  },
+  {
+   "nome": "Enxaguante Bucal",
+   "marcas": [
+    "Above"
+   ],
+   "tamanho": "1L",
+   "preco": 18.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem de 500ml sai a 9,49",
+   "duvida": null
+  },
+  {
+   "nome": "Creme Dental Tripla Ação",
+   "marcas": [
+    "Colgate"
+   ],
+   "tamanho": "120g",
+   "preco": 6.75,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Creme Dental",
+   "marcas": [
+    "Sensodyne"
+   ],
+   "tamanho": "90g",
+   "preco": 9.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Creme Dental Total 12",
+   "marcas": [
+    "Colgate"
+   ],
+   "tamanho": "220g",
+   "preco": 18.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem de 180g sai a 15,13",
+   "duvida": null
+  },
+  {
+   "nome": "Papel Higiênico Premium 20m L12P11 Folha Dupla",
+   "marcas": [
+    "Carinho"
+   ],
+   "tamanho": "20m",
+   "preco": 9.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "leve 12 pague 11",
+   "duvida": "Preço próximo de duas imagens de produtos"
+  },
+  {
+   "nome": "Fralda Turma da Mônica Giga",
+   "marcas": [
+    "Turma da Mônica"
+   ],
+   "tamanho": "",
+   "preco": 49.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "tamanhos M, G, XG, XXG com preços por unidade",
+   "duvida": "Tamanhos e quantidades variam"
+  },
+  {
+   "nome": "Fralda Hiper",
+   "marcas": [
+    "Cremer"
+   ],
+   "tamanho": "",
+   "preco": 49.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "tamanhos M, G, XG com preços por unidade",
+   "duvida": "Tamanhos e quantidades variam"
+  },
+  {
+   "nome": "Toalha Umedecida Bebê Limp 140 ou Piquitucho 140 Hidrate",
+   "marcas": [
+    "Bebê Limp",
+    "Piquitucho"
+   ],
+   "tamanho": "140",
+   "preco": 9.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Shampoo Baby",
+   "marcas": [
+    "Johnsons"
+   ],
+   "tamanho": "400ml",
+   "preco": 18.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem de 200ml sai a 9,49",
+   "duvida": null
+  },
+  {
+   "nome": "Papel Toalha",
+   "marcas": [
+    "Yuri",
+    "Pety"
+   ],
+   "tamanho": "c/50 folhas",
+   "preco": 3.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Guardanapo Face a Face 20x22,5 c/50 / Bom Pety 20x22 branco c/50",
+   "marcas": [
+    "Face a Face",
+    "Bom Pety"
+   ],
+   "tamanho": "c/50",
+   "preco": 1.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Carga Regular Mach 3",
+   "marcas": [
+    "Gillette"
+   ],
+   "tamanho": "c/2un.",
+   "preco": 23.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem a unidade sai a 11,99",
+   "duvida": null
+  },
+  {
+   "nome": "Ração para Cães Original ou Strong Dog",
+   "marcas": [
+    "Folks"
+   ],
+   "tamanho": "15kg",
+   "preco": 74.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  }
+ ]
+}

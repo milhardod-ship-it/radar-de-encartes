@@ -1,0 +1,401 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-03",
+ "validade": null,
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "VH Port Anta da Serra / Port Vinha D'Ossa TTO / Port Castelo Juromenha TTO",
+   "marcas": [],
+   "tamanho": "750ml",
+   "preco": 19.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "VH Port Intimista TTO/BCO",
+   "marcas": [],
+   "tamanho": "750ml",
+   "preco": 42.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "VH Port Milenio",
+   "marcas": [],
+   "tamanho": "750ml",
+   "preco": 59.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Vinho Chi. AS3 Res",
+   "marcas": [],
+   "tamanho": "750ml",
+   "preco": 52.9,
+   "de": null,
+   "clube": 42.9,
+   "soClube": false,
+   "condicao": "+ no clube Meu Dom",
+   "duvida": null
+  },
+  {
+   "nome": "VH Nac Pergola TTO/Rose SV",
+   "marcas": [],
+   "tamanho": "1L",
+   "preco": 24.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Whisky Jack Daniels Apple, Whisky Jack Daniels N7",
+   "marcas": [
+    "Jack Daniels"
+   ],
+   "tamanho": "1L",
+   "preco": 129.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Gin Dry",
+   "marcas": [
+    "Oky"
+   ],
+   "tamanho": "900ml",
+   "preco": 22.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Coquetel Alcoólico Bananinha",
+   "marcas": [
+    "Oky"
+   ],
+   "tamanho": "900ml",
+   "preco": 24.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Ice",
+   "marcas": [
+    "Kovak"
+   ],
+   "tamanho": "275ml",
+   "preco": 4.39,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Aguardente",
+   "marcas": [
+    "Oky"
+   ],
+   "tamanho": "470ml",
+   "preco": 3.19,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Lata",
+   "marcas": [
+    "Spaten"
+   ],
+   "tamanho": "473ml",
+   "preco": 5.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Pure Gold",
+   "marcas": [
+    "Stella Artois"
+   ],
+   "tamanho": "473ml",
+   "preco": 6.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Lata",
+   "marcas": [
+    "Budweiser"
+   ],
+   "tamanho": "473ml",
+   "preco": 5.39,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Long Neck",
+   "marcas": [
+    "Michelob"
+   ],
+   "tamanho": "330ml",
+   "preco": 5.39,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Lager LN",
+   "marcas": [
+    "Império"
+   ],
+   "tamanho": "275ml",
+   "preco": 3.29,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Puro Malte",
+   "marcas": [
+    "Brussels"
+   ],
+   "tamanho": "473ml",
+   "preco": 2.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Lata Zero",
+   "marcas": [
+    "Brahma"
+   ],
+   "tamanho": "350ml",
+   "preco": 2.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Energético (sabores)",
+   "marcas": [
+    "Monster"
+   ],
+   "tamanho": "473ml",
+   "preco": 9.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Refrigerante (sabores)",
+   "marcas": [
+    "Guaraplus"
+   ],
+   "tamanho": "2L",
+   "preco": 2.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Chá Ice Tea (sabores)",
+   "marcas": [
+    "Leão"
+   ],
+   "tamanho": "1,5L",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Refrigerante (sabores)",
+   "marcas": [
+    "Caçulinha"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "leve 12 pague 10; nesta promo a un. sai a 1,66",
+   "duvida": null
+  },
+  {
+   "nome": "Refrigerante Pronto (sabores)",
+   "marcas": [
+    "Guaraplus"
+   ],
+   "tamanho": "200ml",
+   "preco": 0.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Néctar (sabores) TP",
+   "marcas": [
+    "Jandaia"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bebida Mista Fruit Shoot (sabores)",
+   "marcas": [
+    "Maguary"
+   ],
+   "tamanho": "150ml",
+   "preco": 1.15,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Água Mineral s/gás",
+   "marcas": [
+    "Santa Fé"
+   ],
+   "tamanho": "510ml",
+   "preco": 0.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Água Mineral s/gás",
+   "marcas": [
+    "Santa Fé"
+   ],
+   "tamanho": "1,5L",
+   "preco": 1.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Suco Integral Uva ou Pera/Maçã",
+   "marcas": [
+    "Santa Fé"
+   ],
+   "tamanho": "1,35L",
+   "preco": 13.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Suco Integral Seleção Uva",
+   "marcas": [
+    "Maguary"
+   ],
+   "tamanho": "950ml",
+   "preco": 8.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Suco Concentrado Maracujá",
+   "marcas": [
+    "Imbiara"
+   ],
+   "tamanho": "980ml",
+   "preco": 15.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Suco Concentrado Caju PET",
+   "marcas": [
+    "Jandaia"
+   ],
+   "tamanho": "1L",
+   "preco": 4.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Xarope",
+   "marcas": [
+    "Guaraplus"
+   ],
+   "tamanho": "2L",
+   "preco": 9.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  }
+ ]
+}

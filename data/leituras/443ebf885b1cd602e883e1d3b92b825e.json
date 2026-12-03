@@ -1,0 +1,523 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-03",
+ "validade": null,
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Cesta Básica Dom 01",
+   "marcas": [],
+   "tamanho": "",
+   "preco": 95.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "Fuba Mimoso Granfino 1kg, Óleo de Soja Vitaliv 900ml, Sal Ref Mestre Kuka 1kg Iodado, Far Mand Campista 1kg Crua, Mac Esp Sta Amalia 1kg Semola N8, Salsicha Bondon 180g LT, Bisc Richester 170g Cream Cracker, Açúcar Refinado Neve 1kg, Far Trigo Nita 1kg, Molho Tom Tomarelli 300g Trad Sache, Café Po Bom Dia 500g Almof Trad, Bisc Maizena Rancheiro 150g, Feijão Pto Grão Mestre 1kg T1, Arroz Rizzito 5kg LF T2",
+   "duvida": "Texto da composição da cesta lido em parte, pode haver erros"
+  },
+  {
+   "nome": "Arroz Branco/Parboilizado",
+   "marcas": [
+    "Tio João"
+   ],
+   "tamanho": "5kg",
+   "preco": 29.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "Tipo 1",
+   "duvida": null
+  },
+  {
+   "nome": "Azeite Mediterraneo",
+   "marcas": [
+    "Gallo"
+   ],
+   "tamanho": "500ml",
+   "preco": 25.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Molho Passata Rustica",
+   "marcas": [
+    "Sacciali"
+   ],
+   "tamanho": "300g",
+   "preco": 2.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Açúcar Ref",
+   "marcas": [
+    "União"
+   ],
+   "tamanho": "1kg",
+   "preco": 4.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Marca/variedade Docuçar/Doçúcar lida em parte"
+  },
+  {
+   "nome": "Cápsula Café (Tipos)",
+   "marcas": [
+    "União"
+   ],
+   "tamanho": "52g c/10",
+   "preco": 11.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Caps Café (compatível Nespresso)",
+   "marcas": [
+    "3 Corações"
+   ],
+   "tamanho": "5g c/10",
+   "preco": 14.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Tamanho 5g c/10 pouco nítido"
+  },
+  {
+   "nome": "Café",
+   "marcas": [
+    "Melitta"
+   ],
+   "tamanho": "500g",
+   "preco": 23.8,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Café Pó Almofada Trad/Ext Forte",
+   "marcas": [
+    "Rancheiro"
+   ],
+   "tamanho": "500g",
+   "preco": 17.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Achocolatado em Pó Chocky Sachê",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "1kg",
+   "preco": 12.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bisc Cream Cracker",
+   "marcas": [
+    "Mabel"
+   ],
+   "tamanho": "300g",
+   "preco": 3.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Rosquinha Coco",
+   "marcas": [
+    "Rancheiro"
+   ],
+   "tamanho": "500g",
+   "preco": 4.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bisc Rosquinha (Sabores)",
+   "marcas": [
+    "Mabel"
+   ],
+   "tamanho": "300g",
+   "preco": 3.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bisc Maizena",
+   "marcas": [
+    "Rancheiro"
+   ],
+   "tamanho": "150g",
+   "preco": 1.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bisc Wafer (Sabores)",
+   "marcas": [
+    "Mabel"
+   ],
+   "tamanho": "79g",
+   "preco": 1.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Milho Pipoca Premium",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "400g",
+   "preco": 4.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pipoca Micro (Sabores)",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "100g",
+   "preco": 3.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Gelatina (Sabores)",
+   "marcas": [
+    "Predilecta",
+    "Guaraplus"
+   ],
+   "tamanho": "20g",
+   "preco": 1.19,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Leite de Coco Sabor Nordeste",
+   "marcas": [],
+   "tamanho": "500ml",
+   "preco": 9.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Condimento Canela em Pó Tubex",
+   "marcas": [
+    "Hippo"
+   ],
+   "tamanho": "35g",
+   "preco": 4.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Doce Paçoca Mini Paçoquita",
+   "marcas": [
+    "Paçoquita"
+   ],
+   "tamanho": "216g c/12un.",
+   "preco": 11.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Choc Tab (Sabores)",
+   "marcas": [
+    "Garoto"
+   ],
+   "tamanho": "80g",
+   "preco": 7.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bala Mast Maçã Verde / Bala Mast Sortida",
+   "marcas": [
+    "Lilith"
+   ],
+   "tamanho": "500g",
+   "preco": 11.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pirulito Flopito Coração",
+   "marcas": [
+    "Flopito"
+   ],
+   "tamanho": "500g",
+   "preco": 13.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bala de Gelatina (Sabores)",
+   "marcas": [
+    "Fini"
+   ],
+   "tamanho": "250g",
+   "preco": 12.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Adoçante Líquido c/ Stevia",
+   "marcas": [
+    "Adocyl"
+   ],
+   "tamanho": "80ml",
+   "preco": 8.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Adoçante c/ Stevia",
+   "marcas": [
+    "Naturallife"
+   ],
+   "tamanho": "80ml",
+   "preco": 11.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Mel Silvestre Expressão da Natureza",
+   "marcas": [],
+   "tamanho": "270g",
+   "preco": 12.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Açúcar Mascavo",
+   "marcas": [
+    "Granosheik"
+   ],
+   "tamanho": "500g",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Granola (Sabores)",
+   "marcas": [
+    "Barano"
+   ],
+   "tamanho": "500g",
+   "preco": 9.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bisc Arroz (Sabores)",
+   "marcas": [
+    "Camil"
+   ],
+   "tamanho": "150g",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Tapioca s/ Glúten",
+   "marcas": [
+    "Nat Life"
+   ],
+   "tamanho": "400g",
+   "preco": 3.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Semente Linhaça s/ Glúten",
+   "marcas": [
+    "Nat Life"
+   ],
+   "tamanho": "200g",
+   "preco": 6.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Semente Chia s/ Glúten",
+   "marcas": [
+    "Natural Life"
+   ],
+   "tamanho": "100g",
+   "preco": 6.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Óleo de Coco",
+   "marcas": [
+    "Naturallife"
+   ],
+   "tamanho": "200ml",
+   "preco": 18.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pasta de Amendoim s/ Glúten",
+   "marcas": [
+    "Naturallife"
+   ],
+   "tamanho": "300g",
+   "preco": 15.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Barra Prot (Sabores)",
+   "marcas": [
+    "3 Corações"
+   ],
+   "tamanho": "50g",
+   "preco": 9.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "3 Corações Capp",
+   "duvida": null
+  },
+  {
+   "nome": "Carb Gel Sachê (Sabores)",
+   "marcas": [
+    "Lavitan"
+   ],
+   "tamanho": "40g",
+   "preco": 9.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Shake em Pó (Sabores)",
+   "marcas": [
+    "Health Labs"
+   ],
+   "tamanho": "240g",
+   "preco": 14.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Creatina em Pó",
+   "marcas": [
+    "Health Labs"
+   ],
+   "tamanho": "150g",
+   "preco": 37.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  }
+ ]
+}

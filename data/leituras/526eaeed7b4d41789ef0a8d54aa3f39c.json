@@ -1,0 +1,462 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-03",
+ "validade": {
+  "inicio": "2026-12-03",
+  "fim": "2026-12-06"
+ },
+ "lojas": [
+  "Todas as lojas"
+ ],
+ "itens": [
+  {
+   "nome": "Alho à Granel",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 16.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "acima de 10kg, kg sai a 14,90",
+   "duvida": null
+  },
+  {
+   "nome": "Chuchu / Coco Verde / Laranja Pera Rio",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 2.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Preço único para vários itens; coco verde indicado como \"un\" no título"
+  },
+  {
+   "nome": "Batata Doce Roxa / Manga Palmer / Manga Tommy / Banana Dágua",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 4.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Ameixa BDJ, Uva Tompson s/sem 500g, Uva Crimson s/sem 500g",
+   "marcas": [],
+   "tamanho": "500g",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Título ambíguo quanto ao tamanho de cada fruta"
+  },
+  {
+   "nome": "Ovos Brancos Mantiqueira c/20",
+   "marcas": [
+    "Mantiqueira"
+   ],
+   "tamanho": "c/20",
+   "preco": 8.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Ovos Brancos Mantiqueira c/30",
+   "marcas": [
+    "Mantiqueira"
+   ],
+   "tamanho": "c/30",
+   "preco": 13.47,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Coração da Alcatra (peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 48.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bife Ancho Bovino Maturatta (peça)",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 54.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Linguiça Congelada Suína ou Frango",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "2,5kg",
+   "preco": 37.47,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 1kg sai a 14,99",
+   "duvida": null
+  },
+  {
+   "nome": "Asa de Frango Congelada",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 13.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Leite LV UHT Semi Desnatado / Desnatado",
+   "marcas": [
+    "Italac",
+    "Tirol",
+    "Elegê"
+   ],
+   "tamanho": "1L",
+   "preco": 3.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Título lista variações de tampa e tipo por marca"
+  },
+  {
+   "nome": "Leite Condensado Semidesnatado",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "395g",
+   "preco": 4.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Queijo Mussarela (peça)",
+   "marcas": [
+    "Gran Filata"
+   ],
+   "tamanho": "kg",
+   "preco": 32.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Arroz Tipo 1 LF",
+   "marcas": [
+    "Tchê"
+   ],
+   "tamanho": "5kg",
+   "preco": 15.49,
+   "de": null,
+   "clube": 14.99,
+   "soClube": false,
+   "condicao": "limite de 120 un. por CPF",
+   "duvida": null
+  },
+  {
+   "nome": "Filé de Peito de Frango",
+   "marcas": [
+    "Jaguá"
+   ],
+   "tamanho": "2kg",
+   "preco": 33.96,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 1kg sai a 16,98",
+   "duvida": null
+  },
+  {
+   "nome": "Arroz Rizzitto LF",
+   "marcas": [
+    "Rizzitto"
+   ],
+   "tamanho": "5kg",
+   "preco": 17.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Arroz Tipo 2",
+   "marcas": [
+    "Palmares",
+    "Blue Patna"
+   ],
+   "tamanho": "5kg",
+   "preco": 19.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Título cita Tipo 2 Palmares/Blue Patna Tipo 1"
+  },
+  {
+   "nome": "Azeite Extra Virgem",
+   "marcas": [
+    "Alma Lusa",
+    "Cocinero"
+   ],
+   "tamanho": "500ml",
+   "preco": 22.99,
+   "de": null,
+   "clube": 20.98,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Maionese",
+   "marcas": [
+    "Hellmann's"
+   ],
+   "tamanho": "1kg",
+   "preco": 17.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 500g sai a 8,99",
+   "duvida": null
+  },
+  {
+   "nome": "Massa Espaguete Sêmola",
+   "marcas": [
+    "Galo"
+   ],
+   "tamanho": "1kg",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Leite em Pó",
+   "marcas": [
+    "Camponesa",
+    "Petit Formaggio"
+   ],
+   "tamanho": "360g",
+   "preco": 10.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Leite LV UHT Integral",
+   "marcas": [
+    "Tirol"
+   ],
+   "tamanho": "1L",
+   "preco": 4.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Doce de Leite",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "350g",
+   "preco": 8.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Ervilha Sachê",
+   "marcas": [
+    "Quero"
+   ],
+   "tamanho": "170g",
+   "preco": 1.69,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Pilsen",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "550ml",
+   "preco": 4.69,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Café Tradicional / Extra Forte",
+   "marcas": [
+    "Bom Dia"
+   ],
+   "tamanho": "500g",
+   "preco": 15.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Café em Pó Almofada Extra Forte",
+   "marcas": [
+    "Café Pele"
+   ],
+   "tamanho": "500g",
+   "preco": 17.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lava Roupa em Pó Sachê",
+   "marcas": [
+    "Tixan Ypê"
+   ],
+   "tamanho": "4kg",
+   "preco": 34.95,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 1,6kg sai a 13,98",
+   "duvida": "Preço de 34,95 pode se referir ao pacote de 4kg ou ao de 1,6kg"
+  },
+  {
+   "nome": "Amaciante de Roupa Diluído (fragrâncias)",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "2L",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Amaciante Concentrado Sachê",
+   "marcas": [
+    "Downy"
+   ],
+   "tamanho": "750ml",
+   "preco": 14.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 500ml sai a 9,98",
+   "duvida": null
+  },
+  {
+   "nome": "Papel Higiênico Folha Dupla 30m L12 P11",
+   "marcas": [
+    "Neve"
+   ],
+   "tamanho": "30m",
+   "preco": 19.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete (fragrâncias)",
+   "marcas": [
+    "Francis Luxo"
+   ],
+   "tamanho": "90g",
+   "preco": 19.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "leve 6 por 19,99",
+   "duvida": null
+  },
+  {
+   "nome": "Shampoo/Condicionador Repair/Glow",
+   "marcas": [
+    "Dove"
+   ],
+   "tamanho": "600ml",
+   "preco": 29.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 350ml sai a 17,44",
+   "duvida": null
+  },
+  {
+   "nome": "Desodorante Aerosol",
+   "marcas": [
+    "Bozzano",
+    "Monange"
+   ],
+   "tamanho": "150ml",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete (fragrâncias)",
+   "marcas": [
+    "Phebo"
+   ],
+   "tamanho": "90g",
+   "preco": 3.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  }
+ ]
+}

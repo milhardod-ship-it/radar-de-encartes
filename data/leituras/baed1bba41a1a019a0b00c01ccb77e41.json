@@ -1,0 +1,169 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-03",
+ "validade": {
+  "inicio": "2026-12-03",
+  "fim": "2026-12-06"
+ },
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Ovos Brancos",
+   "marcas": [
+    "Mantiqueira"
+   ],
+   "tamanho": "c/20",
+   "preco": 8.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Ovos Brancos",
+   "marcas": [
+    "Mantiqueira"
+   ],
+   "tamanho": "c/30",
+   "preco": 13.47,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Alho à Granel",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 16.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "acima de 10kg, kg sai a 14,90",
+   "duvida": null
+  },
+  {
+   "nome": "Chuchu",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 2.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Um único preço para chuchu kg, coco verde un e laranja pera rio kg; itens agrupados na mesma oferta."
+  },
+  {
+   "nome": "Coco Verde",
+   "marcas": [],
+   "tamanho": "un",
+   "preco": 2.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Um único preço para chuchu kg, coco verde un e laranja pera rio kg; itens agrupados na mesma oferta."
+  },
+  {
+   "nome": "Laranja Pera Rio",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 2.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Um único preço para chuchu kg, coco verde un e laranja pera rio kg; itens agrupados na mesma oferta."
+  },
+  {
+   "nome": "Ameixa BDJ",
+   "marcas": [],
+   "tamanho": "",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Preço único para ameixa, uva Tompson sem semente 500g e uva Crimson sem semente 500g; tamanho da ameixa não informado."
+  },
+  {
+   "nome": "Uva Tompson sem semente BDJ",
+   "marcas": [],
+   "tamanho": "500g",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Preço único compartilhado com ameixa e uva Crimson."
+  },
+  {
+   "nome": "Uva Crimson sem semente BDJ",
+   "marcas": [],
+   "tamanho": "500g",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Preço único compartilhado com ameixa e uva Tompson."
+  },
+  {
+   "nome": "Morango BDJ",
+   "marcas": [],
+   "tamanho": "250g",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Batata Doce Roxa",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 4.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Preço único para batata doce roxa, manga Palmer, manga Tommy e banana dágua."
+  },
+  {
+   "nome": "Manga Palmer",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 4.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Preço único compartilhado com os outros itens do grupo."
+  },
+  {
+   "nome": "Manga Tommy",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 4.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Preço único compartilhado com os outros itens do grupo."
+  },
+  {
+   "nome": "Banana Dágua",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 4.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Preço único compartilhado com os outros itens do grupo."
+  }
+ ]
+}
