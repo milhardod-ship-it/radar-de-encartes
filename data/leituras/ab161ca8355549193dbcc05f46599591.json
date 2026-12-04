@@ -1,0 +1,162 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-04",
+ "validade": {
+  "inicio": "2026-12-04",
+  "fim": "2026-12-06"
+ },
+ "lojas": [
+  "Taquara",
+  "Angra 1",
+  "Angra 2",
+  "Niterói",
+  "Teresópolis",
+  "Macaé",
+  "Araruama",
+  "São Pedro da Aldeia",
+  "Campos 1",
+  "Campos 2",
+  "Resende",
+  "Caxias 2",
+  "Maricá",
+  "Itaperuna",
+  "Belford Roxo",
+  "Mesquita",
+  "Búzios",
+  "Petrópolis"
+ ],
+ "itens": [
+  {
+   "nome": "Planta Thuia Holandesa P09 Decorada",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 24.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Planta Thuia Strickita P14 Decorada",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 39.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Planta Thuia Strickita P20 Decorada",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 79.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Planta Palmeira Raphis P17",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 44.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Flor Poinsetia P11 Decorada",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 18.5,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Flor Poinsetia P14 Vermelha Decorada",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 39.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Flor Orquídea Phalaenopsis Mix P12",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 39.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Flor Orquídea Phalaenopsis Cascata P15 Decorada",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 49.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Flor Lírio P15 Rosa",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 44.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Flor Girassol Mini Sun Bright P15 Decorada",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 24.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Flor Azaleia P14 Decorada",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 24.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Flor Celósia P15",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 19.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  }
+ ]
+}

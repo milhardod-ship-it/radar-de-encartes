@@ -1,0 +1,394 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-04",
+ "validade": {
+  "inicio": "2026-12-04",
+  "fim": "2026-12-07"
+ },
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Arroz Parboilizado ou Branco Tipo 1",
+   "marcas": [
+    "Tio João"
+   ],
+   "tamanho": "5kg",
+   "preco": 29.95,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  },
+  {
+   "nome": "Arroz",
+   "marcas": [
+    "Ouro Nobre"
+   ],
+   "tamanho": "5kg",
+   "preco": 19.95,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  },
+  {
+   "nome": "Arroz Seleções",
+   "marcas": [
+    "Camil"
+   ],
+   "tamanho": "5kg",
+   "preco": 28.95,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  },
+  {
+   "nome": "Café Tradicional",
+   "marcas": [
+    "Pilão"
+   ],
+   "tamanho": "500g",
+   "preco": 23.8,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  },
+  {
+   "nome": "Leite UHT Longa Vida Integral",
+   "marcas": [
+    "Glória",
+    "Elegê"
+   ],
+   "tamanho": "1L",
+   "preco": 4.77,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  },
+  {
+   "nome": "Leite UHT Longa Vida Desnatado ou Semidesnatado",
+   "marcas": [
+    "Glória",
+    "Elegê"
+   ],
+   "tamanho": "1L",
+   "preco": 4.47,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  },
+  {
+   "nome": "Leite em Pó Instantâneo Integral 380g Grátis 10% ou Molico Desnatado Leve 280g Pague 252g Lata",
+   "marcas": [
+    "Ninho",
+    "Molico",
+    "Nestlé"
+   ],
+   "tamanho": "",
+   "preco": 15.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": "Preço único para Ninho ou Molico; tamanho conforme descrição do encarte"
+  },
+  {
+   "nome": "Arroz Integral",
+   "marcas": [
+    "Tio João"
+   ],
+   "tamanho": "kg",
+   "preco": 6.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  },
+  {
+   "nome": "Feijão Preto",
+   "marcas": [
+    "Panela de Barro"
+   ],
+   "tamanho": "kg",
+   "preco": 6.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Feijão Preto",
+   "marcas": [
+    "Copa",
+    "Carreteiro"
+   ],
+   "tamanho": "kg",
+   "preco": 6.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  },
+  {
+   "nome": "Feijão Preto",
+   "marcas": [
+    "Kicaldo"
+   ],
+   "tamanho": "kg",
+   "preco": 7.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Leite em Pó Instantâneo Integral Sachê",
+   "marcas": [
+    "Glória"
+   ],
+   "tamanho": "360g",
+   "preco": 12.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  },
+  {
+   "nome": "Açúcar",
+   "marcas": [
+    "União"
+   ],
+   "tamanho": "kg",
+   "preco": 3.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cápsulas de Café Dolce Gusto Regular c/ 10 Unids.",
+   "marcas": [
+    "Nescafé"
+   ],
+   "tamanho": "c/10 unidades",
+   "preco": 16.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  },
+  {
+   "nome": "Cápsulas de Café c/ 10 Unids.",
+   "marcas": [
+    "Pilão"
+   ],
+   "tamanho": "c/10 unidades",
+   "preco": 22.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "Leve 3 pague 2; nesta promoção cada unidade sai por 15,32",
+   "duvida": null
+  },
+  {
+   "nome": "Café Tradicional ou Sabor da Fazenda",
+   "marcas": [
+    "Melitta"
+   ],
+   "tamanho": "500g",
+   "preco": 23.8,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  },
+  {
+   "nome": "Leite UHT Longa Vida Integral ou Desnatado",
+   "marcas": [
+    "Ninho",
+    "Molico"
+   ],
+   "tamanho": "1L",
+   "preco": 5.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  },
+  {
+   "nome": "Sucrilhos Original Leve 240g Pague 200g",
+   "marcas": [
+    "Kellogg's"
+   ],
+   "tamanho": "240g",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "Leve 240g pague 200g",
+   "duvida": null
+  },
+  {
+   "nome": "Achocolatado Sachê",
+   "marcas": [
+    "Nescau"
+   ],
+   "tamanho": "900g",
+   "preco": 18.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  },
+  {
+   "nome": "Achocolatado Leve 350g Pague 330g",
+   "marcas": [
+    "Nescau"
+   ],
+   "tamanho": "350g",
+   "preco": 9.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada; Leve 350g pague 330g",
+   "duvida": "Texto do nome pouco legível"
+  },
+  {
+   "nome": "Cereal 210g 15% Grátis",
+   "marcas": [
+    "Nescau"
+   ],
+   "tamanho": "210g",
+   "preco": 8.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "15% grátis",
+   "duvida": null
+  },
+  {
+   "nome": "Snow Flakes 230g 15% Grátis",
+   "marcas": [
+    "Nestlé"
+   ],
+   "tamanho": "230g",
+   "preco": 6.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada; 15% grátis",
+   "duvida": null
+  },
+  {
+   "nome": "Aveia em Flocos",
+   "marcas": [
+    "Quaker"
+   ],
+   "tamanho": "165g",
+   "preco": 3.69,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Fubá",
+   "marcas": [
+    "Granfino"
+   ],
+   "tamanho": "1kg",
+   "preco": 3.29,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Farofa Pronta Temperada",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "400g",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  },
+  {
+   "nome": "Farofa Bom Gosto Tradicional",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "900g",
+   "preco": 19.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": "Marca e tamanho pouco legíveis"
+  },
+  {
+   "nome": "Milho de Pipoca p/ Micro-ondas",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "50g/100g",
+   "preco": 3.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": "Tamanho 50g/100g conforme legenda"
+  },
+  {
+   "nome": "Milho de Pipoca Premium",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "400g",
+   "preco": 4.88,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  },
+  {
+   "nome": "Aveia",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "170g",
+   "preco": 2.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "cada",
+   "duvida": null
+  }
+ ]
+}

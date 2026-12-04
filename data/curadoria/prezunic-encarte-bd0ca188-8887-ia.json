@@ -1,0 +1,175 @@
+{
+ "encarte": "prezunic-encarte-bd0ca188-8887",
+ "mercado": "prezunic",
+ "programaClube": "clube-prezunic",
+ "nomeClube": "Clube Prezunic",
+ "observacao": "PDF só com imagem (o leitor automático não achou ofertas); lido por IA (claude-sonnet-5-5) em 2026-12-04, custo ~US$ 0.02. Não revisado.",
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "Alcatra Bovina tradicional (peça)",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 49.99,
+   "clube": 38.99,
+   "condicao": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Acém Bovino (pedaço ou moído)",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 45.99,
+   "clube": 35.98,
+   "condicao": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Coração de Alcatra ou Contrafilé (peça)",
+   "marcas": [
+    "Maturatta"
+   ],
+   "tamanho": "kg",
+   "preco": 69.99,
+   "clube": 59.98,
+   "condicao": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Filé ou Filezinho de Peito de Frango bdj/laf/zip cong.",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 23.99,
+   "clube": 16.98,
+   "condicao": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Posta de Bacalhau dessalgado cong.",
+   "marcas": [
+    "Riberalves"
+   ],
+   "tamanho": "800g",
+   "preco": 109.9,
+   "clube": 99.98,
+   "condicao": "Limite por cliente de 10 Unidade"
+  },
+  {
+   "pagina": 1,
+   "nome": "Linguiça de Pernil",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 19.99,
+   "clube": 14.99,
+   "condicao": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Batata Pré-Frita cong.",
+   "marcas": [
+    "Rap Newbraz"
+   ],
+   "tamanho": "2kg",
+   "preco": 21.99,
+   "clube": 18.89,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Óleo de Soja PET",
+   "marcas": [
+    "Liza",
+    "Soya"
+   ],
+   "tamanho": "900ml",
+   "preco": 8.69,
+   "clube": 6.99,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Azeite de Oliva extravirgem",
+   "marcas": [
+    "Filippo Berio",
+    "Rafael Salgado",
+    "Cuisine&Co",
+    "O-Live"
+   ],
+   "tamanho": "500ml/450ml",
+   "preco": 29.99,
+   "clube": 24.99,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Café em Pó (tipos)",
+   "marcas": [
+    "Pilão",
+    "Pimpinela Golden"
+   ],
+   "tamanho": "500g",
+   "preco": 32.98,
+   "clube": 23.98,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Cerveja lata c/12 un.",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "473ml c/12 un.",
+   "preco": 53.88,
+   "clube": 51.48,
+   "condicao": "Nesta embalagem a unidade sai a R$ 4,29. Limite por cliente de 144 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Cerveja Subzero lata",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "473ml",
+   "preco": 4.49,
+   "clube": 3.49,
+   "condicao": "Limite por cliente de 144UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Cerveja lata",
+   "marcas": [
+    "Heineken"
+   ],
+   "tamanho": "473ml",
+   "preco": 7.29,
+   "clube": 5.99,
+   "condicao": "Limite por cliente de 144UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Lava-Roupas em Pó (fragrâncias)",
+   "marcas": [
+    "Omo"
+   ],
+   "tamanho": "1,4kg",
+   "preco": 19.99,
+   "clube": 16.99,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Papel Higiênico folha dupla ou tripla",
+   "marcas": [
+    "Neve"
+   ],
+   "tamanho": "",
+   "preco": 32.99,
+   "clube": 25.99,
+   "condicao": "leve 16 pague 15. Limite por cliente de 10 UN."
+  }
+ ]
+}

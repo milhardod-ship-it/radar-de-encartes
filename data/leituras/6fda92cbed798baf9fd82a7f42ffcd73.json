@@ -1,0 +1,207 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-04",
+ "validade": {
+  "inicio": "2026-12-04",
+  "fim": "2026-12-06"
+ },
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Alcatra Bovina tradicional (peça)",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 49.99,
+   "de": null,
+   "clube": 38.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 Kg",
+   "duvida": null
+  },
+  {
+   "nome": "Acém Bovino (pedaço ou moído)",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 45.99,
+   "de": null,
+   "clube": 35.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 Kg",
+   "duvida": null
+  },
+  {
+   "nome": "Coração de Alcatra ou Contrafilé (peça)",
+   "marcas": [
+    "Maturatta"
+   ],
+   "tamanho": "kg",
+   "preco": 69.99,
+   "de": null,
+   "clube": 59.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 Kg",
+   "duvida": null
+  },
+  {
+   "nome": "Filé ou Filezinho de Peito de Frango bdj/laf/zip cong.",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 23.99,
+   "de": null,
+   "clube": 16.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 Kg",
+   "duvida": null
+  },
+  {
+   "nome": "Posta de Bacalhau dessalgado cong.",
+   "marcas": [
+    "Riberalves"
+   ],
+   "tamanho": "800g",
+   "preco": 109.9,
+   "de": null,
+   "clube": 99.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 Unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Linguiça de Pernil",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 19.99,
+   "de": null,
+   "clube": 14.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 Kg",
+   "duvida": null
+  },
+  {
+   "nome": "Batata Pré-Frita cong.",
+   "marcas": [
+    "Rap Newbraz"
+   ],
+   "tamanho": "2kg",
+   "preco": 21.99,
+   "de": null,
+   "clube": 18.89,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Óleo de Soja PET",
+   "marcas": [
+    "Liza",
+    "Soya"
+   ],
+   "tamanho": "900ml",
+   "preco": 8.69,
+   "de": null,
+   "clube": 6.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Azeite de Oliva extravirgem",
+   "marcas": [
+    "Filippo Berio",
+    "Rafael Salgado",
+    "Cuisine&Co",
+    "O-Live"
+   ],
+   "tamanho": "500ml/450ml",
+   "preco": 29.99,
+   "de": null,
+   "clube": 24.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Café em Pó (tipos)",
+   "marcas": [
+    "Pilão",
+    "Pimpinela Golden"
+   ],
+   "tamanho": "500g",
+   "preco": 32.98,
+   "de": null,
+   "clube": 23.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja lata c/12 un.",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "473ml c/12 un.",
+   "preco": 53.88,
+   "de": null,
+   "clube": 51.48,
+   "soClube": false,
+   "condicao": "Nesta embalagem a unidade sai a R$ 4,29. Limite por cliente de 144 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Subzero lata",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "473ml",
+   "preco": 4.49,
+   "de": null,
+   "clube": 3.49,
+   "soClube": false,
+   "condicao": "Limite por cliente de 144UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja lata",
+   "marcas": [
+    "Heineken"
+   ],
+   "tamanho": "473ml",
+   "preco": 7.29,
+   "de": null,
+   "clube": 5.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 144UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Lava-Roupas em Pó (fragrâncias)",
+   "marcas": [
+    "Omo"
+   ],
+   "tamanho": "1,4kg",
+   "preco": 19.99,
+   "de": null,
+   "clube": 16.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Papel Higiênico folha dupla ou tripla",
+   "marcas": [
+    "Neve"
+   ],
+   "tamanho": "",
+   "preco": 32.99,
+   "de": null,
+   "clube": 25.99,
+   "soClube": false,
+   "condicao": "leve 16 pague 15. Limite por cliente de 10 UN.",
+   "duvida": null
+  }
+ ]
+}
