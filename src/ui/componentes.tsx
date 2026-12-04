@@ -1,10 +1,10 @@
 import { useState, type ReactNode } from 'react';
-import { melhorPreco } from '../core/precos';
+import { ehSoHoje, melhorPreco } from '../core/precos';
 import { type Produto } from '../core/produtos';
 import { resumoLinha } from '../core/resumo';
 import { formatarPorMedida, formatarReais, formatarTamanho } from '../core/texto';
 import type { Categoria, Oferta, Perfil } from '../core/tipos';
-import { PROGRAMAS, nomeMercado } from '../dados';
+import { MAPA_ENCARTES, PROGRAMAS, nomeMercado } from '../dados';
 import { useApp } from './contexto';
 import { Icone, IconeCategoria, Logo } from './Icone';
 
@@ -118,8 +118,9 @@ export function comparacaoEntreMercados(p: Produto): { mercado: Oferta['mercado'
  * Todos os números vêm de resumoLinha (core/resumo.ts), a mesma fonte da tela do produto.
  */
 export function LinhaProduto({ produto }: { produto: Produto }) {
-  const { abrirProduto } = useApp();
+  const { abrirProduto, hoje } = useApp();
   const r = resumoLinha(produto, TODOS_PROGRAMAS);
+  const soHoje = !!r.melhor && ehSoHoje(r.melhor.oferta, MAPA_ENCARTES, hoje);
   const melhor = r.melhor;
   const comp = r.comparacao;
   const mostrarSemApp = r.melhorComApp && r.semApp;
@@ -139,6 +140,9 @@ export function LinhaProduto({ produto }: { produto: Produto }) {
         <span className="cresce" style={{ display: 'flex', flexDirection: 'column', gap: 4, minWidth: 0 }}>
           <span style={{ fontWeight: 600 }}>{produto.nome}</span>
           <span className="apoio">{descricaoCurta(produto)}</span>
+          {soHoje && (
+            <span className="chip hoje" style={{ alignSelf: 'flex-start', fontSize: 12, padding: '2px 10px' }}>⏰ Só hoje</span>
+          )}
           {mostrarSemApp && (
             <span className="apoio linha-sem-app">
               Sem app: {formatarReais(r.semApp!.preco.valor)} no {nomeMercado(r.semApp!.mercado)}
@@ -173,7 +177,7 @@ export function LinhaProduto({ produto }: { produto: Produto }) {
         </span>
       ) : r.economiaDesconto >= 0.5 && melhor ? (
         <span className="faixa faixa-desconto">
-          <strong>{formatarReais(r.economiaDesconto)} a menos</strong> no encarte do {nomeMercado(melhor.mercado)} · só nele hoje
+          <strong>{formatarReais(r.economiaDesconto)} a menos</strong> no encarte do {nomeMercado(melhor.mercado)} (só ele tem hoje)
         </span>
       ) : null}
     </button>

@@ -3,7 +3,7 @@
 // 2. atalhos para buscar (produtos do dia a dia e corredores);
 // 3. vitrines curtas e roláveis para o lado (Só hoje, Maiores descontos), sem empurrar o resto para baixo;
 // 4. onde a diferença de preço entre mercados é maior (o que o app faz de único).
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import { calcularLista } from '../../core/lista';
 import { descontoPercentual, ehSoHoje, precoParaTodos } from '../../core/precos';
 import { mercadosDistintos, type Produto } from '../../core/produtos';
@@ -47,7 +47,6 @@ function variadas<T extends { o: Oferta }>(lista: T[], limite: number): T[] {
 
 export function Inicio() {
   const { hoje, ofertas, produtos, irPara, lista, perfil } = useApp();
-  const [todasDeHoje, setTodasDeHoje] = useState(false);
 
   // Ofertas de um dia só; as relâmpago do Mundial ("Imperdível") vêm primeiro (pedido do dono), depois as de maior desconto.
   const soHoje = useMemo(
@@ -89,7 +88,7 @@ export function Inicio() {
   const nMercados = useMemo(() => new Set(ofertas.map((o) => o.mercado)).size, [ofertas]);
 
   const dia = new Date(`${hoje}T12:00:00`);
-  const vitrineHoje = todasDeHoje ? soHoje : variadas(soHoje, NA_VITRINE);
+  const vitrineHoje = variadas(soHoje, NA_VITRINE);
 
   return (
     <>
@@ -141,13 +140,12 @@ export function Inicio() {
             <span className="apoio cresce" style={{ fontSize: 15 }}>
               {DIAS[dia.getDay()]}, {dataCurta(hoje)}
             </span>
-            {soHoje.length > NA_VITRINE && (
-              <button className="link" onClick={() => setTodasDeHoje((v) => !v)}>
-                {todasDeHoje ? 'Mostrar menos' : `Ver as ${soHoje.length}`}
-              </button>
-            )}
+            {/* A lista completa fica na Busca (filtro "Só hoje"), no mesmo padrão das outras listas. */}
+            <button className="link" onClick={() => irPara('buscar', { soHoje: true })}>
+              Ver todas ({new Set(soHoje.map((x) => x.o.produto)).size})
+            </button>
           </div>
-          <div className={todasDeHoje ? 'grade-2' : 'carrossel'}>
+          <div className="carrossel">
             {vitrineHoje.map(({ o, d }) => (
               <CartaoOferta key={o.id} oferta={o} valor={precoParaTodos(o)?.valor ?? 0} destaque={d >= 15 ? `−${d}%` : undefined} />
             ))}

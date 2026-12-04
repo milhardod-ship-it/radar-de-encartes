@@ -38,7 +38,9 @@ interface Contexto {
   remover: (produto: string) => void;
   limparLista: () => void;
   aba: Aba;
-  irPara: (aba: Aba, opcoes?: { categoria?: Categoria | null; focarBusca?: boolean; texto?: string; comparar?: boolean }) => void;
+  irPara: (aba: Aba, opcoes?: { categoria?: Categoria | null; focarBusca?: boolean; texto?: string; comparar?: boolean; soHoje?: boolean }) => void;
+  /** Busca aberta já filtrando só ofertas que valem só hoje. */
+  soHojeBusca: boolean;
   /** Busca aberta já filtrando só produtos que estão em 2+ mercados. */
   compararBusca: boolean;
   categoriaBusca: Categoria | null;
@@ -115,6 +117,7 @@ export function ProvedorApp({ children }: { children: ReactNode }) {
   const [categoriaBusca, setCategoriaBusca] = useState<Categoria | null>(null);
   const [focarBusca, setFocarBusca] = useState(false);
   const [compararBusca, setCompararBusca] = useState(false);
+  const [soHojeBusca, setSoHojeBusca] = useState(false);
   const [textoBusca, setTextoBusca] = useState<{ texto: string; vez: number } | null>(null);
   const [produtoAberto, setProdutoAberto] = useState<string | null>(null);
   const [modoProduto, setModoProduto] = useState<'todos' | 'app' | null>(null);
@@ -185,12 +188,14 @@ export function ProvedorApp({ children }: { children: ReactNode }) {
       setCategoriaBusca(opcoes?.categoria ?? null);
       setFocarBusca(!!opcoes?.focarBusca);
       setCompararBusca(!!opcoes?.comparar);
+      setSoHojeBusca(!!opcoes?.soHoje);
       setTextoBusca(opcoes?.texto ? { texto: opcoes.texto, vez: Date.now() } : null);
       setProdutoAberto(null);
       scrollTo(0, 0);
     },
     categoriaBusca,
     compararBusca,
+    soHojeBusca,
     textoBusca,
     focarBusca,
     produtoAberto,
