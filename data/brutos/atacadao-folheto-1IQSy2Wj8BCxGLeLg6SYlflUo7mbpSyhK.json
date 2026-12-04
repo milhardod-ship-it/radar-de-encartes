@@ -25,20 +25,20 @@
     "lon": null
    },
    {
-    "id": 292,
-    "nome": "Goytacazes Santo Amaro",
-    "bairro": "Parque Santo Amaro",
-    "cidade": "Campos dos Goytacazes",
-    "lat": -21.7653,
-    "lon": -41.34492
-   },
-   {
     "id": 102,
     "nome": "Goytacazes Guarus",
     "bairro": "Parque Guarus",
     "cidade": "Campos dos Goytacazes",
     "lat": -21.71022,
     "lon": -41.30951
+   },
+   {
+    "id": 292,
+    "nome": "Goytacazes Santo Amaro",
+    "bairro": "Parque Santo Amaro",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.7653,
+    "lon": -41.34492
    },
    {
     "id": 174,
@@ -137,20 +137,12 @@
     "lon": -43.36344795
    },
    {
-    "id": 63,
-    "nome": "Automóvel Clube",
-    "bairro": "Vicente de Carvalho",
+    "id": 210,
+    "nome": "Jacarepaguá",
+    "bairro": "Jacarepaguá",
     "cidade": "Rio de Janeiro",
-    "lat": -22.85385092,
-    "lon": -43.3106037
-   },
-   {
-    "id": 65,
-    "nome": "Guadalupe",
-    "bairro": "Guadalupe",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.84202,
-    "lon": -43.37572
+    "lat": null,
+    "lon": null
    },
    {
     "id": 136,
@@ -167,6 +159,22 @@
     "cidade": "Rio de Janeiro",
     "lat": null,
     "lon": null
+   },
+   {
+    "id": 63,
+    "nome": "Automóvel Clube",
+    "bairro": "Vicente de Carvalho",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.85385092,
+    "lon": -43.3106037
+   },
+   {
+    "id": 65,
+    "nome": "Guadalupe",
+    "bairro": "Guadalupe",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.84202,
+    "lon": -43.37572
    },
    {
     "id": 278,
@@ -191,14 +199,6 @@
     "cidade": "Rio de Janeiro",
     "lat": -22.8765669,
     "lon": -43.46765093
-   },
-   {
-    "id": 210,
-    "nome": "Jacarepaguá",
-    "bairro": "Jacarepaguá",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
    },
    {
     "id": 202,

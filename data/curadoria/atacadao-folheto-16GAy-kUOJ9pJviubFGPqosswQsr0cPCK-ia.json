@@ -1,0 +1,108 @@
+{
+ "encarte": "atacadao-folheto-16GAy-kUOJ9pJviubFGPqosswQsr0cPCK",
+ "mercado": "atacadao",
+ "programaClube": "meu-atacadao",
+ "nomeClube": "app Meu Atacadão",
+ "observacao": "PDF só com imagem (o leitor automático não achou ofertas); lido por IA (claude-sonnet-5-5) em 2026-12-04, custo ~US$ 0.02. Não revisado.",
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "Água Sanitária",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "2L",
+   "preco": 7.99
+  },
+  {
+   "pagina": 1,
+   "nome": "Amaciante para Roupas Concentrado Vários tipos",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "1,5L",
+   "preco": 18.5,
+   "de": 19.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Esponja Multiuso",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "Pacote com 4 unidades",
+   "preco": 4.69,
+   "de": 5.49,
+   "condicao": "Leve 4 pague 3"
+  },
+  {
+   "pagina": 1,
+   "nome": "Lava Louça em Pó para Máquina",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "Pote com 450g",
+   "preco": 20.98,
+   "de": 23.5
+  },
+  {
+   "pagina": 1,
+   "nome": "Lava Roupas Líquido Vários tipos",
+   "marcas": [
+    "Tixan"
+   ],
+   "tamanho": "Bombona com 3L",
+   "preco": 26.9
+  },
+  {
+   "pagina": 1,
+   "nome": "Limpador Perfumado Várias fragrâncias",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "Frasco com 500ml",
+   "preco": 3.9,
+   "de": 4.39
+  },
+  {
+   "pagina": 1,
+   "nome": "Lustra Móveis Jasmim/Lavanda",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "Frasco com 200ml",
+   "preco": 5.79,
+   "de": 6.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Sabonete Flor de Ypê Ameixa e Flor de Lótus/Karité e Flor Amêndoas",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "Unidade com 85g",
+   "preco": 2.09,
+   "de": 2.35
+  },
+  {
+   "pagina": 1,
+   "nome": "Saponáceo Cremoso Original",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "Frasco com 300ml",
+   "preco": 6.79,
+   "de": 8.39
+  },
+  {
+   "pagina": 1,
+   "nome": "Tira Manchas Gel Refil",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "Refil com 462g",
+   "preco": 7.29,
+   "de": 8.19
+  }
+ ]
+}

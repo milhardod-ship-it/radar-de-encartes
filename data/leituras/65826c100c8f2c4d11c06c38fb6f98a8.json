@@ -1,0 +1,171 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-04",
+ "validade": {
+  "inicio": "2026-12-04",
+  "fim": "2026-12-13"
+ },
+ "lojas": [
+  "Bangu",
+  "Barra da Tijuca",
+  "Benfica",
+  "Bonsucesso",
+  "Campo Grande Mendanha",
+  "Guadalupe",
+  "Jacarepaguá",
+  "Pilares",
+  "Realengo",
+  "Santa Cruz",
+  "Vicente de Carvalho",
+  "Cabo Frio (Tamoios)",
+  "Campos dos Goytacazes (Guarus)",
+  "Campos dos Goytacazes (Santo Amaro)",
+  "Itaboraí",
+  "Maricá",
+  "São Gonçalo (Alcântara)",
+  "São Gonçalo (Manilha)",
+  "São Pedro da Aldeia",
+  "Macaé",
+  "Nova Friburgo",
+  "Resende",
+  "Rio das Ostras",
+  "Volta Redonda (São Geraldo)",
+  "Volta Redonda (Vila Rica)",
+  "Belford Roxo",
+  "Duque de Caxias",
+  "Nova Iguaçu (Comendador Soares)",
+  "Nova Iguaçu (Maria da Luz)"
+ ],
+ "itens": [
+  {
+   "nome": "Água Sanitária",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "2L",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Amaciante para Roupas Concentrado Vários tipos",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "1,5L",
+   "preco": 18.5,
+   "de": 19.98,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Esponja Multiuso",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "Pacote com 4 unidades",
+   "preco": 4.69,
+   "de": 5.49,
+   "clube": null,
+   "soClube": false,
+   "condicao": "Leve 4 pague 3",
+   "duvida": null
+  },
+  {
+   "nome": "Lava Louça em Pó para Máquina",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "Pote com 450g",
+   "preco": 20.98,
+   "de": 23.5,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lava Roupas Líquido Vários tipos",
+   "marcas": [
+    "Tixan"
+   ],
+   "tamanho": "Bombona com 3L",
+   "preco": 26.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Limpador Perfumado Várias fragrâncias",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "Frasco com 500ml",
+   "preco": 3.9,
+   "de": 4.39,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lustra Móveis Jasmim/Lavanda",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "Frasco com 200ml",
+   "preco": 5.79,
+   "de": 6.98,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Flor de Ypê Ameixa e Flor de Lótus/Karité e Flor Amêndoas",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "Unidade com 85g",
+   "preco": 2.09,
+   "de": 2.35,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Saponáceo Cremoso Original",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "Frasco com 300ml",
+   "preco": 6.79,
+   "de": 8.39,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Tira Manchas Gel Refil",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "Refil com 462g",
+   "preco": 7.29,
+   "de": 8.19,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  }
+ ]
+}
