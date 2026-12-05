@@ -1,6 +1,6 @@
 {
  "fonte": "guanabara-site",
- "coletadoEm": "2026-12-04T16:58:10.224Z",
+ "coletadoEm": "2026-12-05T00:55:54.710Z",
  "inicio": "2026-12-04",
  "fim": "2026-12-07",
  "encarteDoSite": {
@@ -578,21 +578,21 @@
   {
    "categoria": "Açougue",
    "nome": "Pá Bov Friboi a Vácuo Kg (peça)",
-   "preco": "36,98",
+   "preco": "34,98",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/carne_paleta_friboi_vacuo_copy.png"
   },
   {
    "categoria": "Açougue",
    "nome": "Peito Bov Friboi a Vácuo Kg (peça)",
-   "preco": "36,98",
+   "preco": "34,98",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/peito_bovino_vacuo_friboi_copy.png"
   },
   {
    "categoria": "Açougue",
    "nome": "Acém Bov Friboi a Vácuo Kg (peça)",
-   "preco": "36,98",
+   "preco": "34,98",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/carne_acem_friboi_vacuo_copy.png"
   },
@@ -879,7 +879,7 @@
   {
    "categoria": "Frios e laticínios",
    "nome": "Leite Fermentado Chamyto 450g",
-   "preco": "7,28",
+   "preco": "7,68",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/chamyto_pack_450g_300717_copy.png"
   },

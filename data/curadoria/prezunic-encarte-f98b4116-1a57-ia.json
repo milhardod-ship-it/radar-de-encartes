@@ -1,0 +1,138 @@
+{
+ "encarte": "prezunic-encarte-f98b4116-1a57",
+ "mercado": "prezunic",
+ "programaClube": "clube-prezunic",
+ "nomeClube": "Clube Prezunic",
+ "observacao": "PDF só com imagem (o leitor automático não achou ofertas); lido por IA (claude-sonnet-5-5) em 2026-12-04, custo ~US$ 0.02. Não revisado.",
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "Muçarela Nacional ou Importada (peça ou pedaço)",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 42.99,
+   "clube": 27.99,
+   "condicao": "Limite por cliente de 10 kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Queijo Minas Frescal Visconde de Mauá",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 37.99,
+   "clube": 27.9,
+   "condicao": "Limite por cliente de 10 kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Presunto Suíno Perdigão (peça ou fatiado)",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 32.99,
+   "clube": 26.99,
+   "condicao": "Limite por cliente de 10 kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Bisnaguinha ou Pão de Forma Plusvita",
+   "marcas": [],
+   "tamanho": "300g/480g",
+   "preco": 10.99,
+   "clube": 7.99,
+   "condicao": "Limite por cliente de 10 un."
+  },
+  {
+   "pagina": 1,
+   "nome": "Carne Moída Friboi, Carré ou Pernil Suíno Seara congelado",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 19.99,
+   "clube": 13.98,
+   "condicao": "Carne moída Friboi 500g; limite por cliente de 10 kg",
+   "duvida": "Tamanho: carne moída 500g, demais por kg; nome ambíguo"
+  },
+  {
+   "pagina": 1,
+   "nome": "Filé ou Filezinho de Peito de Frango congelado",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 23.99,
+   "clube": 16.98,
+   "condicao": "Limite por cliente de 10 un."
+  },
+  {
+   "pagina": 1,
+   "nome": "Leite UHT (tipos)",
+   "marcas": [
+    "Itambé",
+    "Piracanjuba",
+    "Glória"
+   ],
+   "tamanho": "1L",
+   "preco": 6.49,
+   "clube": 4.99,
+   "condicao": "Limite por cliente de 10 un."
+  },
+  {
+   "pagina": 1,
+   "nome": "Leite Condensado Semidesnatado TP",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "395g",
+   "preco": 6.99,
+   "clube": 4.99,
+   "condicao": "Limite por cliente de 10 un."
+  },
+  {
+   "pagina": 1,
+   "nome": "Café em Pó (tipos)",
+   "marcas": [
+    "Pilão",
+    "Pimpinela Golden"
+   ],
+   "tamanho": "500g",
+   "preco": 32.98,
+   "clube": 23.98,
+   "condicao": "Limite por cliente de 10 un."
+  },
+  {
+   "pagina": 1,
+   "nome": "Azeite de Oliva Extravirgem",
+   "marcas": [
+    "Filippo Berio",
+    "Rafael Salgado",
+    "Cuisine&Co",
+    "O-Live"
+   ],
+   "tamanho": "500ml/450ml",
+   "preco": 29.99,
+   "clube": 25.99,
+   "condicao": "Limite por cliente de 10 un."
+  },
+  {
+   "pagina": 1,
+   "nome": "Lava-Roupas em Pó (fragrâncias)",
+   "marcas": [
+    "Omo"
+   ],
+   "tamanho": "1,4kg",
+   "preco": 19.99,
+   "clube": 16.99,
+   "condicao": "Limite por cliente de 10 un."
+  },
+  {
+   "pagina": 1,
+   "nome": "Papel Higiênico Folha Dupla ou Tripla",
+   "marcas": [
+    "Neve"
+   ],
+   "tamanho": "",
+   "preco": 32.99,
+   "clube": 25.99,
+   "condicao": "leve 16 pague 15; limite por cliente de 10 un."
+  }
+ ]
+}
