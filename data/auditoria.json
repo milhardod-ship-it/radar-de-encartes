@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-05",
+ "geradoEm": "2026-12-06",
  "erros": [],
  "alertas": [
   {
@@ -8,7 +8,7 @@
    "produto": "whisky__jim-beam__1000ml",
    "ofertas": [
     "dom-ia-364#2328",
-    "mundial-site-2026-12-05#33"
+    "mundial-site-2026-12-06#33"
    ],
    "detalhe": "Whisky Vários Tipos Jim Beam: R$ 79,90 (dom) × R$ 129,90 (mundial)"
   },
@@ -18,7 +18,7 @@
    "produto": "lombo-suino__aurora__1000g",
    "ofertas": [
     "assai-ia-38480#1818",
-    "mundial-site-2026-12-05#170"
+    "mundial-site-2026-12-06#170"
    ],
    "detalhe": "Lombo Suíno Temperado Aurora: R$ 18,90 (assai) × R$ 39,00 (mundial)"
   },
@@ -28,7 +28,7 @@
    "produto": "mortadela-defumada__sadia__1000g",
    "ofertas": [
     "assai-ia-38481#1961",
-    "mundial-site-2026-12-05#288"
+    "mundial-site-2026-12-06#288"
    ],
    "detalhe": "Mortadela Defumada Sadia: R$ 12,90 (assai) × R$ 21,50 (mundial)"
   },
@@ -38,7 +38,7 @@
    "produto": "bombom-favorito__lacta__250.6g",
    "ofertas": [
     "guanabara-ia-2026-11-26#3219",
-    "mundial-site-2026-12-05#318"
+    "mundial-site-2026-12-06#318"
    ],
    "detalhe": "Bombons Favoritos Lacta: R$ 9,99 (guanabara) × R$ 19,98 (mundial)"
   },
@@ -48,7 +48,7 @@
    "produto": "waffle__waaw__210g",
    "ofertas": [
     "guanabara-ia-2026-11-26#3330",
-    "mundial-site-2026-12-05#394"
+    "mundial-site-2026-12-06#394"
    ],
    "detalhe": "Waffle Tipo Americano !waaw!: R$ 7,90 (guanabara) × R$ 12,90 (mundial)"
   },
@@ -67,7 +67,7 @@
    "regra": "diferenca-suspeita",
    "produto": "limpador-cloro-ativo__uau__500ml",
    "ofertas": [
-    "mundial-site-2026-12-05#456",
+    "mundial-site-2026-12-06#456",
     "prezunic-encarte-8c6576b0-e267#1184"
    ],
    "detalhe": "Limpador Cloro Ativo Uau: R$ 5,99 (mundial) × R$ 12,99 (prezunic)"
@@ -77,7 +77,7 @@
    "regra": "diferenca-suspeita",
    "produto": "cerveja__heineken__269ml",
    "ofertas": [
-    "mundial-site-2026-12-05-imperdivel#515",
+    "mundial-site-2026-12-06-imperdivel#515",
     "prezunic-encarte-9f34d0a6-39f5#1408"
    ],
    "detalhe": "Cerveja Heineken: R$ 2,99 (mundial) × R$ 4,99 (prezunic)"
