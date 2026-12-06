@@ -25,20 +25,20 @@
     "lon": null
    },
    {
-    "id": 102,
-    "nome": "Goytacazes Guarus",
-    "bairro": "Parque Guarus",
-    "cidade": "Campos dos Goytacazes",
-    "lat": -21.71022,
-    "lon": -41.30951
-   },
-   {
     "id": 292,
     "nome": "Goytacazes Santo Amaro",
     "bairro": "Parque Santo Amaro",
     "cidade": "Campos dos Goytacazes",
     "lat": -21.7653,
     "lon": -41.34492
+   },
+   {
+    "id": 102,
+    "nome": "Goytacazes Guarus",
+    "bairro": "Parque Guarus",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.71022,
+    "lon": -41.30951
    },
    {
     "id": 174,
@@ -113,60 +113,20 @@
     "lon": null
    },
    {
+    "id": 210,
+    "nome": "Jacarepaguá",
+    "bairro": "Jacarepaguá",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
     "id": 294,
     "nome": "Barra",
     "bairro": "Barra da Tijuca",
     "cidade": "Rio de Janeiro",
     "lat": -22.99032122,
     "lon": -43.36344795
-   },
-   {
-    "id": 691,
-    "nome": "Pilares",
-    "bairro": "Cachambi",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
-   },
-   {
-    "id": 699,
-    "nome": "Bangu",
-    "bairro": "Bangu",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.8765669,
-    "lon": -43.46765093
-   },
-   {
-    "id": 136,
-    "nome": "Santa Cruz",
-    "bairro": "Santa Cruz",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.89213,
-    "lon": -43.67765
-   },
-   {
-    "id": 63,
-    "nome": "Automóvel Clube",
-    "bairro": "Vicente de Carvalho",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.85385092,
-    "lon": -43.3106037
-   },
-   {
-    "id": 65,
-    "nome": "Guadalupe",
-    "bairro": "Guadalupe",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.84202,
-    "lon": -43.37572
-   },
-   {
-    "id": 275,
-    "nome": "Bonsucesso",
-    "bairro": "Bonsucesso",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
    },
    {
     "id": 247,
@@ -185,6 +145,30 @@
     "lon": -43.23904053
    },
    {
+    "id": 63,
+    "nome": "Automóvel Clube",
+    "bairro": "Vicente de Carvalho",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.85385092,
+    "lon": -43.3106037
+   },
+   {
+    "id": 275,
+    "nome": "Bonsucesso",
+    "bairro": "Bonsucesso",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 65,
+    "nome": "Guadalupe",
+    "bairro": "Guadalupe",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.84202,
+    "lon": -43.37572
+   },
+   {
     "id": 278,
     "nome": "Mendanha",
     "bairro": "Campo Grande",
@@ -193,10 +177,34 @@
     "lon": null
    },
    {
-    "id": 210,
-    "nome": "Jacarepaguá",
-    "bairro": "Jacarepaguá",
+    "id": 136,
+    "nome": "Santa Cruz",
+    "bairro": "Santa Cruz",
     "cidade": "Rio de Janeiro",
+    "lat": -22.89213,
+    "lon": -43.67765
+   },
+   {
+    "id": 691,
+    "nome": "Pilares",
+    "bairro": "Cachambi",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 699,
+    "nome": "Bangu",
+    "bairro": "Bangu",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.8765669,
+    "lon": -43.46765093
+   },
+   {
+    "id": 202,
+    "nome": "São Gonçalo",
+    "bairro": "Alcântara",
+    "cidade": "São Gonçalo",
     "lat": null,
     "lon": null
    },
@@ -207,14 +215,6 @@
     "cidade": "São Gonçalo",
     "lat": -22.85264227,
     "lon": -43.10065268
-   },
-   {
-    "id": 202,
-    "nome": "São Gonçalo",
-    "bairro": "Alcântara",
-    "cidade": "São Gonçalo",
-    "lat": null,
-    "lon": null
    },
    {
     "id": 157,
