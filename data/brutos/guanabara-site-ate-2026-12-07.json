@@ -1,6 +1,6 @@
 {
  "fonte": "guanabara-site",
- "coletadoEm": "2026-12-07T03:27:46.179Z",
+ "coletadoEm": "2026-12-07T15:14:05.005Z",
  "inicio": "2026-12-04",
  "fim": "2026-12-07",
  "encarteDoSite": {
@@ -1088,13 +1088,6 @@
   },
   {
    "categoria": "Bebidas",
-   "nome": "Gin Beefeater Trad 750ml",
-   "preco": "86,70",
-   "sufixo": "",
-   "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/gin_beefeater_750ml_011219_copy.png"
-  },
-  {
-   "categoria": "Bebidas",
    "nome": "Gin Gordon's Trad 750ml",
    "preco": "64,90",
    "sufixo": "",
@@ -1103,7 +1096,7 @@
   {
    "categoria": "Bebidas",
    "nome": "Gin Tanqueray Trad 750ml",
-   "preco": "89,90",
+   "preco": "104,49",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/gin_tanqueray_750ml_240219_copy.png"
   },
