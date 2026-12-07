@@ -1,0 +1,528 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-07",
+ "validade": null,
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Creme de Assadura Amêndoas e Orig",
+   "marcas": [
+    "Hipoglós"
+   ],
+   "tamanho": "40g",
+   "preco": 21.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lenço Umedecido Tripla Prot.",
+   "marcas": [
+    "Huggies"
+   ],
+   "tamanho": "c/88un.",
+   "preco": 9.99,
+   "de": null,
+   "clube": 7.49,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "SH e Condic",
+   "marcas": [
+    "Huggies"
+   ],
+   "tamanho": "200ml",
+   "preco": 14.99,
+   "de": null,
+   "clube": 14.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Preço normal e do clube parecem iguais (14,99); conferir"
+  },
+  {
+   "nome": "Sabonete Líquido Bebê",
+   "marcas": [
+    "Granado"
+   ],
+   "tamanho": "500ml",
+   "preco": 29.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 250ml sai por 14,99",
+   "duvida": null
+  },
+  {
+   "nome": "Hastes Flexíveis",
+   "marcas": [
+    "Johnson"
+   ],
+   "tamanho": "75un.",
+   "preco": 6.99,
+   "de": null,
+   "clube": 5.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Tintura Cabelo Deluxe Cores",
+   "marcas": [
+    "Koleston"
+   ],
+   "tamanho": "",
+   "preco": 29.9,
+   "de": null,
+   "clube": 19.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Tintura Cabelo Cr",
+   "marcas": [
+    "Maxton"
+   ],
+   "tamanho": "",
+   "preco": 13.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Creme de Tratamento",
+   "marcas": [
+    "Novex"
+   ],
+   "tamanho": "1kg",
+   "preco": 26.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Creme de Pentear",
+   "marcas": [
+    "Novex"
+   ],
+   "tamanho": "1kg",
+   "preco": 34.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Kit SH+Condic",
+   "marcas": [
+    "Novex"
+   ],
+   "tamanho": "300ml",
+   "preco": 18.99,
+   "de": null,
+   "clube": 17.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Óleo Capilar 100ml 9 em 1 Oleo, Cr Trat 170ml",
+   "marcas": [
+    "Koleston"
+   ],
+   "tamanho": "",
+   "preco": 29.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Óleo Extraordinário",
+   "marcas": [
+    "Elseve"
+   ],
+   "tamanho": "100ml",
+   "preco": 29.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Creme Tratamento Fragrâncias",
+   "marcas": [
+    "Elseve"
+   ],
+   "tamanho": "300g",
+   "preco": 24.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Shampoo",
+   "marcas": [
+    "Elseve"
+   ],
+   "tamanho": "400ml",
+   "preco": 22.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Loção Hid",
+   "marcas": [
+    "Francis"
+   ],
+   "tamanho": "400ml",
+   "preco": 17.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Brasilidades",
+   "marcas": [
+    "Francis"
+   ],
+   "tamanho": "80g",
+   "preco": 2.39,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete",
+   "marcas": [
+    "Farnese"
+   ],
+   "tamanho": "180g",
+   "preco": 2.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Tab Gelato",
+   "marcas": [
+    "Albany"
+   ],
+   "tamanho": "85g",
+   "preco": 1.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Líquido Refil Econômico",
+   "marcas": [
+    "Flor de Ypê"
+   ],
+   "tamanho": "200ml",
+   "preco": 6.99,
+   "de": null,
+   "clube": 4.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Líquido",
+   "marcas": [
+    "Palmolive"
+   ],
+   "tamanho": "250ml",
+   "preco": 8.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Absorvente Adapt. Plus Suave",
+   "marcas": [
+    "Sempre Livre"
+   ],
+   "tamanho": "c/32un.",
+   "preco": 17.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "Leve mais, pague menos",
+   "duvida": null
+  },
+  {
+   "nome": "Absorvente Noturno",
+   "marcas": [
+    "Intimus"
+   ],
+   "tamanho": "c/45un.",
+   "preco": 26.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Texto do nome menciona C/4S; selo 45UN"
+  },
+  {
+   "nome": "Abs Interno L16P15",
+   "marcas": [
+    "Intimus"
+   ],
+   "tamanho": "",
+   "preco": 17.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Líquido Íntimo",
+   "marcas": [
+    "Dermafree"
+   ],
+   "tamanho": "200ml c/2",
+   "preco": 17.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Carga Mach 3 L4 P Menos",
+   "marcas": [
+    "Gillette"
+   ],
+   "tamanho": "",
+   "preco": 43.95,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 1un sai por 10,99",
+   "duvida": null
+  },
+  {
+   "nome": "Escova Dental Classic",
+   "marcas": [
+    "Colgate"
+   ],
+   "tamanho": "c/4un.",
+   "preco": 10.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta emb. a un. sai a 2,70",
+   "duvida": null
+  },
+  {
+   "nome": "Creme Dental Total 12",
+   "marcas": [
+    "Colgate"
+   ],
+   "tamanho": "220g",
+   "preco": 18.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta emb. 180g sai a 15,13",
+   "duvida": null
+  },
+  {
+   "nome": "Antisséptico Bucal P3 S50ml",
+   "marcas": [
+    "Cepacol"
+   ],
+   "tamanho": "500ml",
+   "preco": 11.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Nome 'L500ML P350ML' pouco claro"
+  },
+  {
+   "nome": "Repelente Spray ou Loção",
+   "marcas": [
+    "Vazza"
+   ],
+   "tamanho": "200ml",
+   "preco": 14.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Protetor Solar FPS30/FPS50",
+   "marcas": [
+    "Above"
+   ],
+   "tamanho": "350/250ml",
+   "preco": 38.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lava Roupa Líquido",
+   "marcas": [
+    "Urca"
+   ],
+   "tamanho": "5L",
+   "preco": 22.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta emb. 3L sai a 13,79",
+   "duvida": null
+  },
+  {
+   "nome": "Amaciante de Roupa Diluído Fragrâncias",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "2L",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Água Sanitária",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "5L",
+   "preco": 16.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta emb. 2L sai a 6,80",
+   "duvida": null
+  },
+  {
+   "nome": "Limpador Multiuso 10% de desc",
+   "marcas": [
+    "Veja"
+   ],
+   "tamanho": "500ml",
+   "preco": 3.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Álcool Clássico",
+   "marcas": [
+    "Coperalcool"
+   ],
+   "tamanho": "46°",
+   "preco": 12.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Aromatizante Fragrâncias",
+   "marcas": [
+    "Zulu"
+   ],
+   "tamanho": "120ml",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Kit Anti Mofo c/3 Suporte Grátis",
+   "marcas": [
+    "Q-Odor"
+   ],
+   "tamanho": "",
+   "preco": 8.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Purificador de Ar Fragrâncias",
+   "marcas": [
+    "Puro Ar"
+   ],
+   "tamanho": "500ml",
+   "preco": 10.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Inseticida Aerossol",
+   "marcas": [
+    "Proinset"
+   ],
+   "tamanho": "250ml",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Inseticida Aerossol Fragrâncias",
+   "marcas": [
+    "Baygon"
+   ],
+   "tamanho": "360ml",
+   "preco": 16.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  }
+ ]
+}

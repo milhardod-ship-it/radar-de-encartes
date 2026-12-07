@@ -1,0 +1,663 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-07",
+ "validade": null,
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Farinha de Trigo",
+   "marcas": [
+    "Farina"
+   ],
+   "tamanho": "1kg",
+   "preco": 2.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Tempero (sabores)",
+   "marcas": [
+    "Meu Segredo Maggi"
+   ],
+   "tamanho": "49g",
+   "preco": 2.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Caldo Carne / Galinha",
+   "marcas": [
+    "Maggi"
+   ],
+   "tamanho": "152g",
+   "preco": 3.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Molho Passata Rustica",
+   "marcas": [
+    "Sacciali"
+   ],
+   "tamanho": "300g",
+   "preco": 2.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Ketchup Trad",
+   "marcas": [
+    "Etti"
+   ],
+   "tamanho": "380g",
+   "preco": 3.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Farinha Láctea",
+   "marcas": [
+    "Nestlé"
+   ],
+   "tamanho": "600g",
+   "preco": 16.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Etiqueta 'nesta emb. 210g sai a 5,95' ignorada; tamanho pode ser L600 P500g"
+  },
+  {
+   "nome": "Cápsula Café (tipos)",
+   "marcas": [
+    "União"
+   ],
+   "tamanho": "c/10 52g",
+   "preco": 11.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Café",
+   "marcas": [
+    "Melita"
+   ],
+   "tamanho": "500g",
+   "preco": 23.8,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Café em Pó",
+   "marcas": [
+    "Rancheiro"
+   ],
+   "tamanho": "500g",
+   "preco": 17.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "Almof Trad/Ext Forte",
+   "duvida": null
+  },
+  {
+   "nome": "Café Tradicional / Extra Forte",
+   "marcas": [
+    "Bom Dia"
+   ],
+   "tamanho": "500g",
+   "preco": 15.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Açúcar Refinado",
+   "marcas": [
+    "União",
+    "Docucar"
+   ],
+   "tamanho": "1kg",
+   "preco": 2.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Marca ambígua no texto 'Ref União 1kg Docucar'"
+  },
+  {
+   "nome": "Aveia",
+   "marcas": [
+    "Granosheik"
+   ],
+   "tamanho": "500g",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bisc Cream Cracker",
+   "marcas": [
+    "Mabel"
+   ],
+   "tamanho": "300g",
+   "preco": 3.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bisc Maizena",
+   "marcas": [
+    "Piraque"
+   ],
+   "tamanho": "700g pack c/4",
+   "preco": 11.56,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bisc Maizena",
+   "marcas": [
+    "Rancheiro"
+   ],
+   "tamanho": "150g",
+   "preco": 1.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bisc Rosquinha (sabores)",
+   "marcas": [
+    "Mabel"
+   ],
+   "tamanho": "300g",
+   "preco": 3.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bisc Wafer (sabores)",
+   "marcas": [
+    "Mabel"
+   ],
+   "tamanho": "79g",
+   "preco": 1.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Batata Pringles (sabores)",
+   "marcas": [
+    "Pringles"
+   ],
+   "tamanho": "109g e 104g",
+   "preco": 9.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Doce Trad./Zero Bananinha",
+   "marcas": [
+    "Colonial"
+   ],
+   "tamanho": "30g",
+   "preco": 1.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Doce de Leite",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "350g",
+   "preco": 8.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pêssego",
+   "marcas": [
+    "Schramm"
+   ],
+   "tamanho": "450g",
+   "preco": 11.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Coco Ralado Umid Adoc",
+   "marcas": [
+    "Coco do Vale"
+   ],
+   "tamanho": "50g",
+   "preco": 2.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Leite de Coco",
+   "marcas": [
+    "Sococo"
+   ],
+   "tamanho": "200ml",
+   "preco": 6.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Chá Ice Tea (sabores)",
+   "marcas": [
+    "Lipton"
+   ],
+   "tamanho": "1,5L",
+   "preco": 4.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Refrigerante (sabores)",
+   "marcas": [
+    "Caçulinha"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "leve 12, pague 10; cada unidade sai por 1,66",
+   "duvida": null
+  },
+  {
+   "nome": "Néctar (sabores)",
+   "marcas": [
+    "Jandaia"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Suco Concentrado Caju",
+   "marcas": [
+    "Jandaia"
+   ],
+   "tamanho": "1L",
+   "preco": 4.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Suco Integral Seleção Uva",
+   "marcas": [
+    "Maguary"
+   ],
+   "tamanho": "950ml",
+   "preco": 8.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Lager",
+   "marcas": [
+    "Império"
+   ],
+   "tamanho": "275ml",
+   "preco": 3.29,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Gold",
+   "marcas": [
+    "Brussels"
+   ],
+   "tamanho": "473ml",
+   "preco": 3.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lava Roupa Líquido",
+   "marcas": [
+    "Odd"
+   ],
+   "tamanho": "3L",
+   "preco": 22.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Kit Limpeza Pesada 500ml c/2 + CL AT GTS 1 Multiuso",
+   "marcas": [
+    "Uau"
+   ],
+   "tamanho": "",
+   "preco": 10.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Limpador Perfumado 20% desc",
+   "marcas": [
+    "Uau"
+   ],
+   "tamanho": "1,8L",
+   "preco": 9.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Limpador Multiuso Lavanda 10% desc",
+   "marcas": [
+    "Uau"
+   ],
+   "tamanho": "500ml",
+   "preco": 3.39,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabão Pasta",
+   "marcas": [
+    "Ultra Limp"
+   ],
+   "tamanho": "500g",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Purificador de Ar Aero Puro (fragrâncias)",
+   "marcas": [
+    "Uau"
+   ],
+   "tamanho": "500ml",
+   "preco": 10.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Marca incerta"
+  },
+  {
+   "nome": "Sabonete em Barra",
+   "marcas": [
+    "Albany"
+   ],
+   "tamanho": "85g",
+   "preco": 1.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete Pack",
+   "marcas": [
+    "Above"
+   ],
+   "tamanho": "75g",
+   "preco": 10.62,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "leve 6 pague 4; cada unidade sai por 1,77",
+   "duvida": null
+  },
+  {
+   "nome": "Sabonete em Barra c/8",
+   "marcas": [
+    "Protex"
+   ],
+   "tamanho": "85g c/8",
+   "preco": 21.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "leve 8 pague menos; nesta promo cada unidade sai a 2,75",
+   "duvida": null
+  },
+  {
+   "nome": "Toalha Umedecida Bebê Limpa c/140",
+   "marcas": [
+    "Piquitucho",
+    "Hidrate"
+   ],
+   "tamanho": "c/140",
+   "preco": 9.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Marcas e nome incertos"
+  },
+  {
+   "nome": "Kit Shampoo 375ml + Condicionador 170ml (fragrâncias)",
+   "marcas": [
+    "OX"
+   ],
+   "tamanho": "",
+   "preco": 27.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Kit Shampoo 400ml + Condicionador 175ml ou Kit SH 375ml + Condic 170ml",
+   "marcas": [
+    "Pantene",
+    "Elseve"
+   ],
+   "tamanho": "",
+   "preco": 29.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Shampoo/Condicionador UV Repair/Glow",
+   "marcas": [
+    "Dove"
+   ],
+   "tamanho": "600ml",
+   "preco": 29.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Shampoo Anticaspa",
+   "marcas": [
+    "Above"
+   ],
+   "tamanho": "500ml",
+   "preco": 19.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Tamanho 600ml no selo, 500ml no nome"
+  },
+  {
+   "nome": "Fralda",
+   "marcas": [
+    "Cremer",
+    "Turma da Mônica"
+   ],
+   "tamanho": "",
+   "preco": 49.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Tamanhos G 60 e 68 visíveis"
+  },
+  {
+   "nome": "Desodorante Aerosol Ext Black/Cream",
+   "marcas": [
+    "Above"
+   ],
+   "tamanho": "150ml",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Desodorante Aero Dryon e Desod Super (fragrâncias)",
+   "marcas": [
+    "Dryon"
+   ],
+   "tamanho": "250ml",
+   "preco": 13.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Desodorante Aerosol",
+   "marcas": [
+    "Bozzano",
+    "Monange"
+   ],
+   "tamanho": "200ml",
+   "preco": 8.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "unidade",
+   "duvida": null
+  },
+  {
+   "nome": "Enxaguante Bucal",
+   "marcas": [
+    "Above"
+   ],
+   "tamanho": "1L",
+   "preco": 18.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Hidratante Labial",
+   "marcas": [
+    "Carmed"
+   ],
+   "tamanho": "10g",
+   "preco": 20,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "3 por 20,00; a un. sai a 6,66; válido somente para o mesmo sabor",
+   "duvida": null
+  }
+ ]
+}

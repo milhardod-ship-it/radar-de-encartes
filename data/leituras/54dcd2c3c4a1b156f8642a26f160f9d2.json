@@ -1,0 +1,474 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-07",
+ "validade": {
+  "inicio": "2026-12-07",
+  "fim": "2026-12-09"
+ },
+ "lojas": [
+  "Todas as lojas"
+ ],
+ "itens": [
+  {
+   "nome": "Coração da Alcatra (peça) Fribói",
+   "marcas": [
+    "Fribói"
+   ],
+   "tamanho": "kg",
+   "preco": 47.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bife Ancho Bovino Maturatta (peça)",
+   "marcas": [
+    "Maturatta"
+   ],
+   "tamanho": "kg",
+   "preco": 54.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Asa de Frango Congelada",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 13.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Filé de Peito de Frango BDJ",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 17.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Filé de Peito de Frango",
+   "marcas": [
+    "Jaguá"
+   ],
+   "tamanho": "2kg",
+   "preco": 33.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 1kg sai a 16,99",
+   "duvida": null
+  },
+  {
+   "nome": "Leite UHT Integral",
+   "marcas": [
+    "Tirol"
+   ],
+   "tamanho": "1L",
+   "preco": 4.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Linguiça Congelada Suína ou Frango",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "2,5kg",
+   "preco": 37.48,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 1kg sai a 14,99",
+   "duvida": null
+  },
+  {
+   "nome": "Batata Congelada 9mm",
+   "marcas": [
+    "Império",
+    "Uai"
+   ],
+   "tamanho": "2kg",
+   "preco": 19.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bolinho de Bacalhau",
+   "marcas": [
+    "Saboreah!"
+   ],
+   "tamanho": "600g",
+   "preco": 23.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Leite UHT Desnatado/Semidesnatado",
+   "marcas": [
+    "Italac",
+    "Tirol",
+    "Tampa"
+   ],
+   "tamanho": "1L",
+   "preco": 4.29,
+   "de": null,
+   "clube": 3.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Marcas e variações do leite conforme legenda; preço clube Meu Dom 3,99"
+  },
+  {
+   "nome": "Queijo Mussarela Gran Filata (peça)",
+   "marcas": [
+    "Gran Filata"
+   ],
+   "tamanho": "kg",
+   "preco": 32.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Óleo de Soja",
+   "marcas": [
+    "Soya",
+    "Vitaliv"
+   ],
+   "tamanho": "900ml",
+   "preco": 7.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Arroz Tipo 1 LF",
+   "marcas": [
+    "Tchê"
+   ],
+   "tamanho": "5kg",
+   "preco": 15.49,
+   "de": null,
+   "clube": 14.99,
+   "soClube": false,
+   "condicao": "Limite de 120 un. por CPF",
+   "duvida": "Legenda e preço do arroz Tchê alinhados à direita; associação provável"
+  },
+  {
+   "nome": "Ervilha Sachê",
+   "marcas": [
+    "Quero"
+   ],
+   "tamanho": "170g",
+   "preco": 1.69,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Arroz LF",
+   "marcas": [
+    "Rizzitto"
+   ],
+   "tamanho": "5kg",
+   "preco": 18.99,
+   "de": null,
+   "clube": 17.98,
+   "soClube": false,
+   "condicao": "Limite de 120 un. por CPF",
+   "duvida": null
+  },
+  {
+   "nome": "Arroz Tipo 2 / Tipo 1",
+   "marcas": [
+    "Palmares",
+    "Blue Patna"
+   ],
+   "tamanho": "5kg",
+   "preco": 19.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Arroz Plus LF T1",
+   "marcas": [
+    "Palmares"
+   ],
+   "tamanho": "5kg",
+   "preco": 22.9,
+   "de": null,
+   "clube": 20.98,
+   "soClube": false,
+   "condicao": "Limite de 120 un. por CPF",
+   "duvida": null
+  },
+  {
+   "nome": "Molho de Tomate Sachê",
+   "marcas": [
+    "Predilecta"
+   ],
+   "tamanho": "300g",
+   "preco": 1.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Azeite Extra Virgem",
+   "marcas": [
+    "O-Live"
+   ],
+   "tamanho": "450ml",
+   "preco": 24.96,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 400ml sai a 22,19",
+   "duvida": "Tamanho 450ml na legenda, mas etiqueta cita 400ml"
+  },
+  {
+   "nome": "Leite em Pó 10% grátis",
+   "marcas": [
+    "Ninho"
+   ],
+   "tamanho": "380g",
+   "preco": 15.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Leite em Pó",
+   "marcas": [
+    "Camponesa",
+    "Petit Formaggio"
+   ],
+   "tamanho": "360g",
+   "preco": 10.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Café",
+   "marcas": [
+    "União"
+   ],
+   "tamanho": "500g",
+   "preco": 19.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Maionese",
+   "marcas": [
+    "Hellmann's"
+   ],
+   "tamanho": "2x500g",
+   "preco": 17.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "neste pack a un. sai a 9,99",
+   "duvida": null
+  },
+  {
+   "nome": "Leite Condensado Semidesnatado",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "395g",
+   "preco": 4.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Pilsen",
+   "marcas": [
+    "Antarctica Boa"
+   ],
+   "tamanho": "550ml",
+   "preco": 4.69,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Vinho Port Anta da Serra / Port Vinha D'Ossa / Port Castelo Juromenha",
+   "marcas": [
+    "Anta da Serra",
+    "Vinha D'Ossa",
+    "Castelo Juromenha"
+   ],
+   "tamanho": "750ml",
+   "preco": 19.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Amaciante Concentrado Sachê",
+   "marcas": [
+    "Downy"
+   ],
+   "tamanho": "750ml",
+   "preco": 14.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 500ml sai a 9,98",
+   "duvida": null
+  },
+  {
+   "nome": "Shampoo/Condicionador",
+   "marcas": [
+    "Seda"
+   ],
+   "tamanho": "560ml",
+   "preco": 15.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 325ml sai a 9,23",
+   "duvida": null
+  },
+  {
+   "nome": "Shampoo",
+   "marcas": [
+    "Dove"
+   ],
+   "tamanho": "350ml",
+   "preco": 19.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Variedade Bond Intense"
+  },
+  {
+   "nome": "Sabonete (fragrâncias)",
+   "marcas": [
+    "Francis Luxo"
+   ],
+   "tamanho": "90g",
+   "preco": 19.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "leve 6 por 19,99",
+   "duvida": null
+  },
+  {
+   "nome": "Papel Higiênico Folha Dupla L16P15",
+   "marcas": [
+    "Carinho"
+   ],
+   "tamanho": "30m",
+   "preco": 19.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lava Roupa em Pó Sachê",
+   "marcas": [
+    "Minuano"
+   ],
+   "tamanho": "1,6kg",
+   "preco": 12.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Amaciante de Roupa Diluído (fragrâncias)",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "2L",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lava Louça Líquido",
+   "marcas": [
+    "Odd"
+   ],
+   "tamanho": "500ml",
+   "preco": 2.19,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Inseticida Aerosol Multi",
+   "marcas": [
+    "Pro Inset"
+   ],
+   "tamanho": "630ml",
+   "preco": 13.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  }
+ ]
+}

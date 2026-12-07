@@ -1,0 +1,468 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-07",
+ "validade": {
+  "inicio": "2026-12-07",
+  "fim": "2026-12-09"
+ },
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Contra Filé Bovino do Chef (peça)",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 58.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Jerked Beef Dianteiro",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "2,5kg",
+   "preco": 129.75,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 1kg sai a 51,90",
+   "duvida": null
+  },
+  {
+   "nome": "Hambúrguer Misto",
+   "marcas": [
+    "Chuletão"
+   ],
+   "tamanho": "36x56g",
+   "preco": 23.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem a unidade sai a 0,67",
+   "duvida": null
+  },
+  {
+   "nome": "Hambúrguer Misto Faroeste",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "36x56g",
+   "preco": 34.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem a unidade sai a 0,97",
+   "duvida": null
+  },
+  {
+   "nome": "Hambúrguer Grã Filé Misto",
+   "marcas": [],
+   "tamanho": "48x56g",
+   "preco": 40.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem a unidade sai a 0,85",
+   "duvida": null
+  },
+  {
+   "nome": "Salsicha Resfriada Hot Dog",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "2,8kg",
+   "preco": 26.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 1kg sai a 9,64",
+   "duvida": null
+  },
+  {
+   "nome": "Almôndega Mista",
+   "marcas": [
+    "Chuletão"
+   ],
+   "tamanho": "1kg",
+   "preco": 14.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Frango Pass IQF",
+   "marcas": [
+    "Pioneiro"
+   ],
+   "tamanho": "2kg",
+   "preco": 23.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 1kg sai a 11,99",
+   "duvida": null
+  },
+  {
+   "nome": "Peixe Filé Tilápia",
+   "marcas": [
+    "Copacol"
+   ],
+   "tamanho": "2kg",
+   "preco": 89.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 400g sai a 17,99",
+   "duvida": null
+  },
+  {
+   "nome": "Morango Captain Foods Cong, Morango Easychef Cong",
+   "marcas": [
+    "Captain Foods",
+    "Easychef"
+   ],
+   "tamanho": "1,02kg / 1,01kg",
+   "preco": 14.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Marg Claybom BD 50% Lip",
+   "marcas": [
+    "Claybom"
+   ],
+   "tamanho": "14kg",
+   "preco": 129.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Far Trigo Pizza",
+   "marcas": [
+    "Nita"
+   ],
+   "tamanho": "5kg",
+   "preco": 15.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Far Trigo Pastel",
+   "marcas": [
+    "Nita"
+   ],
+   "tamanho": "5kg",
+   "preco": 17.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Caldo (sabores)",
+   "marcas": [
+    "Supra"
+   ],
+   "tamanho": "1,01kg",
+   "preco": 9.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Molho Tom Hot Dog/Pizza/Refogado",
+   "marcas": [
+    "Stella D'oro"
+   ],
+   "tamanho": "1,7kg",
+   "preco": 10.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "sache",
+   "duvida": null
+  },
+  {
+   "nome": "Ketchup/Mostarda",
+   "marcas": [
+    "Predilecta"
+   ],
+   "tamanho": "3,5kg / 3,3kg",
+   "preco": 26.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Maionese/Ketchup 7g, Mostarda 5g sachê",
+   "marcas": [
+    "Predilecta"
+   ],
+   "tamanho": "c/144un",
+   "preco": 12.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Batata Palha",
+   "marcas": [
+    "Ruback"
+   ],
+   "tamanho": "900g",
+   "preco": 21.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Ervilha/Milho",
+   "marcas": [
+    "Stella Doro"
+   ],
+   "tamanho": "1,7kg/1,5kg lt",
+   "preco": 26.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Achocolatado Sachê",
+   "marcas": [
+    "Nescau"
+   ],
+   "tamanho": "2,01kg",
+   "preco": 49.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Amend Japonês",
+   "marcas": [
+    "Mendorato"
+   ],
+   "tamanho": "24g",
+   "preco": 0.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "preço unitário; fardo com 60 un 41,40, nesta promo a un. sai a 0,69",
+   "duvida": null
+  },
+  {
+   "nome": "Drops c/12 Menta",
+   "marcas": [
+    "Freegells"
+   ],
+   "tamanho": "c/12",
+   "preco": 10.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Doce Leite Souvenir Trad",
+   "marcas": [
+    "Souvenir"
+   ],
+   "tamanho": "4,8kg",
+   "preco": 79.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cobert Choc Rancheiro Palito M Amargo",
+   "marcas": [
+    "Rancheiro"
+   ],
+   "tamanho": "1,05kg",
+   "preco": 24.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Xarope/Suco Concentrado Caju",
+   "marcas": [
+    "Guaraplus",
+    "Jandaia"
+   ],
+   "tamanho": "5L",
+   "preco": 23.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta emb. 1L sai a 4,78",
+   "duvida": null
+  },
+  {
+   "nome": "Lava Louça Líquido Neutro",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "7L",
+   "preco": 29.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta emb. 500ml sai a 2,14",
+   "duvida": null
+  },
+  {
+   "nome": "Água Sanit",
+   "marcas": [
+    "Safi",
+    "Limpadua"
+   ],
+   "tamanho": "5L",
+   "preco": 9.97,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta emb. 2L sai a 3,99",
+   "duvida": null
+  },
+  {
+   "nome": "Lava Roupa Pó Sachê Primavera",
+   "marcas": [
+    "Tixan"
+   ],
+   "tamanho": "4kg",
+   "preco": 34.95,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta emb. 1,6kg sai a 13,98",
+   "duvida": null
+  },
+  {
+   "nome": "Saco p/ Lixo Power Econômico",
+   "marcas": [
+    "Bagliuxo"
+   ],
+   "tamanho": "100L/50L/30L/15L",
+   "preco": 6.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Tabela de quantidades por tamanho; preço único no encarte"
+  },
+  {
+   "nome": "Vassoura Girassol Brilhex c/ Cabo",
+   "marcas": [
+    "Brilhex"
+   ],
+   "tamanho": "und",
+   "preco": 8.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Guard Pap Face a Face 20x22,5 C/50, Guard Pap Bom Pety 20x22 Bco C/50",
+   "marcas": [
+    "Face a Face",
+    "Bom Pety"
+   ],
+   "tamanho": "c/50",
+   "preco": 1.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Papel Toalha C/2 50 Folhas",
+   "marcas": [
+    "Yuri",
+    "Pety"
+   ],
+   "tamanho": "unidade",
+   "preco": 3.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Papel Hig Max Pure 30M C/40, Papel Hig Cotton 30M FD C/40",
+   "marcas": [
+    "Max Pure",
+    "Cotton"
+   ],
+   "tamanho": "c/40",
+   "preco": 47.5,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta emb. 12 un. sai a 14,25",
+   "duvida": null
+  },
+  {
+   "nome": "Copo Descartável Copo Rio",
+   "marcas": [
+    "Copo Rio"
+   ],
+   "tamanho": "200ml c/100",
+   "preco": 6.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Copo Americano",
+   "marcas": [
+    "Nadir"
+   ],
+   "tamanho": "190ml",
+   "preco": 1.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "preço unitário; caixa c/24 unidades 30,96, nesta promo a un. sai a 1,29",
+   "duvida": null
+  }
+ ]
+}
