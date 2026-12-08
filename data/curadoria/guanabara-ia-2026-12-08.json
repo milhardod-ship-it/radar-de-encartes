@@ -1,0 +1,2513 @@
+{
+ "encarte": "guanabara-ia-2026-12-08",
+ "mercado": "guanabara",
+ "programaClube": "guana-clube",
+ "nomeClube": "Guana Clube",
+ "encarteInfo": {
+  "id": "guanabara-ia-2026-12-08",
+  "mercado": "guanabara",
+  "titulo": "Encarte Guanabara",
+  "inicio": "2026-12-08",
+  "fim": "2026-12-11",
+  "lojas": [],
+  "fonte": "PDF do encarte do site do Guanabara, lido por IA (claude-sonnet-5-5) em 2026-12-08"
+ },
+ "observacao": "Lido por IA (claude-sonnet-5-5); custo aproximado US$ 0.30. Não revisado.",
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "Arroz",
+   "marcas": [
+    "Tio João"
+   ],
+   "tamanho": "5kg",
+   "preco": 29.9
+  },
+  {
+   "pagina": 1,
+   "nome": "Arroz",
+   "marcas": [
+    "Ouro Nobre"
+   ],
+   "tamanho": "5kg",
+   "preco": 19.95
+  },
+  {
+   "pagina": 1,
+   "nome": "Café Torrado e Moído",
+   "marcas": [
+    "Pilão"
+   ],
+   "tamanho": "500g",
+   "preco": 23.8,
+   "duvida": "Nome do tipo de café não legível"
+  },
+  {
+   "pagina": 1,
+   "nome": "Contrafilé Bovino a Vácuo",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 49.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Leite UHT Longa Vida Integral",
+   "marcas": [
+    "Glória",
+    "Elegê"
+   ],
+   "tamanho": "1L",
+   "preco": 4.99
+  },
+  {
+   "pagina": 1,
+   "nome": "Café Tradicional ou Sabor da Fazenda",
+   "marcas": [
+    "Melitta"
+   ],
+   "tamanho": "500g",
+   "preco": 23.8
+  },
+  {
+   "pagina": 1,
+   "nome": "Paleta, Peito ou Acém Bovino a Vácuo",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 34.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Picanha Bovina Maturatta",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 79.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Filé de Peito de Frango Envelopado",
+   "marcas": [
+    "Lar"
+   ],
+   "tamanho": "kg",
+   "preco": 15.97
+  },
+  {
+   "pagina": 1,
+   "nome": "Leite em Pó Instantâneo Integral Leve 380g (Grátis 10%) ou Molico Desnatado Leve 280g Pague 252g Lata",
+   "marcas": [
+    "Ninho",
+    "Molico"
+   ],
+   "tamanho": "380g",
+   "preco": 15.98,
+   "condicao": "Leve 10% grátis",
+   "duvida": "Nome e tamanho combinam dois produtos; preço único"
+  },
+  {
+   "pagina": 1,
+   "nome": "Achocolatado Nescau Sachê",
+   "marcas": [
+    "Nescau"
+   ],
+   "tamanho": "900g",
+   "preco": 18.99
+  },
+  {
+   "pagina": 1,
+   "nome": "Leite em Pó Instantâneo Integral Sachê",
+   "marcas": [
+    "Glória"
+   ],
+   "tamanho": "360g",
+   "preco": 12.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Nhoque de Batata Italiano",
+   "marcas": [
+    "Tutto"
+   ],
+   "tamanho": "500g",
+   "preco": 8.99
+  },
+  {
+   "pagina": 1,
+   "nome": "Filé de Peito de Frango Bandeja",
+   "marcas": [
+    "Rivelli"
+   ],
+   "tamanho": "kg",
+   "preco": 16.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Azeite Extravirgem",
+   "marcas": [
+    "Andorinha"
+   ],
+   "tamanho": "500ml",
+   "preco": 28.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Azeite Extravirgem",
+   "marcas": [
+    "Gallo",
+    "O-Live"
+   ],
+   "tamanho": "400ml",
+   "preco": 25.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Leite Condensado Semidesnatado",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "395g",
+   "preco": 4.99
+  },
+  {
+   "pagina": 1,
+   "nome": "Maionese Tradicional",
+   "marcas": [
+    "Hellmann's"
+   ],
+   "tamanho": "500g",
+   "preco": 9.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Chocolate",
+   "marcas": [
+    "Cachet"
+   ],
+   "tamanho": "100g",
+   "preco": 18.71,
+   "clube": 14.97,
+   "condicao": "Guana Clube 20% de desconto; exceto Amargo 70%, 65% e 90%"
+  },
+  {
+   "pagina": 1,
+   "nome": "Biscoito Wafer",
+   "marcas": [
+    "Piraquê"
+   ],
+   "tamanho": "100g",
+   "preco": 2.97
+  },
+  {
+   "pagina": 1,
+   "nome": "Biscoito Cream Cracker",
+   "marcas": [
+    "Richester"
+   ],
+   "tamanho": "170g",
+   "preco": 2.97
+  },
+  {
+   "pagina": 1,
+   "nome": "Espaguete de Sêmola",
+   "marcas": [
+    "Dona Benta"
+   ],
+   "tamanho": "1kg",
+   "preco": 4.99
+  },
+  {
+   "pagina": 1,
+   "nome": "Espaguete de Sêmola",
+   "marcas": [
+    "Galo"
+   ],
+   "tamanho": "1kg",
+   "preco": 5.99
+  },
+  {
+   "pagina": 1,
+   "nome": "Veja Perfumes da Natureza",
+   "marcas": [
+    "Veja"
+   ],
+   "tamanho": "1 Litro",
+   "preco": 6.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Limpador Multiuso",
+   "marcas": [
+    "Veja"
+   ],
+   "tamanho": "750ml",
+   "preco": 5.49,
+   "condicao": "Leve+ Pague-",
+   "duvida": "Condição da embalagem pouco legível"
+  },
+  {
+   "pagina": 1,
+   "nome": "Desodorante Aerossol",
+   "marcas": [
+    "Dryon"
+   ],
+   "tamanho": "250ml",
+   "preco": 13.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Kit Shampoo + Condicionador",
+   "marcas": [
+    "Vult"
+   ],
+   "tamanho": "200ml",
+   "preco": 15.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Kit Shampoo 375ml + Cond. 170ml Elseve ou Kit Shampoo 350ml + Cond. 175ml",
+   "marcas": [
+    "Elseve",
+    "Pantene"
+   ],
+   "tamanho": "",
+   "preco": 29.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Amaciante Concentrado",
+   "marcas": [
+    "Uau"
+   ],
+   "tamanho": "500ml",
+   "preco": 4.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Amaciante Concentrado",
+   "marcas": [
+    "Downy"
+   ],
+   "tamanho": "450ml/500ml",
+   "preco": 9.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Lava-Roupas em Pó",
+   "marcas": [
+    "Surf"
+   ],
+   "tamanho": "1,6kg",
+   "preco": 13.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Lava-Roupas em Pó",
+   "marcas": [
+    "Tixan"
+   ],
+   "tamanho": "2,4kg",
+   "preco": 20.97,
+   "duvida": "Preço 20,97 parcialmente coberto pela imagem"
+  },
+  {
+   "pagina": 2,
+   "nome": "Arroz",
+   "marcas": [
+    "Tio João"
+   ],
+   "tamanho": "5kg",
+   "preco": 29.9,
+   "condicao": "cada",
+   "duvida": "Parboilizado e branco aparecem na mesma foto com um único preço"
+  },
+  {
+   "pagina": 2,
+   "nome": "Arroz",
+   "marcas": [
+    "Ouro Nobre"
+   ],
+   "tamanho": "5kg",
+   "preco": 19.95,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 2,
+   "nome": "Arroz Seleções",
+   "marcas": [
+    "Camil"
+   ],
+   "tamanho": "5kg",
+   "preco": 28.95,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 2,
+   "nome": "Leite UHT Longa Vida Integral",
+   "marcas": [
+    "Glória",
+    "Elegê"
+   ],
+   "tamanho": "1L",
+   "preco": 4.99,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 2,
+   "nome": "Leite em Pó Instantâneo Integral Sachê",
+   "marcas": [
+    "Glória"
+   ],
+   "tamanho": "360g",
+   "preco": 12.98,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 2,
+   "nome": "Café Tradicional",
+   "marcas": [
+    "Pilão"
+   ],
+   "tamanho": "500g",
+   "preco": 23.8,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 2,
+   "nome": "Leite em Pó Instantâneo Integral Lata",
+   "marcas": [
+    "Ninho"
+   ],
+   "tamanho": "380g",
+   "preco": 15.98,
+   "condicao": "Ninho leve 380g grátis 10%, ou Molico Desnatado leve 280g pague 252g",
+   "duvida": "Preço único para Ninho ou Molico; ambíguo"
+  },
+  {
+   "pagina": 2,
+   "nome": "Arroz Integral",
+   "marcas": [
+    "Tio João",
+    "Prato Fino"
+   ],
+   "tamanho": "",
+   "preco": 6.49,
+   "condicao": "cada",
+   "duvida": "Tamanho não aparece"
+  },
+  {
+   "pagina": 2,
+   "nome": "Feijão Preto",
+   "marcas": [
+    "Panela de Barro"
+   ],
+   "tamanho": "kg",
+   "preco": 6.49,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 2,
+   "nome": "Feijão Preto",
+   "marcas": [
+    "Copa"
+   ],
+   "tamanho": "kg",
+   "preco": 6.99,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 2,
+   "nome": "Feijão Preto",
+   "marcas": [
+    "Kicaldo"
+   ],
+   "tamanho": "kg",
+   "preco": 7.89,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 2,
+   "nome": "Leite em Pó Instantâneo Integral Sachê",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "360g",
+   "preco": 13.98,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 2,
+   "nome": "Açúcar",
+   "marcas": [
+    "União"
+   ],
+   "tamanho": "kg",
+   "preco": 4.49,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 2,
+   "nome": "Cápsulas de Café Dolce Gusto Regular",
+   "marcas": [
+    "Nescafé"
+   ],
+   "tamanho": "c/10 unidades",
+   "preco": 16.98,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 2,
+   "nome": "Cápsulas de Café",
+   "marcas": [
+    "Pilão"
+   ],
+   "tamanho": "c/10 unidades",
+   "preco": 22.98,
+   "condicao": "leve 3, pague 2; cada unidade sai por 15,32"
+  },
+  {
+   "pagina": 2,
+   "nome": "Café Tradicional ou Sabor da Fazenda",
+   "marcas": [
+    "Melitta"
+   ],
+   "tamanho": "500g",
+   "preco": 23.8,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 2,
+   "nome": "Café Tradicional",
+   "marcas": [
+    "Patusco"
+   ],
+   "tamanho": "500g",
+   "preco": 14.98,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 2,
+   "nome": "Sucrilhos Original",
+   "marcas": [
+    "Kellogg's"
+   ],
+   "tamanho": "240g",
+   "preco": 7.99,
+   "condicao": "leve 240g, pague 200g"
+  },
+  {
+   "pagina": 2,
+   "nome": "Achocolatado Sachê",
+   "marcas": [
+    "Nescau"
+   ],
+   "tamanho": "900g",
+   "preco": 18.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Achocolatado Nescau",
+   "marcas": [
+    "Nescau"
+   ],
+   "tamanho": "330g",
+   "preco": 9.99,
+   "condicao": "leve 350g, pague 330g"
+  },
+  {
+   "pagina": 2,
+   "nome": "Cereal Nescau",
+   "marcas": [
+    "Nestlé"
+   ],
+   "tamanho": "210g",
+   "preco": 8.99,
+   "condicao": "15% grátis"
+  },
+  {
+   "pagina": 2,
+   "nome": "Snow Flakes",
+   "marcas": [
+    "Nestlé"
+   ],
+   "tamanho": "230g",
+   "preco": 6.99,
+   "condicao": "15% grátis"
+  },
+  {
+   "pagina": 2,
+   "nome": "Aveia em Flocos",
+   "marcas": [
+    "Quaker"
+   ],
+   "tamanho": "165g",
+   "preco": 3.69
+  },
+  {
+   "pagina": 2,
+   "nome": "Fubá Granfino",
+   "marcas": [
+    "Granfino"
+   ],
+   "tamanho": "1kg",
+   "preco": 3.29
+  },
+  {
+   "pagina": 2,
+   "nome": "Farofa Pronta Temperada",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "400g",
+   "preco": 7.99,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 2,
+   "nome": "Farofa Bom Gosto Tradicional",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "900g",
+   "preco": 19.98,
+   "duvida": "Tamanho 900g lido no selo, título diz 900g"
+  },
+  {
+   "pagina": 2,
+   "nome": "Milho de Pipoca p/ Micro-ondas",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "100g",
+   "preco": 3.89,
+   "condicao": "cada",
+   "duvida": "Tamanho pouco legível"
+  },
+  {
+   "pagina": 2,
+   "nome": "Milho de Pipoca Premium",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "400g",
+   "preco": 4.88,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 2,
+   "nome": "Aveia",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "170g",
+   "preco": 2.99,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 3,
+   "nome": "Leite Condensado Semidesnatado TP",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "305g",
+   "preco": 4.99,
+   "duvida": "Embalagem mostra 395g, legenda diz 305g"
+  },
+  {
+   "pagina": 3,
+   "nome": "Doce de Leite Argentino",
+   "marcas": [
+    "San Ignacio"
+   ],
+   "tamanho": "450g",
+   "preco": 29.9,
+   "clube": 23.92,
+   "condicao": "Guana Clube: 20% de desconto"
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeite Extravirgem Reserva",
+   "marcas": [
+    "Gallo"
+   ],
+   "tamanho": "500ml",
+   "preco": 29.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeite Extravirgem",
+   "marcas": [
+    "Gallo",
+    "O-Live"
+   ],
+   "tamanho": "400ml",
+   "preco": 25.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeite Extravirgem",
+   "marcas": [
+    "Andorinha"
+   ],
+   "tamanho": "500ml",
+   "preco": 28.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeite Extravirgem Seleção",
+   "marcas": [
+    "Andorinha"
+   ],
+   "tamanho": "500ml",
+   "preco": 29.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeite Extravirgem Greek Classic ou Golden Selection",
+   "marcas": [
+    "Iliada"
+   ],
+   "tamanho": "500ml",
+   "preco": 39.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Passata Italiana Tradicional",
+   "marcas": [
+    "Tutto",
+    "Suprema",
+    "Ottima"
+   ],
+   "tamanho": "680g",
+   "preco": 13.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Maionese Tradicional",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "500g",
+   "preco": 5.46
+  },
+  {
+   "pagina": 3,
+   "nome": "Maionese Tradicional ou Light",
+   "marcas": [
+    "Hellmann's"
+   ],
+   "tamanho": "500g",
+   "preco": 9.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Maionese 930g, Ketchup 1kg ou Mostarda Amarela 700g",
+   "marcas": [
+    "Hemmer"
+   ],
+   "tamanho": "",
+   "preco": 16.9,
+   "duvida": "Preço único para três produtos/tamanhos (930g, 1kg, 700g)"
+  },
+  {
+   "pagina": 3,
+   "nome": "Molho Especial Tarê",
+   "marcas": [
+    "Sakura"
+   ],
+   "tamanho": "180ml",
+   "preco": 7.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Molho de Tomate Tradicional",
+   "marcas": [
+    "Hemmer"
+   ],
+   "tamanho": "300g",
+   "preco": 2.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Molho de Tomate Tradicional",
+   "marcas": [
+    "Predilecta"
+   ],
+   "tamanho": "300g",
+   "preco": 1.59
+  },
+  {
+   "pagina": 3,
+   "nome": "Molho de Tomate Saborizado Sachê",
+   "marcas": [
+    "Predilecta"
+   ],
+   "tamanho": "300g",
+   "preco": 2.49
+  },
+  {
+   "pagina": 3,
+   "nome": "Molho de Tomate Saborizado Sachê",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "300g",
+   "preco": 1.79
+  },
+  {
+   "pagina": 3,
+   "nome": "Molho de Tomate Tradicional Sachê",
+   "marcas": [
+    "Heinz"
+   ],
+   "tamanho": "240g",
+   "preco": 2.79
+  },
+  {
+   "pagina": 3,
+   "nome": "Ketchup",
+   "marcas": [
+    "Hellmann's"
+   ],
+   "tamanho": "380g",
+   "preco": 9.9
+  },
+  {
+   "pagina": 3,
+   "nome": "Mostarda",
+   "marcas": [
+    "Hellmann's"
+   ],
+   "tamanho": "170g",
+   "preco": 8.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Caldo",
+   "marcas": [
+    "Maggi"
+   ],
+   "tamanho": "57g",
+   "preco": 1.89
+  },
+  {
+   "pagina": 3,
+   "nome": "Tempero Meu Segredo",
+   "marcas": [
+    "Maggi"
+   ],
+   "tamanho": "40g",
+   "preco": 2.89
+  },
+  {
+   "pagina": 3,
+   "nome": "Tempero Meu Segredo",
+   "marcas": [
+    "Maggi"
+   ],
+   "tamanho": "50g",
+   "preco": 2.99,
+   "condicao": "exceto granulado"
+  },
+  {
+   "pagina": 3,
+   "nome": "Tempero Mais Sabor",
+   "marcas": [
+    "Kitano"
+   ],
+   "tamanho": "60g",
+   "preco": 3.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Creme de Cebola",
+   "marcas": [
+    "Maggi"
+   ],
+   "tamanho": "61g/68g",
+   "preco": 4.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeitona Gordal",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "400g",
+   "preco": 18.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeitona Verde Deypack",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "150g",
+   "preco": 4.98,
+   "condicao": "exceto Recheada e Preta"
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeitona Verde Fatiada s/ Caroço Deypack",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "120g",
+   "preco": 5.49
+  },
+  {
+   "pagina": 3,
+   "nome": "Salsicha",
+   "marcas": [
+    "Bordon"
+   ],
+   "tamanho": "180g",
+   "preco": 3.89
+  },
+  {
+   "pagina": 3,
+   "nome": "Milho ou Ervilha Lata",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "170g",
+   "preco": 2.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Patê de Atum Tradicional ou Azeitona",
+   "marcas": [
+    "Gomes da Costa"
+   ],
+   "tamanho": "170g",
+   "preco": 9.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Atum Ralado Natural",
+   "marcas": [
+    "88"
+   ],
+   "tamanho": "140g",
+   "preco": 7.49
+  },
+  {
+   "pagina": 3,
+   "nome": "Atum Ralado",
+   "marcas": [
+    "Gomes da Costa"
+   ],
+   "tamanho": "170g",
+   "preco": 8.89
+  },
+  {
+   "pagina": 4,
+   "nome": "Mortadela Ouro",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 19.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Presunto Cozido",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 25.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Mortadela Defumada",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "kg",
+   "preco": 16.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Peito de Frango",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "kg",
+   "preco": 35.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Salsicha Hot Dog",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "kg",
+   "preco": 8.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Salsicha Hot Dog",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 9.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Queijo Bola",
+   "marcas": [
+    "Basel"
+   ],
+   "tamanho": "kg",
+   "preco": 59.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Salame Fatiado Tipo Italiano",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "100g",
+   "preco": 13.99,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Sorvete",
+   "marcas": [
+    "Lacta"
+   ],
+   "tamanho": "1,5 Litro",
+   "preco": 29.9,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Nhoque de Batata Italiano",
+   "marcas": [
+    "Tutto"
+   ],
+   "tamanho": "500g",
+   "preco": 8.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Queijo Prato ou Mussarela Fatiado",
+   "marcas": [
+    "Tirolez"
+   ],
+   "tamanho": "150g",
+   "preco": 11.49,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Queijo Tipo Brie Fracionado",
+   "marcas": [
+    "Quatá"
+   ],
+   "tamanho": "125g",
+   "preco": 17.58
+  },
+  {
+   "pagina": 4,
+   "nome": "Queijo Minas Tradicional ou Light",
+   "marcas": [
+    "Barão"
+   ],
+   "tamanho": "kg",
+   "preco": 35.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Petit Suisse",
+   "marcas": [
+    "Danoninho"
+   ],
+   "tamanho": "320g",
+   "preco": 9.79
+  },
+  {
+   "pagina": 4,
+   "nome": "Requeijão Tradicional ou Light",
+   "marcas": [
+    "Danone"
+   ],
+   "tamanho": "200g",
+   "preco": 7.89,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Creme de Ricota Tradicional ou Light",
+   "marcas": [
+    "Président"
+   ],
+   "tamanho": "200g",
+   "preco": 8.4,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Queijo Parmesão Ralado",
+   "marcas": [
+    "Galbani"
+   ],
+   "tamanho": "50g",
+   "preco": 5.59,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Massa p/ Pastel",
+   "marcas": [
+    "Ingrid"
+   ],
+   "tamanho": "400g",
+   "preco": 5.99,
+   "condicao": "cada",
+   "duvida": "Tipo de massa (Tradicional) não totalmente legível"
+  },
+  {
+   "pagina": 4,
+   "nome": "Batata Palito",
+   "marcas": [
+    "EasyChef"
+   ],
+   "tamanho": "2kg",
+   "preco": 19.98,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Batata Palito",
+   "marcas": [
+    "Prime Fries"
+   ],
+   "tamanho": "2kg",
+   "preco": 19.98,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Batata Palito Air Fryer",
+   "marcas": [
+    "McCain"
+   ],
+   "tamanho": "600g",
+   "preco": 16.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Batata Palito",
+   "marcas": [
+    "Bob's"
+   ],
+   "tamanho": "1,05kg",
+   "preco": 19.98,
+   "clube": 17.98,
+   "condicao": "cada",
+   "duvida": "Preço do Guana Clube 17,98 ao lado do preço normal 19,98"
+  },
+  {
+   "pagina": 4,
+   "nome": "Batata Palito",
+   "marcas": [
+    "Campo e Sabor"
+   ],
+   "tamanho": "1,5kg",
+   "preco": 15.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Salsicha Congelada Pacote",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "3kg",
+   "preco": 23.97,
+   "condicao": "cada; nesta embalagem 1kg sai por 7,99"
+  },
+  {
+   "pagina": 4,
+   "nome": "Tirinhas Tradicional",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "1kg",
+   "preco": 15.9,
+   "condicao": "cada; nesta embalagem 300g sai por 4,77"
+  },
+  {
+   "pagina": 4,
+   "nome": "Mini Chicken Tradicional",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "1kg",
+   "preco": 17.98,
+   "condicao": "cada; nesta embalagem 275g sai por 4,94"
+  },
+  {
+   "pagina": 4,
+   "nome": "Tekitos Seara",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 19.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Isca de Frango Tradicional",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "300g",
+   "preco": 12.98,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Mini Lasanha",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "350g",
+   "preco": 9.99,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Empadão",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "500g",
+   "preco": 19.9,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Meu Menu",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "300g",
+   "preco": 10.98,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Bolinho de Bacalhau",
+   "marcas": [
+    "Riberalves"
+   ],
+   "tamanho": "300g",
+   "preco": 29.98,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Bolinho de Bacalhau",
+   "marcas": [
+    "Saborosah!"
+   ],
+   "tamanho": "600g",
+   "preco": 24.98,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Steak de Frango",
+   "marcas": [
+    "Sadia",
+    "Perdigão"
+   ],
+   "tamanho": "100g",
+   "preco": 2.35,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Steak de Frango",
+   "marcas": [
+    "Lar"
+   ],
+   "tamanho": "100g",
+   "preco": 1.99,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Waffle",
+   "marcas": [
+    "Waow!"
+   ],
+   "tamanho": "210g",
+   "preco": 7.9
+  },
+  {
+   "pagina": 4,
+   "nome": "Pão de Queijo Waffle Forno de Minas",
+   "marcas": [
+    "Forno de Minas"
+   ],
+   "tamanho": "400g",
+   "preco": 22.9,
+   "condicao": "50% de desconto na 2ª unidade; nesta promoção a 2ª unidade sai por 11,45"
+  },
+  {
+   "pagina": 4,
+   "nome": "Pão de Queijo",
+   "marcas": [
+    "São Geraldo"
+   ],
+   "tamanho": "800g",
+   "preco": 10.9,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 4,
+   "nome": "Morango Congelado",
+   "marcas": [
+    "EasyChef"
+   ],
+   "tamanho": "1,1kg",
+   "preco": 16.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Filé de Peito de Frango Envelopado",
+   "marcas": [
+    "Lar"
+   ],
+   "tamanho": "kg",
+   "preco": 15.97
+  },
+  {
+   "pagina": 5,
+   "nome": "Picanha Bovina a Vácuo Maturatta (Peça)",
+   "marcas": [
+    "Fribol"
+   ],
+   "tamanho": "kg",
+   "preco": 79.98,
+   "duvida": "Marca escrita como Friboi no encarte, legenda diz 'Maturatta Friboi'"
+  },
+  {
+   "pagina": 5,
+   "nome": "Filé de Peito de Frango Bandeja",
+   "marcas": [
+    "Rivelli"
+   ],
+   "tamanho": "kg",
+   "preco": 16.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Paleta, Peito ou Acém Bovino a Vácuo (Peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 34.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Filezinho de Peito de Frango Bandeja",
+   "marcas": [
+    "Seara",
+    "LeVida"
+   ],
+   "tamanho": "kg",
+   "preco": 16.98,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 5,
+   "nome": "Contrafilé Bovino a Vácuo (Peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 49.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Frango a Passarinho Pacote",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "kg",
+   "preco": 12.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Picanha Fatiada",
+   "marcas": [
+    "Bordon"
+   ],
+   "tamanho": "kg",
+   "preco": 49.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Picanha Bovina a Vácuo (Peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 69.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Coração da Alcatra Maturatta (Peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 59.9
+  },
+  {
+   "pagina": 5,
+   "nome": "Filé de Costela Maturatta (Peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 59.9
+  },
+  {
+   "pagina": 5,
+   "nome": "Peito de Frango s/ Osso e c/ Pele",
+   "marcas": [
+    "Guibon"
+   ],
+   "tamanho": "kg",
+   "preco": 14.95
+  },
+  {
+   "pagina": 5,
+   "nome": "Coxinhas das Asas de Frango Bandeja",
+   "marcas": [
+    "Canção"
+   ],
+   "tamanho": "kg",
+   "preco": 12.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Sobrecoxas de Frango Bandeja",
+   "marcas": [
+    "LeVida"
+   ],
+   "tamanho": "kg",
+   "preco": 12.99
+  },
+  {
+   "pagina": 5,
+   "nome": "Coxa e Sobrecoxa de Frango Bandeja",
+   "marcas": [
+    "Lar"
+   ],
+   "tamanho": "kg",
+   "preco": 9.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Carne Moída Tubete",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "500g",
+   "preco": 16.98,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 5,
+   "nome": "Coxinhas das Asas de Frango Envelopado",
+   "marcas": [
+    "Copacol"
+   ],
+   "tamanho": "kg",
+   "preco": 12.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Coxa c/ Sobrecoxa de Frango c/ Porção Dorsal",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 7.99
+  },
+  {
+   "pagina": 5,
+   "nome": "Bisteca Suína",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "kg",
+   "preco": 15.99
+  },
+  {
+   "pagina": 5,
+   "nome": "Coração Na Brasa",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "500g",
+   "preco": 19.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Linguiça de Pernil",
+   "marcas": [
+    "Perdigão",
+    "Seara"
+   ],
+   "tamanho": "kg",
+   "preco": 14.97,
+   "condicao": "Perdigão ou Suína Seara"
+  },
+  {
+   "pagina": 5,
+   "nome": "Sobrecoxa de Frango Assa Fácil",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "1,2kg",
+   "preco": 19.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Filé de Salmão",
+   "marcas": [
+    "Buona Pesca"
+   ],
+   "tamanho": "kg",
+   "preco": 79.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Camarão Inteiro Pescados",
+   "marcas": [
+    "da Cruz"
+   ],
+   "tamanho": "1kg",
+   "preco": 34.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Filé de Polaca",
+   "marcas": [
+    "Dhfish",
+    "Do Chef",
+    "Planalto"
+   ],
+   "tamanho": "500g",
+   "preco": 16.97,
+   "condicao": "cada"
+  },
+  {
+   "pagina": 5,
+   "nome": "Ovos Vermelhos Tipo A Cartela",
+   "marcas": [
+    "Casbri"
+   ],
+   "tamanho": "c/20 unidades",
+   "preco": 14.98
+  },
+  {
+   "pagina": 6,
+   "nome": "Farinha Láctea Leve 210g Pague 180g ou Neston 210g Sachê",
+   "marcas": [
+    "Nestlé"
+   ],
+   "tamanho": "210g",
+   "preco": 5.99,
+   "condicao": "leve 210g, pague 180g"
+  },
+  {
+   "pagina": 6,
+   "nome": "Chocolate Cachet",
+   "marcas": [
+    "Cachet"
+   ],
+   "tamanho": "100g",
+   "preco": 18.71,
+   "clube": 14.97,
+   "condicao": "Guana Clube: ganhe 20% de desconto; exceto Amargo 70%, 85% e 90%"
+  },
+  {
+   "pagina": 6,
+   "nome": "Biscoito Recheado Maltado",
+   "marcas": [
+    "Piraquê"
+   ],
+   "tamanho": "85g",
+   "preco": 1.79
+  },
+  {
+   "pagina": 6,
+   "nome": "Biscoito Recheado Oreo c/3 Unid.",
+   "marcas": [
+    "Oreo"
+   ],
+   "tamanho": "90g",
+   "preco": 8.97,
+   "condicao": "leve mais nesta embalagem, cada unidade sai por 2,99",
+   "duvida": "Embalagem mostra 270g, nome diz 90g c/3 unid."
+  },
+  {
+   "pagina": 6,
+   "nome": "Biscoito Wafer Minueto",
+   "marcas": [
+    "Minueto"
+   ],
+   "tamanho": "73g/81g",
+   "preco": 1.89
+  },
+  {
+   "pagina": 6,
+   "nome": "Biscoito Recheado Trakinas",
+   "marcas": [
+    "Trakinas"
+   ],
+   "tamanho": "126g",
+   "preco": 2.49
+  },
+  {
+   "pagina": 6,
+   "nome": "Biscoito Recheado",
+   "marcas": [
+    "Piraquê"
+   ],
+   "tamanho": "160g",
+   "preco": 3.39
+  },
+  {
+   "pagina": 6,
+   "nome": "Biscoito Cookies",
+   "marcas": [
+    "Piraquê"
+   ],
+   "tamanho": "80g",
+   "preco": 3.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Biscoito Wafer",
+   "marcas": [
+    "Piraquê"
+   ],
+   "tamanho": "100g",
+   "preco": 2.97
+  },
+  {
+   "pagina": 6,
+   "nome": "Biscoito Cookies",
+   "marcas": [
+    "Bauducco"
+   ],
+   "tamanho": "96g",
+   "preco": 4.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Biscoito Cream Cracker",
+   "marcas": [
+    "Richester"
+   ],
+   "tamanho": "170g",
+   "preco": 2.97
+  },
+  {
+   "pagina": 6,
+   "nome": "Bombons Sortidos",
+   "marcas": [
+    "Garoto"
+   ],
+   "tamanho": "220g",
+   "preco": 10.45
+  },
+  {
+   "pagina": 6,
+   "nome": "Bombons Especialidades",
+   "marcas": [
+    "Nestlé"
+   ],
+   "tamanho": "220g",
+   "preco": 10.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Bombons Lacta Favoritos",
+   "marcas": [
+    "Lacta"
+   ],
+   "tamanho": "250,6g",
+   "preco": 10.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Bombons Sonho de Valsa e Ouro Branco",
+   "marcas": [
+    "Lacta"
+   ],
+   "tamanho": "220g",
+   "preco": 10.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Biscoito Palito Grissini",
+   "marcas": [
+    "Granforno"
+   ],
+   "tamanho": "125g",
+   "preco": 13.98,
+   "clube": 9.97,
+   "condicao": "preço Guana Clube 9,97"
+  },
+  {
+   "pagina": 6,
+   "nome": "Batata Palha Tradicional",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "100g/105g",
+   "preco": 6.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Farinha de Trigo Boa Sorte Trad.",
+   "marcas": [
+    "Boa Sorte"
+   ],
+   "tamanho": "1kg",
+   "preco": 3.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Farinha de Trigo Especial",
+   "marcas": [
+    "Globo"
+   ],
+   "tamanho": "1kg",
+   "preco": 2.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Achocolatado Nescau Trad.",
+   "marcas": [
+    "Nescau"
+   ],
+   "tamanho": "180ml",
+   "preco": 1.89,
+   "condicao": "leve 180ml, pague 160ml"
+  },
+  {
+   "pagina": 6,
+   "nome": "Pão de Forma Tradicional",
+   "marcas": [
+    "Bauducco"
+   ],
+   "tamanho": "390g",
+   "preco": 6.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Pão de Forma",
+   "marcas": [
+    "SevenBoys"
+   ],
+   "tamanho": "450g",
+   "preco": 5.98
+  },
+  {
+   "pagina": 6,
+   "nome": "Pão de Forma Trad.",
+   "marcas": [
+    "Visconti"
+   ],
+   "tamanho": "400g",
+   "preco": 6.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Bisnaguinha Trad.",
+   "marcas": [
+    "Visconti"
+   ],
+   "tamanho": "240g",
+   "preco": 5.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Bisnaguinha Trad.",
+   "marcas": [
+    "SevenBoys"
+   ],
+   "tamanho": "300g",
+   "preco": 5.98
+  },
+  {
+   "pagina": 6,
+   "nome": "Mucilon",
+   "marcas": [
+    "Nestlé"
+   ],
+   "tamanho": "180g",
+   "preco": 4.99,
+   "condicao": "leve 180g, pague 160g"
+  },
+  {
+   "pagina": 6,
+   "nome": "Bolinho de Laranja",
+   "marcas": [
+    "SevenBoys"
+   ],
+   "tamanho": "30g",
+   "preco": 1.29
+  },
+  {
+   "pagina": 6,
+   "nome": "Bolinho",
+   "marcas": [
+    "Ana Maria"
+   ],
+   "tamanho": "70g",
+   "preco": 3.79
+  },
+  {
+   "pagina": 6,
+   "nome": "Massa Aldente",
+   "marcas": [
+    "Piraquê"
+   ],
+   "tamanho": "400g",
+   "preco": 3.79
+  },
+  {
+   "pagina": 6,
+   "nome": "Massa de Sêmola",
+   "marcas": [
+    "Dona Benta"
+   ],
+   "tamanho": "500g",
+   "preco": 3.49
+  },
+  {
+   "pagina": 6,
+   "nome": "Espaguete de Sêmola",
+   "marcas": [
+    "Dona Benta"
+   ],
+   "tamanho": "1kg",
+   "preco": 4.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Espaguete de Sêmola",
+   "marcas": [
+    "Galo"
+   ],
+   "tamanho": "1kg",
+   "preco": 5.99
+  },
+  {
+   "pagina": 7,
+   "nome": "Água Mineral Sem Gás",
+   "marcas": [
+    "Donna"
+   ],
+   "tamanho": "1,5 Litro",
+   "preco": 2.34
+  },
+  {
+   "pagina": 7,
+   "nome": "Concentrado de Guaraná",
+   "marcas": [
+    "Guaraplus"
+   ],
+   "tamanho": "1 Litro",
+   "preco": 5.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Chá Natural Tea",
+   "marcas": [],
+   "tamanho": "1 Litro",
+   "preco": 4.99,
+   "duvida": "Marca Natural Tea aparece só no nome do produto"
+  },
+  {
+   "pagina": 7,
+   "nome": "Pepsi Trad. ou Black",
+   "marcas": [
+    "Pepsi"
+   ],
+   "tamanho": "2 Litros",
+   "preco": 7.79
+  },
+  {
+   "pagina": 7,
+   "nome": "Água de Coco Quadrado",
+   "marcas": [
+    "Coco Quadrado"
+   ],
+   "tamanho": "1 Litro",
+   "preco": 7.89
+  },
+  {
+   "pagina": 7,
+   "nome": "Concentrado de Caju",
+   "marcas": [
+    "Dafruta"
+   ],
+   "tamanho": "Leve 1 Litro Pague 750ml",
+   "preco": 4.85,
+   "condicao": "nesta embalagem 500ml saem por R$ 2,42"
+  },
+  {
+   "pagina": 7,
+   "nome": "Suco de Uva Campo Largo",
+   "marcas": [
+    "Campo Largo"
+   ],
+   "tamanho": "1,35 Litro",
+   "preco": 15.99
+  },
+  {
+   "pagina": 7,
+   "nome": "Refresco em Pó Frisco",
+   "marcas": [
+    "Frisco"
+   ],
+   "tamanho": "18g",
+   "preco": 0.79
+  },
+  {
+   "pagina": 7,
+   "nome": "Suco de Uva Serra de Vinhedo",
+   "marcas": [
+    "Serra de Vinhedo"
+   ],
+   "tamanho": "1 Litro",
+   "preco": 9.99
+  },
+  {
+   "pagina": 7,
+   "nome": "Suco de Uva Alma do Sul",
+   "marcas": [
+    "Alma do Sul"
+   ],
+   "tamanho": "1,35 Litro",
+   "preco": 12.79
+  },
+  {
+   "pagina": 7,
+   "nome": "H2OH!",
+   "marcas": [
+    "H2OH!"
+   ],
+   "tamanho": "500ml",
+   "preco": 4.59
+  },
+  {
+   "pagina": 7,
+   "nome": "Refresco Guaraplus Copo",
+   "marcas": [
+    "Guaraplus"
+   ],
+   "tamanho": "290ml",
+   "preco": 0.69
+  },
+  {
+   "pagina": 7,
+   "nome": "Bebida Fruit Shoot",
+   "marcas": [
+    "Fruit Shoot"
+   ],
+   "tamanho": "150ml",
+   "preco": 1.19
+  },
+  {
+   "pagina": 7,
+   "nome": "Refresco",
+   "marcas": [
+    "Dafruta"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.5
+  },
+  {
+   "pagina": 7,
+   "nome": "Chá Lipton Lata",
+   "marcas": [
+    "Lipton"
+   ],
+   "tamanho": "340ml",
+   "preco": 3.69
+  },
+  {
+   "pagina": 7,
+   "nome": "Pepsi ou Guaraná Antarctica Trad. ou Zero",
+   "marcas": [
+    "Pepsi",
+    "Guaraná Antarctica"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.99
+  },
+  {
+   "pagina": 7,
+   "nome": "Guaraná Lata Pack c/12 Unids.",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "350ml c/12",
+   "preco": 29.88,
+   "condicao": "nesta embalagem cada unid. sai por R$ 2,49"
+  },
+  {
+   "pagina": 7,
+   "nome": "Cerveja Lata",
+   "marcas": [
+    "Brahma"
+   ],
+   "tamanho": "269ml",
+   "preco": 2.49
+  },
+  {
+   "pagina": 7,
+   "nome": "Cerveja Lata",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "269ml",
+   "preco": 2.39
+  },
+  {
+   "pagina": 7,
+   "nome": "Cerveja Latão Pack c/12 Unids.",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "473ml c/12",
+   "preco": 51.48,
+   "condicao": "nesta embalagem cada unid. sai por R$ 4,29"
+  },
+  {
+   "pagina": 7,
+   "nome": "Cerveja Latão Pack c/12 Unids.",
+   "marcas": [
+    "Original"
+   ],
+   "tamanho": "473ml c/12",
+   "preco": 63.48,
+   "condicao": "nesta embalagem cada unid. sai por R$ 5,29"
+  },
+  {
+   "pagina": 7,
+   "nome": "Cerveja Zero Lata",
+   "marcas": [
+    "Brahma"
+   ],
+   "tamanho": "350ml",
+   "preco": 2.99
+  },
+  {
+   "pagina": 7,
+   "nome": "Cerveja Zero Latão",
+   "marcas": [
+    "Brahma"
+   ],
+   "tamanho": "473ml",
+   "preco": 4.99
+  },
+  {
+   "pagina": 7,
+   "nome": "Cerveja Latão",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "473ml",
+   "preco": 4.59
+  },
+  {
+   "pagina": 7,
+   "nome": "Cerveja Latão",
+   "marcas": [
+    "Original"
+   ],
+   "tamanho": "473ml",
+   "preco": 5.49
+  },
+  {
+   "pagina": 7,
+   "nome": "Cerveja Latão",
+   "marcas": [
+    "Stella Artois"
+   ],
+   "tamanho": "473ml",
+   "preco": 5.99
+  },
+  {
+   "pagina": 7,
+   "nome": "Cerveja Long Neck",
+   "marcas": [
+    "Budweiser"
+   ],
+   "tamanho": "330ml",
+   "preco": 5.99
+  },
+  {
+   "pagina": 7,
+   "nome": "Cerveja Extra Long Neck",
+   "marcas": [
+    "Corona"
+   ],
+   "tamanho": "210ml",
+   "preco": 5.99
+  },
+  {
+   "pagina": 7,
+   "nome": "Vodka Ice Trad.",
+   "marcas": [
+    "Smirnoff"
+   ],
+   "tamanho": "275ml",
+   "preco": 6.49
+  },
+  {
+   "pagina": 7,
+   "nome": "Vodka",
+   "marcas": [
+    "Smirnoff"
+   ],
+   "tamanho": "998ml",
+   "preco": 39.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vodka Natural",
+   "marcas": [
+    "Absolut"
+   ],
+   "tamanho": "750ml",
+   "preco": 62.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Gin Pink ou Lemon",
+   "marcas": [
+    "Gordon's"
+   ],
+   "tamanho": "700ml ou Trad. 750ml",
+   "preco": 64.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Gin Trad. ou Botanics",
+   "marcas": [
+    "Beefeater"
+   ],
+   "tamanho": "750ml ou Pink 700ml",
+   "preco": 86.7
+  },
+  {
+   "pagina": 7,
+   "nome": "Aperitivo",
+   "marcas": [
+    "Aperol"
+   ],
+   "tamanho": "750ml",
+   "preco": 49.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Energético",
+   "marcas": [
+    "Red Bull"
+   ],
+   "tamanho": "473ml",
+   "preco": 12.99,
+   "condicao": "nesta embalagem 250ml saem por R$ 6,87"
+  },
+  {
+   "pagina": 7,
+   "nome": "Espumante Italiano Brut Bianco ou Rosé",
+   "marcas": [
+    "La Marchesina"
+   ],
+   "tamanho": "750ml",
+   "preco": 37.5
+  },
+  {
+   "pagina": 7,
+   "nome": "Espumante",
+   "marcas": [
+    "Mumm"
+   ],
+   "tamanho": "750ml",
+   "preco": 44.98
+  },
+  {
+   "pagina": 7,
+   "nome": "Whisky",
+   "marcas": [
+    "Jack Daniel's"
+   ],
+   "tamanho": "1 Litro",
+   "preco": 129.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Whisky Finest Trad.",
+   "marcas": [
+    "Ballantine's"
+   ],
+   "tamanho": "750ml",
+   "preco": 49.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Whisky Sunshine Abasaki",
+   "marcas": [
+    "Ballantine's"
+   ],
+   "tamanho": "700ml",
+   "preco": 79.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Whisky",
+   "marcas": [
+    "White Horse"
+   ],
+   "tamanho": "1 Litro",
+   "preco": 79.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Whisky 12 Anos",
+   "marcas": [
+    "Chivas"
+   ],
+   "tamanho": "750ml",
+   "preco": 99.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Whisky 12 Anos",
+   "marcas": [
+    "Grand Old Parr"
+   ],
+   "tamanho": "500ml",
+   "preco": 99.99,
+   "condicao": "20% de desconto na compra da 2ª unidade; nesta promoção cada unidade sai por R$ 89,99"
+  },
+  {
+   "pagina": 8,
+   "nome": "Lava-Roupas em Pó Sachê",
+   "marcas": [
+    "Surf"
+   ],
+   "tamanho": "1,6kg",
+   "preco": 13.98
+  },
+  {
+   "pagina": 8,
+   "nome": "Lava-Roupas em Pó",
+   "marcas": [
+    "Tixan"
+   ],
+   "tamanho": "2,4kg",
+   "preco": 20.97
+  },
+  {
+   "pagina": 8,
+   "nome": "Amaciante Concentrado",
+   "marcas": [
+    "Downy"
+   ],
+   "tamanho": "450ml/500ml",
+   "preco": 9.98
+  },
+  {
+   "pagina": 8,
+   "nome": "Amaciante Concentrado",
+   "marcas": [
+    "Uau"
+   ],
+   "tamanho": "500ml",
+   "preco": 4.98
+  },
+  {
+   "pagina": 8,
+   "nome": "Amaciante Leve 2 Litros Pague 1,6 Litro",
+   "marcas": [
+    "Ypê"
+   ],
+   "tamanho": "2 Litros",
+   "preco": 7.99,
+   "condicao": "leve 2 litros, pague 1,6 litro"
+  },
+  {
+   "pagina": 8,
+   "nome": "Lava-Roupas Líquido",
+   "marcas": [
+    "Tixan"
+   ],
+   "tamanho": "3 Litros",
+   "preco": 25.98
+  },
+  {
+   "pagina": 8,
+   "nome": "Lava-Roupas Líquido",
+   "marcas": [
+    "Odd"
+   ],
+   "tamanho": "3 Litros",
+   "preco": 22.99
+  },
+  {
+   "pagina": 8,
+   "nome": "Lava-Roupas",
+   "marcas": [
+    "Suprema"
+   ],
+   "tamanho": "5 Litros",
+   "preco": 23.9
+  },
+  {
+   "pagina": 8,
+   "nome": "Lava-Roupas Líquido",
+   "marcas": [
+    "Coala"
+   ],
+   "tamanho": "3 Litros",
+   "preco": 27.98
+  },
+  {
+   "pagina": 8,
+   "nome": "Tira-Manchas",
+   "marcas": [
+    "Calisul"
+   ],
+   "tamanho": "500g",
+   "preco": 13.9
+  },
+  {
+   "pagina": 8,
+   "nome": "Alvejante Refil",
+   "marcas": [
+    "Vanish"
+   ],
+   "tamanho": "500ml",
+   "preco": 7.99
+  },
+  {
+   "pagina": 8,
+   "nome": "Lava-Roupas Ola Original, Bebê ou Coco",
+   "marcas": [
+    "Ola"
+   ],
+   "tamanho": "500ml",
+   "preco": 14.98
+  },
+  {
+   "pagina": 8,
+   "nome": "Lava-Roupas Líquido",
+   "marcas": [
+    "Uau"
+   ],
+   "tamanho": "1,7 Litro",
+   "preco": 11.98
+  },
+  {
+   "pagina": 8,
+   "nome": "Lava-Roupas",
+   "marcas": [
+    "Ares"
+   ],
+   "tamanho": "5 Litros",
+   "preco": 16.9
+  },
+  {
+   "pagina": 8,
+   "nome": "Limpador Multiuso",
+   "marcas": [
+    "Tudo"
+   ],
+   "tamanho": "500ml",
+   "preco": 2.67
+  },
+  {
+   "pagina": 8,
+   "nome": "Limpador Multiuso",
+   "marcas": [
+    "Uau"
+   ],
+   "tamanho": "500ml",
+   "preco": 3.47
+  },
+  {
+   "pagina": 8,
+   "nome": "Limpador Multiuso",
+   "marcas": [
+    "Veja"
+   ],
+   "tamanho": "750ml",
+   "preco": 5.49,
+   "condicao": "Leve+ Pague-; nesta embalagem 500ml sai por 3,66",
+   "duvida": "Condição Leve+ Pague- pouco legível"
+  },
+  {
+   "pagina": 8,
+   "nome": "Limpador 2 Cloro Ativo",
+   "marcas": [
+    "Uau"
+   ],
+   "tamanho": "500ml",
+   "preco": 10.98,
+   "condicao": "Leve mais e pague menos; grátis multiuso Uau lavanda; na compra de 2 ganhe 1",
+   "duvida": "Condição pouco legível"
+  },
+  {
+   "pagina": 8,
+   "nome": "Limpador Perfumado",
+   "marcas": [
+    "Uau"
+   ],
+   "tamanho": "500ml",
+   "preco": 3.47
+  },
+  {
+   "pagina": 8,
+   "nome": "Desinfetante",
+   "marcas": [
+    "Big Soft"
+   ],
+   "tamanho": "2 Litros",
+   "preco": 5.99
+  },
+  {
+   "pagina": 8,
+   "nome": "Desinfetante",
+   "marcas": [
+    "Urca"
+   ],
+   "tamanho": "2 Litros",
+   "preco": 6.99
+  },
+  {
+   "pagina": 8,
+   "nome": "Perfumes da Natureza",
+   "marcas": [
+    "Veja"
+   ],
+   "tamanho": "1 Litro",
+   "preco": 6.98
+  },
+  {
+   "pagina": 8,
+   "nome": "Limpador Perfumado",
+   "marcas": [
+    "Casaflor"
+   ],
+   "tamanho": "500ml",
+   "preco": 2.67
+  },
+  {
+   "pagina": 8,
+   "nome": "Limpador Zulu Cuala Perfumado",
+   "marcas": [
+    "Zulu"
+   ],
+   "tamanho": "500ml",
+   "preco": 3.29
+  },
+  {
+   "pagina": 8,
+   "nome": "Desinfetante Pinho",
+   "marcas": [
+    "Uau"
+   ],
+   "tamanho": "500ml",
+   "preco": 3.99
+  },
+  {
+   "pagina": 8,
+   "nome": "Água Sanitária",
+   "marcas": [
+    "Vex"
+   ],
+   "tamanho": "2 Litros",
+   "preco": 3.49
+  },
+  {
+   "pagina": 8,
+   "nome": "Água Sanitária Leve 2 Litros Pague 1,8 Litro ou Super Globo 2 Litros",
+   "marcas": [
+    "Brilux",
+    "Super Globo"
+   ],
+   "tamanho": "2 Litros",
+   "preco": 5.99,
+   "condicao": "Brilux leve 2 litros, pague 1,8 litro"
+  },
+  {
+   "pagina": 8,
+   "nome": "Limpador Gel",
+   "marcas": [
+    "Inspira"
+   ],
+   "tamanho": "500ml",
+   "preco": 8.99
+  },
+  {
+   "pagina": 8,
+   "nome": "Lustra-Móveis",
+   "marcas": [
+    "Uau"
+   ],
+   "tamanho": "200ml",
+   "preco": 4.98
+  },
+  {
+   "pagina": 8,
+   "nome": "Detergente",
+   "marcas": [
+    "Odd"
+   ],
+   "tamanho": "500ml",
+   "preco": 2.19
+  },
+  {
+   "pagina": 8,
+   "nome": "Inseticida",
+   "marcas": [
+    "Pró Inset"
+   ],
+   "tamanho": "350ml",
+   "preco": 8.99
+  },
+  {
+   "pagina": 8,
+   "nome": "Repelente Mosquito",
+   "marcas": [
+    "Vazzal"
+   ],
+   "tamanho": "200ml",
+   "preco": 14.9,
+   "condicao": "exceto Kids"
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-08",
+ "validade": {
+  "inicio": "2026-12-08",
+  "fim": "2026-12-09"
+ },
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Ovos Brancos Grandes",
+   "marcas": [],
+   "tamanho": "c/20 unidades",
+   "preco": 11.99,
+   "de": null,
+   "clube": 9.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 5 cartelas",
+   "duvida": null
+  },
+  {
+   "nome": "Alho a Granel",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 22.99,
+   "de": null,
+   "clube": 16.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 Kg",
+   "duvida": null
+  },
+  {
+   "nome": "Batata-Inglesa",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 9.99,
+   "de": null,
+   "clube": 6.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 Kg",
+   "duvida": null
+  },
+  {
+   "nome": "Pêssego Nacional",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 12.99,
+   "de": null,
+   "clube": 9.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 Kg",
+   "duvida": null
+  },
+  {
+   "nome": "Maçã-Gala",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 12.99,
+   "de": null,
+   "clube": 8.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 Kg",
+   "duvida": null
+  },
+  {
+   "nome": "Uva Crimson ou Vitória",
+   "marcas": [
+    "Prezunic"
+   ],
+   "tamanho": "500g",
+   "preco": 10.99,
+   "de": null,
+   "clube": 6.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Contrafilé ou Coração de Alcatra",
+   "marcas": [
+    "Maturatta"
+   ],
+   "tamanho": "(peça) kg",
+   "preco": 69.99,
+   "de": null,
+   "clube": 59.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 Kg",
+   "duvida": null
+  },
+  {
+   "nome": "Fígado ou Mocotó Bovino",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 16.99,
+   "de": null,
+   "clube": 12.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 Kg",
+   "duvida": null
+  },
+  {
+   "nome": "Ave Temperada",
+   "marcas": [
+    "Gran Ave"
+   ],
+   "tamanho": "kg",
+   "preco": 15.98,
+   "de": null,
+   "clube": 13.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 Kg",
+   "duvida": null
+  },
+  {
+   "nome": "Filezinho de Peito de Frango",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "bdj/iqf 1 kg",
+   "preco": 19.99,
+   "de": null,
+   "clube": 16.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Carré Suíno ou Pernil",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "cong. kg",
+   "preco": 16.99,
+   "de": null,
+   "clube": 12.98,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 Kg",
+   "duvida": null
+  },
+  {
+   "nome": "Hambúrguer",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "cong. 672g",
+   "preco": 17.99,
+   "de": null,
+   "clube": 13.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Salsicha Hot Dog",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 11.99,
+   "de": null,
+   "clube": 8.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 Kg",
+   "duvida": null
+  },
+  {
+   "nome": "Leite UHT (tipos)",
+   "marcas": [
+    "Itambé",
+    "Piracanjuba",
+    "Glória"
+   ],
+   "tamanho": "1L",
+   "preco": 6.49,
+   "de": null,
+   "clube": 4.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 12 UN.",
+   "duvida": null
+  },
+  {
+   "nome": "Leite Condensado Semidesnatado TP",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "395g",
+   "preco": 6.99,
+   "de": null,
+   "clube": 4.99,
+   "soClube": false,
+   "condicao": "Limite por cliente de 10 UN.",
+   "duvida": null
+  }
+ ]
+}

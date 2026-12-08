@@ -1,0 +1,569 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-08",
+ "validade": {
+  "inicio": "2026-12-08",
+  "fim": "2026-12-11"
+ },
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Água Mineral Sem Gás",
+   "marcas": [
+    "Donna"
+   ],
+   "tamanho": "1,5 Litro",
+   "preco": 2.34,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Concentrado de Guaraná",
+   "marcas": [
+    "Guaraplus"
+   ],
+   "tamanho": "1 Litro",
+   "preco": 5.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Chá Natural Tea",
+   "marcas": [],
+   "tamanho": "1 Litro",
+   "preco": 4.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Marca Natural Tea aparece só no nome do produto"
+  },
+  {
+   "nome": "Pepsi Trad. ou Black",
+   "marcas": [
+    "Pepsi"
+   ],
+   "tamanho": "2 Litros",
+   "preco": 7.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Água de Coco Quadrado",
+   "marcas": [
+    "Coco Quadrado"
+   ],
+   "tamanho": "1 Litro",
+   "preco": 7.89,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Concentrado de Caju",
+   "marcas": [
+    "Dafruta"
+   ],
+   "tamanho": "Leve 1 Litro Pague 750ml",
+   "preco": 4.85,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 500ml saem por R$ 2,42",
+   "duvida": null
+  },
+  {
+   "nome": "Suco de Uva Campo Largo",
+   "marcas": [
+    "Campo Largo"
+   ],
+   "tamanho": "1,35 Litro",
+   "preco": 15.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Refresco em Pó Frisco",
+   "marcas": [
+    "Frisco"
+   ],
+   "tamanho": "18g",
+   "preco": 0.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Suco de Uva Serra de Vinhedo",
+   "marcas": [
+    "Serra de Vinhedo"
+   ],
+   "tamanho": "1 Litro",
+   "preco": 9.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Suco de Uva Alma do Sul",
+   "marcas": [
+    "Alma do Sul"
+   ],
+   "tamanho": "1,35 Litro",
+   "preco": 12.79,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "H2OH!",
+   "marcas": [
+    "H2OH!"
+   ],
+   "tamanho": "500ml",
+   "preco": 4.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Refresco Guaraplus Copo",
+   "marcas": [
+    "Guaraplus"
+   ],
+   "tamanho": "290ml",
+   "preco": 0.69,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bebida Fruit Shoot",
+   "marcas": [
+    "Fruit Shoot"
+   ],
+   "tamanho": "150ml",
+   "preco": 1.19,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Refresco",
+   "marcas": [
+    "Dafruta"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.5,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Chá Lipton Lata",
+   "marcas": [
+    "Lipton"
+   ],
+   "tamanho": "340ml",
+   "preco": 3.69,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pepsi ou Guaraná Antarctica Trad. ou Zero",
+   "marcas": [
+    "Pepsi",
+    "Guaraná Antarctica"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Guaraná Lata Pack c/12 Unids.",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "350ml c/12",
+   "preco": 29.88,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem cada unid. sai por R$ 2,49",
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Lata",
+   "marcas": [
+    "Brahma"
+   ],
+   "tamanho": "269ml",
+   "preco": 2.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Lata",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "269ml",
+   "preco": 2.39,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Latão Pack c/12 Unids.",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "473ml c/12",
+   "preco": 51.48,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem cada unid. sai por R$ 4,29",
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Latão Pack c/12 Unids.",
+   "marcas": [
+    "Original"
+   ],
+   "tamanho": "473ml c/12",
+   "preco": 63.48,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem cada unid. sai por R$ 5,29",
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Zero Lata",
+   "marcas": [
+    "Brahma"
+   ],
+   "tamanho": "350ml",
+   "preco": 2.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Zero Latão",
+   "marcas": [
+    "Brahma"
+   ],
+   "tamanho": "473ml",
+   "preco": 4.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Latão",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "473ml",
+   "preco": 4.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Latão",
+   "marcas": [
+    "Original"
+   ],
+   "tamanho": "473ml",
+   "preco": 5.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Latão",
+   "marcas": [
+    "Stella Artois"
+   ],
+   "tamanho": "473ml",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Long Neck",
+   "marcas": [
+    "Budweiser"
+   ],
+   "tamanho": "330ml",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cerveja Extra Long Neck",
+   "marcas": [
+    "Corona"
+   ],
+   "tamanho": "210ml",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Vodka Ice Trad.",
+   "marcas": [
+    "Smirnoff"
+   ],
+   "tamanho": "275ml",
+   "preco": 6.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Vodka",
+   "marcas": [
+    "Smirnoff"
+   ],
+   "tamanho": "998ml",
+   "preco": 39.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Vodka Natural",
+   "marcas": [
+    "Absolut"
+   ],
+   "tamanho": "750ml",
+   "preco": 62.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Gin Pink ou Lemon",
+   "marcas": [
+    "Gordon's"
+   ],
+   "tamanho": "700ml ou Trad. 750ml",
+   "preco": 64.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Gin Trad. ou Botanics",
+   "marcas": [
+    "Beefeater"
+   ],
+   "tamanho": "750ml ou Pink 700ml",
+   "preco": 86.7,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Aperitivo",
+   "marcas": [
+    "Aperol"
+   ],
+   "tamanho": "750ml",
+   "preco": 49.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Energético",
+   "marcas": [
+    "Red Bull"
+   ],
+   "tamanho": "473ml",
+   "preco": 12.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "nesta embalagem 250ml saem por R$ 6,87",
+   "duvida": null
+  },
+  {
+   "nome": "Espumante Italiano Brut Bianco ou Rosé",
+   "marcas": [
+    "La Marchesina"
+   ],
+   "tamanho": "750ml",
+   "preco": 37.5,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Espumante",
+   "marcas": [
+    "Mumm"
+   ],
+   "tamanho": "750ml",
+   "preco": 44.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Whisky",
+   "marcas": [
+    "Jack Daniel's"
+   ],
+   "tamanho": "1 Litro",
+   "preco": 129.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Whisky Finest Trad.",
+   "marcas": [
+    "Ballantine's"
+   ],
+   "tamanho": "750ml",
+   "preco": 49.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Whisky Sunshine Abasaki",
+   "marcas": [
+    "Ballantine's"
+   ],
+   "tamanho": "700ml",
+   "preco": 79.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Whisky",
+   "marcas": [
+    "White Horse"
+   ],
+   "tamanho": "1 Litro",
+   "preco": 79.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Whisky 12 Anos",
+   "marcas": [
+    "Chivas"
+   ],
+   "tamanho": "750ml",
+   "preco": 99.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Whisky 12 Anos",
+   "marcas": [
+    "Grand Old Parr"
+   ],
+   "tamanho": "500ml",
+   "preco": 99.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "20% de desconto na compra da 2ª unidade; nesta promoção cada unidade sai por R$ 89,99",
+   "duvida": null
+  }
+ ]
+}
