@@ -1,0 +1,280 @@
+{
+ "fonte": "atacadao-api",
+ "coletadoEm": "2026-12-09T04:47:42.321Z",
+ "folheto": {
+  "id": "1E3Ap8JKuCVIAGFSDMHKMxOGE8acnNQuX",
+  "nome": "Hortifrúti",
+  "inicio": "2026-12-09",
+  "fim": "2026-12-10",
+  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=1E3Ap8JKuCVIAGFSDMHKMxOGE8acnNQuX",
+  "lojas": [
+   {
+    "id": 336,
+    "nome": "Cabo Frio Tamoios 24hrs",
+    "bairro": "Unamar (Tamoios)",
+    "cidade": "Cabo Frio",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 292,
+    "nome": "Goytacazes Santo Amaro",
+    "bairro": "Parque Santo Amaro",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.7653,
+    "lon": -41.34492
+   },
+   {
+    "id": 102,
+    "nome": "Goytacazes Guarus",
+    "bairro": "Parque Guarus",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.71022,
+    "lon": -41.30951
+   },
+   {
+    "id": 130,
+    "nome": "Macaé",
+    "bairro": "São José do Barreto",
+    "cidade": "Macaé",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 259,
+    "nome": "Nova Friburgo",
+    "bairro": "Duas Pedras",
+    "cidade": "Nova Friburgo",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 270,
+    "nome": "Rio das Ostras",
+    "bairro": "Atlantica",
+    "cidade": "Rio das Ostras",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 157,
+    "nome": "Cabo Frio 24hrs",
+    "bairro": "Campo Redondo",
+    "cidade": "São Pedro da Aldeia",
+    "lat": null,
+    "lon": null
+   }
+  ]
+ },
+ "documento": "rj (interior - HF) 09 e 10 dez 26 A4 2P DIG OS 2124-C.indd",
+ "paginas": [
+  {
+   "pagina": 1,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Ameixa Nacional\nQuilo",
+     "campos": {
+      "D": "de:  R$ 18,99  por:",
+      "P": "R$15,99"
+     },
+     "skus": [
+      "01637"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Abacaxi\nUnidade",
+     "campos": {
+      "D": "de:  R$ 8,99  por:",
+      "P": "R$4,99"
+     },
+     "skus": [
+      "01078"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Pêssego Nacional\nQuilo",
+     "campos": {
+      "D": "de:  R$ 13,99  por:",
+      "P": "R$8,99"
+     },
+     "skus": [
+      "01854"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Abóbora Paulista/Jacaré\nQuilo",
+     "campos": {
+      "D": "de:  R$ 7,59  por:",
+      "P": "R$4,79"
+     },
+     "skus": [
+      "02093"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Mandioca-aipim\nQuilo",
+     "campos": {
+      "D": "de:  R$ 7,99  por:",
+      "P": "R$4,99"
+     },
+     "skus": [
+      "01506"
+     ]
+    },
+    {
+     "numero": 6,
+     "descricao": "Beringela Comum\nQuilo",
+     "campos": {
+      "D": "de:  R$ 8,99  por:",
+      "P": "R$5,79"
+     },
+     "skus": [
+      "01900"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Cereja\nQuilo",
+     "campos": {
+      "D": "de:  R$ 59,90  por:",
+      "P": "R$39,90"
+     },
+     "skus": [
+      "20914"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Maçã\nPacote com 850g",
+     "campos": {
+      "D": "de:  R$ 8,99  por:",
+      "P": "R$5,99"
+     },
+     "skus": [
+      "70377"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Banana-da-terra\nQuilo",
+     "campos": {
+      "D": "de:  R$ 8,99  por:",
+      "P": "R$6,99"
+     },
+     "skus": [
+      "04808"
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": 2,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Gengibre\nQuilo",
+     "campos": {
+      "D": "de:  R$ 9,98  por:",
+      "P": "R$6,99"
+     },
+     "skus": [
+      "01497"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Pepino Japonês\nQuilo",
+     "campos": {
+      "D": "de:  R$ 6,99  por:",
+      "P": "R$4,89"
+     },
+     "skus": [
+      "01516"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Manga Palmer\nQuilo",
+     "campos": {
+      "D": "de:  R$ 7,99  por:",
+      "P": "R$4,99"
+     },
+     "skus": [
+      "03718"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Laranja-pera\nQuilo",
+     "campos": {
+      "D": "de:  R$ 4,99  por:",
+      "P": "R$3,98"
+     },
+     "skus": [
+      "02488"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Melão Amarelo\nQuilo",
+     "campos": {
+      "D": "de:  R$ 7,99  por:",
+      "P": "R$5,99"
+     },
+     "skus": [
+      "05181"
+     ]
+    },
+    {
+     "numero": 6,
+     "descricao": "Limão-taiti\nQuilo",
+     "campos": {
+      "D": "de:  R$ 10,99  por:",
+      "P": "R$7,98"
+     },
+     "skus": [
+      "01805"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Pitaya\nQuilo",
+     "campos": {
+      "D": "de:  R$ 19,98  por:",
+      "P": "R$13,99"
+     },
+     "skus": [
+      "53845"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Quiabo\nBandeja com 400g",
+     "campos": {
+      "D": "de:  R$ 9,90  por:",
+      "P": "R$6,99"
+     },
+     "skus": [
+      "36906"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Uva Thompson\nBandeja com 500g",
+     "campos": {
+      "D": "de:  R$ 10,99  por:",
+      "P": "R$7,99"
+     },
+     "skus": [
+      "36877"
+     ]
+    }
+   ]
+  }
+ ]
+}

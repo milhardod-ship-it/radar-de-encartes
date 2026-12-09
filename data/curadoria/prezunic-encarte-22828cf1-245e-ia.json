@@ -1,0 +1,151 @@
+{
+ "encarte": "prezunic-encarte-22828cf1-245e",
+ "mercado": "prezunic",
+ "programaClube": "clube-prezunic",
+ "nomeClube": "Clube Prezunic",
+ "observacao": "PDF só com imagem (o leitor automático não achou ofertas); lido por IA (claude-sonnet-5-5) em 2026-12-09, custo ~US$ 0.02. Não revisado.",
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "Alcatra Bovina tradicional (peça)",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 49.99,
+   "clube": 39.98,
+   "condicao": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Acém, Músculo ou Paleta Bovina (pedaço ou moído)",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 45.99,
+   "clube": 36.98,
+   "condicao": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Contrafilé ou Coração de Alcatra (peça)",
+   "marcas": [
+    "Maturatta"
+   ],
+   "tamanho": "kg",
+   "preco": 69.99,
+   "clube": 59.98,
+   "condicao": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Carne Moída, Carré ou Pernil Suíno",
+   "marcas": [
+    "Friboi",
+    "Seara"
+   ],
+   "tamanho": "kg",
+   "preco": 16.99,
+   "clube": 12.98,
+   "condicao": "Limite por cliente de 10 Kg. Carne moída Friboi 500g",
+   "duvida": "Preço por kg ou por embalagem não está claro; carne moída é 500g"
+  },
+  {
+   "pagina": 1,
+   "nome": "Ave Temperada",
+   "marcas": [
+    "Gran Ave"
+   ],
+   "tamanho": "kg",
+   "preco": 15.98,
+   "clube": 13.98,
+   "condicao": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Linguiça de Pernil",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 19.99,
+   "clube": 14.99,
+   "condicao": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "Posta de Bacalhau dessalgado cong.",
+   "marcas": [
+    "Riberalves"
+   ],
+   "tamanho": "800g",
+   "preco": 109.9,
+   "clube": 99.98,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Hambúrguer cong.",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "672g",
+   "preco": 17.99,
+   "clube": 13.99,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Batata Pré-Frita cong.",
+   "marcas": [
+    "Rap Newbraz"
+   ],
+   "tamanho": "2kg",
+   "preco": 22.99,
+   "clube": 17.9,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Óleo de Soja PET",
+   "marcas": [
+    "Liza",
+    "Soya"
+   ],
+   "tamanho": "900ml",
+   "preco": 8.79,
+   "clube": 7.59,
+   "condicao": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Cerveja lata",
+   "marcas": [
+    "Antarctica Subzero"
+   ],
+   "tamanho": "473ml",
+   "preco": 4.49,
+   "clube": 3.89,
+   "condicao": "Limite por cliente de 48 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "Lava-Roupas em Pó",
+   "marcas": [
+    "Tixan"
+   ],
+   "tamanho": "2,2kg c/10% grátis",
+   "preco": 22.99,
+   "clube": 19.99,
+   "condicao": "Limite por cliente de 10 UN. Válido para loja física"
+  },
+  {
+   "pagina": 1,
+   "nome": "Papel Higiênico leve 16 pague 15 folha dupla ou tripla",
+   "marcas": [
+    "Neve"
+   ],
+   "tamanho": "",
+   "preco": 32.99,
+   "clube": 25.99,
+   "condicao": "Limite por cliente de 10 UN."
+  }
+ ]
+}

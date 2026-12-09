@@ -1,6 +1,6 @@
 {
  "fonte": "guanabara-site",
- "coletadoEm": "2026-12-08T18:18:26.927Z",
+ "coletadoEm": "2026-12-09T04:46:24.394Z",
  "inicio": "2026-12-08",
  "fim": "2026-12-11",
  "encarteDoSite": {
@@ -81,7 +81,7 @@
   {
    "categoria": "Cereais e farináceos",
    "nome": "Feijão Preto Combrasil Kg",
-   "preco": "8,29",
+   "preco": "8,99",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/feijao_combrasil_1kg_190825_copy.png"
   },
@@ -522,7 +522,7 @@
   {
    "categoria": "Açougue",
    "nome": "Filé de Peito de Frango Sadia bandeja kg",
-   "preco": "17,98",
+   "preco": "18,98",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/file_de_peito_de_frango_sadia_bandeja_kg_130924_copy.png"
   },
@@ -623,6 +623,13 @@
    "preco": "17,98",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/filezinho_sassami_sadia_bandeja_221024_copy.png"
+  },
+  {
+   "categoria": "Açougue",
+   "nome": "Filé de Peito de Frango Sadia Pacote IQF kg",
+   "preco": "18,98",
+   "sufixo": "",
+   "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/fileu_de_peito_de_frango_iqf_sadia_kg_pacote_130924_copy.png"
   },
   {
    "categoria": "Embutidos",
@@ -1404,7 +1411,7 @@
   {
    "categoria": "Conservas",
    "nome": "Óleo de Soja Liza 900ml",
-   "preco": "8,19",
+   "preco": "8,29",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/oleo_de_soja_liza_900ml_251021_copy.png"
   },
@@ -1467,7 +1474,7 @@
   {
    "categoria": "Conservas",
    "nome": "Creme de Leite Piracanjuba TP 200g",
-   "preco": "3,29",
+   "preco": "3,69",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/creme_de_leite_piracanjuba_tp_200g_250916_copy.png"
   },
@@ -1509,7 +1516,7 @@
   {
    "categoria": "Conservas",
    "nome": "Creme de Leite Italac TP 200g",
-   "preco": "3,49",
+   "preco": "3,69",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/creme_de_leite_italac_tp_200g_copy.png"
   },
