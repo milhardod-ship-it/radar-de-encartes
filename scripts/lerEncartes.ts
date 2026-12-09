@@ -222,7 +222,16 @@ async function assai(cliente: ReturnType<typeof criarCliente>, gastoAte: number)
         // Por isso o dono pode subir as imagens em data/recebidos/ com o nome original do link; se estiverem lá, usa elas.
         const recebida = join(RAIZ, 'data/recebidos', url.split('/').pop()!);
         if (existsSync(recebida)) copyFileSync(recebida, original);
-        else baixarArquivo(url, original, { pagina: 'https://www.assai.com.br/ofertas/rio-de-janeiro' });
+        else {
+          try {
+            baixarArquivo(url, original, { pagina: 'https://www.assai.com.br/ofertas/rio-de-janeiro' });
+          } catch {
+            // Sem a imagem não dá para ler o encarte inteiro: espera o dono enviar pelo painel (aba Enviar → Assaí).
+            console.log(`  ${e.campanha}: página ${i + 1} não baixou (bloqueio do servidor); aguardando envio pelo painel`);
+            completo = false;
+            break;
+          }
+        }
         // Mesmo tamanho das páginas do Guanabara (lado maior 1568 px): a IA lê bem e custa menos.
         execFileSync('convert', [original, '-resize', '1568x1568>', '-quality', '85', arq]);
         const r = await lerComReaproveitamento(cliente, arq, `${e.titulo ?? 'Encarte do Assaí Atacadista (Rio de Janeiro)'}, válido de ${e.inicio} a ${e.fim}, página ${i + 1} de ${e.paginas.length}. O app do Assaí se chama "Meu Assaí". Atacarejo: preços de atacado ("a partir de X unidades") são condição, não o preço normal.`);
@@ -645,7 +654,7 @@ const tarefas = process.argv.includes('--mundial')
         : process.argv.includes('--pdfs-vazios')
           ? [pdfsSemOfertas]
           : process.argv.includes('--recebidos')
-            ? [recebidos]
+            ? [recebidos, ...(process.argv.includes('--assai-tambem') ? [assai] : [])]
             : [guanabara, dom, pdfsSemOfertas, recebidos]; // Redeconomia fora por decisão do dono (26/11); código mantido para depois
 for (const tarefa of tarefas) {
   try {

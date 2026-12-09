@@ -58,7 +58,9 @@ Carro-chefe: **lista de compras** (total por mercado, melhor mercado, quando val
   disfarçar o robô. Depois o dono decidiu: para as IMAGENS do Assaí, o robô se apresenta como navegador (User-Agent
   de celular + Referer da página de ofertas), poucas imagens por execução, só no modo manual `assai`.
   Mesmo assim 403: bloqueio por país/rede (no celular do dono abre). Solução: dono sobe as imagens em `data/recebidos/`
-  (nome original do link) pelo site do GitHub; o leitor usa o arquivo local se existir.
+  (nome original do link); o leitor usa o arquivo local se existir. 09/12: painel, aba Enviar → Assaí, lista os links das
+  páginas do encarte atual; o dono salva e escolhe as imagens (casadas por nome, senão pela ordem); commit único em
+  `data/recebidos/campanha-*` dispara a leitura (`--recebidos --assai-tambem`). Encarte com página faltando não é lido.
 - **Prezunic**: robô lê a lista de encartes no JSON da página `/encartes` (título, estado RJ/GO, `validityText`,
   `pdfUrl` em prezunic.vtexassets.com). Validade: vale o TEXTO ("Válidas de 13 a 26/11/2026", igual ao PDF);
   `startAt/endAt` é só a janela em que o site exibe. Lojas vêm do título ("…lojas: Recreio, Barra…"; vazio = todas).

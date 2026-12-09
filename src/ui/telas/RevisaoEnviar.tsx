@@ -2,7 +2,8 @@
 // consegue ler sozinho (Supermarket: site com escudo anti-robô) e envia daqui. As fotos vão num ÚNICO commit para
 // data/recebidos/<pasta>/ junto com info.json; o GitHub dispara sozinho a leitura por IA ("Ler encartes com IA") e
 // as ofertas entram no app em uns 5 minutos, marcadas como não revisadas.
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
+import fonteAssai from '../../../data/fontes/assai-encartes-rj.json';
 
 const REPO = 'milhardod-ship-it/radar-de-encartes';
 const MERCADOS = [
@@ -107,6 +108,10 @@ export function RevisaoEnviar({ token }: { token: string }) {
         </select>
       </label>
 
+      {mercado === 'assai' ? (
+        <EnviarAssai token={token} />
+      ) : (
+      <>
       <label className="opcao cartao">
         <input type="checkbox" checked={todaRede} onChange={(e) => setTodaRede(e.target.checked)} />
         <span style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
@@ -153,6 +158,98 @@ export function RevisaoEnviar({ token }: { token: string }) {
       <button className="botao primario bloco" disabled={!pronto || enviando} onClick={enviar}>
         {enviando ? 'Enviando…' : `Enviar ${arquivos.length || ''} ${arquivos.length === 1 ? 'arquivo' : 'arquivos'}`}
       </button>
+      </>
+      )}
     </section>
+  );
+}
+
+/**
+ * Assaí (09/12): o servidor das imagens só entrega para acessos do Brasil, então o robô não baixa. O painel mostra os
+ * links das páginas do encarte atual (data/fontes/assai-encartes-rj.json): o dono abre cada um no celular, salva e
+ * escolhe as imagens aqui. Elas vão para data/recebidos/<nome original> num commit só, e o GitHub lê sozinho.
+ * Se o celular renomear o arquivo, a ordem escolhida vale (na ordem da lista abaixo).
+ */
+function EnviarAssai({ token }: { token: string }) {
+  const paginas = useMemo(
+    () =>
+      (fonteAssai.encartes as { titulo?: string; inicio: string; fim: string; paginas: string[] }[]).flatMap((e) =>
+        e.paginas.map((url, i) => ({ url, nome: url.split('/').pop()!, rotulo: `${e.titulo ?? 'Encarte Assaí'} · página ${i + 1}`, fim: e.fim })),
+      ),
+    [],
+  );
+  const [arquivos, setArquivos] = useState<File[]>([]);
+  const [estado, setEstado] = useState<string | null>(null);
+  const [enviando, setEnviando] = useState(false);
+
+  // Cada página recebe o arquivo de mesmo nome; o resto vai na ordem para as páginas que sobraram.
+  const ligacao = useMemo(() => {
+    const livres = [...arquivos];
+    const mapa = new Map<string, File>();
+    for (const p of paginas) {
+      const i = livres.findIndex((f) => f.name === p.nome);
+      if (i >= 0) mapa.set(p.nome, livres.splice(i, 1)[0]);
+    }
+    for (const p of paginas) if (!mapa.has(p.nome) && livres.length) mapa.set(p.nome, livres.shift()!);
+    return mapa;
+  }, [arquivos, paginas]);
+
+  async function enviar() {
+    setEnviando(true);
+    try {
+      const arvore: { path: string; mode: '100644'; type: 'blob'; sha: string }[] = [];
+      let i = 0;
+      for (const [nome, f] of ligacao) {
+        setEstado(`Enviando ${++i} de ${ligacao.size}…`);
+        const { base64 } = await prepararArquivo(f);
+        const blob = await api(token, '/git/blobs', { method: 'POST', body: JSON.stringify({ content: base64, encoding: 'base64' }) });
+        arvore.push({ path: `data/recebidos/${nome}`, mode: '100644', type: 'blob', sha: blob.sha });
+      }
+      setEstado('Gravando…');
+      const ref = await api(token, '/git/ref/heads/main');
+      const pai = await api(token, `/git/commits/${ref.object.sha}`);
+      const tree = await api(token, '/git/trees', { method: 'POST', body: JSON.stringify({ base_tree: pai.tree.sha, tree: arvore }) });
+      const commit = await api(token, '/git/commits', {
+        method: 'POST',
+        body: JSON.stringify({ message: `Encarte do Assaí: ${ligacao.size} página(s) enviadas pelo painel`, tree: tree.sha, parents: [ref.object.sha] }),
+      });
+      await api(token, '/git/refs/heads/main', { method: 'PATCH', body: JSON.stringify({ sha: commit.sha }) });
+      setEstado('Enviado! A IA lê as páginas e o Assaí volta ao app em uns 5 minutos.');
+      setArquivos([]);
+    } catch (e) {
+      setEstado(`Não foi enviado: ${(e as Error).message}. Tente de novo.`);
+    }
+    setEnviando(false);
+  }
+
+  return (
+    <>
+      <p className="apoio">
+        <strong>1.</strong> Toque em cada link abaixo, abra a imagem e salve no celular. <strong>2.</strong> Escolha as imagens salvas.
+        <strong> 3.</strong> Confira se cada página ficou com a imagem certa e envie.
+      </p>
+      <div className="cartao" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+        {paginas.map((p) => (
+          <div key={p.nome} className="linha" style={{ alignItems: 'flex-start' }}>
+            <span className="cresce" style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
+              <a href={p.url} target="_blank" rel="noreferrer" style={{ fontWeight: 600 }}>{p.rotulo}</a>
+              <span className="apoio" style={{ fontSize: 12 }}>
+                {ligacao.get(p.nome) ? `✓ ${ligacao.get(p.nome)!.name}` : 'sem imagem escolhida'}
+              </span>
+            </span>
+          </div>
+        ))}
+        <p className="apoio" style={{ fontSize: 12 }}>Encarte válido até {paginas[0]?.fim.split('-').reverse().join('/')}. Os links mudam a cada encarte novo (me mande o ofertas_assai.json).</p>
+      </div>
+      <label className="campo-form">
+        <span>Imagens salvas</span>
+        <input type="file" accept="image/*" multiple onChange={(e) => setArquivos([...arquivos, ...Array.from(e.target.files ?? [])])} />
+      </label>
+      {arquivos.length > 0 && <button className="botao pequeno" onClick={() => setArquivos([])}>Limpar escolha</button>}
+      {estado && <p className="apoio" aria-live="polite">{estado}</p>}
+      <button className="botao primario bloco" disabled={!ligacao.size || enviando} onClick={enviar}>
+        {enviando ? 'Enviando…' : `Enviar ${ligacao.size} de ${paginas.length} páginas`}
+      </button>
+    </>
   );
 }
