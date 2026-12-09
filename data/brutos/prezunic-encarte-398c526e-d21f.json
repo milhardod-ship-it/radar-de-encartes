@@ -1,0 +1,871 @@
+{
+ "fonte": "prezunic-site",
+ "coletadoEm": "2026-12-09T20:54:10.148Z",
+ "encarte": {
+  "titulo": "Ofertas válidas nas lojas Catumbi, Senador Camará, Benfica, Engenho Novo, Campo Grande, Realengo, Caxias Centenário, Olaria, Vista Alegre, Cidade de Deus, Caxias Centro, Campinho, Taquara, Itaoca, Nilópolis, Fonseca, Penha, Cachambi, Vilar dos Teles, Padre Miguel, Santa Cruz, Maricá e Tingui.",
+  "textoValidade": "Válidas de 14 a 27/12/2026",
+  "estado": "RJ",
+  "pdf": "https://prezunic.vtexassets.com/assets/vtex.file-manager-graphql/images/398c526e-d21f-4418-a7a3-8daf7b60962c___46234a5f3c41a9463920a4ffab54de3c.pdf",
+  "inicio": "2026-12-14",
+  "fim": "2026-12-27",
+  "lojas": [
+   "Catumbi",
+   "Senador Camará",
+   "Benfica",
+   "Engenho Novo",
+   "Campo Grande",
+   "Realengo",
+   "Caxias Centenário",
+   "Olaria",
+   "Vista Alegre",
+   "Cidade de Deus",
+   "Caxias Centro",
+   "Campinho",
+   "Taquara",
+   "Itaoca",
+   "Nilópolis",
+   "Fonseca",
+   "Penha",
+   "Cachambi",
+   "Vilar dos Teles",
+   "Padre Miguel",
+   "Santa Cruz",
+   "Maricá",
+   "Tingui"
+  ]
+ },
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "PERU TEMPERADO SADIA",
+   "detalhe": "cong. kg",
+   "preco": 33.98,
+   "precoDe": 36.98,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "AVE BRISCKER REZENDE",
+   "detalhe": "cong. kg",
+   "preco": 21.98,
+   "precoDe": 24.98,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "SOBRECOXA OU COXINHA DA ASA DE FRANGO SEARA OU JAGUÁ",
+   "detalhe": "bdj/Iqf kg",
+   "preco": 13.98,
+   "precoDe": 16.99,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "FILÉ DE TILÁPIA SADIA",
+   "detalhe": "cong. s/pele 400g",
+   "preco": 23.98,
+   "precoDe": 29.99,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "LOMBO SUÍNO AURORA OU SADIA",
+   "detalhe": "s/ osso (congelado) kg",
+   "preco": 24.98,
+   "precoDe": 28.99,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "PERNIL SUÍNO SADIA",
+   "detalhe": "cong. kg",
+   "preco": 17.98,
+   "precoDe": 19.98,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "BACALHAU DESFIADO RIBERALVES",
+   "detalhe": "cong. 400g",
+   "preco": 59.98,
+   "precoDe": 69.99,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "LOMBO TEMPERADO AURORA",
+   "detalhe": "kg",
+   "preco": 39.98,
+   "precoDe": 45.99,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "FRANGO AURORA MARAVILHA",
+   "detalhe": "kg",
+   "preco": 21.98,
+   "precoDe": 23.99,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "POSTA DE BACALHAU RIBERALVES",
+   "detalhe": "dessalgado cong. 800g",
+   "preco": 99.98,
+   "precoDe": 119.99,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "PERNIL AURORA",
+   "detalhe": "s/osso kg",
+   "preco": 36.98,
+   "precoDe": 42.99,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "VISTA ALEGRE, CIDADE DE DEUS, CAXIAS CENTRO, CAMPINHO, TAQUARA, ITAOCA, NILÓPOLIS, FONSECA, PENHA, CACHAMBI, VILAR DOS TELES, PADRE MIGUEL, SANTA CRUZ, MARICÁ E TINGUI, NO APP, SITE E WHATSAPP, NO PERÍODO DE 14/12 A 27/12/2026, OU ENQUANTO DURAREM NOSSOS ESTOQUES. AVE SUPREME TEMPERADA FÁCIL SADIA",
+   "detalhe": "kg",
+   "preco": 30.48,
+   "precoDe": 33.98,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "PERNIL SUÍNO OU BACON SEARA",
+   "detalhe": "(pedaço) kg",
+   "preco": 29.98,
+   "precoDe": 39.99,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "AVE TEMPERADA BLESSER AURORA",
+   "detalhe": "kg",
+   "preco": 25.98,
+   "precoDe": 28.98,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "PEITO DE FRANGO DESFIADO SEARA",
+   "detalhe": "400g",
+   "preco": 25.98,
+   "precoDe": 29.99,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "BOLINHO DE BACALHAU SABOREAH",
+   "detalhe": "cong. 600g",
+   "preco": 21.98,
+   "precoDe": 26.99,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "PERNIL OU FILÉ MIGNON SUÍNO SULITA GOURMET",
+   "detalhe": "resfr. kg",
+   "preco": 29.98,
+   "precoDe": 36.99,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "LINGUIÇA CALABRESA SEARA",
+   "detalhe": "kg",
+   "preco": 18.98,
+   "precoDe": 23.99,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "CAMARÃO COSTA SUL",
+   "detalhe": "iqf cong. 400g",
+   "preco": 43.98,
+   "precoDe": 49.99,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "PERNIL SULITA",
+   "detalhe": "temperado s/osso cong. kg",
+   "preco": 27.98,
+   "precoDe": 36.99,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "LINGUIÇA SUÍNA MINEIRA PATA NEGRA",
+   "detalhe": "400g",
+   "preco": 14.98,
+   "precoDe": 17.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "AZEITE DE OLIVA FILIPPO BERIO, RAFAEL SALGADO, CUISINE&CO OU O-LIVE",
+   "detalhe": "(extravirgem) 500ml/450ml",
+   "preco": 26.99,
+   "precoDe": 29.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "BATATA PALHA YOKI",
+   "detalhe": "tradicional ou extra ﬁna 100g/105g",
+   "preco": 7.99,
+   "precoDe": 10.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "LEITE DE COCO FREDÃO",
+   "detalhe": "200ml",
+   "preco": 2.49,
+   "precoDe": 3.29,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "CHOCOLATE CHOCO BISCUIT BAUDUCCO",
+   "detalhe": "(sabores) 80g",
+   "preco": 6.99,
+   "precoDe": 8.89,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "UVA-PASSA PRETA CUISINE&CO",
+   "detalhe": "200g",
+   "preco": 7.99,
+   "precoDe": 9.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "FEIJÃO FRADINHO COMBRASIL, CHINEZINHO, GRANFINO OU URBANO",
+   "detalhe": "t1 500g",
+   "preco": 5.99,
+   "precoDe": 6.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "ERVILHA OU MILHO VERDE PREDILECTA",
+   "detalhe": "170g",
+   "preco": 4.49,
+   "precoDe": 18.98,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "CREME DE LEITE ELEGÊ",
+   "detalhe": "TP 200g",
+   "preco": 2.69,
+   "precoDe": 3.19,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "GELATINA EM PÓ DR. OETKER",
+   "detalhe": "(tipos) 24g",
+   "preco": 8.49,
+   "precoDe": 9.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "LEITE CONDENSADO PIRACANJUBA",
+   "detalhe": "tp semidesnatado 395g",
+   "preco": 6.79,
+   "precoDe": 7.69,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "BOMBOM GAROTO SORTIDO",
+   "detalhe": "caixa 220g 10% gts",
+   "preco": 10.99,
+   "precoDe": 17.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "PANETTONE CUISINE&CO",
+   "detalhe": "(sabores) 400g",
+   "preco": 16.99,
+   "precoDe": 21.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "NOZES CUISINE&CO",
+   "detalhe": "sem casca 200g",
+   "preco": 22.99,
+   "precoDe": 26.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "GRÃO-DE-BICO COMBRASIL OU CHINEZINHO",
+   "detalhe": "500g",
+   "preco": 6.99,
+   "precoDe": 9.59,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "MACARRÃO DE SÊMOLA GALO",
+   "detalhe": "espaguete ou parafuso 1kg",
+   "preco": 6.49,
+   "precoDe": 8.69,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "DAMASCO SECO CUISINE&CO",
+   "detalhe": "200g",
+   "preco": 21.99,
+   "precoDe": 27.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "AZEITONA VALE FÉRTIL",
+   "detalhe": "(tipos) 120g",
+   "preco": 7.99,
+   "precoDe": 9.49,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "CREME DE AVELÃ CUISINE&CO",
+   "detalhe": "com cacau/creme duo 350g",
+   "preco": 24.99,
+   "precoDe": 29.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "BISCOITO MAIZENA PIRAQUÊ",
+   "detalhe": "175g",
+   "preco": 3.39,
+   "precoDe": 3.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "ACHOCOLATADO EM PÓ NESCAU",
+   "detalhe": "350g",
+   "preco": 12.99,
+   "precoDe": 16.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "PANETTONE SANTA EDWIGES RECHEADO",
+   "detalhe": "(sabores) 500g",
+   "preco": 17.49,
+   "precoDe": 35.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "CASTANHA-DO-PARÁ CUISINE&CO",
+   "detalhe": "sem casca 200g",
+   "preco": 24.99,
+   "precoDe": 29.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "BISCOITO CHAMPANHE BAUDUCCO",
+   "detalhe": "150g",
+   "preco": 12.99,
+   "precoDe": 14.49,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "FAROFA DE MANDIOCA BOM GOSTO",
+   "detalhe": "(sabores) 300g",
+   "preco": 7.69,
+   "precoDe": 12.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "VISTA ALEGRE, CIDADE DE DEUS, CAXIAS CENTRO, CAMPINHO, TAQUARA, ITAOCA, NILÓPOLIS, FONSECA, PENHA, CACHAMBI, VILAR DOS TELES, PADRE MIGUEL, SANTA CRUZ, MARICÁ E TINGUI, NO APP, SITE E WHATSAPP, NO PERÍODO DE 14/12 A 27/12/2026, OU ENQUANTO DURAREM NOSSOS ESTOQUES. LENTILHA CHINEZINHO",
+   "detalhe": "400g",
+   "preco": 7.99,
+   "precoDe": 9.99,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "CASTANHA-DE-CAJU CUISINE&CO",
+   "detalhe": "salgada/torrada 200g",
+   "preco": 22.99,
+   "precoDe": 26.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "PANETONE TRUFADO COM AVELÃ OU KITKAT",
+   "detalhe": "600g",
+   "preco": 39.9,
+   "precoDe": 45.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "PANETONE TRUFADO COM DOCE DE LEITE OU PAÇOCA",
+   "detalhe": "600g",
+   "preco": 39.9,
+   "precoDe": 45.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "PÃO DE RABANADA",
+   "detalhe": "tradicional kg",
+   "preco": 19.99,
+   "precoDe": 23.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "RABANADA ASSADA",
+   "detalhe": "kg",
+   "preco": 29.99,
+   "precoDe": 38.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "TORTA DE MORANGO COM AVELÂ",
+   "detalhe": "kg",
+   "preco": 64.9,
+   "precoDe": 79.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "LOMBO SEARA CANADENSE",
+   "detalhe": "(peça ou fatiado) kg",
+   "preco": 62.99,
+   "precoDe": 69.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "TORTA GOURMET DE BRIGADEIRO",
+   "detalhe": "kg",
+   "preco": 64.9,
+   "precoDe": 79.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "QUEIJO PARMESÃO LA PAULINA",
+   "detalhe": "(peça ou pedaço) kg",
+   "preco": 69.99,
+   "precoDe": 89.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "BACON EM CUBOS SEARA",
+   "detalhe": "140g",
+   "preco": 12.99,
+   "precoDe": 14.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "PANETONE DE FRUTAS PREZUNIC",
+   "detalhe": "400g",
+   "preco": 12.99,
+   "precoDe": 14.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "PANETONE DE GOTAS DE CHOCOLATE PREZUNIC",
+   "detalhe": "400g",
+   "preco": 12.99,
+   "precoDe": 14.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "MASSA DE PASTEL MASSA LEVE",
+   "detalhe": "400g",
+   "preco": 5.99,
+   "precoDe": 7.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "TARTELETE DE MORANGO",
+   "detalhe": "kg",
+   "preco": 62.9,
+   "precoDe": 76.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "TARTELETE DE FRUTAS",
+   "detalhe": "kg",
+   "preco": 62.9,
+   "precoDe": 76.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "TROPICAL DE MORANGO",
+   "detalhe": "kg",
+   "preco": 45.9,
+   "precoDe": 49.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "TENDER SUÍNO BOLINHA SEARA",
+   "detalhe": "kg",
+   "preco": 57.98,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "SALAME ITALIANO CERATTI",
+   "detalhe": "(peça ou fatiado) kg",
+   "preco": 82.99,
+   "precoDe": 89.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "TORTA DE KITKAT",
+   "detalhe": "kg",
+   "preco": 79.9,
+   "precoDe": 84.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "PUDIM DE LEITE",
+   "detalhe": "kg",
+   "preco": 36.9,
+   "precoDe": 39.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "TENDER SUÍNO AURORA",
+   "detalhe": "kg",
+   "preco": 59.98,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "FRANGO PERDIGÃO",
+   "detalhe": "cozido defumado kg",
+   "preco": 52.48,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "CREME DE LEITE VERDE CAMPO",
+   "detalhe": "500g",
+   "preco": 29.9,
+   "precoDe": 32.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "TENDER SUÍNO DEFUMADO CERATTI",
+   "detalhe": "s/osso kg",
+   "preco": 64.99,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "QUEIJO REINO REGINA",
+   "detalhe": "kg",
+   "preco": 109.9,
+   "precoDe": 149.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "NATA REGINA",
+   "detalhe": "300g",
+   "preco": 19.99,
+   "precoDe": 24.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "TORTA LEITINHO MORANGO",
+   "detalhe": "kg",
+   "preco": 64.9,
+   "precoDe": 79.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "PANETONE SALGADO CALABRESA COM QUEIJO",
+   "detalhe": "350g",
+   "preco": 21.99,
+   "precoDe": 28.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "TENDER SUÍNO BOLINHA SADIA",
+   "detalhe": "s/osso kg",
+   "preco": 67.48,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "TENDER SUÍNO BOLINHA PERDIGÃO",
+   "detalhe": "kg",
+   "preco": 59.98,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "SORVETE NESTLÉ TRADICIONAL",
+   "detalhe": "(sabores) 1,5l",
+   "preco": 21.99,
+   "precoDe": 25.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "CHÁ LIPTON ICE TEA",
+   "detalhe": "pet (sabores) 1,5l",
+   "preco": 5.99,
+   "precoDe": 7.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "XAROPE GUARACAMP",
+   "detalhe": "(sabores) 1l",
+   "preco": 10.99,
+   "precoDe": 12.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "CERVEJA BRAHMA CHOPP",
+   "detalhe": "latão 473ml c/ 12 un.",
+   "preco": 52.68,
+   "precoDe": 55.08,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "CERVEJA CORONA EXTRA OU CERO",
+   "detalhe": "long neck 330ml",
+   "preco": 6.99,
+   "precoDe": 7.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "ESPUMANTE NACIONAL AURORA",
+   "detalhe": "750ml",
+   "preco": 34.29,
+   "precoDe": 42.9,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "CREME DENTAL TRIPLA AÇÃO COLGATE",
+   "detalhe": "180g",
+   "preco": 6.98,
+   "precoDe": 9.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "CERVEJA AMSTEL",
+   "detalhe": "puro malte latão 473ml",
+   "preco": 4.99,
+   "precoDe": 5.49,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "VINHO NACIONAL PÉRGOLA",
+   "detalhe": "tinto suave 1l",
+   "preco": 24.9,
+   "precoDe": 28.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "DESODORANTE AEROSSOL REXONA",
+   "detalhe": "(tipos) 150ml",
+   "preco": 13.98,
+   "precoDe": 15.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "CERVEJA HEINEKEN",
+   "detalhe": "latão 473ml",
+   "preco": 5.99,
+   "precoDe": 7.29,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "BARRIL HEINEKEN",
+   "detalhe": "5l",
+   "preco": 89.9,
+   "precoDe": 119.9,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "VINHO CHILENO RESERVADO CONCHA Y TORO",
+   "detalhe": "(tipos) 750ml",
+   "preco": 25.59,
+   "precoDe": 31.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "REFRIGERANTE COCA-COLA",
+   "detalhe": "tradicional/zero açúcar 2,5l",
+   "preco": 10.49,
+   "precoDe": 11.79,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "VISTA ALEGRE, CIDADE DE DEUS, CAXIAS CENTRO, CAMPINHO, TAQUARA, ITAOCA, NILÓPOLIS, FONSECA, PENHA, CACHAMBI, VILAR DOS TELES, PADRE MIGUEL, SANTA CRUZ, MARICÁ E TINGUI, NO APP, SITE E WHATSAPP, NO PERÍODO DE 14/12 A 27/12/2026, OU ENQUANTO DURAREM NOSSOS ESTOQUES. SUCO DE UVA INTEGRAL PREZUNIC",
+   "detalhe": "PET 1,35l",
+   "preco": 14.99,
+   "precoDe": 21.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "REFRIGERANTE GUARANÁ ANTARCTICA",
+   "detalhe": "pet 3l",
+   "preco": 8.99,
+   "precoDe": 10.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "CERVEJA ANTARCTICA SUBZERO",
+   "detalhe": "latão 473ml",
+   "preco": 3.89,
+   "precoDe": 4.49,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "CERVEJA SPATEN",
+   "detalhe": "latão 473ml",
+   "preco": 5.49,
+   "precoDe": 5.89,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "SIDRA CERESER DE MAÇÃ",
+   "detalhe": "660ml",
+   "preco": 17.99,
+   "precoDe": 19.49,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "CERVEJA STELLA ARTOIS",
+   "detalhe": "latão 473ml",
+   "preco": 5.99,
+   "precoDe": 6.49,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "ESPUMANTE NACIONAL SALTON",
+   "detalhe": "tipos 750ml",
+   "preco": 38.9,
+   "precoDe": 49.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "VINHO ARGENTINO VIÑA MAYOR BLEND",
+   "detalhe": "(tipos) 750ml",
+   "preco": 14.99,
+   "precoDe": 19.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "DETERGENTE YPÊ",
+   "detalhe": "(tipos) 500ml",
+   "preco": 2.39,
+   "precoDe": 2.89,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "LAVA-ROUPAS EM PÓ TIXAN YPÊ",
+   "detalhe": "(fragrâncias) 1,6kg",
+   "preco": 14.99,
+   "precoDe": 18.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "PAPEL TOALHA SCALA PLUS",
+   "detalhe": "60 folhas c/2 un.",
+   "preco": 5.99,
+   "precoDe": 7.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "PAPEL ALUMÍNIO LUMIPAM, FACILITA&PRONTO OU MELLO",
+   "detalhe": "(tipos)",
+   "preco": 4.99,
+   "precoDe": 5.49,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "ASSADEIRA LUMIPAM, MELLO OU FACILITA&PRONTO",
+   "detalhe": "4l",
+   "preco": 6.99,
+   "precoDe": 7.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "CARVÃO VEGETAL PREZUNIC OU CARIOCÃO",
+   "detalhe": "3kg",
+   "preco": 21.99,
+   "precoDe": 27.99,
+   "limite": null
+  }
+ ]
+}
