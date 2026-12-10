@@ -1,12 +1,12 @@
 {
  "fonte": "atacadao-api",
- "coletadoEm": "2026-11-25T01:28:34.012Z",
+ "coletadoEm": "2026-12-10T10:24:39.619Z",
  "folheto": {
-  "id": "1zTIwvCOD41NeltYSeXkq8UkNlDpiNiP0",
+  "id": "1M5zp5gwCbvgowLJniCSVZ6HtTMEif3Ln",
   "nome": "Boa do Dia",
-  "inicio": "2026-11-25",
-  "fim": "2026-11-25",
-  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=1zTIwvCOD41NeltYSeXkq8UkNlDpiNiP0",
+  "inicio": "2026-12-10",
+  "fim": "2026-12-10",
+  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=1M5zp5gwCbvgowLJniCSVZ6HtTMEif3Ln",
   "lojas": [
    {
     "id": 679,
@@ -25,20 +25,20 @@
     "lon": null
    },
    {
-    "id": 292,
-    "nome": "Goytacazes Santo Amaro",
-    "bairro": "Parque Santo Amaro",
-    "cidade": "Campos dos Goytacazes",
-    "lat": -21.7653,
-    "lon": -41.34492
-   },
-   {
     "id": 102,
     "nome": "Goytacazes Guarus",
     "bairro": "Parque Guarus",
     "cidade": "Campos dos Goytacazes",
     "lat": -21.71022,
     "lon": -41.30951
+   },
+   {
+    "id": 292,
+    "nome": "Goytacazes Santo Amaro",
+    "bairro": "Parque Santo Amaro",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.7653,
+    "lon": -41.34492
    },
    {
     "id": 174,
@@ -81,20 +81,20 @@
     "lon": null
    },
    {
-    "id": 67,
-    "nome": "Nova Iguaçu Maria da Luz",
-    "bairro": "Maria da Luz",
-    "cidade": "Nova Iguaçu",
-    "lat": -22.75756013,
-    "lon": -43.43141051
-   },
-   {
     "id": 291,
     "nome": "Nova Iguaçu Comendador Soares",
     "bairro": "Comendador Soares",
     "cidade": "Nova Iguaçu",
     "lat": null,
     "lon": null
+   },
+   {
+    "id": 67,
+    "nome": "Nova Iguaçu Maria da Luz",
+    "bairro": "Maria da Luz",
+    "cidade": "Nova Iguaçu",
+    "lat": -22.75756013,
+    "lon": -43.43141051
    },
    {
     "id": 207,
@@ -129,6 +129,14 @@
     "lon": -43.23904053
    },
    {
+    "id": 294,
+    "nome": "Barra",
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.99032122,
+    "lon": -43.36344795
+   },
+   {
     "id": 699,
     "nome": "Bangu",
     "bairro": "Bangu",
@@ -140,22 +148,6 @@
     "id": 210,
     "nome": "Jacarepaguá",
     "bairro": "Jacarepaguá",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
-   },
-   {
-    "id": 275,
-    "nome": "Bonsucesso",
-    "bairro": "Bonsucesso",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
-   },
-   {
-    "id": 278,
-    "nome": "Mendanha",
-    "bairro": "Campo Grande",
     "cidade": "Rio de Janeiro",
     "lat": null,
     "lon": null
@@ -177,20 +169,28 @@
     "lon": -43.3106037
    },
    {
+    "id": 275,
+    "nome": "Bonsucesso",
+    "bairro": "Bonsucesso",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 278,
+    "nome": "Mendanha",
+    "bairro": "Campo Grande",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
     "id": 65,
     "nome": "Guadalupe",
     "bairro": "Guadalupe",
     "cidade": "Rio de Janeiro",
     "lat": -22.84202,
     "lon": -43.37572
-   },
-   {
-    "id": 294,
-    "nome": "Barra",
-    "bairro": "Barra da Tijuca",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.99032122,
-    "lon": -43.36344795
    },
    {
     "id": 691,
@@ -242,6 +242,61 @@
    }
   ]
  },
- "documento": "",
- "paginas": []
+ "documento": "rj (BOA DO DIA) 10 dez 26 A4 1P DIG OS 2177-A.indd",
+ "paginas": [
+  {
+   "pagina": 1,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Ovo Branco Grande\nBandeja com 30 unidades",
+     "campos": {
+      "D": "de:  R$ 16,90  por:",
+      "PORCAPP": "18%",
+      "AP": "R$12,90",
+      "LIMITAPP": "Limite máximo de 2 unidade(s)\npor cliente no aplicativo.",
+      "P": "R$15,80"
+     },
+     "skus": [
+      "21825"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Filé de Peixe Tilápia Seara Congelado/Filé de Peixe Tilápia Vitalmar\nCongelado\nPacote com 600g/800g",
+     "campos": {
+      "D": "de:  R$ 28,90  por:",
+      "P": "R$22,90"
+     },
+     "skus": [
+      "55351",
+      "74428"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Refresco Guaraplus\nGuaraná\nUnidade com 290ml",
+     "campos": {
+      "P": "R$0,65"
+     },
+     "skus": [
+      "57038"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Detergente Líquido Odd\nVários tipos\nFrasco com 500ml",
+     "campos": {
+      "D": "de:  R$ 2,39  por:",
+      "P": "R$1,98"
+     },
+     "skus": [
+      "93701",
+      "93704",
+      "93705"
+     ]
+    }
+   ]
+  }
+ ]
 }

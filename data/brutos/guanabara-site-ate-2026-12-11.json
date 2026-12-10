@@ -1,6 +1,6 @@
 {
  "fonte": "guanabara-site",
- "coletadoEm": "2026-12-09T20:52:51.298Z",
+ "coletadoEm": "2026-12-10T10:23:23.280Z",
  "inicio": "2026-12-08",
  "fim": "2026-12-11",
  "encarteDoSite": {
@@ -424,7 +424,7 @@
   {
    "categoria": "Biscoitos",
    "nome": "Biscoito Recheado Passatempo 130g",
-   "preco": "3,10",
+   "preco": "3,55",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/biscoito_recheado_passatempo_130g_sabores_110820_copy.png"
   },
@@ -795,7 +795,7 @@
   {
    "categoria": "Frios e laticínios",
    "nome": "Queijo Minas Frescal Monteminas Kg",
-   "preco": "39,90",
+   "preco": "35,98",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/queijo_minas_monteminas_090717_copy.png"
   },
@@ -1502,7 +1502,7 @@
   {
    "categoria": "Conservas",
    "nome": "Leite Condensado Semidesnatado Moça TP 395g",
-   "preco": "5,99",
+   "preco": "7,49",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/moca_395g.jpg"
   },
@@ -2807,6 +2807,13 @@
    "preco": "15,99",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/chocolate_lacta_145g.png"
+  },
+  {
+   "categoria": "Chocolates e bombons",
+   "nome": "Chocolate Nestle kitkat 41,5g",
+   "preco": "5,74",
+   "sufixo": "",
+   "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/chocolate_nestle_kitkat_ao_leite_415g_346g.png"
   },
   {
    "categoria": "Cantinho do bebê",

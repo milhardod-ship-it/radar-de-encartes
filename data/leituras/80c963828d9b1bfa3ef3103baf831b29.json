@@ -1,0 +1,408 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-10",
+ "validade": null,
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Travesseiro Home Land Eco-Pluma 70x50cm",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 44.99,
+   "de": null,
+   "clube": 38.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Toalha Banho Groh New Adri",
+   "marcas": [
+    "Groh"
+   ],
+   "tamanho": "",
+   "preco": 14.99,
+   "de": null,
+   "clube": 13.49,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Toalha Banho Groh Focus",
+   "marcas": [
+    "Groh"
+   ],
+   "tamanho": "",
+   "preco": 27.99,
+   "de": null,
+   "clube": 24.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Toalha Piso Groh Rever",
+   "marcas": [
+    "Groh"
+   ],
+   "tamanho": "",
+   "preco": 11.99,
+   "de": null,
+   "clube": 10.49,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Escorredor Arthi Supreme Desm Pto",
+   "marcas": [
+    "Arthi"
+   ],
+   "tamanho": "",
+   "preco": 39.99,
+   "de": null,
+   "clube": 31.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Dispenser Deterg C/Porta Esponja",
+   "marcas": [
+    "Dasplast"
+   ],
+   "tamanho": "",
+   "preco": 16.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Lixeira Pia 2,5L Pto",
+   "marcas": [
+    "Dasplast"
+   ],
+   "tamanho": "2,5L",
+   "preco": 12.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Escorredor Louça Slim Preto",
+   "marcas": [
+    "Dasplast"
+   ],
+   "tamanho": "",
+   "preco": 19.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Organizador 16L C/Tampa Preto",
+   "marcas": [
+    "Dasplast"
+   ],
+   "tamanho": "16L",
+   "preco": 29.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Organizador 6L C/Tampa Preto",
+   "marcas": [
+    "Dasplast"
+   ],
+   "tamanho": "6L",
+   "preco": 17.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pote Nadir 500ml C/Tampa PQ",
+   "marcas": [
+    "Buriti"
+   ],
+   "tamanho": "500ml",
+   "preco": 9.99,
+   "de": null,
+   "clube": 8.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pote Nadir 1L VD Med",
+   "marcas": [
+    "Buriti"
+   ],
+   "tamanho": "1L",
+   "preco": 12.99,
+   "de": null,
+   "clube": 11.49,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pote Nadir 1,5L VD",
+   "marcas": [
+    "Buriti"
+   ],
+   "tamanho": "1,5L",
+   "preco": 16.99,
+   "de": null,
+   "clube": 13.49,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Panela Pressão 4,5 Fechamento Externo Qualite Grafite",
+   "marcas": [
+    "Marcolar"
+   ],
+   "tamanho": "4,5L",
+   "preco": 159.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Panquequeira 22cm Qualite Grafite",
+   "marcas": [
+    "Marcolar"
+   ],
+   "tamanho": "22cm",
+   "preco": 44.99,
+   "de": null,
+   "clube": 36.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cafeteira 720ml PCF20A",
+   "marcas": [
+    "Philco"
+   ],
+   "tamanho": "720ml",
+   "preco": 149.99,
+   "de": null,
+   "clube": 138.9,
+   "soClube": false,
+   "condicao": "parcele em até 3x de R$ 46,30 s/ juros",
+   "duvida": null
+  },
+  {
+   "nome": "Liquidificador 2,7L PLQ14A 127V Pto",
+   "marcas": [
+    "Philco"
+   ],
+   "tamanho": "2,7L",
+   "preco": 179.9,
+   "de": null,
+   "clube": 168.9,
+   "soClube": false,
+   "condicao": "parcele em até 3x de R$ 56,30 s/ juros",
+   "duvida": null
+  },
+  {
+   "nome": "Ventilador Coluna Super Power 40cm 127/220",
+   "marcas": [
+    "Mondial"
+   ],
+   "tamanho": "40cm",
+   "preco": 259.9,
+   "de": null,
+   "clube": 245.9,
+   "soClube": false,
+   "condicao": "parcele em até 3x de R$ 81,97 s/ juros; parcelamento sem juros somente com cartão Alvo",
+   "duvida": null
+  },
+  {
+   "nome": "Ventilador de Mesa 40cm C/6 Pás 127V",
+   "marcas": [
+    "Mondial"
+   ],
+   "tamanho": "40cm",
+   "preco": 179.9,
+   "de": null,
+   "clube": 159.9,
+   "soClube": false,
+   "condicao": "parcele em até 3x de R$ 53,30 s/ juros; parcelamento sem juros somente com cartão Alvo",
+   "duvida": null
+  },
+  {
+   "nome": "Ventilador 40cm 8 Pás Turbo 127V",
+   "marcas": [
+    "Mondial"
+   ],
+   "tamanho": "40cm",
+   "preco": 219.9,
+   "de": null,
+   "clube": 204.9,
+   "soClube": false,
+   "condicao": "parcele em até 3x de R$ 68,30 s/ juros; parcelamento sem juros somente com cartão Alvo",
+   "duvida": null
+  },
+  {
+   "nome": "Cadeira de Alumínio Varanda Alta Botafogo",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 79.9,
+   "de": null,
+   "clube": 69.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Air Fryer Seu Lar 2,8L 110V",
+   "marcas": [
+    "Seu Lar"
+   ],
+   "tamanho": "2,8L",
+   "preco": 179.9,
+   "de": null,
+   "clube": 148.9,
+   "soClube": false,
+   "condicao": "parcele em até 3x de R$ 49,63 s/ juros",
+   "duvida": null
+  },
+  {
+   "nome": "Planta Thuia Strickita P20 Decorada",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 79.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Planta Thuia Strickita P14 Decorada",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 39.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Planta Thuia Holandesa P09 Decorada",
+   "marcas": [],
+   "tamanho": "",
+   "preco": 24.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Flor Girassol Mini Sun Bright P15 Decorada",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 24.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Flor Poinsétia P14 Vermelha Decorada",
+   "marcas": [],
+   "tamanho": "und",
+   "preco": 39.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Livros de Leitura e Colorir (Diversão e Criatividade)",
+   "marcas": [],
+   "tamanho": "",
+   "preco": 14.95,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "a partir de R$ 14,95",
+   "duvida": null
+  },
+  {
+   "nome": "Pilha Alcalina AA ou AAA L6/P4",
+   "marcas": [
+    "Rayovac"
+   ],
+   "tamanho": "",
+   "preco": 14.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Chinelo Ipanema Classica",
+   "marcas": [
+    "Ipanema"
+   ],
+   "tamanho": "",
+   "preco": 9.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Carvão Vegetal 5kg",
+   "marcas": [
+    "Manda Brasa"
+   ],
+   "tamanho": "5kg",
+   "preco": 37.99,
+   "de": null,
+   "clube": 35.99,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bifinho P/Cão 40g",
+   "marcas": [
+    "Honey Pet"
+   ],
+   "tamanho": "40g",
+   "preco": 2.69,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  }
+ ]
+}

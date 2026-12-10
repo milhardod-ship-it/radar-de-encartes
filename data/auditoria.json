@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-09",
+ "geradoEm": "2026-12-10",
  "erros": [],
  "alertas": [
   {
@@ -7,8 +7,8 @@
    "regra": "diferenca-suspeita",
    "produto": "whisky__jim-beam__1000ml",
    "ofertas": [
-    "dom-ia-364#2778",
-    "mundial-site-2026-12-09#34"
+    "dom-ia-364#2786",
+    "mundial-site-2026-12-10#50"
    ],
    "detalhe": "Whisky Vários Tipos Jim Beam: R$ 79,90 (dom) × R$ 129,90 (mundial)"
   },
@@ -17,8 +17,8 @@
    "regra": "diferenca-suspeita",
    "produto": "lombo-suino__sadia__1000g",
    "ofertas": [
-    "dom-ia-392#3356",
-    "mundial-site-2026-12-09#118"
+    "dom-ia-392#3364",
+    "mundial-site-2026-12-10#116"
    ],
    "detalhe": "Lombo de Suíno Temperado Sadia: R$ 21,98 (dom) × R$ 52,60 (mundial)"
   },
@@ -27,8 +27,8 @@
    "regra": "diferenca-suspeita",
    "produto": "lombo-suino__aurora__1000g",
    "ofertas": [
-    "assai-ia-38480#2268",
-    "mundial-site-2026-12-09#173"
+    "assai-ia-38480#2276",
+    "mundial-site-2026-12-10#173"
    ],
    "detalhe": "Lombo Suíno Temperado Aurora: R$ 18,90 (assai) × R$ 39,00 (mundial)"
   },
@@ -37,8 +37,8 @@
    "regra": "diferenca-suspeita",
    "produto": "shampoo__dove__350ml",
    "ofertas": [
-    "dom-ia-382#2938",
-    "prezunic-encarte-9f34d0a6-39f5#1879"
+    "dom-ia-382#2946",
+    "prezunic-encarte-9f34d0a6-39f5#1887"
    ],
    "detalhe": "Shampoo Dove: R$ 19,98 (dom) × R$ 33,99 (prezunic)"
   },
@@ -47,8 +47,8 @@
    "regra": "diferenca-suspeita",
    "produto": "mortadela-defumada__sadia__1000g",
    "ofertas": [
-    "assai-ia-38481#2411",
-    "mundial-site-2026-12-09#299"
+    "assai-ia-38481#2419",
+    "mundial-site-2026-12-10#299"
    ],
    "detalhe": "Mortadela Defumada Sadia: R$ 12,90 (assai) × R$ 21,50 (mundial)"
   },
@@ -57,8 +57,8 @@
    "regra": "diferenca-suspeita",
    "produto": "iogurte-liquido__itambe__1150g",
    "ofertas": [
-    "dom-ia-364#2725",
-    "mundial-site-2026-12-09#327"
+    "dom-ia-364#2733",
+    "mundial-site-2026-12-10#327"
    ],
    "detalhe": "Iogurte Líquido Itambé: R$ 10,99 (dom) × R$ 19,98 (mundial)"
   },
@@ -67,8 +67,8 @@
    "regra": "diferenca-suspeita",
    "produto": "pao-integral__wickbold__450g",
    "ofertas": [
-    "dom-ia-401#3718",
-    "mundial-site-2026-12-09#354"
+    "dom-ia-401#3726",
+    "mundial-site-2026-12-10#353"
    ],
    "detalhe": "Pão Integral Wickbold: R$ 8,48 (dom) × R$ 16,98 (mundial)"
   },
@@ -77,8 +77,8 @@
    "regra": "diferenca-suspeita",
    "produto": "waffle__waaw__210g",
    "ofertas": [
-    "guanabara-ia-2026-11-26#4278",
-    "mundial-site-2026-12-09#429"
+    "guanabara-ia-2026-11-26#4286",
+    "mundial-site-2026-12-10#428"
    ],
    "detalhe": "Waffle Tipo Americano !waaw!: R$ 7,90 (guanabara) × R$ 12,90 (mundial)"
   },
@@ -87,8 +87,8 @@
    "regra": "diferenca-suspeita",
    "produto": "limpador-cloro-ativo__uau__500ml",
    "ofertas": [
-    "mundial-site-2026-12-09#491",
-    "prezunic-encarte-8c6576b0-e267#1634"
+    "mundial-site-2026-12-10#489",
+    "prezunic-encarte-8c6576b0-e267#1642"
    ],
    "detalhe": "Limpador Cloro Ativo Uau: R$ 5,99 (mundial) × R$ 12,99 (prezunic)"
   },
@@ -97,8 +97,8 @@
    "regra": "diferenca-suspeita",
    "produto": "feijao-fradinho__urbano__500g",
    "ofertas": [
-    "mundial-site-2026-12-09#535",
-    "prezunic-encarte-15e34151-15fe#1298"
+    "mundial-site-2026-12-10#532",
+    "prezunic-encarte-15e34151-15fe#1328"
    ],
    "detalhe": "Feijão Fradinho Urbano: R$ 4,18 (mundial) × R$ 6,99 (prezunic)"
   },
@@ -107,8 +107,8 @@
    "regra": "diferenca-suspeita",
    "produto": "abacate__sem-marca__1000g",
    "ofertas": [
-    "atacadao-folheto-1765_NcwjJdDnG2YSWuczonUPvGPzRVet#794",
-    "dom-ia-391#3162"
+    "atacadao-folheto-1765_NcwjJdDnG2YSWuczonUPvGPzRVet#790",
+    "dom-ia-391#3170"
    ],
    "detalhe": "Abacate : R$ 2,99 (atacadao) × R$ 4,99 (dom)"
   },
@@ -117,8 +117,8 @@
    "regra": "diferenca-suspeita",
    "produto": "biscoito-recheado__trakinas__126g",
    "ofertas": [
-    "dom-ia-386#3106",
-    "prezunic-encarte-8c6576b0-e267#1651"
+    "dom-ia-386#3114",
+    "prezunic-encarte-8c6576b0-e267#1659"
    ],
    "detalhe": "Biscoito Recheado Trakinas: R$ 2,49 (dom) × R$ 4,19 (prezunic)"
   },
@@ -127,8 +127,8 @@
    "regra": "diferenca-suspeita",
    "produto": "abacaxi__sem-marca__sem-tamanho",
    "ofertas": [
-    "atacadao-folheto-1E3Ap8JKuCVIAGFSDMHKMxOGE8acnNQuX#834",
-    "dom-ia-394#3629"
+    "atacadao-folheto-1E3Ap8JKuCVIAGFSDMHKMxOGE8acnNQuX#830",
+    "dom-ia-394#3637"
    ],
    "detalhe": "Abacaxi : R$ 4,99 (atacadao) × R$ 9,98 (dom)"
   },
@@ -138,7 +138,7 @@
    "produto": "achocolatado__nescau__350g",
    "ofertas": [
     "atacadao-folheto-1aoamAvwt_ltj25FGp987xOSPaCzfcKV2#1092",
-    "prezunic-encarte-15e34151-15fe#1314"
+    "prezunic-encarte-15e34151-15fe#1344"
    ],
    "detalhe": "Achocolatado em Pó Nescau: R$ 9,90 (atacadao) × R$ 16,99 (prezunic)"
   },
@@ -148,7 +148,7 @@
    "produto": "margarina__claybom__500g",
    "ofertas": [
     "atacadao-folheto-1jfWFiMwsB4UyqdNTE_DT4sbUuIPKkTPx#1155",
-    "prezunic-encarte-fffc2168-dfca#1972"
+    "prezunic-encarte-fffc2168-dfca#1980"
    ],
    "detalhe": "Margarina Claybom: R$ 2,99 (atacadao) × R$ 6,99 (prezunic)"
   },
@@ -158,17 +158,27 @@
    "produto": "whisky__johnnie-walker__1000ml",
    "ofertas": [
     "atacadao-folheto-1jfWFiMwsB4UyqdNTE_DT4sbUuIPKkTPx#1160",
-    "guanabara-ia-2026-11-26#4383"
+    "guanabara-ia-2026-11-26#4391"
    ],
    "detalhe": "Whisky Johnnie Walker: R$ 79,90 (atacadao) × R$ 139,90 (guanabara)"
   },
   {
    "nivel": "alerta",
    "regra": "diferenca-suspeita",
+   "produto": "vinho-chileno__concha-y-toro__750ml",
+   "ofertas": [
+    "atacadao-folheto-1n1z4ZDL_yR1CGD3tkJRqi__EWbTSWN5A#1188",
+    "prezunic-encarte-15e34151-15fe#1392"
+   ],
+   "detalhe": "Vinho Chileno Concha Y Toro: R$ 19,90 (atacadao) × R$ 31,99 (prezunic)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
    "produto": "bombom__garoto__220g",
    "ofertas": [
-    "dom-ia-364#2652",
-    "prezunic-encarte-15e34151-15fe#1303"
+    "dom-ia-364#2660",
+    "prezunic-encarte-15e34151-15fe#1333"
    ],
    "detalhe": "Bombom Sortido Garoto: R$ 9,79 (dom) × R$ 17,99 (prezunic)"
   },
@@ -177,8 +187,8 @@
    "regra": "diferenca-suspeita",
    "produto": "azeitona__vale-fertil__120g",
    "ofertas": [
-    "assai-ia-176547-538#2122",
-    "prezunic-encarte-15e34151-15fe#1310"
+    "assai-ia-176547-538#2130",
+    "prezunic-encarte-15e34151-15fe#1340"
    ],
    "detalhe": "Azeitona Vale Fértil: R$ 5,49 (assai) × R$ 9,49 (prezunic)"
   },
@@ -187,8 +197,8 @@
    "regra": "diferenca-suspeita",
    "produto": "cha-ice-tea__lipton__1500ml",
    "ofertas": [
-    "assai-ia-176547-538#2140",
-    "prezunic-encarte-15e34151-15fe#1351"
+    "assai-ia-176547-538#2148",
+    "prezunic-encarte-15e34151-15fe#1381"
    ],
    "detalhe": "Chá Ice Tea Lipton: R$ 4,99 (assai) × R$ 7,99 (prezunic)"
   },
@@ -197,8 +207,8 @@
    "regra": "diferenca-suspeita",
    "produto": "waffle__mr-bey__180g",
    "ofertas": [
-    "assai-ia-176697-538#2242",
-    "prezunic-encarte-653274e2-af45#1610"
+    "assai-ia-176697-538#2250",
+    "prezunic-encarte-653274e2-af45#1618"
    ],
    "detalhe": "Waffle Mr. Bey: R$ 7,49 (assai) × R$ 12,99 (prezunic)"
   },
@@ -207,8 +217,8 @@
    "regra": "diferenca-suspeita",
    "produto": "rosquinha__mabel__300g",
    "ofertas": [
-    "dom-ia-392#3470",
-    "prezunic-encarte-8c6576b0-e267#1652"
+    "dom-ia-392#3478",
+    "prezunic-encarte-8c6576b0-e267#1660"
    ],
    "detalhe": "Rosquinha Mabel: R$ 3,49 (dom) × R$ 6,49 (prezunic)"
   },
@@ -217,8 +227,8 @@
    "regra": "diferenca-suspeita",
    "produto": "absorvente-gel__intimus__32un",
    "ofertas": [
-    "dom-ia-382#3050",
-    "prezunic-encarte-8c6576b0-e267#1702"
+    "dom-ia-382#3058",
+    "prezunic-encarte-8c6576b0-e267#1710"
    ],
    "detalhe": "Absorvente Gel Intimus: R$ 12,99 (dom) × R$ 21,49 (prezunic)"
   },
@@ -227,8 +237,8 @@
    "regra": "diferenca-suspeita",
    "produto": "coracao-frango__perdigao__500g",
    "ofertas": [
-    "guanabara-ia-2026-11-26#4295",
-    "prezunic-encarte-9f34d0a6-39f5#1753"
+    "guanabara-ia-2026-11-26#4303",
+    "prezunic-encarte-9f34d0a6-39f5#1761"
    ],
    "detalhe": "Coração de Frango Na Brasa Perdigão: R$ 19,98 (guanabara) × R$ 34,99 (prezunic)"
   },
@@ -237,8 +247,8 @@
    "regra": "diferenca-suspeita",
    "produto": "doce-leite__italac__350g",
    "ofertas": [
-    "dom-ia-364#2653",
-    "prezunic-encarte-9f34d0a6-39f5#1816"
+    "dom-ia-364#2661",
+    "prezunic-encarte-9f34d0a6-39f5#1824"
    ],
    "detalhe": "Doce de Leite Italac: R$ 7,99 (dom) × R$ 13,99 (prezunic)"
   },
@@ -247,8 +257,8 @@
    "regra": "diferenca-suspeita",
    "produto": "creme-dental__sensodyne__90g",
    "ofertas": [
-    "dom-ia-364#2815",
-    "prezunic-encarte-9f34d0a6-39f5#1872"
+    "dom-ia-364#2823",
+    "prezunic-encarte-9f34d0a6-39f5#1880"
    ],
    "detalhe": "Creme Dental Sensodyne: R$ 9,98 (dom) × R$ 17,49 (prezunic)"
   },
@@ -257,8 +267,8 @@
    "regra": "diferenca-suspeita",
    "produto": "banana-prata__sem-marca__1000g",
    "ofertas": [
-    "assai-ia-176697-538#2209",
-    "prezunic-encarte-fffc2168-dfca#1987"
+    "assai-ia-176697-538#2217",
+    "prezunic-encarte-fffc2168-dfca#1995"
    ],
    "detalhe": "Banana-prata : R$ 5,90 (assai) × R$ 9,99 (prezunic)"
   },
@@ -267,8 +277,8 @@
    "regra": "diferenca-suspeita",
    "produto": "fralda-rapida-absorcao__huggies__sem-tamanho",
    "ofertas": [
-    "assai-ia-38480#2341",
-    "dom-ia-392#3345"
+    "assai-ia-38480#2349",
+    "dom-ia-392#3353"
    ],
    "detalhe": "Fralda Rápida Absorção Huggies: R$ 46,89 (assai) × R$ 81,99 (dom)"
   }

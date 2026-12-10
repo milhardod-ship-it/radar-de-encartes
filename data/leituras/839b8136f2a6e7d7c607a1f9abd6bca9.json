@@ -1,0 +1,490 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "lidaEm": "2026-12-10",
+ "validade": null,
+ "lojas": [],
+ "itens": [
+  {
+   "nome": "Sorvete Duo",
+   "marcas": [
+    "Nobrelli"
+   ],
+   "tamanho": "1,3L",
+   "preco": 12.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sorvete (sabores)",
+   "marcas": [
+    "Nestlé",
+    "Lacta"
+   ],
+   "tamanho": "1,5L",
+   "preco": 29.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pão de Queijo",
+   "marcas": [
+    "Tino"
+   ],
+   "tamanho": "800g",
+   "preco": 10.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pão Queijo Recheado",
+   "marcas": [
+    "Idealpan"
+   ],
+   "tamanho": "800g",
+   "preco": 32.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pão Alho Trad",
+   "marcas": [
+    "Maricota"
+   ],
+   "tamanho": "300g",
+   "preco": 7.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pão Forma Zero",
+   "marcas": [
+    "Milani"
+   ],
+   "tamanho": "450g",
+   "preco": 5.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bisnaguinha",
+   "marcas": [
+    "Seven Boys"
+   ],
+   "tamanho": "300g",
+   "preco": 5.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pão Forma Integral",
+   "marcas": [
+    "Plus Vita"
+   ],
+   "tamanho": "480g",
+   "preco": 7.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Pão Hambúrguer Gergelim/Brioche",
+   "marcas": [],
+   "tamanho": "420g/520g",
+   "preco": 16.78,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": "Light",
+   "duvida": "Marca não legível; nome do produto pode ser Pão Hambúrguer Gergelim/Brioche/Light"
+  },
+  {
+   "nome": "Pão Milho",
+   "marcas": [
+    "Seven Boys"
+   ],
+   "tamanho": "450g",
+   "preco": 8.19,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Manteiga Nolac Zero Lactose",
+   "marcas": [
+    "Itambé"
+   ],
+   "tamanho": "200g",
+   "preco": 10.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cr Queijo CP (sabores)",
+   "marcas": [
+    "Quatá"
+   ],
+   "tamanho": "180g",
+   "preco": 6.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Requeijão Cremoso de Búfala",
+   "marcas": [
+    "Bom Destino"
+   ],
+   "tamanho": "200g",
+   "preco": 10.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cr Ricota Trad/Light",
+   "marcas": [
+    "Itambé"
+   ],
+   "tamanho": "380g",
+   "preco": 13.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Cream Cheese Light/Trad",
+   "marcas": [
+    "President"
+   ],
+   "tamanho": "270g",
+   "preco": 16.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Queijo Parmesão Ralado",
+   "marcas": [
+    "Tia Waldea",
+    "Petit Formaggio"
+   ],
+   "tamanho": "40g",
+   "preco": 3.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Queijo Mussarela Fatiado Trad",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "150g",
+   "preco": 8.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Queijo Mussarela Fatiado Trad",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "500g",
+   "preco": 24.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Queijo Mussarela Fatiado",
+   "marcas": [
+    "President"
+   ],
+   "tamanho": "1kg",
+   "preco": 59.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Queijo Mussarela Fatiado Zero Lactose",
+   "marcas": [
+    "Itambé",
+    "Bom Destino"
+   ],
+   "tamanho": "150g",
+   "preco": 9.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bolinho Rancheiro (sabores)",
+   "marcas": [
+    "Rancheiro"
+   ],
+   "tamanho": "35g",
+   "preco": 1.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bebida Láctea",
+   "marcas": [
+    "Pirakids"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.09,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Queijo Mussarela de Búfala",
+   "marcas": [
+    "Bom Destino"
+   ],
+   "tamanho": "150g",
+   "preco": 9.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Queijo Mussarela de Búfala Lan",
+   "marcas": [
+    "Bom Destino"
+   ],
+   "tamanho": "kg",
+   "preco": 79.9,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bebida Láctea Tradicional",
+   "marcas": [
+    "Toddynho"
+   ],
+   "tamanho": "200ml",
+   "preco": 2.59,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Leite Fermentado (sabores)",
+   "marcas": [
+    "Yakult"
+   ],
+   "tamanho": "480g",
+   "preco": 11.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Iogurte Polpa Bandeja",
+   "marcas": [
+    "Chambinho"
+   ],
+   "tamanho": "510g",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Petit Suisse Moran",
+   "marcas": [
+    "Itambé"
+   ],
+   "tamanho": "320g",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Iogurte Grego (sabores)",
+   "marcas": [
+    "Nestlé"
+   ],
+   "tamanho": "90g",
+   "preco": 2.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Sobremesa Flan Caramelo/Frutas Vermelhas",
+   "marcas": [
+    "Itambé"
+   ],
+   "tamanho": "200g",
+   "preco": 5.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Iogurte Líquido Pense Zero GF (sabores)",
+   "marcas": [
+    "Batavo"
+   ],
+   "tamanho": "170g",
+   "preco": 3.49,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Iogurte Fit (sabores)",
+   "marcas": [
+    "Parmalat"
+   ],
+   "tamanho": "120g",
+   "preco": 3.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Iogurte Líquido Fit Coco",
+   "marcas": [
+    "Parmalat"
+   ],
+   "tamanho": "850g",
+   "preco": 17.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bebida Láctea Proteica (sabores)",
+   "marcas": [
+    "Itambé"
+   ],
+   "tamanho": "250ml",
+   "preco": 5.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bebida Láctea Whey (sabores)",
+   "marcas": [
+    "Parmalat"
+   ],
+   "tamanho": "250ml",
+   "preco": 5.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bebida Láctea Proteica (sabores) 15g",
+   "marcas": [
+    "Piracanjuba"
+   ],
+   "tamanho": "250ml",
+   "preco": 5.98,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": null
+  },
+  {
+   "nome": "Bebida Láctea Proteica (sabores) 23g",
+   "marcas": [
+    "Piracanjuba"
+   ],
+   "tamanho": "",
+   "preco": 7.99,
+   "de": null,
+   "clube": null,
+   "soClube": false,
+   "condicao": null,
+   "duvida": "Tamanho não legível"
+  }
+ ]
+}

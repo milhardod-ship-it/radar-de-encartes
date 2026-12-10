@@ -1,0 +1,627 @@
+{
+ "fonte": "atacadao-api",
+ "coletadoEm": "2026-12-10T10:24:39.313Z",
+ "folheto": {
+  "id": "1n1z4ZDL_yR1CGD3tkJRqi__EWbTSWN5A",
+  "nome": "Bebidas",
+  "inicio": "2026-12-10",
+  "fim": "2026-12-13",
+  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=1n1z4ZDL_yR1CGD3tkJRqi__EWbTSWN5A",
+  "lojas": [
+   {
+    "id": 679,
+    "nome": "Belford Roxo",
+    "bairro": "Centro",
+    "cidade": "Belford Roxo",
+    "lat": -22.77552679,
+    "lon": -43.39788906
+   },
+   {
+    "id": 336,
+    "nome": "Cabo Frio Tamoios 24hrs",
+    "bairro": "Unamar (Tamoios)",
+    "cidade": "Cabo Frio",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 102,
+    "nome": "Goytacazes Guarus",
+    "bairro": "Parque Guarus",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.71022,
+    "lon": -41.30951
+   },
+   {
+    "id": 292,
+    "nome": "Goytacazes Santo Amaro",
+    "bairro": "Parque Santo Amaro",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.7653,
+    "lon": -41.34492
+   },
+   {
+    "id": 174,
+    "nome": "Duque de Caxias",
+    "bairro": "Vila Actura",
+    "cidade": "Duque de Caxias",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 193,
+    "nome": "Itaboraí",
+    "bairro": "Manilha",
+    "cidade": "Itaboraí",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 130,
+    "nome": "Macaé",
+    "bairro": "São José do Barreto",
+    "cidade": "Macaé",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 319,
+    "nome": "Marica",
+    "bairro": "Flamego",
+    "cidade": "Maricá",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 259,
+    "nome": "Nova Friburgo",
+    "bairro": "Duas Pedras",
+    "cidade": "Nova Friburgo",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 291,
+    "nome": "Nova Iguaçu Comendador Soares",
+    "bairro": "Comendador Soares",
+    "cidade": "Nova Iguaçu",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 67,
+    "nome": "Nova Iguaçu Maria da Luz",
+    "bairro": "Maria da Luz",
+    "cidade": "Nova Iguaçu",
+    "lat": -22.75756013,
+    "lon": -43.43141051
+   },
+   {
+    "id": 207,
+    "nome": "Resende",
+    "bairro": "Jardim Aliança",
+    "cidade": "Resende",
+    "lat": -22.47413245,
+    "lon": -44.5078324
+   },
+   {
+    "id": 270,
+    "nome": "Rio das Ostras",
+    "bairro": "Atlantica",
+    "cidade": "Rio das Ostras",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 247,
+    "nome": "Realengo",
+    "bairro": "Realengo",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.87611969,
+    "lon": -43.42760452
+   },
+   {
+    "id": 249,
+    "nome": "Benfica",
+    "bairro": "Manguinhos",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.88012767,
+    "lon": -43.23904053
+   },
+   {
+    "id": 294,
+    "nome": "Barra",
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.99032122,
+    "lon": -43.36344795
+   },
+   {
+    "id": 699,
+    "nome": "Bangu",
+    "bairro": "Bangu",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.8765669,
+    "lon": -43.46765093
+   },
+   {
+    "id": 210,
+    "nome": "Jacarepaguá",
+    "bairro": "Jacarepaguá",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 136,
+    "nome": "Santa Cruz",
+    "bairro": "Santa Cruz",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.89213,
+    "lon": -43.67765
+   },
+   {
+    "id": 63,
+    "nome": "Automóvel Clube",
+    "bairro": "Vicente de Carvalho",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.85385092,
+    "lon": -43.3106037
+   },
+   {
+    "id": 275,
+    "nome": "Bonsucesso",
+    "bairro": "Bonsucesso",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 278,
+    "nome": "Mendanha",
+    "bairro": "Campo Grande",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 65,
+    "nome": "Guadalupe",
+    "bairro": "Guadalupe",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.84202,
+    "lon": -43.37572
+   },
+   {
+    "id": 691,
+    "nome": "Pilares",
+    "bairro": "Cachambi",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 202,
+    "nome": "São Gonçalo",
+    "bairro": "Alcântara",
+    "cidade": "São Gonçalo",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 681,
+    "nome": "Manilha",
+    "bairro": "Neves",
+    "cidade": "São Gonçalo",
+    "lat": -22.85264227,
+    "lon": -43.10065268
+   },
+   {
+    "id": 157,
+    "nome": "Cabo Frio 24hrs",
+    "bairro": "Campo Redondo",
+    "cidade": "São Pedro da Aldeia",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 289,
+    "nome": "Volta Redonda Vila Rica",
+    "bairro": "Jardim Vila Rica",
+    "cidade": "Volta Redonda",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 815,
+    "nome": "Volta Redonda São Geraldo",
+    "bairro": "São Geraldo",
+    "cidade": "Volta Redonda",
+    "lat": null,
+    "lon": null
+   }
+  ]
+ },
+ "documento": "rj (OFERTAO BEBIDAS) 10 a 13 dez 26 A4 2P DIG.indd",
+ "paginas": [
+  {
+   "pagina": 1,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Whisky Jack Gentleman\nGarrafa com 1L",
+     "campos": {
+      "AP": "R$179,90",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$199,00"
+     },
+     "skus": [
+      "69876"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Whisky Johnnie Walker\nBlack Label\nGarrafa com 1L",
+     "campos": {
+      "P": "R$179,90"
+     },
+     "skus": [
+      "09076"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Whisky Johnnie Walker\nBlack Label\nGarrafa com 750ml",
+     "campos": {
+      "P": "R$139,90"
+     },
+     "skus": [
+      "65985"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Whisky Jack Daniel’s\nVários tipos\nGarrafa com 1L",
+     "campos": {
+      "AP": "R$119,90",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$129,90"
+     },
+     "skus": [
+      "62456",
+      "62457",
+      "62458"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Whisky Johnnie Walker\nRed Label\nGarrafa com 1L",
+     "campos": {
+      "P": "R$99,90"
+     },
+     "skus": [
+      "03144"
+     ]
+    },
+    {
+     "numero": 6,
+     "descricao": "Tequila El Jimador\nReposado/ Blanco\nGarrafa com 750ml",
+     "campos": {
+      "AP": "R$49,90",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$79,90"
+     },
+     "skus": [
+      "63153",
+      "63154"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Gin Tanqueray\nVários tipos\nGarrafa com 750ml",
+     "campos": {
+      "P": "R$109,90"
+     },
+     "skus": [
+      "16381",
+      "62989",
+      "69916"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Gin Bombay Sapphire\nGarrafa com 750ml",
+     "campos": {
+      "AP": "R$49,90",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$79,90"
+     },
+     "skus": [
+      "63858"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Vodka Smirnoff\nGarrafa com 998ml",
+     "campos": {
+      "P": "R$42,90"
+     },
+     "skus": [
+      "07823"
+     ]
+    },
+    {
+     "numero": 10,
+     "descricao": "Vodka Smirnoff\nPet com 1,75L",
+     "campos": {
+      "P": "R$64,90"
+     },
+     "skus": [
+      "60327"
+     ]
+    },
+    {
+     "numero": 11,
+     "descricao": "Aperitivo Royal Blue/ Coquetel Master Gold\nMalte de Whisky/ Malt Whisky\nGarrafa com 1L",
+     "campos": {
+      "AP": "R$7,99",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$9,90"
+     },
+     "skus": [
+      "58077",
+      "96460"
+     ]
+    },
+    {
+     "numero": 12,
+     "descricao": "Bebida Alcoólica Don Cream\nDoce de Leite\nGarrafa com 750ml",
+     "campos": {
+      "P": "R$79,90"
+     },
+     "skus": [
+      "17009"
+     ]
+    },
+    {
+     "numero": 13,
+     "descricao": "Bebida Alcoólica Mista Smirnoff Ice\nVários sabores\nLong Neck com 275ml",
+     "campos": {
+      "P": "R$7,99"
+     },
+     "skus": [
+      "12191",
+      "12192",
+      "60175"
+     ]
+    },
+    {
+     "numero": 14,
+     "descricao": "Bebida Alcoólica Mista Smirnoff Ice\nVários sabores\nLata com 269ml",
+     "campos": {
+      "P": "R$5,99"
+     },
+     "skus": [
+      "01853",
+      "01855",
+      "62785"
+     ]
+    },
+    {
+     "numero": 15,
+     "descricao": "Coquetel Pink Moon Frisante\nPêssego\nLong Neck com 275ml",
+     "campos": {
+      "P": "R$3,99"
+     },
+     "skus": [
+      "12862"
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": 2,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Sidra Celebrate\nGarrafa com 660ml",
+     "campos": {
+      "AP": "R$7,99",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$8,99"
+     },
+     "skus": [
+      "90109"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Vinho Pérgola\nVários tipos\nGarrafa com 1L",
+     "campos": {
+      "AP": "R$19,90",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$25,90"
+     },
+     "skus": [
+      "02645",
+      "02658",
+      "19972"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Vinho Classic Salton\nVários tipos\nGarrafa com 750ml",
+     "campos": {
+      "AP": "R$14,90",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$19,90"
+     },
+     "skus": [
+      "15899",
+      "29574",
+      "65788"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Vinho Chileno G7 Varietal\nVários tipos\nGarrafa com 750ml",
+     "campos": {
+      "AP": "R$12,90",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$19,90"
+     },
+     "skus": [
+      "55612",
+      "55613",
+      "55614"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Vinho Chileno Concha Y Toro\nVários tipos\nGarrafa com 750ml",
+     "campos": {
+      "AP": "R$16,90",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$19,90"
+     },
+     "skus": [
+      "07555",
+      "07556",
+      "26100"
+     ]
+    },
+    {
+     "numero": 6,
+     "descricao": "Vinho Marcus James\nVários tipos\nGarrafa com 750ml",
+     "campos": {
+      "AP": "R$14,90",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$18,90"
+     },
+     "skus": [
+      "10637",
+      "10638",
+      "49688"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Vinho Casa Rodrigues\nTinto Suave\nGarrafa com 1L",
+     "campos": {
+      "AP": "R$14,90",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$16,90"
+     },
+     "skus": [
+      "03212"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Vinho Dom Bosco\nVários tipos\nGarrafa com 750ml",
+     "campos": {
+      "AP": "R$9,90",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$13,90"
+     },
+     "skus": [
+      "09342",
+      "26117",
+      "26119"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Energético sem Açúcar Baly\nVários sabores\nLata com 473ml",
+     "campos": {
+      "AP": "R$5,99",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$6,49"
+     },
+     "skus": [
+      "11207",
+      "16190"
+     ]
+    },
+    {
+     "numero": 10,
+     "descricao": "Energético Baly\nVários sabores\nLata com 473ml",
+     "campos": {
+      "AP": "R$5,99",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$6,49"
+     },
+     "skus": [
+      "11949",
+      "17422"
+     ]
+    },
+    {
+     "numero": 11,
+     "descricao": "Xarope Ativ Plus\nGuaraná/ Guaraná com Açaí\nBombona com 5L",
+     "campos": {
+      "AP": "R$24,90",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$29,90"
+     },
+     "skus": [
+      "55610",
+      "57344"
+     ]
+    },
+    {
+     "numero": 12,
+     "descricao": "Suco Maguary\nSeleção Uva e Maçã\nPet com 950ml",
+     "campos": {
+      "P": "R$8,99"
+     },
+     "skus": [
+      "18506"
+     ]
+    },
+    {
+     "numero": 13,
+     "descricao": "Suco Néctar Maratá\nVários sabores\nTP com 1L",
+     "campos": {
+      "AP": "R$4,89",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$5,49"
+     },
+     "skus": [
+      "35525",
+      "35529",
+      "49695"
+     ]
+    },
+    {
+     "numero": 14,
+     "descricao": "Refresco Líquido Ativ Plus\nVários sabores\nCopo com 290ml",
+     "campos": {
+      "AP": "R$0,75",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$0,89"
+     },
+     "skus": [
+      "48063",
+      "48064",
+      "48065"
+     ]
+    },
+    {
+     "numero": 15,
+     "descricao": "Refresco em Pó Frisco\nVários sabores\nEnvelope com 18g",
+     "campos": {
+      "AP": "R$0,75",
+      "LIMITAPP": "Consulte o limite máximo\npor cliente no aplicativo.",
+      "P": "R$0,89"
+     },
+     "skus": [
+      "88656",
+      "88657",
+      "88666"
+     ]
+    }
+   ]
+  }
+ ]
+}
