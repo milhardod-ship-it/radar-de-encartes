@@ -46,10 +46,12 @@ export function Buscar() {
       }
     }
     if (!texto.trim()) {
-      // Sem texto: produtos comparáveis primeiro, depois os mais baratos.
+      // Sem texto: todos os produtos dos encartes. Os que dá para comparar vêm primeiro (maior economia em R$ antes),
+      // depois os outros, do mais barato ao mais caro.
+      const economia = new Map(lista.map((p) => [p.id, mercadosDistintos(p) > 1 ? (comparacaoEntreMercados(p)?.aMais ?? 0) : -1]));
       lista.sort(
         (a, b) =>
-          mercadosDistintos(b) - mercadosDistintos(a) ||
+          economia.get(b.id)! - economia.get(a.id)! ||
           (menorPrecoDoProduto(a, perfil) ?? 0) - (menorPrecoDoProduto(b, perfil) ?? 0),
       );
     }
@@ -57,7 +59,8 @@ export function Buscar() {
   }, [produtos, texto, categoria, perfil, soComparaveis, soHoje, hoje]);
   useEffect(() => setMostrar(POR_VEZ), [texto, categoria, soComparaveis, soHoje]);
 
-  const mostrarResultados = texto.trim() || categoria || soComparaveis || soHoje;
+  // A lista aparece sempre: sem filtro nenhum ("Todas"), são todos os produtos de todos os encartes.
+  const mostrarResultados = true;
 
   return (
     <>
@@ -93,7 +96,7 @@ export function Buscar() {
         ))}
       </div>
 
-      {!mostrarResultados && (
+      {!texto.trim() && !categoria && !soComparaveis && !soHoje && (
         <section className="secao">
           <h2>Experimente</h2>
           <div className="rolagem-h" style={{ flexWrap: 'wrap' }}>

@@ -174,9 +174,12 @@ export function Inicio() {
           {maioresDiferencas.map(({ p }) => (
             <LinhaProduto key={p.id} produto={p} />
           ))}
-          <button className="botao bloco" onClick={() => irPara('buscar', { comparar: true })}>
-            Ver os {comparaveis.length} produtos que dá para comparar
+          <button className="botao bloco" onClick={() => irPara('buscar')}>
+            Ver todos os {produtos.size.toLocaleString('pt-BR')} produtos dos encartes
           </button>
+          <p className="apoio" style={{ textAlign: 'center', marginTop: -4 }}>
+            Os {comparaveis.length} que estão em mais de um mercado aparecem primeiro.
+          </p>
         </section>
       )}
 
