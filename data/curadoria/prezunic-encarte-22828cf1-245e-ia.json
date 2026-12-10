@@ -45,7 +45,7 @@
    "preco": 16.99,
    "clube": 12.98,
    "condicao": "Limite por cliente de 10 Kg. Carne moída Friboi 500g",
-   "duvida": "Preço por kg ou por embalagem não está claro; carne moída é 500g"
+   "revisado": true
   },
   {
    "pagina": 1,
