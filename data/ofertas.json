@@ -40068,8 +40068,7 @@
     "exige": []
    }
   ],
-  "duvida": "Marca não aparece no nome do produto (embalagem parece Sadia).",
-  "revisado": false
+  "revisado": true
  },
  {
   "id": "dom-ia-377#2891",
@@ -100038,8 +100037,7 @@
     "exige": []
    }
   ],
-  "duvida": "Nome do tipo de café não legível",
-  "revisado": false
+  "revisado": true
  },
  {
   "id": "guanabara-ia-2026-12-08#5558",
@@ -100219,8 +100217,7 @@
     "condicao": "Leve 10% grátis"
    }
   ],
-  "duvida": "Nome e tamanho combinam dois produtos; preço único",
-  "revisado": false
+  "revisado": true
  },
  {
   "id": "guanabara-ia-2026-12-08#5566",
@@ -100243,8 +100240,7 @@
     "condicao": "Leve 10% grátis"
    }
   ],
-  "duvida": "Nome e tamanho combinam dois produtos; preço único",
-  "revisado": false
+  "revisado": true
  },
  {
   "id": "guanabara-ia-2026-12-08#5567",
@@ -100610,8 +100606,7 @@
     "condicao": "Leve+ Pague-"
    }
   ],
-  "duvida": "Condição da embalagem pouco legível",
-  "revisado": false,
+  "revisado": true,
   "imagem": "/fotos/guanabara-7703c873f789.webp"
  },
  {
@@ -100786,8 +100781,7 @@
     "exige": []
    }
   ],
-  "duvida": "Preço 20,97 parcialmente coberto pela imagem",
-  "revisado": false,
+  "revisado": true,
   "imagem": "/fotos/guanabara-7105a14170b3.webp"
  },
  {
@@ -100810,8 +100804,7 @@
     "exige": []
    }
   ],
-  "duvida": "Parboilizado e branco aparecem na mesma foto com um único preço",
-  "revisado": false,
+  "revisado": true,
   "imagem": "/fotos/guanabara-ce9658e7d7b0.webp"
  },
  {
@@ -100970,8 +100963,7 @@
     "condicao": "Ninho leve 380g grátis 10%, ou Molico Desnatado leve 280g pague 252g"
    }
   ],
-  "duvida": "Preço único para Ninho ou Molico; ambíguo",
-  "revisado": false
+  "revisado": true
  },
  {
   "id": "guanabara-ia-2026-12-08#5599",
@@ -100990,8 +100982,7 @@
     "exige": []
    }
   ],
-  "duvida": "Tamanho não aparece",
-  "revisado": false
+  "revisado": true
  },
  {
   "id": "guanabara-ia-2026-12-08#5600",
@@ -101010,8 +101001,7 @@
     "exige": []
    }
   ],
-  "duvida": "Tamanho não aparece",
-  "revisado": false
+  "revisado": true
  },
  {
   "id": "guanabara-ia-2026-12-08#5601",
@@ -101417,8 +101407,7 @@
     "exige": []
    }
   ],
-  "duvida": "Tamanho 900g lido no selo, título diz 900g",
-  "revisado": false
+  "revisado": true
  },
  {
   "id": "guanabara-ia-2026-12-08#5619",
@@ -103935,8 +103924,7 @@
     "condicao": "leve mais nesta embalagem, cada unidade sai por 2,99"
    }
   ],
-  "duvida": "Embalagem mostra 270g, nome diz 90g c/3 unid.",
-  "revisado": false
+  "revisado": true
  },
  {
   "id": "guanabara-ia-2026-12-08#5731",
@@ -104634,8 +104622,7 @@
     "exige": []
    }
   ],
-  "duvida": "Marca Natural Tea aparece só no nome do produto",
-  "revisado": false
+  "revisado": true
  },
  {
   "id": "guanabara-ia-2026-12-08#5762",
@@ -105936,8 +105923,7 @@
     "condicao": "Leve+ Pague-; nesta embalagem 500ml sai por 3,66"
    }
   ],
-  "duvida": "Condição Leve+ Pague- pouco legível",
-  "revisado": false,
+  "revisado": true,
   "imagem": "/fotos/guanabara-7703c873f789.webp"
  },
  {
@@ -105961,8 +105947,7 @@
     "condicao": "Leve mais e pague menos; grátis multiuso Uau lavanda; na compra de 2 ganhe 1"
    }
   ],
-  "duvida": "Condição pouco legível",
-  "revisado": false,
+  "revisado": true,
   "imagem": "/fotos/mundial-074279.webp"
  },
  {
@@ -150040,8 +150025,7 @@
     "condicao": "no Clube Prezunic"
    }
   ],
-  "duvida": "Preço por kg ou por embalagem não está claro; carne moída é 500g",
-  "revisado": false
+  "revisado": true
  },
  {
   "id": "prezunic-encarte-22828cf1-245e#6231",
@@ -150071,8 +150055,7 @@
     "condicao": "no Clube Prezunic"
    }
   ],
-  "duvida": "Preço por kg ou por embalagem não está claro; carne moída é 500g",
-  "revisado": false
+  "revisado": true
  },
  {
   "id": "prezunic-encarte-22828cf1-245e#6232",
