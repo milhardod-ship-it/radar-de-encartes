@@ -33,6 +33,22 @@ const encartes: Encarte[] = ler('data/encartes-manuais.json');
 for (const e of encartes) if (e.lojas.length) e.lojasIds = idsDasLojas(e.lojas, lojas, e.mercado);
 let seq = 0;
 
+/** Tira do nome as OUTRAS marcas da mesma oferta (e o "ou"/vírgula/barra que as ligava). */
+function nomeSoDaMarca(nome: string, marca: string, marcas: string[]): string {
+  let n = nome;
+  for (const outra of marcas) {
+    if (!outra || outra === marca) continue;
+    // A outra marca e o tamanho que vem logo depois dela ("ou Huggies 75g").
+    const m = `${outra.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?:\\s+\\d+(?:[.,]\\d+)?\\s*(?:kg|g|ml|l)\\b)?`;
+    n = n
+      .replace(new RegExp(`\\s*(?:\\bou\\b|,|/|\\+)\\s*${m}(?![\\p{L}])`, 'iu'), '')
+      .replace(new RegExp(`(?<![\\p{L}])${m}\\s*(?:\\bou\\b|,|/|\\+)\\s*`, 'iu'), '')
+      .replace(new RegExp(`(?<![\\p{L}])${m}(?![\\p{L}])`, 'iu'), '');
+  }
+  n = n.replace(/\s+/g, ' ').replace(/^\s*(ou|,|\/)\s+/i, '').trim();
+  return n.length >= 3 ? n : nome;
+}
+
 /** Cria uma oferta por marca (ofertas "Marca A, B ou C" valem para cada uma). */
 function adicionar(base: {
   mercado: MercadoId;
@@ -53,14 +69,17 @@ function adicionar(base: {
   const { tamanho, porKg } = extrairTamanho(base.textoTamanho);
   const marcas = base.marcas.length ? base.marcas : [''];
   for (const marca of marcas) {
+    // "Pepsi ou Guaraná Antarctica Trad. ou Zero": cada marca vira uma oferta, com o nome só dela
+    // ("Pepsi Trad. ou Zero" / "Guaraná Antarctica Trad. ou Zero"), senão aparecem dois cartões iguais (dono, 10/12).
+    const nome = marcas.length > 1 ? nomeSoDaMarca(base.nome, marca, marcas) : base.nome;
     const produto =
-      base.produto && marcas.length === 1 ? base.produto : idProduto(base.nome, marca, tamanho, porKg);
+      base.produto && marcas.length === 1 ? base.produto : idProduto(nome, marca, tamanho, porKg);
     ofertas.push({
       id: `${base.encarte}#${++seq}`,
       mercado: base.mercado,
       encarte: base.encarte,
       produto,
-      nome: base.nome,
+      nome,
       marca,
       original: base.original,
       categoria: categorizar(`${base.nome} ${base.original}`),

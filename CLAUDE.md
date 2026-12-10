@@ -140,6 +140,12 @@ Carro-chefe: **lista de compras** (total por mercado, melhor mercado, quando val
 - `tests/consistencia.test.ts` roda com os dados reais em todos os dias com encarte: linha = tela do produto, todo
   preço das vitrines aparece na tela do produto, sem erros de auditoria. Se falhar, o build não vai ao ar.
 
+## Busca (10/12, dono)
+- Sem texto, a Busca mostra TODOS os produtos: primeiro os que têm preço de app/clube, depois por corredor (ordem de
+  `CATEGORIAS`), e dentro de cada grupo por marca (sem marca no fim) e nome, com título por grupo. Filtros "Só hoje" e
+  "Dá para comparar" (este ordenado pela maior economia em R$). 60 por vez + "Mostrar mais".
+- Oferta com várias marcas ("Pepsi ou Guaraná Antarctica…"): cada marca vira oferta com o nome só dela (`nomeSoDaMarca`).
+
 ## Fotos dos produtos
 - 03/12: CATÁLOGO de fotos oficiais (`data/fotos-catalogo.json`, só cresce): ofertas do Mundial + lista de produtos do
   site do Guanabara (429 fotos). `src/core/fotos.ts` (`fotoDaOferta`): oferta sem foto pega a do MESMO produto (mesma

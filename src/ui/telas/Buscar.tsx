@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { buscar, menorPrecoDoProduto, mercadosDistintos } from '../../core/produtos';
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
+import { buscar, mercadosDistintos, type Produto } from '../../core/produtos';
 import { ehSoHoje } from '../../core/precos';
 import { CATEGORIAS, type Categoria } from '../../core/tipos';
 import { MAPA_ENCARTES } from '../../dados';
@@ -10,6 +10,15 @@ import { Icone } from '../Icone';
 const SUGESTOES = ['arroz', 'feijão', 'café', 'leite', 'frango', 'azeite', 'cerveja', 'sabão'];
 /** Quantos produtos aparecem de cada vez; "Mostrar mais" traz os próximos (nada fica escondido). */
 const POR_VEZ = 60;
+
+/** Grupo de um produto na lista sem texto: com app/clube primeiro, depois o corredor. */
+const temApp = (p: Produto) => p.ofertas.some((o) => o.precos.some((x) => x.exige.length > 0));
+function grupoDe(p: Produto): string {
+  return temApp(p) ? `Com app ou clube · ${p.categoria}` : p.categoria;
+}
+function ordemGrupo(p: Produto): number {
+  return (temApp(p) ? 0 : 100) + CATEGORIAS.indexOf(p.categoria);
+}
 
 export function Buscar() {
   const { produtos, perfil, categoriaBusca, focarBusca, textoBusca, compararBusca, soHojeBusca, hoje } = useApp();
@@ -46,13 +55,14 @@ export function Buscar() {
       }
     }
     if (!texto.trim()) {
-      // Sem texto: todos os produtos dos encartes. Os que dá para comparar vêm primeiro (maior economia em R$ antes),
-      // depois os outros, do mais barato ao mais caro.
-      const economia = new Map(lista.map((p) => [p.id, mercadosDistintos(p) > 1 ? (comparacaoEntreMercados(p)?.aMais ?? 0) : -1]));
+      // Sem texto (dono, 10/12): primeiro os que têm preço de app ou clube; depois por corredor (na ordem dos
+      // corredores) e, dentro de cada um, por marca e nome. A tela mostra um título a cada grupo.
       lista.sort(
         (a, b) =>
-          economia.get(b.id)! - economia.get(a.id)! ||
-          (menorPrecoDoProduto(a, perfil) ?? 0) - (menorPrecoDoProduto(b, perfil) ?? 0),
+          ordemGrupo(a) - ordemGrupo(b) ||
+          Number(!a.marca.trim()) - Number(!b.marca.trim()) || // sem marca no fim do grupo
+          a.marca.localeCompare(b.marca, 'pt-BR') ||
+          a.nome.localeCompare(b.nome, 'pt-BR'),
       );
     }
     return lista;
@@ -116,9 +126,15 @@ export function Buscar() {
               ? 'Nada encontrado nos encartes válidos hoje.'
               : `${resultados.length} produto${resultados.length > 1 ? 's' : ''}`}
           </p>
-          {resultados.slice(0, mostrar).map((p) => (
-            <LinhaProduto key={p.id} produto={p} />
-          ))}
+          {resultados.slice(0, mostrar).map((p, i, lista) => {
+            const comTitulo = !texto.trim() && !soComparaveis && (i === 0 || grupoDe(lista[i - 1]) !== grupoDe(p));
+            return (
+              <Fragment key={p.id}>
+                {comTitulo && <h2 className="titulo-secao" style={{ marginTop: i ? 10 : 0 }}>{grupoDe(p)}</h2>}
+                <LinhaProduto produto={p} />
+              </Fragment>
+            );
+          })}
           {resultados.length > mostrar && (
             <button className="botao bloco" onClick={() => setMostrar((n) => n + POR_VEZ)}>
               Mostrar mais ({resultados.length - mostrar} restantes)
