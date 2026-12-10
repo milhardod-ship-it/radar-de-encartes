@@ -40,7 +40,7 @@
    ],
    "tamanho": "500g",
    "preco": 23.8,
-   "duvida": "Nome do tipo de café não legível"
+   "revisado": true
   },
   {
    "pagina": 1,
@@ -107,7 +107,7 @@
    "tamanho": "380g",
    "preco": 15.98,
    "condicao": "Leve 10% grátis",
-   "duvida": "Nome e tamanho combinam dois produtos; preço único"
+   "revisado": true
   },
   {
    "pagina": 1,
@@ -247,7 +247,7 @@
    "tamanho": "750ml",
    "preco": 5.49,
    "condicao": "Leve+ Pague-",
-   "duvida": "Condição da embalagem pouco legível"
+   "revisado": true
   },
   {
    "pagina": 1,
@@ -312,7 +312,7 @@
    ],
    "tamanho": "2,4kg",
    "preco": 20.97,
-   "duvida": "Preço 20,97 parcialmente coberto pela imagem"
+   "revisado": true
   },
   {
    "pagina": 2,
@@ -323,7 +323,7 @@
    "tamanho": "5kg",
    "preco": 29.9,
    "condicao": "cada",
-   "duvida": "Parboilizado e branco aparecem na mesma foto com um único preço"
+   "revisado": true
   },
   {
    "pagina": 2,
@@ -385,7 +385,7 @@
    "tamanho": "380g",
    "preco": 15.98,
    "condicao": "Ninho leve 380g grátis 10%, ou Molico Desnatado leve 280g pague 252g",
-   "duvida": "Preço único para Ninho ou Molico; ambíguo"
+   "revisado": true
   },
   {
    "pagina": 2,
@@ -397,7 +397,7 @@
    "tamanho": "",
    "preco": 6.49,
    "condicao": "cada",
-   "duvida": "Tamanho não aparece"
+   "revisado": true
   },
   {
    "pagina": 2,
@@ -574,7 +574,7 @@
    ],
    "tamanho": "900g",
    "preco": 19.98,
-   "duvida": "Tamanho 900g lido no selo, título diz 900g"
+   "revisado": true
   },
   {
    "pagina": 2,
@@ -1562,7 +1562,7 @@
    "tamanho": "90g",
    "preco": 8.97,
    "condicao": "leve mais nesta embalagem, cada unidade sai por 2,99",
-   "duvida": "Embalagem mostra 270g, nome diz 90g c/3 unid."
+   "revisado": true
   },
   {
    "pagina": 6,
@@ -1844,7 +1844,7 @@
    "marcas": [],
    "tamanho": "1 Litro",
    "preco": 4.99,
-   "duvida": "Marca Natural Tea aparece só no nome do produto"
+   "revisado": true
   },
   {
    "pagina": 7,
@@ -2367,7 +2367,7 @@
    "tamanho": "750ml",
    "preco": 5.49,
    "condicao": "Leve+ Pague-; nesta embalagem 500ml sai por 3,66",
-   "duvida": "Condição Leve+ Pague- pouco legível"
+   "revisado": true
   },
   {
    "pagina": 8,
@@ -2378,7 +2378,7 @@
    "tamanho": "500ml",
    "preco": 10.98,
    "condicao": "Leve mais e pague menos; grátis multiuso Uau lavanda; na compra de 2 ganhe 1",
-   "duvida": "Condição pouco legível"
+   "revisado": true
   },
   {
    "pagina": 8,
