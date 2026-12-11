@@ -1,6 +1,6 @@
 {
  "fonte": "guanabara-site",
- "coletadoEm": "2026-12-10T10:23:23.280Z",
+ "coletadoEm": "2026-12-11T05:51:35.372Z",
  "inicio": "2026-12-08",
  "fim": "2026-12-11",
  "encarteDoSite": {
@@ -1459,13 +1459,6 @@
   },
   {
    "categoria": "Conservas",
-   "nome": "Creme de Leite Elegê 10% leve TP 200g",
-   "preco": "1,99",
-   "sufixo": "",
-   "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/creme_de_leite_elegee_200g_030725_copy.png"
-  },
-  {
-   "categoria": "Conservas",
    "nome": "Creme de Leite Glória UHT TP 200g",
    "preco": "3,49",
    "sufixo": "",
@@ -1740,7 +1733,7 @@
   {
    "categoria": "Limpeza",
    "nome": "Lava Roupas Líquido Tixan Ypê Maciez 3 Litros",
-   "preco": "26,90",
+   "preco": "25,98",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/sabaao_liquido_tixan_ypee_3_litros_111118_copy.png"
   },
@@ -1782,7 +1775,7 @@
   {
    "categoria": "Limpeza",
    "nome": "Limpador Veja Limpeza Pesada 500ml c/ 20% Desconto",
-   "preco": "10,98",
+   "preco": "11,98",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/veja_limpeza_pesada_original_20_desc._500ml_140620_copy.png"
   },
@@ -1838,7 +1831,7 @@
   {
    "categoria": "Limpeza",
    "nome": "Limpador Uau Cloro Ativo 500ml L3P2",
-   "preco": "10,98",
+   "preco": "11,98",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/kit-promo_uau_ingleza_lev_3_pag_2_1.png"
   },
@@ -1901,7 +1894,7 @@
   {
    "categoria": "Higiene pessoal",
    "nome": "Absorvente Always Básico Suave c/8 Unids",
-   "preco": "3,99",
+   "preco": "4,49",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/absorvente_always_suave_com_8_unids_copy.png"
   },
@@ -1915,7 +1908,7 @@
   {
    "categoria": "Higiene pessoal",
    "nome": "Absorvente Intimus Gel Noturno c/8 unids.",
-   "preco": "5,98",
+   "preco": "6,98",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/absorvente_intimus_noturno_8_unids_copy.png"
   },
@@ -1929,14 +1922,14 @@
   {
    "categoria": "Higiene pessoal",
    "nome": "Água Micelar Nivea 200ml",
-   "preco": "21,99",
+   "preco": "25,98",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/agua_micelar_nivea_200ml_220822_copy.png"
   },
   {
    "categoria": "Higiene pessoal",
    "nome": "Base BB Cream L'Oréal Paris 30ml",
-   "preco": "34,90",
+   "preco": "35,90",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/bb_cream_loreal_30ml_160820_copy.png"
   },
@@ -1950,14 +1943,14 @@
   {
    "categoria": "Higiene pessoal",
    "nome": "Condicionador Pantene 175ml",
-   "preco": "14,99",
+   "preco": "15,99",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/condicionador_pantene_175_ml_copy.png"
   },
   {
    "categoria": "Higiene pessoal",
    "nome": "Condicionador Pantene 3 Minutos 170ml",
-   "preco": "21,99",
+   "preco": "23,99",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/condicionador_pantene_3_minutos_170ml_copy.png"
   },
@@ -1978,7 +1971,7 @@
   {
    "categoria": "Higiene pessoal",
    "nome": "Cicatri Renove Elseve 50ml",
-   "preco": "16,98",
+   "preco": "21,99",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/cicatri_renov_elseve_50ml_130817_copy.png"
   },
@@ -1992,7 +1985,7 @@
   {
    "categoria": "Higiene pessoal",
    "nome": "Máscara de Tratamento OX 300g",
-   "preco": "18,99",
+   "preco": "21,90",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/mascara_ox_300g_copy.png"
   },
@@ -2076,7 +2069,7 @@
   {
    "categoria": "Higiene pessoal",
    "nome": "Desodorante Leite de Rosas 170ml",
-   "preco": "5,98",
+   "preco": "6,98",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/leite_de_rosas_170ml_170814_copy.png"
   },
@@ -2132,7 +2125,7 @@
   {
    "categoria": "Higiene pessoal",
    "nome": "Kit Cadiveu Shampoo + Cond 250ml + Sérum 65ml",
-   "preco": "59,90",
+   "preco": "69,90",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/kit_shampoo_condicionador_cadiveu_250ml_copy.png"
   },
@@ -2195,7 +2188,7 @@
   {
    "categoria": "Higiene pessoal",
    "nome": "Kit Skala Shampoo 325ml + Condicionador 200ml",
-   "preco": "12,98",
+   "preco": "13,98",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/kit_skala_sh_325ml_e_cd_200ml_copy.png"
   },
@@ -2223,7 +2216,7 @@
   {
    "categoria": "Higiene pessoal",
    "nome": "Lenço Facial Nivea c/25 Unids.",
-   "preco": "26,09",
+   "preco": "26,98",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/lencoo_nivea_facial_c_25_unids_220822_copy.png"
   },
@@ -2398,7 +2391,7 @@
   {
    "categoria": "Higiene pessoal",
    "nome": "Gel Esfoliante Garnier 120g",
-   "preco": "31,98",
+   "preco": "32,98",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/garnier_antiacne_120g_copy.png"
   },
@@ -2496,7 +2489,7 @@
   {
    "categoria": "Higiene pessoal",
    "nome": "Sabonete Nívea Creme Care Box 90g",
-   "preco": "3,98",
+   "preco": "3,79",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/sabonete_creme_care_nivea_90g_080516_copy_0.png"
   },
@@ -2594,7 +2587,7 @@
   {
    "categoria": "Higiene pessoal",
    "nome": "Shampoo Tresemmé 400ml",
-   "preco": "22,98",
+   "preco": "23,99",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/shampoo_tresemme_400ml_281018_copy.png"
   },
@@ -2615,7 +2608,7 @@
   {
    "categoria": "Higiene pessoal",
    "nome": "Talco Barla 140g",
-   "preco": "6,99",
+   "preco": "7,99",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/talco_barla_140g_121014_copy_0.png"
   },
@@ -2758,6 +2751,20 @@
    "preco": "39,90",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/body_splash_barbours_200ml_copy.png"
+  },
+  {
+   "categoria": "Higiene pessoal",
+   "nome": "Creme Dental Oral B 3D White Pack leve 3 Pague 2 70g",
+   "preco": "16,99",
+   "sufixo": "",
+   "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/creme_dental_oral_b_3d_white_leve_3_pague_2_70g_210820_copy_0.png"
+  },
+  {
+   "categoria": "Higiene pessoal",
+   "nome": "Carga Gillette Mach 3 Regular c/2 Unids",
+   "preco": "25,98",
+   "sufixo": "",
+   "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/carga_gillette_mach3_carbono_2_unid_copy.png"
   },
   {
    "categoria": "Chocolates e bombons",

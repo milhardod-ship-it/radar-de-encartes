@@ -1,0 +1,135 @@
+{
+ "fonte": "prezunic-site",
+ "coletadoEm": "2026-12-11T05:52:53.742Z",
+ "encarte": {
+  "titulo": "Ofertas Fim de Semana",
+  "textoValidade": "Válidas de 11 a 12/12/2026",
+  "estado": "RJ",
+  "pdf": "https://prezunic.vtexassets.com/assets/vtex.file-manager-graphql/images/0754cff4-7862-4c5f-9a00-67c833a738a9___8a0bc3d36d45b8d16c3bded0b2fe3fa2.pdf",
+  "inicio": "2026-12-11",
+  "fim": "2026-12-12",
+  "lojas": []
+ },
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "CONTRAFILÉ OU CORAÇÃO DE ALCATRA MATURATTA",
+   "detalhe": "(peça) kg",
+   "preco": 59.98,
+   "precoDe": 69.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "CONTRAFILÉ TRADICIONAL OU FILÉ DE COSTELA BOVINO MATURATTA",
+   "detalhe": "(peça) kg",
+   "preco": 49.98,
+   "precoDe": 59.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "ACÉM, MÚSCULO OU PALETA BOVINA",
+   "detalhe": "(pedaço ou moído) kg",
+   "preco": 36.98,
+   "precoDe": 39.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "FILÉ OU FILEZINHO DE PEITO DE FRANGO SEARA",
+   "detalhe": "bdj/iqf/zip cong. 1kg",
+   "preco": 17.98,
+   "precoDe": 23.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "CHESTER PERDIGÃO",
+   "detalhe": "tradicional/azeite com ervas kg",
+   "preco": 26.98,
+   "precoDe": null,
+   "limite": "Limite por cliente de"
+  },
+  {
+   "pagina": 1,
+   "nome": "BATATA PRÉ-FRITA RAP NEWBRAZ",
+   "detalhe": "cong. 2kg",
+   "preco": 19.89,
+   "precoDe": 22.99,
+   "limite": "Limite por cliente de"
+  },
+  {
+   "pagina": 1,
+   "nome": "LINGUIÇA DE PERNIL PERDIGÃO",
+   "detalhe": "kg",
+   "preco": 14.99,
+   "precoDe": 19.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "AZEITE DE OLIVA GALLO OU ANDORINHA",
+   "detalhe": "(extravirgem) 500ml",
+   "preco": 28.99,
+   "precoDe": 33.99,
+   "limite": "Limite por cliente de"
+  },
+  {
+   "pagina": 1,
+   "nome": "ÓLEO DE SOJA LIZA OU SOYA",
+   "detalhe": "PET 900ml",
+   "preco": 7.99,
+   "precoDe": 8.69,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "CAFÉ EM PÓ PILÃO OU PIMPINELA GOLDEN",
+   "detalhe": "(tipos) 500g",
+   "preco": 24.99,
+   "precoDe": 32.98,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "REFRIGERANTE GUARANÁ ANTARCTICA",
+   "detalhe": "pet 3l",
+   "preco": 8.99,
+   "precoDe": 11.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "CERVEJA SPATEN",
+   "detalhe": "latão 473ml",
+   "preco": 4.49,
+   "precoDe": 5.89,
+   "limite": "Limite por cliente de 48 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "CERVEJA ANTARCTICA SUBZERO",
+   "detalhe": "latão 473ml",
+   "preco": 3.49,
+   "precoDe": 4.49,
+   "limite": "Limite por cliente de 48 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "LAVA-ROUPAS LÍQUIDO TIXAN YPÊ",
+   "detalhe": "10% grátis 3l",
+   "preco": 22.99,
+   "precoDe": 25.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "LAVA-ROUPAS EM PÓ OMO",
+   "detalhe": "(fragrâncias) 1,4kg",
+   "preco": 16.99,
+   "precoDe": 19.99,
+   "limite": "Limite por cliente de 10 UN."
+  }
+ ]
+}

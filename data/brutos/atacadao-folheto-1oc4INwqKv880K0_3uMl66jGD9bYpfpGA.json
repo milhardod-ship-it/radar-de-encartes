@@ -1,0 +1,106 @@
+{
+ "fonte": "atacadao-api",
+ "coletadoEm": "2026-12-11T05:52:52.624Z",
+ "folheto": {
+  "id": "1oc4INwqKv880K0_3uMl66jGD9bYpfpGA",
+  "nome": "Boa do Dia",
+  "inicio": "2026-12-11",
+  "fim": "2026-12-13",
+  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=1oc4INwqKv880K0_3uMl66jGD9bYpfpGA",
+  "lojas": [
+   {
+    "id": 207,
+    "nome": "Resende",
+    "bairro": "Jardim Aliança",
+    "cidade": "Resende",
+    "lat": -22.47413245,
+    "lon": -44.5078324
+   },
+   {
+    "id": 289,
+    "nome": "Volta Redonda Vila Rica",
+    "bairro": "Jardim Vila Rica",
+    "cidade": "Volta Redonda",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 815,
+    "nome": "Volta Redonda São Geraldo",
+    "bairro": "São Geraldo",
+    "cidade": "Volta Redonda",
+    "lat": null,
+    "lon": null
+   }
+  ]
+ },
+ "documento": "rj (rese vila sao - BOA DO DIA) 11 a 13 dez 26 A4 1P DIG OS.indd",
+ "paginas": [
+  {
+   "pagina": 1,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Refrigerante Coca-Cola\nOriginal/ Sem açúcar\nPet com 2,5L",
+     "campos": {
+      "D": "de:  R$ 12,49  por:",
+      "P": "R$11,59"
+     },
+     "skus": [
+      "03576",
+      "66455"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Refrigerante Sprite Fresh/Fanta\nLimão/ Laranja\nPet com 1,5L",
+     "campos": {
+      "D": "de:  R$ 6,59  por:",
+      "P": "R$5,79"
+     },
+     "skus": [
+      "06637",
+      "69242"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Isotônico Powerade\nVários sabores\nPet com 500ml",
+     "campos": {
+      "D": "de:  R$ 4,99  por:",
+      "P": "R$4,19"
+     },
+     "skus": [
+      "13270",
+      "37340"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Refrigerante Fanta\nVários sabores\nLata com 350ml",
+     "campos": {
+      "D": "de:  R$ 3,49  por:",
+      "P": "R$2,99"
+     },
+     "skus": [
+      "07703",
+      "34244",
+      "57475"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Chá Ice Tea Leão\nLimão/ Pêssego\nPet com 1,5L",
+     "campos": {
+      "D": "de:  R$ 8,59  por:",
+      "P": "R$7,69"
+     },
+     "skus": [
+      "48176",
+      "48178"
+     ]
+    }
+   ]
+  }
+ ]
+}

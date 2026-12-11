@@ -1,0 +1,294 @@
+{
+ "fonte": "atacadao-api",
+ "coletadoEm": "2026-12-11T05:52:51.796Z",
+ "folheto": {
+  "id": "1L6gGeZy7Gc7_w1clJHft_umzgnsNbRlx",
+  "nome": "Açougue / Padaria / Frios e Fatiados",
+  "inicio": "2026-12-11",
+  "fim": "2026-12-13",
+  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=1L6gGeZy7Gc7_w1clJHft_umzgnsNbRlx",
+  "lojas": [
+   {
+    "id": 679,
+    "nome": "Belford Roxo",
+    "bairro": "Centro",
+    "cidade": "Belford Roxo",
+    "lat": -22.77552679,
+    "lon": -43.39788906
+   },
+   {
+    "id": 102,
+    "nome": "Goytacazes Guarus",
+    "bairro": "Parque Guarus",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.71022,
+    "lon": -41.30951
+   },
+   {
+    "id": 174,
+    "nome": "Duque de Caxias",
+    "bairro": "Vila Actura",
+    "cidade": "Duque de Caxias",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 130,
+    "nome": "Macaé",
+    "bairro": "São José do Barreto",
+    "cidade": "Macaé",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 67,
+    "nome": "Nova Iguaçu Maria da Luz",
+    "bairro": "Maria da Luz",
+    "cidade": "Nova Iguaçu",
+    "lat": -22.75756013,
+    "lon": -43.43141051
+   },
+   {
+    "id": 291,
+    "nome": "Nova Iguaçu Comendador Soares",
+    "bairro": "Comendador Soares",
+    "cidade": "Nova Iguaçu",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 207,
+    "nome": "Resende",
+    "bairro": "Jardim Aliança",
+    "cidade": "Resende",
+    "lat": -22.47413245,
+    "lon": -44.5078324
+   },
+   {
+    "id": 247,
+    "nome": "Realengo",
+    "bairro": "Realengo",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.87611969,
+    "lon": -43.42760452
+   },
+   {
+    "id": 210,
+    "nome": "Jacarepaguá",
+    "bairro": "Jacarepaguá",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 65,
+    "nome": "Guadalupe",
+    "bairro": "Guadalupe",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.84202,
+    "lon": -43.37572
+   },
+   {
+    "id": 136,
+    "nome": "Santa Cruz",
+    "bairro": "Santa Cruz",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.89213,
+    "lon": -43.67765
+   },
+   {
+    "id": 699,
+    "nome": "Bangu",
+    "bairro": "Bangu",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.8765669,
+    "lon": -43.46765093
+   },
+   {
+    "id": 691,
+    "nome": "Pilares",
+    "bairro": "Cachambi",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 202,
+    "nome": "São Gonçalo",
+    "bairro": "Alcântara",
+    "cidade": "São Gonçalo",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 681,
+    "nome": "Manilha",
+    "bairro": "Neves",
+    "cidade": "São Gonçalo",
+    "lat": -22.85264227,
+    "lon": -43.10065268
+   },
+   {
+    "id": 157,
+    "nome": "Cabo Frio 24hrs",
+    "bairro": "Campo Redondo",
+    "cidade": "São Pedro da Aldeia",
+    "lat": null,
+    "lon": null
+   }
+  ]
+ },
+ "documento": "rj (PAF) 11 a 13 dez 26 A4 1P DIG.indd",
+ "paginas": [
+  {
+   "pagina": 1,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Carne Bovina Costela Ripa Reserva Resfriada\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 36,90  por:",
+      "P": "R$29,90"
+     },
+     "skus": [
+      "85396"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Fígado Bovino Reserva Resfriado\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 18,90  por:",
+      "P": "R$16,90"
+     },
+     "skus": [
+      "85320"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Carne Bovina Acém/Paleta/Ponta de Peito sem Osso Reserva Resfriada\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 47,90  por:",
+      "P": "R$45,90"
+     },
+     "skus": [
+      "85698",
+      "85708",
+      "85720"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Asa de Frango Resfriada\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 16,90  por:",
+      "P": "R$14,90"
+     },
+     "skus": [
+      "85351"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Carne Suína Fatiada Barriga Resfriada\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 19,90  por:",
+      "P": "R$16,90"
+     },
+     "skus": [
+      "85279"
+     ]
+    },
+    {
+     "numero": 6,
+     "descricao": "Presunto Cozido Aurora\nFatiado\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 31,90  por:",
+      "P": "R$28,90"
+     },
+     "skus": [
+      "85477"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Linguiça Calabresa Sadia\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 26,90  por:",
+      "P": "R$23,90"
+     },
+     "skus": [
+      "85684"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Queijo Mussarela Porto Alegre\nFatiado\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 54,90  por:",
+      "P": "R$48,90"
+     },
+     "skus": [
+      "91279"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Queijo Prato Porto Alegre\nFatiado\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 56,90  por:",
+      "P": "R$49,90"
+     },
+     "skus": [
+      "91284"
+     ]
+    },
+    {
+     "numero": 10,
+     "descricao": "Pão Francês Marquespan\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 16,90  por:",
+      "P": "R$14,90"
+     },
+     "skus": [
+      "06664"
+     ]
+    },
+    {
+     "numero": 11,
+     "descricao": "Pão Baguete Mini Marquespan\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 17,90  por:",
+      "P": "R$15,90"
+     },
+     "skus": [
+      "06327"
+     ]
+    },
+    {
+     "numero": 12,
+     "descricao": "Pão Baguete Marquespan\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 17,90  por:",
+      "P": "R$15,90"
+     },
+     "skus": [
+      "06332"
+     ]
+    },
+    {
+     "numero": 13,
+     "descricao": "Pão Doce Marquespan\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 17,90  por:",
+      "P": "R$15,90"
+     },
+     "skus": [
+      "06408"
+     ]
+    }
+   ]
+  }
+ ]
+}
