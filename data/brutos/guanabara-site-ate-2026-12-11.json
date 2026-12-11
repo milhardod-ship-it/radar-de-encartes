@@ -1,6 +1,6 @@
 {
  "fonte": "guanabara-site",
- "coletadoEm": "2026-12-11T05:51:35.372Z",
+ "coletadoEm": "2026-12-11T23:24:42.574Z",
  "inicio": "2026-12-08",
  "fim": "2026-12-11",
  "encarteDoSite": {
@@ -1036,13 +1036,6 @@
    "preco": "3,69",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/cerveja_spaten_lata_269ml_131222_copy_0.png"
-  },
-  {
-   "categoria": "Bebidas",
-   "nome": "Cerveja Stella Long Neck 330ml",
-   "preco": "4,99",
-   "sufixo": "",
-   "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/cerveja_stella_artois_330ml_050821_copy.png"
   },
   {
    "categoria": "Bebidas",
