@@ -1,12 +1,12 @@
 {
  "fonte": "atacadao-api",
- "coletadoEm": "2026-11-27T08:26:22.003Z",
+ "coletadoEm": "2026-12-12T14:46:32.519Z",
  "folheto": {
-  "id": "1jfWFiMwsB4UyqdNTE_DT4sbUuIPKkTPx",
-  "nome": "Black Friday",
-  "inicio": "2026-11-27",
-  "fim": "2026-11-27",
-  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=1jfWFiMwsB4UyqdNTE_DT4sbUuIPKkTPx",
+  "id": "15_Ld0xfxrr9DawUWyh645SmZJ6GF1HUJ",
+  "nome": "Boa do Dia",
+  "inicio": "2026-12-12",
+  "fim": "2026-12-13",
+  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=15_Ld0xfxrr9DawUWyh645SmZJ6GF1HUJ",
   "lojas": [
    {
     "id": 679,
@@ -129,6 +129,22 @@
     "lon": -43.23904053
    },
    {
+    "id": 210,
+    "nome": "Jacarepaguá",
+    "bairro": "Jacarepaguá",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 63,
+    "nome": "Automóvel Clube",
+    "bairro": "Vicente de Carvalho",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.85385092,
+    "lon": -43.3106037
+   },
+   {
     "id": 294,
     "nome": "Barra",
     "bairro": "Barra da Tijuca",
@@ -143,14 +159,6 @@
     "cidade": "Rio de Janeiro",
     "lat": -22.89213,
     "lon": -43.67765
-   },
-   {
-    "id": 63,
-    "nome": "Automóvel Clube",
-    "bairro": "Vicente de Carvalho",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.85385092,
-    "lon": -43.3106037
    },
    {
     "id": 65,
@@ -177,14 +185,6 @@
     "lon": null
    },
    {
-    "id": 699,
-    "nome": "Bangu",
-    "bairro": "Bangu",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.8765669,
-    "lon": -43.46765093
-   },
-   {
     "id": 691,
     "nome": "Pilares",
     "bairro": "Cachambi",
@@ -193,12 +193,12 @@
     "lon": null
    },
    {
-    "id": 210,
-    "nome": "Jacarepaguá",
-    "bairro": "Jacarepaguá",
+    "id": 699,
+    "nome": "Bangu",
+    "bairro": "Bangu",
     "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
+    "lat": -22.8765669,
+    "lon": -43.46765093
    },
    {
     "id": 202,
@@ -242,213 +242,56 @@
    }
   ]
  },
- "documento": "rj (BLACK FRIDAY) 27 nov 26 A3 1P DIG.indd",
+ "documento": "rj (BOA DO DIA) 12 e 13 dez 26 A4 1P DIG OS 2253-A.indd",
  "paginas": [
   {
    "pagina": 1,
    "itens": [
     {
      "numero": 1,
-     "descricao": "Filé de Peito de Frango Seara Congelado\nBandeja com 1kg",
+     "descricao": "Abacaxi\nUnidade",
      "campos": {
-      "P": "R$14,99"
+      "D": "de:  R$ 8,99  por:",
+      "PORCAPP": "16%",
+      "AP": "R$4,90",
+      "LIMITAPP": "Limite máximo de 2 unidade(s)\npor cliente no aplicativo.",
+      "P": "R$5,90"
      },
      "skus": [
-      "39632"
+      "01078"
      ]
     },
     {
      "numero": 2,
-     "descricao": "Carne Bovina Contra Filé Friboi Resfriada\nPreço por quilo na peça",
+     "descricao": "Carne Bovina Capa de Filé Porcionada Friboi Resfriada\nPreço por quilo na peça",
      "campos": {
-      "P": "R$46,99"
+      "D": "de:  R$ 44,90  por:",
+      "P": "R$38,99"
      },
      "skus": [
-      "37752"
+      "58623"
      ]
     },
     {
      "numero": 3,
-     "descricao": "Hambúrguer Faroeste Aurora Congelado\nMisto\nCaixeta com 36x56g",
-     "campos": {
-      "P": "R$32,50"
-     },
-     "skus": [
-      "44236"
-     ]
-    },
-    {
-     "numero": 4,
-     "descricao": "Batata Pré-Frita Uai Congelada\nPacote com 2kg",
-     "campos": {
-      "P": "R$15,99"
-     },
-     "skus": [
-      "71828"
-     ]
-    },
-    {
-     "numero": 5,
-     "descricao": "Açúcar Refinado Guarani\nPacote com 1kg",
-     "campos": {
-      "P": "R$2,95"
-     },
-     "skus": [
-      "47951"
-     ]
-    },
-    {
-     "numero": 6,
-     "descricao": "Óleo de Soja Vila Velha\nPet com 900ml",
-     "campos": {
-      "P": "R$6,95"
-     },
-     "skus": [
-      "16150"
-     ]
-    },
-    {
-     "numero": 7,
-     "descricao": "Feijão Preto Kicaldo\nTipo 1\nPacote com 1kg",
-     "campos": {
-      "P": "R$6,99"
-     },
-     "skus": [
-      "13733"
-     ]
-    },
-    {
-     "numero": 8,
-     "descricao": "Arroz Ouro Branco\nAgulhinha - Tipo 1\nPacote com 5kg",
-     "campos": {
-      "P": "R$17,99"
-     },
-     "skus": [
-      "69203"
-     ]
-    },
-    {
-     "numero": 9,
-     "descricao": "Café Melitta\nTradicional\nPouch com 500g",
-     "campos": {
-      "P": "R$21,90"
-     },
-     "skus": [
-      "49829"
-     ]
-    },
-    {
-     "numero": 10,
-     "descricao": "Margarina Claybom\nCom sal\nPote com 500g",
-     "campos": {
-      "P": "R$2,99"
-     },
-     "skus": [
-      "21187"
-     ]
-    },
-    {
-     "numero": 11,
-     "descricao": "Leite Condensado Italac\nSemidesnatado\nTP com 395g",
-     "campos": {
-      "P": "R$4,69"
-     },
-     "skus": [
-      "22337"
-     ]
-    },
-    {
-     "numero": 12,
      "descricao": "Maionese Hellmann’s\nPack com 2x500g",
      "campos": {
-      "P": "R$16,90"
+      "D": "de:  R$ 25,99  por:",
+      "P": "R$15,90"
      },
      "skus": [
       "68004"
      ]
     },
     {
-     "numero": 13,
-     "descricao": "Cerveja Heineken\nLong Neck com 250ml",
+     "numero": 4,
+     "descricao": "Cerveja Antarctica\nPilsen\nLata com 550ml",
      "campos": {
-      "P": "R$3,99"
+      "D": "de:  R$ 5,29  por:",
+      "P": "R$4,69"
      },
      "skus": [
-      "45482"
-     ]
-    },
-    {
-     "numero": 14,
-     "descricao": "Refrigerante Guaraná Antarctica\nPet com 1,5L",
-     "campos": {
-      "P": "R$4,59"
-     },
-     "skus": [
-      "28455"
-     ]
-    },
-    {
-     "numero": 15,
-     "descricao": "Whisky Johnnie Walker\nRed Label\nGarrafa com 1L",
-     "campos": {
-      "P": "R$79,90"
-     },
-     "skus": [
-      "03144"
-     ]
-    },
-    {
-     "numero": 16,
-     "descricao": "Ventilador de Mesa Mondial\n40cm 127v\nUnidade",
-     "campos": {
-      "P": "R$139,90"
-     },
-     "skus": [
-      "74313"
-     ]
-    },
-    {
-     "numero": 17,
-     "descricao": "Papel Higiênico Personal\nFolha Dupla 20m\nPacote com 12 rolos",
-     "campos": {
-      "P": "R$7,98"
-     },
-     "skus": [
-      "84685"
-     ]
-    },
-    {
-     "numero": 18,
-     "descricao": "Desodorante Aerossol Nivea\nVários tipos\nFrasco com 200ml",
-     "campos": {
-      "P": "R$9,90"
-     },
-     "skus": [
-      "08896",
-      "08897",
-      "66240"
-     ]
-    },
-    {
-     "numero": 19,
-     "descricao": "Amaciante para Roupas Urca\nBrisa\nBombona com 5L",
-     "campos": {
-      "P": "R$10,99"
-     },
-     "skus": [
-      "27437"
-     ]
-    },
-    {
-     "numero": 20,
-     "descricao": "Fralda Descartável Babysec Ultra\nVários tamanhos\nPacote",
-     "campos": {
-      "P": "R$39,98"
-     },
-     "skus": [
-      "05160",
-      "05161",
-      "06001"
+      "94762"
      ]
     }
    ]
