@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-12",
+ "geradoEm": "2026-12-13",
  "erros": [],
  "alertas": [
   {
@@ -8,7 +8,7 @@
    "produto": "lombo-suino__sadia__1000g",
    "ofertas": [
     "dom-ia-392#2961",
-    "mundial-site-2026-12-12#119"
+    "mundial-site-2026-12-13#119"
    ],
    "detalhe": "Lombo de Suíno Temperado Sadia: R$ 21,98 (dom) × R$ 52,60 (mundial)"
   },
@@ -18,7 +18,7 @@
    "produto": "lombo-suino__aurora__1000g",
    "ofertas": [
     "assai-ia-38480#1873",
-    "mundial-site-2026-12-12#174"
+    "mundial-site-2026-12-13#174"
    ],
    "detalhe": "Lombo Suíno Temperado Aurora: R$ 18,90 (assai) × R$ 39,00 (mundial)"
   },
@@ -28,7 +28,7 @@
    "produto": "mortadela-defumada__sadia__1000g",
    "ofertas": [
     "assai-ia-38481#2016",
-    "mundial-site-2026-12-12#299"
+    "mundial-site-2026-12-13#299"
    ],
    "detalhe": "Mortadela Defumada Sadia: R$ 12,90 (assai) × R$ 21,50 (mundial)"
   },
@@ -38,7 +38,7 @@
    "produto": "iogurte-liquido__itambe__1150g",
    "ofertas": [
     "dom-ia-364#2330",
-    "mundial-site-2026-12-12#327"
+    "mundial-site-2026-12-13#327"
    ],
    "detalhe": "Iogurte Líquido Itambé: R$ 10,99 (dom) × R$ 19,98 (mundial)"
   },
@@ -48,7 +48,7 @@
    "produto": "pao-integral__wickbold__450g",
    "ofertas": [
     "dom-ia-401#3323",
-    "mundial-site-2026-12-12#353"
+    "mundial-site-2026-12-13#353"
    ],
    "detalhe": "Pão Integral Wickbold: R$ 8,48 (dom) × R$ 16,98 (mundial)"
   },
@@ -58,7 +58,7 @@
    "produto": "waffle__waaw__210g",
    "ofertas": [
     "guanabara-ia-2026-11-26#3883",
-    "mundial-site-2026-12-12#425"
+    "mundial-site-2026-12-13#425"
    ],
    "detalhe": "Waffle Tipo Americano !waaw!: R$ 7,90 (guanabara) × R$ 12,90 (mundial)"
   },
@@ -67,7 +67,7 @@
    "regra": "diferenca-suspeita",
    "produto": "limpador-cloro-ativo__uau__500ml",
    "ofertas": [
-    "mundial-site-2026-12-12#489",
+    "mundial-site-2026-12-13#489",
     "guanabara-ia-2026-11-26#4008"
    ],
    "detalhe": "Limpador Cloro Ativo Uau: R$ 5,99 (mundial) × R$ 9,98 (guanabara)"
@@ -77,7 +77,7 @@
    "regra": "diferenca-suspeita",
    "produto": "feijao-fradinho__urbano__500g",
    "ofertas": [
-    "mundial-site-2026-12-12#533",
+    "mundial-site-2026-12-13#533",
     "prezunic-encarte-15e34151-15fe#1226"
    ],
    "detalhe": "Feijão Fradinho Urbano: R$ 4,18 (mundial) × R$ 6,99 (prezunic)"

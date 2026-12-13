@@ -2438,22 +2438,22 @@
   "fonte": "PDF do encarte do site do Guanabara, lido por IA (claude-sonnet-5-5) em 2026-12-08"
  },
  {
-  "id": "mundial-site-2026-12-12",
+  "id": "mundial-site-2026-12-13",
   "mercado": "mundial",
   "titulo": "Lâmina SADIA - Ofertas até 20/12 ou enquanto durarem os estoques + Lâmina de Bebidas - Ofertas 03.12 a 17.12.2026 + Ofertas 03.12 a 17.12.2026",
   "inicio": "2026-12-03",
   "fim": "2026-12-17",
   "lojas": [],
-  "fonte": "site do Mundial (robô, 2026-12-12)"
+  "fonte": "site do Mundial (robô, 2026-12-13)"
  },
  {
-  "id": "mundial-site-2026-12-12-imperdivel",
+  "id": "mundial-site-2026-12-13-imperdivel",
   "mercado": "mundial",
   "titulo": "Imperdível (oferta relâmpago)",
-  "inicio": "2026-12-12",
+  "inicio": "2026-12-13",
   "fim": "2026-12-13",
   "lojas": [],
-  "fonte": "seção \"Imperdível\" do site do Mundial (robô, 2026-12-12)"
+  "fonte": "seção \"Imperdível\" do site do Mundial (robô, 2026-12-13)"
  },
  {
   "id": "prezunic-encarte-1c755b7b-582a",
