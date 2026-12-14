@@ -1,12 +1,12 @@
 {
  "fonte": "atacadao-api",
- "coletadoEm": "2026-11-28T02:41:36.960Z",
+ "coletadoEm": "2026-12-14T14:00:21.206Z",
  "folheto": {
-  "id": "1vprJ33RIBY-RtqCQpsuaV9s9v9asuV_T",
-  "nome": "Boa do Dia",
-  "inicio": "2026-11-28",
-  "fim": "2026-11-29",
-  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=1vprJ33RIBY-RtqCQpsuaV9s9v9asuV_T",
+  "id": "1VJTBQvQg--QalzVaq2tx-jC_DEMi6jKX",
+  "nome": "Super Ofertas",
+  "inicio": "2026-12-14",
+  "fim": "2026-12-20",
+  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=1VJTBQvQg--QalzVaq2tx-jC_DEMi6jKX",
   "lojas": [
    {
     "id": 679,
@@ -137,12 +137,12 @@
     "lon": null
    },
    {
-    "id": 275,
-    "nome": "Bonsucesso",
-    "bairro": "Bonsucesso",
+    "id": 65,
+    "nome": "Guadalupe",
+    "bairro": "Guadalupe",
     "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
+    "lat": -22.84202,
+    "lon": -43.37572
    },
    {
     "id": 63,
@@ -151,22 +151,6 @@
     "cidade": "Rio de Janeiro",
     "lat": -22.85385092,
     "lon": -43.3106037
-   },
-   {
-    "id": 278,
-    "nome": "Mendanha",
-    "bairro": "Campo Grande",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
-   },
-   {
-    "id": 65,
-    "nome": "Guadalupe",
-    "bairro": "Guadalupe",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.84202,
-    "lon": -43.37572
    },
    {
     "id": 136,
@@ -185,9 +169,17 @@
     "lon": -43.36344795
    },
    {
-    "id": 691,
-    "nome": "Pilares",
-    "bairro": "Cachambi",
+    "id": 275,
+    "nome": "Bonsucesso",
+    "bairro": "Bonsucesso",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 278,
+    "nome": "Mendanha",
+    "bairro": "Campo Grande",
     "cidade": "Rio de Janeiro",
     "lat": null,
     "lon": null
@@ -199,6 +191,14 @@
     "cidade": "Rio de Janeiro",
     "lat": -22.8765669,
     "lon": -43.46765093
+   },
+   {
+    "id": 691,
+    "nome": "Pilares",
+    "bairro": "Cachambi",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
    },
    {
     "id": 202,
@@ -242,59 +242,6 @@
    }
   ]
  },
- "documento": "rj (BOA DO DIA) 28 e 29 nov 26 A4 1P DIG.indd",
- "paginas": [
-  {
-   "pagina": 1,
-   "itens": [
-    {
-     "numero": 1,
-     "descricao": "Cenoura\nQuilo",
-     "campos": {
-      "D": "de:  R$ 7,99  por:",
-      "PORCAPP": "20%",
-      "AP": "R$3,99",
-      "LIMITAPP": "Limite máximo de 5 kg\npor cliente no aplicativo.",
-      "P": "R$4,99"
-     },
-     "skus": [
-      "01920"
-     ]
-    },
-    {
-     "numero": 2,
-     "descricao": "Carne Bovina Contra Filé Friboi Resfriada\nPreço por quilo na peça",
-     "campos": {
-      "D": "de:  R$ 54,90  por:",
-      "P": "R$47,90"
-     },
-     "skus": [
-      "37752"
-     ]
-    },
-    {
-     "numero": 3,
-     "descricao": "Café Melitta\nTradicional\nPouch com 500g",
-     "campos": {
-      "P": "R$25,80",
-      "D": "de:  R$ 26,90  por:"
-     },
-     "skus": [
-      "49829"
-     ]
-    },
-    {
-     "numero": 4,
-     "descricao": "Cerveja Brahma\nChopp\nLatão com 550ml",
-     "campos": {
-      "D": "de:  R$ 5,49  por:",
-      "P": "R$4,69"
-     },
-     "skus": [
-      "43410"
-     ]
-    }
-   ]
-  }
- ]
+ "documento": "",
+ "paginas": []
 }

@@ -1,0 +1,1319 @@
+{
+ "fonte": "prezunic-site",
+ "coletadoEm": "2026-12-14T14:00:28.890Z",
+ "encarte": {
+  "titulo": "Especial Natal Prezunic",
+  "textoValidade": "Válidas de 14 a 27/12/2026",
+  "estado": "RJ",
+  "pdf": "https://prezunic.vtexassets.com/assets/vtex.file-manager-graphql/images/0869f73e-14de-4c55-972e-37039cfc3b2a___3d0a898228ebb30bbae3ed39f767c633.pdf",
+  "inicio": "2026-12-14",
+  "fim": "2026-12-27",
+  "lojas": []
+ },
+ "itens": [
+  {
+   "pagina": 5,
+   "nome": "TORTA CHEESECAKE DE FRUTAS VERMELHAS",
+   "detalhe": "kg",
+   "preco": 64.9,
+   "precoDe": 79.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "TORTA COOKIE DE LIMÃO",
+   "detalhe": "kg",
+   "preco": 62.9,
+   "precoDe": 79.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "TORTA DE CHOCOLATE MEIO AMARGO",
+   "detalhe": "kg",
+   "preco": 79.9,
+   "precoDe": 84.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "TORTA ARTESANAL DE COCO",
+   "detalhe": "kg",
+   "preco": 64.9,
+   "precoDe": 79.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "TORTA LEITINHO MORANGO",
+   "detalhe": "kg",
+   "preco": 64.9,
+   "precoDe": 79.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "TORTA DE MORANGO COM AVELÂ",
+   "detalhe": "kg",
+   "preco": 64.9,
+   "precoDe": 79.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "PUDIM DE LEITE",
+   "detalhe": "kg",
+   "preco": 36.9,
+   "precoDe": 39.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "PANETONE GOTAS DE CHOCOLATE ESPECIAIS PREZUNIC",
+   "detalhe": "400g",
+   "preco": 12.99,
+   "precoDe": 14.99,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "PANETONE TRUFADO COM AVELÃ",
+   "detalhe": "600g",
+   "preco": 39.9,
+   "precoDe": 45.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "QUINDÃO",
+   "detalhe": "kg",
+   "preco": 34.9,
+   "precoDe": 36.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "PANETONE DE FRUTAS PREZUNIC",
+   "detalhe": "400g",
+   "preco": 12.99,
+   "precoDe": 14.99,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "TORTA DE MORANGO COM CHANTILLY",
+   "detalhe": "kg",
+   "preco": 64.9,
+   "precoDe": 79.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "TORTA DE KITKAT",
+   "detalhe": "kg",
+   "preco": 79.9,
+   "precoDe": 84.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "TARTELETE DE FRUTAS",
+   "detalhe": "kg",
+   "preco": 62.9,
+   "precoDe": 76.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "TROPICAL DE MORANGO",
+   "detalhe": "kg",
+   "preco": 45.9,
+   "precoDe": 49.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "PANETONE TRUFADO DE PAÇOCA",
+   "detalhe": "600g",
+   "preco": 39.9,
+   "precoDe": 45.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "TORTA CREME DE AVELÃ COM COOKIE",
+   "detalhe": "kg",
+   "preco": 64.9,
+   "precoDe": 79.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "TARTELETE MORANGO",
+   "detalhe": "kg",
+   "preco": 62.9,
+   "precoDe": 76.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "PANETONE SALGADO CALABRESA COM QUEIJO",
+   "detalhe": "350g",
+   "preco": 21.99,
+   "precoDe": 28.99,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "TORTA GOURMET DE BRIGADEIRO",
+   "detalhe": "kg",
+   "preco": 64.9,
+   "precoDe": 79.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "PANETONE TRUFADO DE KITKAT",
+   "detalhe": "600g",
+   "preco": 39.9,
+   "precoDe": 45.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "TORTA DOCE DE LEITE COM AMENDOIM",
+   "detalhe": "kg",
+   "preco": 64.9,
+   "precoDe": 79.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "PANETONE TRUFADO COM DOCE LEITE",
+   "detalhe": "600g",
+   "preco": 39.9,
+   "precoDe": 45.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "RABANADA ASSADA",
+   "detalhe": "kg",
+   "preco": 29.99,
+   "precoDe": 38.99,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "AZEITE DE OLIVA FILIPPO BERIO, RAFAEL SALGADO, CUISINE&CO OU O-LIVE",
+   "detalhe": "(extravirgem) 500ml/450ml",
+   "preco": 26.99,
+   "precoDe": 29.99,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "MASSA DE LASANHA ADRIA",
+   "detalhe": "500g",
+   "preco": 9.99,
+   "precoDe": 11.99,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "FEIJÃO FRADINHO COMBRASIL OU CHINEZIHO",
+   "detalhe": "t1 500g",
+   "preco": 4.99,
+   "precoDe": 5.99,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "BATATA-PALHA ELMA CHIPS",
+   "detalhe": "tradicional/extraﬁna 180g/190g",
+   "preco": 15.99,
+   "precoDe": 18.99,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "LENTILHA CHINEZINHO",
+   "detalhe": "400g",
+   "preco": 7.99,
+   "precoDe": 9.59,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "MACARRÃO DE SÊMOLA GALO",
+   "detalhe": "(tipos) 1kg",
+   "preco": 6.49,
+   "precoDe": 8.69,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "FAROFA MANDIOCA BOM GOSTO",
+   "detalhe": "(sabores) 300g",
+   "preco": 7.69,
+   "precoDe": 9.99,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "ERVILHA OU MILHO VERDE PREDILECTA",
+   "detalhe": "170g",
+   "preco": 2.99,
+   "precoDe": 4.49,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "PALMITO PUPUNHA ROYAL PALMS",
+   "detalhe": "300g",
+   "preco": 24.99,
+   "precoDe": 29.99,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "FARINHA DE MANDIOCA GRANFINO",
+   "detalhe": "(tipos) 1kg",
+   "preco": 6.99,
+   "precoDe": 8.99,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "LEITE DE COCO OU COCO RALADO SOCOCO",
+   "detalhe": "200ml/100g",
+   "preco": 7.99,
+   "precoDe": 9.99,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "ACHOCOLATADO EM PÓ NESCAU",
+   "detalhe": "350g",
+   "preco": 12.99,
+   "precoDe": 16.99,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "LEITE CONDENSADO PIRACANJUBA",
+   "detalhe": "tp semidesnatado 395g",
+   "preco": 6.79,
+   "precoDe": 7.69,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "CREME DE LEITE NESTLÉ",
+   "detalhe": "tp grátis 10% 200g",
+   "preco": 3.89,
+   "precoDe": 4.99,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "GELEIA QUEENSBERRY",
+   "detalhe": "(sabores) 320g",
+   "preco": 25.99,
+   "precoDe": 34.49,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "CREME DE AVELÃ CUISINE&CO",
+   "detalhe": "(tipos) 350g",
+   "preco": 24.99,
+   "precoDe": 29.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "PANETTONE CASA SUÍÇA",
+   "detalhe": "zero açúcar 400g",
+   "preco": 32.99,
+   "precoDe": 35.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "PANETTONE SANTA EDWIGES",
+   "detalhe": "(sabores) zero açúcar 400g",
+   "preco": 30.99,
+   "precoDe": 35.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "MINI PANETTONE SANTA EDWIGES",
+   "detalhe": "(tipos) 80g",
+   "preco": 7.49,
+   "precoDe": 8.49,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "PANETTONE SANTA EDWIGES",
+   "detalhe": "(sabores) caixa 400g",
+   "preco": 20.99,
+   "precoDe": 22.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "PANETTONE CUISINE&CO",
+   "detalhe": "(sabores) 400g",
+   "preco": 18.99,
+   "precoDe": 21.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "PANETTONE SANTA EDWIGES",
+   "detalhe": "(sabores) lata 400g",
+   "preco": 43.99,
+   "precoDe": 49.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "BISCOITO CHOCO BISCUIT BAUDUCCO",
+   "detalhe": "(sabores) 80g",
+   "preco": 6.99,
+   "precoDe": 8.59,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "BISCOITO CHAMPANHE BAUDUCCO",
+   "detalhe": "150g",
+   "preco": 12.99,
+   "precoDe": 14.49,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "BISCOITO MAIZENA PIRAQUÊ",
+   "detalhe": "175g",
+   "preco": 3.39,
+   "precoDe": 3.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "PANETTONE RECHEADO SANTA EDWIGES",
+   "detalhe": "(sabores) 500g",
+   "preco": 32.99,
+   "precoDe": 35.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "BOMBOM GAROTO SORTIDO",
+   "detalhe": "caixa 220g 10% gts",
+   "preco": 10.99,
+   "precoDe": 17.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "BISCOITO MINI BUTTER COOKIES SANTA EDWIGES",
+   "detalhe": "lata 150g",
+   "preco": 18.99,
+   "precoDe": 21.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "PANETTONE CASA SUÍÇA",
+   "detalhe": "(sabores) 400g",
+   "preco": 23.99,
+   "precoDe": 25.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "KIT NATALINO MAGIC TREE SANTA EDWIGES",
+   "detalhe": "1,08Kg",
+   "preco": 87.99,
+   "precoDe": 92.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "PANETTONE RECHEADO BACIO DI LATTE",
+   "detalhe": "caixa 700g",
+   "preco": 112.99,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "BISCOITO COOKIES LAÇO SANTA EDWIGES",
+   "detalhe": "lata 150g",
+   "preco": 29.99,
+   "precoDe": 32.99,
+   "limite": null
+  },
+  {
+   "pagina": 9,
+   "nome": "AMEIXA SECA CUISINE&CO",
+   "detalhe": "s/caroço 200g",
+   "preco": 12.99,
+   "precoDe": 13.99,
+   "limite": null
+  },
+  {
+   "pagina": 9,
+   "nome": "UVA-PASSAS BRANCA CUISINE&CO",
+   "detalhe": "125g",
+   "preco": 12.99,
+   "precoDe": 13.99,
+   "limite": null
+  },
+  {
+   "pagina": 9,
+   "nome": "CASTANHA-DE-CAJU CUISINE&CO",
+   "detalhe": "salgada ou torrada 200g",
+   "preco": 25.99,
+   "precoDe": 26.99,
+   "limite": null
+  },
+  {
+   "pagina": 9,
+   "nome": "CASTANHA-DO-PARÁ CUISINE&CO",
+   "detalhe": "s/casca 200g",
+   "preco": 24.99,
+   "precoDe": 29.99,
+   "limite": null
+  },
+  {
+   "pagina": 9,
+   "nome": "NOZES",
+   "detalhe": "(granel) c/ casca kg",
+   "preco": 39.99,
+   "precoDe": 49.99,
+   "limite": null
+  },
+  {
+   "pagina": 9,
+   "nome": "AVELÃ CUISINE&CO",
+   "detalhe": "s/ casca 100g",
+   "preco": 24.99,
+   "precoDe": 25.99,
+   "limite": null
+  },
+  {
+   "pagina": 9,
+   "nome": "TÂMARA MEDJOUL",
+   "detalhe": "(granel) kg",
+   "preco": 69.99,
+   "precoDe": 72.99,
+   "limite": null
+  },
+  {
+   "pagina": 9,
+   "nome": "CASTANHA-DE-CAJU CARAMELIZADA CUISINE&CO",
+   "detalhe": "200g",
+   "preco": 23.99,
+   "precoDe": 24.99,
+   "limite": null
+  },
+  {
+   "pagina": 9,
+   "nome": "NOZES CUISINE&CO",
+   "detalhe": "s/ casca 200g",
+   "preco": 22.99,
+   "precoDe": 26.99,
+   "limite": null
+  },
+  {
+   "pagina": 9,
+   "nome": "DAMASCO SECO CUISINE&CO",
+   "detalhe": "200g",
+   "preco": 26.99,
+   "precoDe": 27.99,
+   "limite": null
+  },
+  {
+   "pagina": 9,
+   "nome": "UVAS-PASSAS PRETA CUISINE&CO",
+   "detalhe": "200g",
+   "preco": 7.99,
+   "precoDe": 9.99,
+   "limite": null
+  },
+  {
+   "pagina": 9,
+   "nome": "TÂMARA BARQUINHO MON CHOU",
+   "detalhe": "com caroço 200g",
+   "preco": 10.99,
+   "precoDe": 11.99,
+   "limite": null
+  },
+  {
+   "pagina": 10,
+   "nome": "PÃO DE QUEIJO PREZUNIC",
+   "detalhe": "tradicional 1kg",
+   "preco": 14.99,
+   "precoDe": 17.99,
+   "limite": null
+  },
+  {
+   "pagina": 10,
+   "nome": "BATATA PALHA CUISINE&CO",
+   "detalhe": "extra ﬁna ou tradicional 100g",
+   "preco": 5.99,
+   "precoDe": 6.99,
+   "limite": null
+  },
+  {
+   "pagina": 10,
+   "nome": "ARROZ BRANCO CUISINE&CO",
+   "detalhe": "5kg",
+   "preco": 21.99,
+   "precoDe": 24.99,
+   "limite": null
+  },
+  {
+   "pagina": 10,
+   "nome": "PÃO DE FORMA INTEGRAL PREZUNIC",
+   "detalhe": "450g",
+   "preco": 8.99,
+   "precoDe": 9.29,
+   "limite": null
+  },
+  {
+   "pagina": 10,
+   "nome": "FILÉ DE TILÁPIA CUISINE&CO",
+   "detalhe": "cong. 500g",
+   "preco": 32.98,
+   "precoDe": 39.99,
+   "limite": null
+  },
+  {
+   "pagina": 10,
+   "nome": "AÇÚCAR REFINADO CUISINE&CO",
+   "detalhe": "1kg",
+   "preco": 3.69,
+   "precoDe": 3.89,
+   "limite": null
+  },
+  {
+   "pagina": 10,
+   "nome": "REQUEIJÃO CREMOSO CUISINE&CO",
+   "detalhe": "tradicional/light 200g",
+   "preco": 6.99,
+   "precoDe": 8.99,
+   "limite": null
+  },
+  {
+   "pagina": 10,
+   "nome": "BISNAGUINHA OU PÃO DE FORMA PREZUNIC",
+   "detalhe": "tradicional 250g/450g",
+   "preco": 5.99,
+   "precoDe": 6.69,
+   "limite": null
+  },
+  {
+   "pagina": 10,
+   "nome": "FARINHA DE TRIGO CUISINE&CO",
+   "detalhe": "(tipos) s/ fermento 1kg",
+   "preco": 3.49,
+   "precoDe": 4.29,
+   "limite": null
+  },
+  {
+   "pagina": 10,
+   "nome": "SUCO DE UVA INTEGRAL PREZUNIC",
+   "detalhe": "PET 1,35l",
+   "preco": 14.99,
+   "precoDe": 19.99,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "PERU TEMPERADO PERDIGÃO",
+   "detalhe": "cong. kg",
+   "preco": 31.98,
+   "precoDe": 34.98,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "PERU SADIA",
+   "detalhe": "cong. temperado kg",
+   "preco": 33.98,
+   "precoDe": 36.98,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "AVE SUPREME TEMPERADA FÁCIL SADIA",
+   "detalhe": "temperado kg",
+   "preco": 30.48,
+   "precoDe": 33.98,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "AVE BRISCKER REZENDE",
+   "detalhe": "cong. kg",
+   "preco": 21.98,
+   "precoDe": 24.98,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "PEITO DE PERU SADIA",
+   "detalhe": "s/osso kg",
+   "preco": 64.98,
+   "precoDe": 71.48,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "PERNIL SUÍNO SADIA",
+   "detalhe": "cong. kg",
+   "preco": 17.98,
+   "precoDe": 19.98,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "AVE TEMPERADA GRAN AVE",
+   "detalhe": "kg",
+   "preco": 13.98,
+   "precoDe": 15.98,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "FRANGO MARAVILHA AURORA",
+   "detalhe": "kg",
+   "preco": 21.98,
+   "precoDe": 23.98,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "PEITO FIESTA SEARA",
+   "detalhe": "desossado kg",
+   "preco": 26.98,
+   "precoDe": 29.98,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "PERNIL SADIA",
+   "detalhe": "(meia peça) kg",
+   "preco": 20.98,
+   "precoDe": 23.98,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "PERU TEMPERADO SEARA",
+   "detalhe": "kg",
+   "preco": 27.98,
+   "precoDe": 29.98,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "AVE FIESTA TEMPERADA SEARA",
+   "detalhe": "cong. kg",
+   "preco": 24.98,
+   "precoDe": 28.98,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "AVE BLESSER AURORA",
+   "detalhe": "Trad / Caseiro/ Vinho Bco- kg",
+   "preco": 25.98,
+   "precoDe": 28.98,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "CHESTER DESOSSADO PERDIGÃO",
+   "detalhe": "kg",
+   "preco": 39.48,
+   "precoDe": 42.98,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "AVE SUPREME SADIA",
+   "detalhe": "temperada kg",
+   "preco": 27.98,
+   "precoDe": 30.98,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "LOMBO SUÍNO AURORA",
+   "detalhe": "cong. kg",
+   "preco": 24.99,
+   "precoDe": 28.99,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "CHESTER ASSA FÁCIL PERDIGÃO",
+   "detalhe": "kg",
+   "preco": 35.98,
+   "precoDe": 39.98,
+   "limite": null
+  },
+  {
+   "pagina": 11,
+   "nome": "AVE BLESSER PREPARO FÁCIL AURORA",
+   "detalhe": "kg",
+   "preco": 31.98,
+   "precoDe": 34.98,
+   "limite": null
+  },
+  {
+   "pagina": 13,
+   "nome": "TENDER SUÍNO BOLINHA PERDIGÃO",
+   "detalhe": "kg",
+   "preco": 59.98,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 13,
+   "nome": "LOMBO AURORA TEMPERADO",
+   "detalhe": "kg",
+   "preco": 39.98,
+   "precoDe": 45.99,
+   "limite": null
+  },
+  {
+   "pagina": 13,
+   "nome": "PERNIL AURORA TEMPERADO",
+   "detalhe": "s/osso kg",
+   "preco": 36.98,
+   "precoDe": 42.99,
+   "limite": null
+  },
+  {
+   "pagina": 13,
+   "nome": "BOLINHO DE BACALHAU RIBERALVES",
+   "detalhe": "cong. 300g",
+   "preco": 29.98,
+   "precoDe": 35.99,
+   "limite": null
+  },
+  {
+   "pagina": 13,
+   "nome": "FRANGO PERDIGÃO",
+   "detalhe": "cozido defumado kg",
+   "preco": 52.48,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 13,
+   "nome": "REQUEIJÃO CREMOSO CATUPIRY",
+   "detalhe": "400g",
+   "preco": 25.99,
+   "precoDe": 29.99,
+   "limite": null
+  },
+  {
+   "pagina": 13,
+   "nome": "PERNIL SUÍNO OU FILÉ MIGNON SUÍNO SULITA GOURMET",
+   "detalhe": "kg",
+   "preco": 29.98,
+   "precoDe": 36.99,
+   "limite": null
+  },
+  {
+   "pagina": 13,
+   "nome": "FIO DE OVOS DOCE & SABOR",
+   "detalhe": "100g",
+   "preco": 10.9,
+   "precoDe": 12.9,
+   "limite": null
+  },
+  {
+   "pagina": 13,
+   "nome": "NATA REGINA",
+   "detalhe": "300g",
+   "preco": 19.99,
+   "precoDe": 24.99,
+   "limite": null
+  },
+  {
+   "pagina": 13,
+   "nome": "TÁBUA DE FRIOS CERATTI",
+   "detalhe": "(tipos) 200g",
+   "preco": 56.9,
+   "precoDe": 59.9,
+   "limite": null
+  },
+  {
+   "pagina": 13,
+   "nome": "TENDER SUÍNO DEFUMADO CERATTI",
+   "detalhe": "s/osso kg",
+   "preco": 64.9,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 13,
+   "nome": "TENDER SUÍNO BOLINHA SEARA",
+   "detalhe": "kg",
+   "preco": 57.98,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 13,
+   "nome": "TENDER SUÍNO BOLINHA SADIA",
+   "detalhe": "s/osso kg",
+   "preco": 67.48,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 13,
+   "nome": "MASSA DE PASTEL MASSA LEVE",
+   "detalhe": "400g",
+   "preco": 5.99,
+   "precoDe": 7.99,
+   "limite": null
+  },
+  {
+   "pagina": 15,
+   "nome": "GELATO BACIO DI LATTE",
+   "detalhe": "(sabores) 490ml",
+   "preco": 49.9,
+   "precoDe": 54.9,
+   "limite": null
+  },
+  {
+   "pagina": 15,
+   "nome": "SORVETE TRADICIONAL NESTLÉ",
+   "detalhe": "(sabores) 1,5l",
+   "preco": 21.99,
+   "precoDe": 24.99,
+   "limite": null
+  },
+  {
+   "pagina": 15,
+   "nome": "SORVETE LACTA",
+   "detalhe": "(sabores) 1,5l",
+   "preco": 29.99,
+   "precoDe": 34.99,
+   "limite": null
+  },
+  {
+   "pagina": 15,
+   "nome": "SORVETE BLAST KIBON",
+   "detalhe": "(sabores) pote 800ml",
+   "preco": 32.99,
+   "precoDe": 38.99,
+   "limite": null
+  },
+  {
+   "pagina": 15,
+   "nome": "SORVETE LACTA",
+   "detalhe": "(sabores) 485g",
+   "preco": 29.99,
+   "precoDe": 34.99,
+   "limite": null
+  },
+  {
+   "pagina": 15,
+   "nome": "CREME DE LEITE VERDE CAMPO",
+   "detalhe": "500g",
+   "preco": 29.9,
+   "precoDe": 32.99,
+   "limite": null
+  },
+  {
+   "pagina": 15,
+   "nome": "SORVETE NAPOLITANO NESTLÉ",
+   "detalhe": "zero 450g",
+   "preco": 25.99,
+   "precoDe": 29.99,
+   "limite": null
+  },
+  {
+   "pagina": 15,
+   "nome": "SORVETE BOMBOMZIN GAROTO",
+   "detalhe": "(caixa) 82,5g",
+   "preco": 12.9,
+   "precoDe": 15.99,
+   "limite": null
+  },
+  {
+   "pagina": 15,
+   "nome": "MORANGO ORIGINAL FOOD",
+   "detalhe": "cong. 1.02kg",
+   "preco": 22.99,
+   "precoDe": 27.99,
+   "limite": null
+  },
+  {
+   "pagina": 15,
+   "nome": "SORVETE NESTLÉ",
+   "detalhe": "(sabores) 1,5l",
+   "preco": 29.99,
+   "precoDe": 37.99,
+   "limite": null
+  },
+  {
+   "pagina": 15,
+   "nome": "SORVETE CREMOSÍSSIMO KIBON",
+   "detalhe": "(sabores) 1,5l",
+   "preco": 21.9,
+   "precoDe": 29.99,
+   "limite": null
+  },
+  {
+   "pagina": 15,
+   "nome": "TORTA MISS DAISY SADIA",
+   "detalhe": "(sabores) 470g",
+   "preco": 32.99,
+   "precoDe": 37.99,
+   "limite": null
+  },
+  {
+   "pagina": 16,
+   "nome": "ESPUMANTE NACIONAL CASA PERINI",
+   "detalhe": "(tipos) 750ml",
+   "preco": 47.9,
+   "precoDe": 69.9,
+   "limite": null
+  },
+  {
+   "pagina": 16,
+   "nome": "ESPUMANTE NACIONAL AURORA MOSCATEL",
+   "detalhe": "(tipos) 750ml",
+   "preco": 29.9,
+   "precoDe": 42.9,
+   "limite": null
+  },
+  {
+   "pagina": 16,
+   "nome": "VINHO CHILENO RESERVA PEREZ CRUZ",
+   "detalhe": "cabernet sauvignon 750ml",
+   "preco": 67.9,
+   "precoDe": 84.9,
+   "limite": null
+  },
+  {
+   "pagina": 16,
+   "nome": "VINHO ARGENTINO VIÑA MAYOR BLEND",
+   "detalhe": "(tipos) 750ml",
+   "preco": 19.9,
+   "precoDe": 24.9,
+   "limite": null
+  },
+  {
+   "pagina": 16,
+   "nome": "VINHO URUGUAIO RESERVA HERMANOS TRAVERSA",
+   "detalhe": "(tipos) 750ml",
+   "preco": 47.9,
+   "precoDe": 59.9,
+   "limite": null
+  },
+  {
+   "pagina": 16,
+   "nome": "VINHO CHILENO CREMASCHI FURLOTTI",
+   "detalhe": "(tipos) 750ml",
+   "preco": 55.9,
+   "precoDe": 69.9,
+   "limite": null
+  },
+  {
+   "pagina": 16,
+   "nome": "ESPUMANTE CHILENO CASILLERO DEL DIABLO",
+   "detalhe": "zero álcool 750ml",
+   "preco": 49.9,
+   "precoDe": 69.9,
+   "limite": null
+  },
+  {
+   "pagina": 16,
+   "nome": "ESPUMANTE CHANDON",
+   "detalhe": "réserve brut 750ml",
+   "preco": 79.9,
+   "precoDe": 99.9,
+   "limite": null
+  },
+  {
+   "pagina": 16,
+   "nome": "VINHO PORTUGUÊS QUINTA DO CASAL MONTEIRO",
+   "detalhe": "(tipos) 750ml",
+   "preco": 39.9,
+   "precoDe": 49.9,
+   "limite": null
+  },
+  {
+   "pagina": 16,
+   "nome": "VINHO ARGENTINO CORDERO CON PIEL DE LOBO",
+   "detalhe": "(tipos) 750ml",
+   "preco": 47.9,
+   "precoDe": 59.9,
+   "limite": null
+  },
+  {
+   "pagina": 16,
+   "nome": "VINHO CHILENO DIABLO",
+   "detalhe": "(tipos) 750ml",
+   "preco": 59.9,
+   "precoDe": 79.9,
+   "limite": null
+  },
+  {
+   "pagina": 16,
+   "nome": "ESPUMANTE ROYAL FREIXENET",
+   "detalhe": "(tipos) 750ml",
+   "preco": 89.9,
+   "precoDe": 119.9,
+   "limite": null
+  },
+  {
+   "pagina": 16,
+   "nome": "WHISKY JAMESON",
+   "detalhe": "750ml",
+   "preco": 79.9,
+   "precoDe": 119.9,
+   "limite": null
+  },
+  {
+   "pagina": 17,
+   "nome": "SUCO DE UVA OU MAÇÃ INTEGRAL AURORA",
+   "detalhe": "(tipos) 1,5l",
+   "preco": 17.99,
+   "precoDe": 24.9,
+   "limite": null
+  },
+  {
+   "pagina": 17,
+   "nome": "CHÁ MATTE LEÃO",
+   "detalhe": "(sabores) 1,5l",
+   "preco": 7.89,
+   "precoDe": 8.99,
+   "limite": null
+  },
+  {
+   "pagina": 17,
+   "nome": "CERVEJA BRAHMA",
+   "detalhe": "zero álcool latão 473ml",
+   "preco": 3.99,
+   "precoDe": 4.99,
+   "limite": null
+  },
+  {
+   "pagina": 17,
+   "nome": "REFRIGERANTE GUARANÁ ANTARCTICA",
+   "detalhe": "pet 3l",
+   "preco": 8.99,
+   "precoDe": 10.99,
+   "limite": null
+  },
+  {
+   "pagina": 17,
+   "nome": "CERVEJA AMSTEL",
+   "detalhe": "puro malte latão 473ml",
+   "preco": 4.99,
+   "precoDe": 5.49,
+   "limite": null
+  },
+  {
+   "pagina": 17,
+   "nome": "CERVEJA SPATEN",
+   "detalhe": "latão 473ml",
+   "preco": 5.49,
+   "precoDe": 5.89,
+   "limite": null
+  },
+  {
+   "pagina": 17,
+   "nome": "CERVEJA HEINEKEN",
+   "detalhe": "latão 473ml",
+   "preco": 5.99,
+   "precoDe": 7.29,
+   "limite": null
+  },
+  {
+   "pagina": 17,
+   "nome": "BARRIL HEINEKEN",
+   "detalhe": "5l",
+   "preco": 119.89,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 17,
+   "nome": "CERVEJA CORONA EXTRA OU CERO",
+   "detalhe": "long neck 330ml",
+   "preco": 6.99,
+   "precoDe": 7.99,
+   "limite": null
+  },
+  {
+   "pagina": 17,
+   "nome": "VODKA SMIRNOFF ICE",
+   "detalhe": "(sabores) 269ml",
+   "preco": 4.99,
+   "precoDe": 5.99,
+   "limite": null
+  },
+  {
+   "pagina": 17,
+   "nome": "CERVEJA MICHELOB ULTRA",
+   "detalhe": "long neck 330ml",
+   "preco": 5.99,
+   "precoDe": 6.19,
+   "limite": null
+  },
+  {
+   "pagina": 17,
+   "nome": "VODKA SMIRNOFF RED",
+   "detalhe": "600ml",
+   "preco": 22.9,
+   "precoDe": 29.9,
+   "limite": null
+  },
+  {
+   "pagina": 17,
+   "nome": "CERVEJA STELLA ARTOIS",
+   "detalhe": "latão 473ml",
+   "preco": 5.99,
+   "precoDe": 6.49,
+   "limite": null
+  },
+  {
+   "pagina": 17,
+   "nome": "CERVEJA BRAHMA CHOPP",
+   "detalhe": "latão 473ml c/ 12 un.",
+   "preco": 52.68,
+   "precoDe": 55.08,
+   "limite": null
+  },
+  {
+   "pagina": 17,
+   "nome": "REFRIGERANTE COCA-COLA",
+   "detalhe": "tradicional/zero açúcar 2,5l",
+   "preco": 10.49,
+   "precoDe": 11.79,
+   "limite": null
+  },
+  {
+   "pagina": 19,
+   "nome": "ASSADEIRA LUMIPAM, MELLO OU FACILITA&PRONTO",
+   "detalhe": "4l",
+   "preco": 6.99,
+   "precoDe": 8.99,
+   "limite": null
+  },
+  {
+   "pagina": 19,
+   "nome": "ASSADEIRA MELLO OU FACILITA&PRONTO",
+   "detalhe": "3,75l / 7,5l",
+   "preco": 9.99,
+   "precoDe": 11.99,
+   "limite": null
+  },
+  {
+   "pagina": 19,
+   "nome": "ASSA RÁPIDO MELLO MULTIUSO",
+   "detalhe": "41x33cm C/10",
+   "preco": 19.99,
+   "precoDe": 24.99,
+   "limite": null
+  },
+  {
+   "pagina": 19,
+   "nome": "PAPEL TOALHA SNOB",
+   "detalhe": "folha dupla c/2 un.",
+   "preco": 6.99,
+   "precoDe": 8.99,
+   "limite": null
+  },
+  {
+   "pagina": 19,
+   "nome": "GUARDANAPO SNOB GALA",
+   "detalhe": "folha dupla pequeno c/ 50 un.",
+   "preco": 5.99,
+   "precoDe": 7.99,
+   "limite": null
+  },
+  {
+   "pagina": 19,
+   "nome": "PAPEL TOALHA SCALA PLUS",
+   "detalhe": "120 ﬂs. c/3",
+   "preco": 14.99,
+   "precoDe": 19.99,
+   "limite": null
+  },
+  {
+   "pagina": 19,
+   "nome": "GUARDANAPO SNOB GALA",
+   "detalhe": "folha dupla grande c/50 un.",
+   "preco": 11.99,
+   "precoDe": 13.99,
+   "limite": null
+  },
+  {
+   "pagina": 19,
+   "nome": "PAPEL TOALHA SCALA PLUS",
+   "detalhe": "60 folhas c/2",
+   "preco": 5.99,
+   "precoDe": 7.99,
+   "limite": null
+  },
+  {
+   "pagina": 19,
+   "nome": "CAIXA TÉRMICA",
+   "detalhe": "34l",
+   "preco": 125.89,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 19,
+   "nome": "PAPEL ALUMÍNIO FACILITA&PRONTO",
+   "detalhe": "30cmx4m",
+   "preco": 4.99,
+   "precoDe": 5.49,
+   "limite": null
+  },
+  {
+   "pagina": 19,
+   "nome": "PAPEL ALUMÍNIO MELLO",
+   "detalhe": "30cm X4m",
+   "preco": 4.99,
+   "precoDe": 5.49,
+   "limite": null
+  },
+  {
+   "pagina": 19,
+   "nome": "PANO DURAMAX SCOTT",
+   "detalhe": "58 un.",
+   "preco": 12.99,
+   "precoDe": 16.99,
+   "limite": null
+  },
+  {
+   "pagina": 19,
+   "nome": "PAPEL ALUMÍNIO LUMIPAM",
+   "detalhe": "4mx30cm",
+   "preco": 4.99,
+   "precoDe": 5.49,
+   "limite": null
+  }
+ ]
+}
