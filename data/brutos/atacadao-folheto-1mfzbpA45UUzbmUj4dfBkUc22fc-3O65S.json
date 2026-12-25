@@ -1,0 +1,548 @@
+{
+ "fonte": "atacadao-api",
+ "coletadoEm": "2026-12-25T17:57:27.096Z",
+ "folheto": {
+  "id": "1mfzbpA45UUzbmUj4dfBkUc22fc-3O65S",
+  "nome": "Fim de Ano",
+  "inicio": "2026-12-24",
+  "fim": "2026-12-28",
+  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=1mfzbpA45UUzbmUj4dfBkUc22fc-3O65S",
+  "lojas": [
+   {
+    "id": 679,
+    "nome": "Belford Roxo",
+    "bairro": "Centro",
+    "cidade": "Belford Roxo",
+    "lat": -22.77552679,
+    "lon": -43.39788906
+   },
+   {
+    "id": 336,
+    "nome": "Cabo Frio Tamoios 24hrs",
+    "bairro": "Unamar (Tamoios)",
+    "cidade": "Cabo Frio",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 102,
+    "nome": "Goytacazes Guarus",
+    "bairro": "Parque Guarus",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.71022,
+    "lon": -41.30951
+   },
+   {
+    "id": 292,
+    "nome": "Goytacazes Santo Amaro",
+    "bairro": "Parque Santo Amaro",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.7653,
+    "lon": -41.34492
+   },
+   {
+    "id": 174,
+    "nome": "Duque de Caxias",
+    "bairro": "Vila Actura",
+    "cidade": "Duque de Caxias",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 193,
+    "nome": "Itaboraí",
+    "bairro": "Manilha",
+    "cidade": "Itaboraí",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 130,
+    "nome": "Macaé",
+    "bairro": "São José do Barreto",
+    "cidade": "Macaé",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 319,
+    "nome": "Marica",
+    "bairro": "Flamego",
+    "cidade": "Maricá",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 259,
+    "nome": "Nova Friburgo",
+    "bairro": "Duas Pedras",
+    "cidade": "Nova Friburgo",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 67,
+    "nome": "Nova Iguaçu Maria da Luz",
+    "bairro": "Maria da Luz",
+    "cidade": "Nova Iguaçu",
+    "lat": -22.75756013,
+    "lon": -43.43141051
+   },
+   {
+    "id": 291,
+    "nome": "Nova Iguaçu Comendador Soares",
+    "bairro": "Comendador Soares",
+    "cidade": "Nova Iguaçu",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 207,
+    "nome": "Resende",
+    "bairro": "Jardim Aliança",
+    "cidade": "Resende",
+    "lat": -22.47413245,
+    "lon": -44.5078324
+   },
+   {
+    "id": 270,
+    "nome": "Rio das Ostras",
+    "bairro": "Atlantica",
+    "cidade": "Rio das Ostras",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 247,
+    "nome": "Realengo",
+    "bairro": "Realengo",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.87611969,
+    "lon": -43.42760452
+   },
+   {
+    "id": 249,
+    "nome": "Benfica",
+    "bairro": "Manguinhos",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.88012767,
+    "lon": -43.23904053
+   },
+   {
+    "id": 699,
+    "nome": "Bangu",
+    "bairro": "Bangu",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.8765669,
+    "lon": -43.46765093
+   },
+   {
+    "id": 63,
+    "nome": "Automóvel Clube",
+    "bairro": "Vicente de Carvalho",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.85385092,
+    "lon": -43.3106037
+   },
+   {
+    "id": 65,
+    "nome": "Guadalupe",
+    "bairro": "Guadalupe",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.84202,
+    "lon": -43.37572
+   },
+   {
+    "id": 275,
+    "nome": "Bonsucesso",
+    "bairro": "Bonsucesso",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 278,
+    "nome": "Mendanha",
+    "bairro": "Campo Grande",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 294,
+    "nome": "Barra",
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.99032122,
+    "lon": -43.36344795
+   },
+   {
+    "id": 136,
+    "nome": "Santa Cruz",
+    "bairro": "Santa Cruz",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.89213,
+    "lon": -43.67765
+   },
+   {
+    "id": 210,
+    "nome": "Jacarepaguá",
+    "bairro": "Jacarepaguá",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 691,
+    "nome": "Pilares",
+    "bairro": "Cachambi",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 202,
+    "nome": "São Gonçalo",
+    "bairro": "Alcântara",
+    "cidade": "São Gonçalo",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 681,
+    "nome": "Manilha",
+    "bairro": "Neves",
+    "cidade": "São Gonçalo",
+    "lat": -22.85264227,
+    "lon": -43.10065268
+   },
+   {
+    "id": 157,
+    "nome": "Cabo Frio 24hrs",
+    "bairro": "Campo Redondo",
+    "cidade": "São Pedro da Aldeia",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 289,
+    "nome": "Volta Redonda Vila Rica",
+    "bairro": "Jardim Vila Rica",
+    "cidade": "Volta Redonda",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 815,
+    "nome": "Volta Redonda São Geraldo",
+    "bairro": "São Geraldo",
+    "cidade": "Volta Redonda",
+    "lat": null,
+    "lon": null
+   }
+  ]
+ },
+ "documento": "rj (FIM ANO) 24 a 28 dez 26 A4 2P DIG OS 2545.indd",
+ "paginas": [
+  {
+   "pagina": 1,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Sidra sem Álcool Cereser\nVários sabores\nGarrafa com 660ml",
+     "campos": {
+      "D": "de:  R$ 17,90  por:",
+      "P": "R$12,90"
+     },
+     "skus": [
+      "09994",
+      "09995",
+      "20527"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Sidra Cereser\nTradicional\nGarrafa com 660ml",
+     "campos": {
+      "D": "de:  R$ 17,90  por:",
+      "P": "R$13,90"
+     },
+     "skus": [
+      "01706"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Filtrado Chuva de Prata\nBranco/Rosé\nGarrafa com 660ml",
+     "campos": {
+      "D": "de:  R$ 20,90  por:",
+      "P": "R$17,90"
+     },
+     "skus": [
+      "26052",
+      "26053"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Espumante Aurora Moscatel\nVários tipos\nGarrafa com 750ml",
+     "campos": {
+      "D": "de:  R$ 34,90  por:",
+      "P": "R$29,90"
+     },
+     "skus": [
+      "29219",
+      "49687",
+      "63044"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Espumante Chandon\nVários tipos\nGarrafa com 750ml",
+     "campos": {
+      "D": "de:  R$ 109,90  por:",
+      "P": "R$89,90"
+     },
+     "skus": [
+      "11613",
+      "56052",
+      "56054"
+     ]
+    },
+    {
+     "numero": 6,
+     "descricao": "Espumante Casa Perini\nVários tipos\nGarrafa com 750ml",
+     "campos": {
+      "D": "de:  R$ 49,90  por:",
+      "P": "R$34,90"
+     },
+     "skus": [
+      "77107",
+      "77108",
+      "77110"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Espumante Salton Classic\nVários tipos\nGarrafa com 750ml",
+     "campos": {
+      "D": "de:  R$ 39,90  por:",
+      "P": "R$24,90"
+     },
+     "skus": [
+      "65790",
+      "65791",
+      "65792"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Espumante Rio Sol\nVários tipos\nGarrafa com 750ml",
+     "campos": {
+      "D": "de:  R$ 34,90  por:",
+      "P": "R$24,90"
+     },
+     "skus": [
+      "62331",
+      "62332",
+      "62333"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Espumante Cava Freixenet\nVários tipos\nGarrafa com 200ml",
+     "campos": {
+      "D": "de:  R$ 31,90  por:",
+      "P": "R$24,90"
+     },
+     "skus": [
+      "10470",
+      "10471",
+      "10473"
+     ]
+    },
+    {
+     "numero": 10,
+     "descricao": "Espumante Cava Freixenet\nVários tipos\nGarrafa com 750ml",
+     "campos": {
+      "D": "de:  R$ 79,90  por:",
+      "P": "R$49,90"
+     },
+     "skus": [
+      "86027",
+      "86028",
+      "86029"
+     ]
+    },
+    {
+     "numero": 11,
+     "descricao": "Espumante Monte Paschoal\nVários tipos\nGarrafa com 750ml",
+     "campos": {
+      "D": "de:  R$ 49,90  por:",
+      "P": "R$13,90"
+     },
+     "skus": [
+      "10475",
+      "10476",
+      "10477"
+     ]
+    },
+    {
+     "numero": 12,
+     "descricao": "Sidra Cereser\nMaçã Verde/Uva\nGarrafa com 660ml",
+     "campos": {
+      "D": "de:  R$ 25,90  por:",
+      "P": "R$17,90"
+     },
+     "skus": [
+      "44637",
+      "51257"
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": 2,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Bebida Alcoólica Don Cream\nDoce de Leite\nGarrafa com 750ml",
+     "campos": {
+      "D": "de:  R$ 89,90  por:",
+      "P": "R$69,90"
+     },
+     "skus": [
+      "17009"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Gin Bombay Sapphire\nGarrafa com 750ml",
+     "campos": {
+      "D": "de:  R$ 109,90  por:",
+      "P": "R$89,90"
+     },
+     "skus": [
+      "63858"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Rum Bacardí\nVários tipos\nGarrafa com 700ml",
+     "campos": {
+      "D": "de:  R$ 59,90  por:",
+      "P": "R$39,90"
+     },
+     "skus": [
+      "04585",
+      "04586"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Whisky Johnnie Walker\nRed Label\nGarrafa com 1L",
+     "campos": {
+      "D": "de:  R$ 109,90  por:",
+      "P": "R$99,90"
+     },
+     "skus": [
+      "03144"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Gin Tanqueray\nVários tipos\nGarrafa com 750ml",
+     "campos": {
+      "D": "de:  R$ 129,90  por:",
+      "P": "R$109,90"
+     },
+     "skus": [
+      "16381",
+      "62989",
+      "69916"
+     ]
+    },
+    {
+     "numero": 6,
+     "descricao": "Whisky Johnnie Walker\nBlack Label\nGarrafa com 1L",
+     "campos": {
+      "D": "de:  R$ 199,90  por:",
+      "P": "R$179,90"
+     },
+     "skus": [
+      "09076"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Chopp de Vinho Pink Moon\nPet com 600ml",
+     "campos": {
+      "D": "de:  R$ 7,99  por:",
+      "P": "R$5,99"
+     },
+     "skus": [
+      "88767"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Coquetel Pink Moon\nFrisante Rosé/Pêssego\nLong Neck com 275ml",
+     "campos": {
+      "D": "de:  R$ 5,99  por:",
+      "P": "R$3,49"
+     },
+     "skus": [
+      "12862",
+      "12863"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Chopp de Vinho Montano\nPet com 600ml",
+     "campos": {
+      "D": "de:  R$ 5,99  por:",
+      "P": "R$4,99"
+     },
+     "skus": [
+      "96462"
+     ]
+    },
+    {
+     "numero": 10,
+     "descricao": "Vodka Svarovisky\nGarrafa com 965ml",
+     "campos": {
+      "D": "de:  R$ 9,99  por:",
+      "P": "R$7,99"
+     },
+     "skus": [
+      "08674"
+     ]
+    },
+    {
+     "numero": 11,
+     "descricao": "Gin Orkaan\nVários tipos\nGarrafa com 965ml",
+     "campos": {
+      "D": "de:  R$ 14,99  por:",
+      "P": "R$11,99"
+     },
+     "skus": [
+      "08673",
+      "08676",
+      "19554"
+     ]
+    },
+    {
+     "numero": 12,
+     "descricao": "Conhaque Dreher\nGarrafa com 900ml",
+     "campos": {
+      "D": "de:  R$ 24,99  por:",
+      "P": "R$13,99"
+     },
+     "skus": [
+      "02417"
+     ]
+    }
+   ]
+  }
+ ]
+}

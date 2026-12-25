@@ -1,0 +1,1108 @@
+{
+ "fonte": "atacadao-api",
+ "coletadoEm": "2026-12-25T17:57:26.729Z",
+ "folheto": {
+  "id": "1i_iX4Nk7Tntvme9NoBMIBEAMRzVLSMDC",
+  "nome": "Ofertããão Atacadão",
+  "inicio": "2026-12-22",
+  "fim": "2026-12-28",
+  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=1i_iX4Nk7Tntvme9NoBMIBEAMRzVLSMDC",
+  "lojas": [
+   {
+    "id": 679,
+    "nome": "Belford Roxo",
+    "bairro": "Centro",
+    "cidade": "Belford Roxo",
+    "lat": -22.77552679,
+    "lon": -43.39788906
+   },
+   {
+    "id": 336,
+    "nome": "Cabo Frio Tamoios 24hrs",
+    "bairro": "Unamar (Tamoios)",
+    "cidade": "Cabo Frio",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 102,
+    "nome": "Goytacazes Guarus",
+    "bairro": "Parque Guarus",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.71022,
+    "lon": -41.30951
+   },
+   {
+    "id": 292,
+    "nome": "Goytacazes Santo Amaro",
+    "bairro": "Parque Santo Amaro",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.7653,
+    "lon": -41.34492
+   },
+   {
+    "id": 174,
+    "nome": "Duque de Caxias",
+    "bairro": "Vila Actura",
+    "cidade": "Duque de Caxias",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 193,
+    "nome": "Itaboraí",
+    "bairro": "Manilha",
+    "cidade": "Itaboraí",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 130,
+    "nome": "Macaé",
+    "bairro": "São José do Barreto",
+    "cidade": "Macaé",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 319,
+    "nome": "Marica",
+    "bairro": "Flamego",
+    "cidade": "Maricá",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 259,
+    "nome": "Nova Friburgo",
+    "bairro": "Duas Pedras",
+    "cidade": "Nova Friburgo",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 67,
+    "nome": "Nova Iguaçu Maria da Luz",
+    "bairro": "Maria da Luz",
+    "cidade": "Nova Iguaçu",
+    "lat": -22.75756013,
+    "lon": -43.43141051
+   },
+   {
+    "id": 291,
+    "nome": "Nova Iguaçu Comendador Soares",
+    "bairro": "Comendador Soares",
+    "cidade": "Nova Iguaçu",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 207,
+    "nome": "Resende",
+    "bairro": "Jardim Aliança",
+    "cidade": "Resende",
+    "lat": -22.47413245,
+    "lon": -44.5078324
+   },
+   {
+    "id": 270,
+    "nome": "Rio das Ostras",
+    "bairro": "Atlantica",
+    "cidade": "Rio das Ostras",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 247,
+    "nome": "Realengo",
+    "bairro": "Realengo",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.87611969,
+    "lon": -43.42760452
+   },
+   {
+    "id": 249,
+    "nome": "Benfica",
+    "bairro": "Manguinhos",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.88012767,
+    "lon": -43.23904053
+   },
+   {
+    "id": 699,
+    "nome": "Bangu",
+    "bairro": "Bangu",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.8765669,
+    "lon": -43.46765093
+   },
+   {
+    "id": 63,
+    "nome": "Automóvel Clube",
+    "bairro": "Vicente de Carvalho",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.85385092,
+    "lon": -43.3106037
+   },
+   {
+    "id": 65,
+    "nome": "Guadalupe",
+    "bairro": "Guadalupe",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.84202,
+    "lon": -43.37572
+   },
+   {
+    "id": 275,
+    "nome": "Bonsucesso",
+    "bairro": "Bonsucesso",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 278,
+    "nome": "Mendanha",
+    "bairro": "Campo Grande",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 294,
+    "nome": "Barra",
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.99032122,
+    "lon": -43.36344795
+   },
+   {
+    "id": 136,
+    "nome": "Santa Cruz",
+    "bairro": "Santa Cruz",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.89213,
+    "lon": -43.67765
+   },
+   {
+    "id": 210,
+    "nome": "Jacarepaguá",
+    "bairro": "Jacarepaguá",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 691,
+    "nome": "Pilares",
+    "bairro": "Cachambi",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 202,
+    "nome": "São Gonçalo",
+    "bairro": "Alcântara",
+    "cidade": "São Gonçalo",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 681,
+    "nome": "Manilha",
+    "bairro": "Neves",
+    "cidade": "São Gonçalo",
+    "lat": -22.85264227,
+    "lon": -43.10065268
+   },
+   {
+    "id": 157,
+    "nome": "Cabo Frio 24hrs",
+    "bairro": "Campo Redondo",
+    "cidade": "São Pedro da Aldeia",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 289,
+    "nome": "Volta Redonda Vila Rica",
+    "bairro": "Jardim Vila Rica",
+    "cidade": "Volta Redonda",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 815,
+    "nome": "Volta Redonda São Geraldo",
+    "bairro": "São Geraldo",
+    "cidade": "Volta Redonda",
+    "lat": null,
+    "lon": null
+   }
+  ]
+ },
+ "documento": "rj (OFERTAO) 22 a 28 dez 26 A3 4P DIG OS 2407.indd",
+ "paginas": [
+  {
+   "pagina": 1,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Peixe Tilápia em Postas Copacol/Aurora Congelado\nPacote com 800g",
+     "campos": {
+      "P": "R$19,98",
+      "PTER": "R$16,98",
+      "PSEG": "R$18,98",
+      "D": "de:  R$21,90  por:"
+     },
+     "skus": [
+      "75629",
+      "89648"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Filezinho de Peito de Frango Perdigão Congelado\nBandeja com 1kg",
+     "campos": {
+      "P": "R$16,99",
+      "PTER": "R$14,39",
+      "PSEG": "R$15,99",
+      "D": "de:  R$18,90  por:"
+     },
+     "skus": [
+      "04943",
+      "47240"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Carne Bovina Assado de Forno/Cozido ao Molho/ Friboi Resfriada\nPreço por quilo na peça",
+     "campos": {
+      "P": "R$31,90",
+      "PTER": "R$27,90",
+      "PSEG": "R$29,90",
+      "D": "de:  R$36,90  por:"
+     },
+     "skus": [
+      "17313"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Farinha de Trigo Farina\nPacote com 1kg",
+     "campos": {
+      "P": "R$2,89",
+      "PTER": "R$2,48",
+      "PSEG": "R$2,75",
+      "D": "de:  R$2,99  por:"
+     },
+     "skus": [
+      "92455"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Leite Condensado Piracanjuba\nSemidesnatado\nTP com 395g",
+     "campos": {
+      "QUNTOFERTAO": "▪Consulte o limite máximo por cliente no APP.\n▪Desconto dos cartões creditado na fatura.",
+      "P": "R$5,99",
+      "PTER": "R$5,49",
+      "PSEG": "R$5,69",
+      "D": "de:  R$6,49  por:"
+     },
+     "skus": [
+      "15026",
+      "15027",
+      "29518"
+     ]
+    },
+    {
+     "numero": 6,
+     "descricao": "Biscoito Porto Alegre\nChampagne\nPacote com 150g",
+     "campos": {
+      "P": "R$7,99",
+      "PTER": "R$6,29",
+      "PSEG": "R$6,99",
+      "D": "de:  R$8,99  por:"
+     },
+     "skus": [
+      "47406"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Vinho Casa Rodrigues\nVários tipos\nGarrafa com 1L",
+     "campos": {
+      "P": "R$15,90",
+      "PTER": "R$13,40",
+      "PSEG": "R$14,90",
+      "D": "de:  R$17,90  por:"
+     },
+     "skus": [
+      "03212",
+      "09342",
+      "22097"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Coquetel de Vinho Cantina da Serra\nGarrafa com 1,5L",
+     "campos": {
+      "P": "R$9,99",
+      "PTER": "R$8,09",
+      "PSEG": "R$8,99",
+      "D": "de:  R$10,90  por:"
+     },
+     "skus": [
+      "43395"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Refresco Líquido Guaraviton\nVários sabores\nPet com 500ml",
+     "campos": {
+      "P": "R$2,49",
+      "PTER": "R$2,05",
+      "PSEG": "R$2,29",
+      "D": "de:  R$2,79  por:"
+     },
+     "skus": [
+      "24756",
+      "24757",
+      "26163"
+     ]
+    },
+    {
+     "numero": 10,
+     "descricao": "Lava Roupas em Pó Surf\nExplosão de Flores/Delicadeza do Coco\nPacote com 1,6kg",
+     "campos": {
+      "P": "R$13,79",
+      "PTER": "R$11,49",
+      "PSEG": "R$12,79",
+      "D": "de:  R$13,99  por:"
+     },
+     "skus": [
+      "16982",
+      "16983"
+     ]
+    },
+    {
+     "numero": 11,
+     "descricao": "Lava Roupas Líquido Surf\nLavanda/Coco\nBombona com 5L",
+     "campos": {
+      "P": "R$43,98",
+      "PTER": "R$36,98",
+      "PSEG": "R$40,98",
+      "D": "de:  R$45,98  por:"
+     },
+     "skus": [
+      "72140",
+      "80480"
+     ]
+    },
+    {
+     "numero": 12,
+     "descricao": "Sabonete Above\nExtreme Black/Cream Original\nPack com 6x75g",
+     "campos": {
+      "P": "R$9,99",
+      "PTER": "R$8,09",
+      "PSEG": "R$8,99",
+      "D": "de:  R$10,99  por:"
+     },
+     "skus": [
+      "15026"
+     ]
+    },
+    {
+     "numero": 13,
+     "descricao": "Ovo Branco Grande\nBandeja com 20 unidades",
+     "campos": {
+      "P": "R$10,70",
+      "PTER": "R$9,20",
+      "PSEG": "R$9,70",
+      "D": "de:  R$11,90  por:"
+     },
+     "skus": [
+      "45984"
+     ]
+    },
+    {
+     "numero": 14,
+     "descricao": "Alho a granel\nQuilo",
+     "campos": {
+      "P": "R$18,90",
+      "PTER": "R$16,90",
+      "PSEG": "R$17,90",
+      "D": "de:  R$23,90  por:"
+     },
+     "skus": [
+      "21933"
+     ]
+    },
+    {
+     "numero": 15,
+     "descricao": "Batata Bolinha/Cebola para Conserva\nQuilo/ Saco com 1kg",
+     "campos": {
+      "P": "R$5,99",
+      "PTER": "R$4,49",
+      "PSEG": "R$4,99",
+      "D": "de:  R$7,99  por:"
+     },
+     "skus": [
+      "43600",
+      "43601"
+     ]
+    },
+    {
+     "numero": 16,
+     "descricao": "Uva Passa Escura\nPote com 200g",
+     "campos": {
+      "P": "R$7,99",
+      "PTER": "R$6,29",
+      "PSEG": "R$6,99",
+      "D": "de:  R$9,90  por:"
+     },
+     "skus": [
+      "62671"
+     ]
+    },
+    {
+     "numero": 17,
+     "descricao": "Coco Verde\nUnidade",
+     "campos": {
+      "P": "R$3,99",
+      "PTER": "R$3,15",
+      "PSEG": "R$3,49",
+      "D": "de:  R$5,99  por:"
+     },
+     "skus": [
+      "01651"
+     ]
+    },
+    {
+     "numero": 18,
+     "descricao": "Laranja-pera\nSaco com 3kg",
+     "campos": {
+      "P": "R$8,90",
+      "PTER": "R$7,10",
+      "PSEG": "R$7,90",
+      "D": "de:  R$11,90  por:"
+     },
+     "skus": [
+      "06113"
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": 2,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Filé de Peixe Tilápia Copacol/Aurora Congelado\nPacote com 800g",
+     "campos": {
+      "P": "R$35,90",
+      "PTER": "R$29,90",
+      "PSEG": "R$32,90",
+      "D": "de:  R$38,90  por:"
+     },
+     "skus": [
+      "47952",
+      "61742"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Bacalhau em Pedaço Bom Porto Congelado\nDessalgado\nPacote com 800g",
+     "campos": {
+      "P": "R$55,90",
+      "PTER": "R$47,90",
+      "PSEG": "R$52,90",
+      "D": "de:  R$59,90  por:"
+     },
+     "skus": [
+      "03806"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Peixe Salgado Saithe\nPreço por quilo no pacote",
+     "campos": {
+      "P": "R$94,90",
+      "PTER": "R$79,90",
+      "PSEG": "R$88,90",
+      "D": "de:  R$99,98  por:"
+     },
+     "skus": [
+      "83408"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Sobrecoxa de Frango Perdigão Congelada\nAssa Fácil\nPacote com 1,2kg",
+     "campos": {
+      "P": "R$16,99",
+      "PTER": "R$14,39",
+      "PSEG": "R$15,99",
+      "D": "de:  R$18,90  por:"
+     },
+     "skus": [
+      "57564"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Coração de Frango Seara Congelado\nPacote com 1kg",
+     "campos": {
+      "QUNTOFERTAO": "▪Consulte o limite máximo por cliente no APP.\n▪Desconto dos cartões creditado na fatura.",
+      "P": "R$38,99",
+      "PTER": "R$33,29",
+      "PSEG": "R$36,99",
+      "D": "de:  R$39,90  por:"
+     },
+     "skus": [
+      "06288"
+     ]
+    },
+    {
+     "numero": 6,
+     "descricao": "Pão de Alho Zinho\nVários sabores\nPacote com 300g",
+     "campos": {
+      "P": "R$11,99",
+      "PTER": "R$9,99",
+      "PSEG": "R$10,99",
+      "D": "de:  R$13,99  por:"
+     },
+     "skus": [
+      "53786",
+      "53787"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Fruta Morango Polpanorte\nCongelado\nPacote com 1,020kg",
+     "campos": {
+      "P": "R$14,90",
+      "PTER": "R$11,69",
+      "PSEG": "R$12,99",
+      "D": "de:  R$19,90  por:"
+     },
+     "skus": [
+      "59851"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Massa para Pastel Massa Leve\nCumbuca\nPacote com 400g",
+     "campos": {
+      "P": "R$6,99",
+      "PTER": "R$5,39",
+      "PSEG": "R$5,99",
+      "D": "de:  R$7,99  por:"
+     },
+     "skus": [
+      "78252"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Hambúrguer Misto Friboi\nCaixeta com 672g",
+     "campos": {
+      "P": "R$12,99",
+      "PTER": "R$10,79",
+      "PSEG": "R$11,99",
+      "D": "de:  R$14,99  por:"
+     },
+     "skus": [
+      "90598"
+     ]
+    },
+    {
+     "numero": 10,
+     "descricao": "Manteiga Imperial\nCom sal\nPote com 500g",
+     "campos": {
+      "P": "R$19,99",
+      "PTER": "R$16,99",
+      "PSEG": "R$18,99",
+      "D": "de:  R$23,99  por:"
+     },
+     "skus": [
+      "68051"
+     ]
+    },
+    {
+     "numero": 11,
+     "descricao": "Macarrão de Sêmola Dona Benta\nEspaguete\nPacote com 1kg",
+     "campos": {
+      "P": "R$4,79",
+      "PTER": "R$4,15",
+      "PSEG": "R$4,59",
+      "D": "de:  R$4,99  por:"
+     },
+     "skus": [
+      "25490",
+      "87854"
+     ]
+    },
+    {
+     "numero": 12,
+     "descricao": "Mistura para Pão Francês BTX\nSaco com 25kg",
+     "campos": {
+      "P": "R$94,90",
+      "PTER": "R$89,90",
+      "PSEG": "R$92,90",
+      "D": "de:  R$98,90  por:"
+     },
+     "skus": [
+      "09295"
+     ]
+    },
+    {
+     "numero": 13,
+     "descricao": "Canela em Pó Chinezinho\nPote com 35g",
+     "campos": {
+      "P": "R$5,59",
+      "PTER": "R$4,85",
+      "PSEG": "R$5,39",
+      "D": "de:  R$5,99  por:"
+     },
+     "skus": [
+      "34273"
+     ]
+    },
+    {
+     "numero": 14,
+     "descricao": "Azeitona Verde Rivoli\nFatiada\nPouch com 120g",
+     "campos": {
+      "P": "R$5,39",
+      "PTER": "R$4,69",
+      "PSEG": "R$5,19",
+      "D": "de:  R$5,99  por:"
+     },
+     "skus": [
+      "18216"
+     ]
+    },
+    {
+     "numero": 15,
+     "descricao": "Azeitona Verde St. Isabel\nVidro com 500g",
+     "campos": {
+      "P": "R$13,90",
+      "PTER": "R$11,49",
+      "PSEG": "R$12,79",
+      "D": "de:  R$14,90  por:"
+     },
+     "skus": [
+      "87854"
+     ]
+    },
+    {
+     "numero": 16,
+     "descricao": "Molho de Tomate Ekma\nPizza/Tradicional\nPouch com 1,7kg",
+     "campos": {
+      "P": "R$12,90",
+      "PTER": "R$10,70",
+      "PSEG": "R$11,90",
+      "D": "de:  R$12,90  por:"
+     },
+     "skus": [
+      "84787",
+      "84789"
+     ]
+    },
+    {
+     "numero": 17,
+     "descricao": "Sardinha Pescador\nÓleo/Tomate\nLata com 75g",
+     "campos": {
+      "P": "R$5,89",
+      "PTER": "R$5,09",
+      "PSEG": "R$5,69",
+      "D": "de:  R$5,99  por:"
+     },
+     "skus": [
+      "63425",
+      "63426"
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": 3,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Biscoito Gameleira\nCoquinho\nPacote com 300g",
+     "campos": {
+      "P": "R$3,99",
+      "PTER": "R$3,15",
+      "PSEG": "R$3,49",
+      "D": "de:  R$4,49  por:"
+     },
+     "skus": [
+      "95635"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Biscoito Marilan\nVários sabores\nPacote com 300g",
+     "campos": {
+      "P": "R$4,45",
+      "PTER": "R$3,55",
+      "PSEG": "R$3,95",
+      "D": "de:  R$4,89  por:"
+     },
+     "skus": [
+      "12290",
+      "12292",
+      "12297"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Biscoito Recheado Marilan\nVários sabores\nPacote com 66g",
+     "campos": {
+      "P": "R$1,35",
+      "PTER": "R$1,05",
+      "PSEG": "R$1,15",
+      "D": "de:  R$1,49  por:"
+     },
+     "skus": [
+      "18179",
+      "18183",
+      "18184"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Biscoito Wafer Panco\nVários sabores\nPacote com 112g",
+     "campos": {
+      "P": "R$2,95",
+      "PTER": "R$2,20",
+      "PSEG": "R$2,45",
+      "D": "de:  R$2,99  por:"
+     },
+     "skus": [
+      "05407",
+      "96906",
+      "96908"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Bebida Láctea Toddynho\nChocolate/Levinho\nTP com 200ml",
+     "campos": {
+      "QUNTOFERTAO": "▪Consulte o limite máximo por cliente no APP.\n▪Desconto dos cartões creditado na fatura.",
+      "P": "R$2,45",
+      "PTER": "R$2,05",
+      "PSEG": "R$2,25",
+      "D": "de:  R$2,65  por:"
+     },
+     "skus": [
+      "14595",
+      "57912",
+      "67148"
+     ]
+    },
+    {
+     "numero": 6,
+     "descricao": "Bombom Garoto\nSortido\nCaixeta com 220g",
+     "campos": {
+      "P": "R$12,99",
+      "PTER": "R$8,99",
+      "PSEG": "R$9,99",
+      "D": "de:  R$15,99  por:"
+     },
+     "skus": [
+      "13571"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Chocolate Kit Kat Nestlé\nVários sabores\nUnidade com 41,5g",
+     "campos": {
+      "P": "R$2,99",
+      "PTER": "R$2,59",
+      "PSEG": "R$2,89",
+      "D": "de:  R$4,49  por:"
+     },
+     "skus": [
+      "57913",
+      "57920"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Cerveja Itaipava\nLatão com 550ml",
+     "campos": {
+      "P": "R$4,69",
+      "PTER": "R$3,79",
+      "PSEG": "R$4,19",
+      "D": "de:  R$4,79  por:"
+     },
+     "skus": [
+      "50978",
+      "54353"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Cerveja Amstel\nLata com 269ml",
+     "campos": {
+      "P": "R$3,19",
+      "PTER": "R$2,69",
+      "PSEG": "R$2,99",
+      "D": "de:  R$3,29  por:"
+     },
+     "skus": [
+      "54353",
+      "81706"
+     ]
+    },
+    {
+     "numero": 10,
+     "descricao": "Refrigerante Grapette\nFramboesa\nPet com 2L",
+     "campos": {
+      "P": "R$5,19",
+      "PTER": "R$4,59",
+      "PSEG": "R$5,09",
+      "D": "de:  R$5,39  por:"
+     },
+     "skus": [
+      "81706"
+     ]
+    },
+    {
+     "numero": 11,
+     "descricao": "Refrigerante Guaraná Antarctica\nPet com 600ml",
+     "campos": {
+      "P": "R$4,89",
+      "PTER": "R$3,99",
+      "PSEG": "R$4,49",
+      "D": "de:  R$4,99  por:"
+     },
+     "skus": [
+      "19048",
+      "42374"
+     ]
+    },
+    {
+     "numero": 12,
+     "descricao": "Ice Syn\nMelancia/Lemon\nPet com 300ml",
+     "campos": {
+      "P": "R$2,49",
+      "PTER": "R$1,99",
+      "PSEG": "R$2,19",
+      "D": "de:  R$3,49  por:"
+     },
+     "skus": [
+      "11598",
+      "18506"
+     ]
+    },
+    {
+     "numero": 13,
+     "descricao": "Suco Maguary\nSeleção Uva e Maçã\nPet com 950ml",
+     "campos": {
+      "P": "R$9,90",
+      "PTER": "R$7,90",
+      "PSEG": "R$8,90",
+      "D": "de:  R$10,90  por:"
+     },
+     "skus": [
+      "18506"
+     ]
+    }
+   ]
+  },
+  {
+   "pagina": 4,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Esponja Multiuso Limppano\nPacote com 4 unidades",
+     "campos": {
+      "P": "R$4,98",
+      "PTER": "R$3,58",
+      "PSEG": "R$3,98",
+      "D": "de:  R$5,69  por:"
+     },
+     "skus": [
+      "11191"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Desinfetante em Gel Limppano\nVários tipos\nFrasco com 500ml",
+     "campos": {
+      "P": "R$11,50",
+      "PTER": "R$7,65",
+      "PSEG": "R$8,50",
+      "D": "de:  R$13,50  por:"
+     },
+     "skus": [
+      "94604",
+      "94608",
+      "94610"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Limpador Perfumado Veja\nVárias fragrâncias\nFrasco com 500ml",
+     "campos": {
+      "P": "R$4,90",
+      "PTER": "R$3,50",
+      "PSEG": "R$3,90",
+      "D": "de:  R$5,59  por:"
+     },
+     "skus": [
+      "09941",
+      "67982",
+      "67983"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Bloco Sanitário Limppano\nVários tipos\nUnidade",
+     "campos": {
+      "P": "R$10,98",
+      "PTER": "R$8,08",
+      "PSEG": "R$8,98",
+      "D": "de:  R$12,98  por:"
+     },
+     "skus": [
+      "94597",
+      "94606"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Desodorante Roll-On Skala\nVárias fragrâncias\nFrasco com 60ml",
+     "campos": {
+      "QUNTOFERTAO": "▪Consulte o limite máximo por cliente no APP.\n▪Desconto dos cartões creditado na fatura.",
+      "P": "R$5,69",
+      "PTER": "R$4,19",
+      "PSEG": "R$4,69",
+      "D": "de:  R$6,39  por:"
+     },
+     "skus": [
+      "13795",
+      "18822",
+      "18823",
+      "18828",
+      "56632",
+      "56840",
+      "59020",
+      "64856"
+     ]
+    },
+    {
+     "numero": 6,
+     "descricao": "Shampoo Palmolive\nVárias fragrâncias\nFrasco com 315ml",
+     "campos": {
+      "P": "R$9,98",
+      "PTER": "R$7,18",
+      "PSEG": "R$7,98",
+      "D": "de:  R$10,90  por:"
+     },
+     "skus": [
+      "08418",
+      "08419",
+      "17618"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Desodorante Aerossol Monange\nVárias fragrâncias\nFrasco com 200ml",
+     "campos": {
+      "P": "R$10,65",
+      "PTER": "R$8,65",
+      "PSEG": "R$9,65",
+      "D": "de:  R$11,85  por:"
+     },
+     "skus": [
+      "05930",
+      "05935",
+      "96380"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Escova Dental Condor\nGrátis Escova Dental Infantil\nBlister com 2 unidades",
+     "campos": {
+      "P": "R$1,99",
+      "PTER": "R$1,35",
+      "PSEG": "R$1,49",
+      "D": "de:  R$2,49  por:"
+     },
+     "skus": [
+      "02047"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Toalha de Papel Bulnez\n360 folhas\nPacote com 3 rolos",
+     "campos": {
+      "P": "R$16,90",
+      "PTER": "R$14,90",
+      "PSEG": "R$16,49",
+      "D": "de:  R$17,90  por:"
+     },
+     "skus": [
+      "13795"
+     ]
+    },
+    {
+     "numero": 10,
+     "descricao": "Assadeira de Alumínio Descartável Mello\nOval - 4L\nUnidade",
+     "campos": {
+      "P": "R$5,49",
+      "PTER": "R$4,40",
+      "PSEG": "R$4,90",
+      "D": "de:  R$5,90  por:"
+     },
+     "skus": [
+      "59020"
+     ]
+    },
+    {
+     "numero": 11,
+     "descricao": "Copo Descartável Kerocopo\nABNT 200ml\nBranco/Transparente\nPacote com 100 unidades",
+     "campos": {
+      "P": "R$5,49",
+      "PTER": "R$4,49",
+      "PSEG": "R$4,99",
+      "D": "de:  R$5,90  por:"
+     },
+     "skus": []
+    },
+    {
+     "numero": 12,
+     "descricao": "Caixa Organizadora Plasvale\nRef.: 295 - 38L\nUnidade",
+     "campos": {
+      "P": "R$39,90",
+      "PTER": "R$31,40",
+      "PSEG": "R$34,90",
+      "D": "de:  R$45,90  por:"
+     },
+     "skus": [
+      "64856"
+     ]
+    },
+    {
+     "numero": 13,
+     "descricao": "Alimento para Cães Wolfen\nAdultos\nPacote com 25kg",
+     "campos": {
+      "P": "R$99,00",
+      "PTER": "R$79,90",
+      "PSEG": "R$89,00",
+      "D": "de:  R$115,00  por:"
+     },
+     "skus": [
+      "12892"
+     ]
+    }
+   ]
+  }
+ ]
+}

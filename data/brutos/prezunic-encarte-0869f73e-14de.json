@@ -2,13 +2,30 @@
  "fonte": "prezunic-site",
  "coletadoEm": "2026-12-14T14:00:28.890Z",
  "encarte": {
-  "titulo": "Especial Natal Prezunic",
+  "titulo": "Ofertas válidas nas lojas Recreio, Barra, Freguesia, Pechincha, Jauru, Ilha do Governador, Méier, Icaraí, Botafogo, Tijuca, Park Shopping, Vila Isabel, Jardim Oceânico, Voluntários, Laranjeiras, Marapendi.",
   "textoValidade": "Válidas de 14 a 27/12/2026",
   "estado": "RJ",
   "pdf": "https://prezunic.vtexassets.com/assets/vtex.file-manager-graphql/images/0869f73e-14de-4c55-972e-37039cfc3b2a___3d0a898228ebb30bbae3ed39f767c633.pdf",
   "inicio": "2026-12-14",
   "fim": "2026-12-27",
-  "lojas": []
+  "lojas": [
+   "Recreio",
+   "Barra",
+   "Freguesia",
+   "Pechincha",
+   "Jauru",
+   "Ilha do Governador",
+   "Méier",
+   "Icaraí",
+   "Botafogo",
+   "Tijuca",
+   "Park Shopping",
+   "Vila Isabel",
+   "Jardim Oceânico",
+   "Voluntários",
+   "Laranjeiras",
+   "Marapendi"
+  ]
  },
  "itens": [
   {

@@ -1,0 +1,127 @@
+{
+ "fonte": "prezunic-site",
+ "coletadoEm": "2026-12-25T17:57:28.413Z",
+ "encarte": {
+  "titulo": "2ª dos laticínios",
+  "textoValidade": "Válidas de 28/12/2026",
+  "estado": "RJ",
+  "pdf": "https://prezunic.vtexassets.com/assets/vtex.file-manager-graphql/images/08da48bd-2607-4350-bafd-7ff35e70379d___0d3484f48063467d4431a2afd81ef496.pdf",
+  "inicio": "2026-12-28",
+  "fim": "2026-12-28",
+  "lojas": []
+ },
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "MUÇARELA NACIONAL OU IMPORTADA",
+   "detalhe": "(peça ou pedaço) kg",
+   "preco": 29.99,
+   "precoDe": 42.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "PRESUNTO SUÍNO PERDIGÃO E QUEIJO MINAS FRESCAL VISCONDE DE MAUÁ",
+   "detalhe": "kg",
+   "preco": 27.99,
+   "precoDe": 36.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "ALCATRA BOVINA",
+   "detalhe": "(peça) kg",
+   "preco": 39.98,
+   "precoDe": 49.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "PALETA OU MÚSCULO BOVINO",
+   "detalhe": "(pedaço ou moído) kg",
+   "preco": 36.98,
+   "precoDe": 42.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "FILÉ OU FILEZINHO DE FRANGO SUPER FRANGO",
+   "detalhe": "bdj/iqf 1kg",
+   "preco": 16.98,
+   "precoDe": 19.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "LINGUIÇA DE PERNIL PERDIGÃO",
+   "detalhe": "kg",
+   "preco": 14.99,
+   "precoDe": 19.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "PERNIL SEARA OU CARRÉ SUÍNO",
+   "detalhe": "cong. kg",
+   "preco": 11.98,
+   "precoDe": 14.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "AZEITE DE OLIVA FILIPPO BERIO, RAFAEL SALGADO, CUISINE&CO",
+   "detalhe": "500ml OU O-LIVE 450ml (extravirgem)",
+   "preco": 25.99,
+   "precoDe": 29.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "CAFÉ EM PÓ PILÃO OU PIMPINELA GOLDEN",
+   "detalhe": "(tipos) 500g",
+   "preco": 25.98,
+   "precoDe": 32.98,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "LEITE UHT ELEGÊ, PIRACANJUBA, ITAMBÉ OU GLÓRIA",
+   "detalhe": "(tipos) 1l",
+   "preco": 5.59,
+   "precoDe": 6.49,
+   "limite": "Limite por cliente de 12 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "LEITE CONDENSADO PIRACANJUBA",
+   "detalhe": "tp semidesnatado 395g",
+   "preco": 5.69,
+   "precoDe": 7.69,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "REFRIGERANTE COCA-COLA",
+   "detalhe": "tradicional/zero açúcar 2,5l",
+   "preco": 10.49,
+   "precoDe": 11.79,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "CERVEJA HEINEKEN",
+   "detalhe": "latão 473ml",
+   "preco": 5.99,
+   "precoDe": 7.29,
+   "limite": "Limite por cliente de 48 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "CERVEJA ANTARCTICA SUBZERO",
+   "detalhe": "latão 473ml",
+   "preco": 3.89,
+   "precoDe": 4.49,
+   "limite": "Limite por cliente de 48 UN."
+  }
+ ]
+}

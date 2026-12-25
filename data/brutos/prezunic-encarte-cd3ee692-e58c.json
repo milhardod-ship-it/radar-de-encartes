@@ -1,0 +1,127 @@
+{
+ "fonte": "prezunic-site",
+ "coletadoEm": "2026-12-25T17:57:28.322Z",
+ "encarte": {
+  "titulo": "FDS de ofertas",
+  "textoValidade": "Válidas de 26 a 27/12/2026",
+  "estado": "RJ",
+  "pdf": "https://prezunic.vtexassets.com/assets/vtex.file-manager-graphql/images/cd3ee692-e58c-4c76-87f3-a6a6da85842d___3f392afbbd4ae81b2a0674101b22d518.pdf",
+  "inicio": "2026-12-26",
+  "fim": "2026-12-27",
+  "lojas": []
+ },
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "ALCATRA BOVINA",
+   "detalhe": "tradicional (peça) kg",
+   "preco": 44.98,
+   "precoDe": 49.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "CONTRAFILÉ OU CORAÇÃO DE ALCATRA MATURATTA",
+   "detalhe": "(peça) kg",
+   "preco": 59.98,
+   "precoDe": 69.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "PICANHA MATURATTA",
+   "detalhe": "(peça) kg",
+   "preco": 89.98,
+   "precoDe": 99.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "FILÉ OU FILEZINHO DE FRANGO SUPER FRANGO",
+   "detalhe": "bdj/iqf 1kg",
+   "preco": 16.98,
+   "precoDe": 19.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "COXINHA DA ASA DE FRANGO SEARA OU JAGUÁ",
+   "detalhe": "bdj/iqf 1kg",
+   "preco": 13.98,
+   "precoDe": 16.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "LINGUIÇA DE PERNIL PERDIGÃO",
+   "detalhe": "kg",
+   "preco": 14.99,
+   "precoDe": 19.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "SORVETE TRADICIONAL NESTLÉ",
+   "detalhe": "(sabores) 1,5l",
+   "preco": 21.99,
+   "precoDe": 25.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "ÓLEO DE SOJA LIZA OU SOYA",
+   "detalhe": "PET 900ml",
+   "preco": 7.99,
+   "precoDe": 8.69,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "AZEITE DE OLIVA FILIPPO BERIO",
+   "detalhe": "500ml OU O-LIVE 450ml (extravirgem)",
+   "preco": 25.99,
+   "precoDe": 29.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "CERVEJA ANTARCTICA SUBZERO",
+   "detalhe": "latão 473ml",
+   "preco": 3.49,
+   "precoDe": 4.49,
+   "limite": "Limite por cliente de 48 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "CERVEJA HEINEKEN",
+   "detalhe": "latão 473ml",
+   "preco": 6.69,
+   "precoDe": 7.29,
+   "limite": "Limite por cliente de 48 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "CERVEJA SPATEN",
+   "detalhe": "latão 473ml",
+   "preco": 5.49,
+   "precoDe": 5.89,
+   "limite": "Limite por cliente de 48 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "LAVA-ROUPAS EM PÓ TIXAN YPÊ",
+   "detalhe": "(fragrâncias) 1,6kg",
+   "preco": 15.99,
+   "precoDe": 18.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "PAPEL HIGIÊNICO NEVE",
+   "detalhe": "leve 16 pague 15 folha dupla ou tripla",
+   "preco": 25.99,
+   "precoDe": 32.99,
+   "limite": "Limite por cliente de 10 UN."
+  }
+ ]
+}
