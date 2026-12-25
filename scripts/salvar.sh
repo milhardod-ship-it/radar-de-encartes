@@ -5,7 +5,9 @@ set -e
 msg="$1"
 git config user.name "radar-robo"
 git config user.email "radar-robo@users.noreply.github.com"
-git add data public/paginas public/fotos
+# "git add -A data public": funciona mesmo quando public/paginas não existe (todos os encartes lidos venceram;
+# 25/12: o robô parou de salvar desde 14/12 por causa disso).
+git add -A data public
 if git diff --cached --quiet; then echo "Sem novidades."; exit 0; fi
 git commit -q -m "$msg"
 for t in 1 2 3 4; do
@@ -14,7 +16,7 @@ for t in 1 2 3 4; do
   git fetch -q origin main
   if ! git rebase -X theirs origin/main; then git rebase --abort; echo "::error::não consegui juntar com o main"; exit 1; fi
   npm run importar > /dev/null
-  git add data public/fotos
+  git add -A data public
   git commit -q --amend --no-edit || true
   sleep $((t * 5))
 done
