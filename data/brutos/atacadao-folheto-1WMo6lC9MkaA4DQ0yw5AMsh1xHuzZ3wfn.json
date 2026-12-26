@@ -113,28 +113,20 @@
     "lon": null
    },
    {
-    "id": 247,
-    "nome": "Realengo",
-    "bairro": "Realengo",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.87611969,
-    "lon": -43.42760452
-   },
-   {
-    "id": 249,
-    "nome": "Benfica",
-    "bairro": "Manguinhos",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.88012767,
-    "lon": -43.23904053
-   },
-   {
     "id": 63,
     "nome": "Automóvel Clube",
     "bairro": "Vicente de Carvalho",
     "cidade": "Rio de Janeiro",
     "lat": -22.85385092,
     "lon": -43.3106037
+   },
+   {
+    "id": 136,
+    "nome": "Santa Cruz",
+    "bairro": "Santa Cruz",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.89213,
+    "lon": -43.67765
    },
    {
     "id": 65,
@@ -145,6 +137,14 @@
     "lon": -43.37572
    },
    {
+    "id": 247,
+    "nome": "Realengo",
+    "bairro": "Realengo",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.87611969,
+    "lon": -43.42760452
+   },
+   {
     "id": 275,
     "nome": "Bonsucesso",
     "bairro": "Bonsucesso",
@@ -153,9 +153,25 @@
     "lon": null
    },
    {
+    "id": 249,
+    "nome": "Benfica",
+    "bairro": "Manguinhos",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.88012767,
+    "lon": -43.23904053
+   },
+   {
     "id": 278,
     "nome": "Mendanha",
     "bairro": "Campo Grande",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 691,
+    "nome": "Pilares",
+    "bairro": "Cachambi",
     "cidade": "Rio de Janeiro",
     "lat": null,
     "lon": null
@@ -177,28 +193,12 @@
     "lon": -43.36344795
    },
    {
-    "id": 136,
-    "nome": "Santa Cruz",
-    "bairro": "Santa Cruz",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.89213,
-    "lon": -43.67765
-   },
-   {
     "id": 699,
     "nome": "Bangu",
     "bairro": "Bangu",
     "cidade": "Rio de Janeiro",
     "lat": -22.8765669,
     "lon": -43.46765093
-   },
-   {
-    "id": 691,
-    "nome": "Pilares",
-    "bairro": "Cachambi",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
    },
    {
     "id": 202,
