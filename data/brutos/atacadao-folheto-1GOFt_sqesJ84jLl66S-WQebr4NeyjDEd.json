@@ -1,12 +1,12 @@
 {
  "fonte": "atacadao-api",
- "coletadoEm": "2026-12-04T16:59:25.706Z",
+ "coletadoEm": "2026-12-28T06:21:46.227Z",
  "folheto": {
-  "id": "16GAy-kUOJ9pJviubFGPqosswQsr0cPCK",
-  "nome": "Super Ofertas",
-  "inicio": "2026-12-04",
-  "fim": "2026-12-13",
-  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=16GAy-kUOJ9pJviubFGPqosswQsr0cPCK",
+  "id": "1GOFt_sqesJ84jLl66S-WQebr4NeyjDEd",
+  "nome": "Boa do Dia",
+  "inicio": "2026-12-28",
+  "fim": "2026-12-28",
+  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=1GOFt_sqesJ84jLl66S-WQebr4NeyjDEd",
   "lojas": [
    {
     "id": 679,
@@ -25,20 +25,20 @@
     "lon": null
    },
    {
-    "id": 102,
-    "nome": "Goytacazes Guarus",
-    "bairro": "Parque Guarus",
-    "cidade": "Campos dos Goytacazes",
-    "lat": -21.71022,
-    "lon": -41.30951
-   },
-   {
     "id": 292,
     "nome": "Goytacazes Santo Amaro",
     "bairro": "Parque Santo Amaro",
     "cidade": "Campos dos Goytacazes",
     "lat": -21.7653,
     "lon": -41.34492
+   },
+   {
+    "id": 102,
+    "nome": "Goytacazes Guarus",
+    "bairro": "Parque Guarus",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.71022,
+    "lon": -41.30951
    },
    {
     "id": 174,
@@ -81,20 +81,20 @@
     "lon": null
    },
    {
-    "id": 291,
-    "nome": "Nova Iguaçu Comendador Soares",
-    "bairro": "Comendador Soares",
-    "cidade": "Nova Iguaçu",
-    "lat": null,
-    "lon": null
-   },
-   {
     "id": 67,
     "nome": "Nova Iguaçu Maria da Luz",
     "bairro": "Maria da Luz",
     "cidade": "Nova Iguaçu",
     "lat": -22.75756013,
     "lon": -43.43141051
+   },
+   {
+    "id": 291,
+    "nome": "Nova Iguaçu Comendador Soares",
+    "bairro": "Comendador Soares",
+    "cidade": "Nova Iguaçu",
+    "lat": null,
+    "lon": null
    },
    {
     "id": 207,
@@ -129,49 +129,25 @@
     "lon": -43.23904053
    },
    {
-    "id": 210,
-    "nome": "Jacarepaguá",
-    "bairro": "Jacarepaguá",
+    "id": 699,
+    "nome": "Bangu",
+    "bairro": "Bangu",
     "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
-   },
-   {
-    "id": 63,
-    "nome": "Automóvel Clube",
-    "bairro": "Vicente de Carvalho",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.85385092,
-    "lon": -43.3106037
-   },
-   {
-    "id": 294,
-    "nome": "Barra",
-    "bairro": "Barra da Tijuca",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.99032122,
-    "lon": -43.36344795
-   },
-   {
-    "id": 136,
-    "nome": "Santa Cruz",
-    "bairro": "Santa Cruz",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.89213,
-    "lon": -43.67765
-   },
-   {
-    "id": 65,
-    "nome": "Guadalupe",
-    "bairro": "Guadalupe",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.84202,
-    "lon": -43.37572
+    "lat": -22.8765669,
+    "lon": -43.46765093
    },
    {
     "id": 275,
     "nome": "Bonsucesso",
     "bairro": "Bonsucesso",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 210,
+    "nome": "Jacarepaguá",
+    "bairro": "Jacarepaguá",
     "cidade": "Rio de Janeiro",
     "lat": null,
     "lon": null
@@ -185,6 +161,30 @@
     "lon": null
    },
    {
+    "id": 63,
+    "nome": "Automóvel Clube",
+    "bairro": "Vicente de Carvalho",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.85385092,
+    "lon": -43.3106037
+   },
+   {
+    "id": 65,
+    "nome": "Guadalupe",
+    "bairro": "Guadalupe",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.84202,
+    "lon": -43.37572
+   },
+   {
+    "id": 294,
+    "nome": "Barra",
+    "bairro": "Barra da Tijuca",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.99032122,
+    "lon": -43.36344795
+   },
+   {
     "id": 691,
     "nome": "Pilares",
     "bairro": "Cachambi",
@@ -193,12 +193,12 @@
     "lon": null
    },
    {
-    "id": 699,
-    "nome": "Bangu",
-    "bairro": "Bangu",
+    "id": 136,
+    "nome": "Santa Cruz",
+    "bairro": "Santa Cruz",
     "cidade": "Rio de Janeiro",
-    "lat": -22.8765669,
-    "lon": -43.46765093
+    "lat": -22.89213,
+    "lon": -43.67765
    },
    {
     "id": 202,
@@ -225,23 +225,86 @@
     "lon": null
    },
    {
-    "id": 289,
-    "nome": "Volta Redonda Vila Rica",
-    "bairro": "Jardim Vila Rica",
-    "cidade": "Volta Redonda",
-    "lat": null,
-    "lon": null
-   },
-   {
     "id": 815,
     "nome": "Volta Redonda São Geraldo",
     "bairro": "São Geraldo",
     "cidade": "Volta Redonda",
     "lat": null,
     "lon": null
+   },
+   {
+    "id": 289,
+    "nome": "Volta Redonda Vila Rica",
+    "bairro": "Jardim Vila Rica",
+    "cidade": "Volta Redonda",
+    "lat": null,
+    "lon": null
    }
   ]
  },
- "documento": "",
- "paginas": []
+ "documento": "rj (BOA DO DIA) 28 dez 26 A4 1P DIG OS 2636.indd",
+ "paginas": [
+  {
+   "pagina": 1,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Maçã\nPacote com 850g",
+     "campos": {
+      "D": "de:  R$ 8,99  por:",
+      "P": "R$5,99"
+     },
+     "skus": [
+      "70377"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Filé de Peito de Frango Lar Congelado\nSem Osso e Sem Pele\nPreço por quilo no pacote",
+     "campos": {
+      "D": "de:  R$ 15,99  por:",
+      "P": "R$14,99"
+     },
+     "skus": [
+      "07849",
+      "47335"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Feijão Preto Tio Lano\nTipo 1\nPacote com 1kg",
+     "campos": {
+      "D": "de:  R$ 6,29  por:",
+      "P": "R$5,79"
+     },
+     "skus": [
+      "52168"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Cerveja Brahma\nChopp\nLatão com 550ml",
+     "campos": {
+      "D": "de:  R$ 5,69  por:",
+      "P": "R$4,89"
+     },
+     "skus": [
+      "43410"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Cerveja Corona\nExtra/Zero Álcool\nLong neck com 330ml",
+     "campos": {
+      "D": "de:  R$ 7,99  por:",
+      "P": "R$6,99"
+     },
+     "skus": [
+      "66884",
+      "92988"
+     ]
+    }
+   ]
+  }
+ ]
 }
