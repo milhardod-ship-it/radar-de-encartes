@@ -41,20 +41,20 @@
     "lon": null
    },
    {
-    "id": 67,
-    "nome": "Nova Iguaçu Maria da Luz",
-    "bairro": "Maria da Luz",
-    "cidade": "Nova Iguaçu",
-    "lat": -22.75756013,
-    "lon": -43.43141051
-   },
-   {
     "id": 291,
     "nome": "Nova Iguaçu Comendador Soares",
     "bairro": "Comendador Soares",
     "cidade": "Nova Iguaçu",
     "lat": null,
     "lon": null
+   },
+   {
+    "id": 67,
+    "nome": "Nova Iguaçu Maria da Luz",
+    "bairro": "Maria da Luz",
+    "cidade": "Nova Iguaçu",
+    "lat": -22.75756013,
+    "lon": -43.43141051
    },
    {
     "id": 207,
@@ -73,25 +73,9 @@
     "lon": -43.42760452
    },
    {
-    "id": 699,
-    "nome": "Bangu",
-    "bairro": "Bangu",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.8765669,
-    "lon": -43.46765093
-   },
-   {
     "id": 210,
     "nome": "Jacarepaguá",
     "bairro": "Jacarepaguá",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
-   },
-   {
-    "id": 691,
-    "nome": "Pilares",
-    "bairro": "Cachambi",
     "cidade": "Rio de Janeiro",
     "lat": null,
     "lon": null
@@ -111,6 +95,22 @@
     "cidade": "Rio de Janeiro",
     "lat": -22.89213,
     "lon": -43.67765
+   },
+   {
+    "id": 691,
+    "nome": "Pilares",
+    "bairro": "Cachambi",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 699,
+    "nome": "Bangu",
+    "bairro": "Bangu",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.8765669,
+    "lon": -43.46765093
    },
    {
     "id": 202,

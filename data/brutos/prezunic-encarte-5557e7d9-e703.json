@@ -1,0 +1,488 @@
+{
+ "fonte": "prezunic-site",
+ "coletadoEm": "2026-12-29T21:13:47.219Z",
+ "encarte": {
+  "titulo": "Ofertas válidas nas lojas: Pechincha, Jauru, Recreio, Barra, Marapendi, Méier, Icaraí, Botafogo, Park Shopping, Freguesia, Tijuca, Vila Isabel, Jardim Oceânico, Laranjeiras, Ilha do Governador e Voluntários.",
+  "textoValidade": "Válidas de 04 a 31/01/2027",
+  "estado": "RJ",
+  "pdf": "https://prezunic.vtexassets.com/assets/vtex.file-manager-graphql/images/5557e7d9-e703-4024-abd3-45aefcc7ef18___621c639562365316597e5036bb843ddc.pdf",
+  "inicio": "2027-01-04",
+  "fim": "2027-01-31",
+  "lojas": [
+   "Pechincha",
+   "Jauru",
+   "Recreio",
+   "Barra",
+   "Marapendi",
+   "Méier",
+   "Icaraí",
+   "Botafogo",
+   "Park Shopping",
+   "Freguesia",
+   "Tijuca",
+   "Vila Isabel",
+   "Jardim Oceânico",
+   "Laranjeiras",
+   "Ilha do Governador",
+   "Voluntários"
+  ]
+ },
+ "itens": [
+  {
+   "pagina": 2,
+   "nome": "VINHO CHILENO VINA VIK LA PIU BELLE",
+   "detalhe": "(rosé) 750ml",
+   "preco": 135.9,
+   "precoDe": 169.9,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "VINHO CHILENO SANTA EMA",
+   "detalhe": "(tipos) 750ml",
+   "preco": 47.9,
+   "precoDe": 59.9,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "VINHO ARGENTINO CORDERO CON PIEL DE LOBO",
+   "detalhe": "(rosé) 750ml",
+   "preco": 47.9,
+   "precoDe": 59.9,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "VINHO PORTUGUÊS WITTY",
+   "detalhe": "(branco) 750ml",
+   "preco": 47.9,
+   "precoDe": 59.9,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "VINHO PORTUGUÊS GALODORO",
+   "detalhe": "750ml",
+   "preco": 39.9,
+   "precoDe": 49.9,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "VINHO ESPANHOL MIRARI",
+   "detalhe": "Cabernet Sauvignon 750ml",
+   "preco": 39.9,
+   "precoDe": 49.9,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "VINHO CHILENO SANTA EMA",
+   "detalhe": "(tipos) 750ml",
+   "preco": 71.9,
+   "precoDe": 89.9,
+   "limite": null
+  },
+  {
+   "pagina": 2,
+   "nome": "VINHO CHILENO VINA VIK LA PIU BELLE",
+   "detalhe": "(tinto) 750ml",
+   "preco": 359.9,
+   "precoDe": 449.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "VINHO URUGUAIO HERMANOS TRAVERSA",
+   "detalhe": "(rosé) 750ml",
+   "preco": 39.9,
+   "precoDe": 49.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "VINHO PORTUGUÊS QUINTA DO CASAL MONTEIRO",
+   "detalhe": "(rosé) 750ml",
+   "preco": 39.9,
+   "precoDe": 49.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "VINHO PORTUGUÊS JP AZEITÃO BACALHÔA",
+   "detalhe": "(tipos) 750ml",
+   "preco": 39.9,
+   "precoDe": 49.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "VINHO PORTUGUÊS TERRITÓRIO LISBOA",
+   "detalhe": "(branco) 750ml",
+   "preco": 34.39,
+   "precoDe": 42.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "VINHO PORTUGUÊS TAÇAS",
+   "detalhe": "(branco) 750ml",
+   "preco": 44.9,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "VINHO PORTUGUÊS TAÇAS",
+   "detalhe": "(branco) 750ml",
+   "preco": 35.9,
+   "precoDe": null,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "VINHO CHILENO BLACK BIRD SAUVIGNON BLANC",
+   "detalhe": "(branco) 750ml",
+   "preco": 23.92,
+   "precoDe": 29.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "VINHO CHILENO MONTE INFINITUS SWEET",
+   "detalhe": "(branco) 750ml",
+   "preco": 31.99,
+   "precoDe": 39.99,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "VINHO ARGENTINO BLEND VIÑA MAYOR",
+   "detalhe": "(branco) 750ml",
+   "preco": 15.9,
+   "precoDe": 19.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "WINE COOLER CHILENO SANTA CAROLINA FRIZZ & FRUITY",
+   "detalhe": "750ml",
+   "preco": 47.9,
+   "precoDe": 59.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "VINHO ARGENTINO BALBO",
+   "detalhe": "(branco) 750ml",
+   "preco": 35.9,
+   "precoDe": 44.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "VINHO ESPANHOL VALVIEJO",
+   "detalhe": "(branco) 750ml",
+   "preco": 31.9,
+   "precoDe": 39.9,
+   "limite": null
+  },
+  {
+   "pagina": 3,
+   "nome": "VINHO CHILENO MONTES ALPHA",
+   "detalhe": "(branco) 750ml",
+   "preco": 159.9,
+   "precoDe": 199.9,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "ESPUMANTE NACIONAL CASA PERINI MOSCATEL AQUARELA",
+   "detalhe": "750ml",
+   "preco": 55.9,
+   "precoDe": 69.9,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "ESPUMANTE NACIONAL CASA PERINI BRUT",
+   "detalhe": "750ml",
+   "preco": 55.9,
+   "precoDe": 69.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "ESPUMANTE NACIONAL POÉTICA SALTON",
+   "detalhe": "750ml",
+   "preco": 39.99,
+   "precoDe": 49.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "ESPUMANTE NACIONAL CHANDON PASSION",
+   "detalhe": "750ml",
+   "preco": 103.9,
+   "precoDe": 129.9,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "ESPUMANTE NACIONAL AURORA MOSCATEL",
+   "detalhe": "750ml",
+   "preco": 34.9,
+   "precoDe": 42.9,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "ESPUMANTE NACIONAL AURORA",
+   "detalhe": "zero álcool 750ml",
+   "preco": 34.29,
+   "precoDe": 42.9,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "ESPUMANTE NACIONAL SALTON BRUT",
+   "detalhe": "750ml",
+   "preco": 39.99,
+   "precoDe": 49.99,
+   "limite": null
+  },
+  {
+   "pagina": 4,
+   "nome": "ESPUMANTE FRANCÊS FREIXENET ROYAL",
+   "detalhe": "750ml",
+   "preco": 95.9,
+   "precoDe": 119.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "ESPUMANTE NACIONAL TERRANOVA",
+   "detalhe": "750ml",
+   "preco": 47.99,
+   "precoDe": 59.99,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "ESPUMANTE NACIONAL CASA PERINI",
+   "detalhe": "750ml",
+   "preco": 55.9,
+   "precoDe": 69.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "VINHO CHILENO COUSIÑO MACUL ISIDORA",
+   "detalhe": "(branco) 750ml",
+   "preco": 47.9,
+   "precoDe": 59.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "VINHO CHILENO COUSIÑO MACUL LOTA",
+   "detalhe": "(tinto) 750ml",
+   "preco": 359.9,
+   "precoDe": 449.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "ESPUMANTE NACIONAL SALTON OURO",
+   "detalhe": "750ml",
+   "preco": 63.9,
+   "precoDe": 79.99,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "VINHO PORTUGUÊS PERIQUITA",
+   "detalhe": "(branco) 750ml",
+   "preco": 71.9,
+   "precoDe": 89.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "ESPUMANTE CHILENO CASILLERO DEL DIABLO",
+   "detalhe": "zero álcool 750ml",
+   "preco": 55.99,
+   "precoDe": 69.99,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "VINHO PORTUGUÊS TERRA BOA BACALHÔA",
+   "detalhe": "(tinto) 750ml",
+   "preco": 47.9,
+   "precoDe": 59.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "VINHO ARGENTINO CATENA",
+   "detalhe": "(branco) 750ml",
+   "preco": 199.9,
+   "precoDe": 249.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "VINHO CHILENO GRAN RESERVA PEREZ CRUZ",
+   "detalhe": "(tinto) 750ml",
+   "preco": 67.9,
+   "precoDe": 84.9,
+   "limite": null
+  },
+  {
+   "pagina": 5,
+   "nome": "VINHO CHILENO VIK",
+   "detalhe": "(tinto) 750ml",
+   "preco": 719.9,
+   "precoDe": 899.9,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "COQUETEL ARGENTINO NIETO SENETINER CAMILA",
+   "detalhe": "(rosé) 750ml",
+   "preco": 87.92,
+   "precoDe": 109.9,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "VINHO ESPANHOL PATA NEGRA",
+   "detalhe": "(branco) 750ml",
+   "preco": 63.9,
+   "precoDe": 79.9,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "VINHO FRANCÊS CLAUDE VAL PAUL MAS",
+   "detalhe": "(rosé) 750ml",
+   "preco": 103.9,
+   "precoDe": 129.99,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "VINHO ITALIANO CARI SALUTI",
+   "detalhe": "(rosé) 750ml",
+   "preco": 39.9,
+   "precoDe": 49.9,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "VINHO PORTUGUÊS MURALHAS DE MONÇÃO",
+   "detalhe": "(branco) 750ml",
+   "preco": 103.9,
+   "precoDe": 129.9,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "VINHO ARGENTINO BENJAMIN NIETO",
+   "detalhe": "(branco) 750ml",
+   "preco": 43.9,
+   "precoDe": 54.9,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "VINHO ARGENTINO TRIVENTO RESERVE",
+   "detalhe": "(rosé) 750ml",
+   "preco": 50.3,
+   "precoDe": 62.9,
+   "limite": null
+  },
+  {
+   "pagina": 6,
+   "nome": "VINHO NEOZELANDÊS CURIOUS KIWI",
+   "detalhe": "(tinto) 750ml",
+   "preco": 159.9,
+   "precoDe": 199.9,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "MASSAS RANA",
+   "detalhe": "(sabores) 250g",
+   "preco": 45.99,
+   "precoDe": 49.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "QUEIJO AZUL SÃO VICENTE",
+   "detalhe": "kg",
+   "preco": 99.9,
+   "precoDe": 129.9,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "QUEIJO MAASDAM PRESIDENT",
+   "detalhe": "kg",
+   "preco": 129.9,
+   "precoDe": 159.9,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "SALAME ITALIANO SEARA",
+   "detalhe": "kg",
+   "preco": 89.99,
+   "precoDe": 96.49,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "QUEIJO BABYBEL MINI SAINT",
+   "detalhe": "(tipos) 100g c/5 un.",
+   "preco": 39.99,
+   "precoDe": 49.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "QUEIJO BRIE SÃO VICENTE",
+   "detalhe": "115g",
+   "preco": 16.99,
+   "precoDe": 21.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "QUEIJO PARMESÃO LA PAULINA",
+   "detalhe": "(peça ou pedaço) kg",
+   "preco": 69.99,
+   "precoDe": 89.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "PRESUNTO HACIENDAS SERRANO",
+   "detalhe": "100g",
+   "preco": 28.99,
+   "precoDe": 32.99,
+   "limite": null
+  },
+  {
+   "pagina": 7,
+   "nome": "PRESUNTO HACIENDAS RESERVA",
+   "detalhe": "extraﬁno 100g",
+   "preco": 24.99,
+   "precoDe": 29.99,
+   "limite": null
+  }
+ ]
+}

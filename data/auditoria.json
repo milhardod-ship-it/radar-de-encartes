@@ -17,7 +17,7 @@
    "regra": "diferenca-suspeita",
    "produto": "whisky__jim-beam__1000ml",
    "ofertas": [
-    "dom-ia-364#1989",
+    "dom-ia-364#2047",
     "mundial-site-2026-12-29#57"
    ],
    "detalhe": "Whisky Vários Tipos Jim Beam: R$ 79,90 (dom) × R$ 129,90 (mundial)"
@@ -37,7 +37,7 @@
    "regra": "diferenca-suspeita",
    "produto": "mortadela-defumada__sadia__1000g",
    "ofertas": [
-    "assai-ia-38481#1622",
+    "assai-ia-38481#1680",
     "mundial-site-2026-12-29#290"
    ],
    "detalhe": "Mortadela Defumada Sadia: R$ 12,90 (assai) × R$ 21,50 (mundial)"
@@ -47,7 +47,7 @@
    "regra": "diferenca-suspeita",
    "produto": "waffle__waaw__210g",
    "ofertas": [
-    "guanabara-ia-2026-11-26#3489",
+    "guanabara-ia-2026-11-26#3547",
     "mundial-site-2026-12-29#396"
    ],
    "detalhe": "Waffle Tipo Americano !waaw!: R$ 7,90 (guanabara) × R$ 12,90 (mundial)"
@@ -57,7 +57,7 @@
    "regra": "diferenca-suspeita",
    "produto": "acucar__uniao__1000g",
    "ofertas": [
-    "dom-ia-401#2960",
+    "dom-ia-401#3018",
     "mundial-site-2026-12-29#423"
    ],
    "detalhe": "Açúcar Doçúcar União: R$ 2,99 (dom) × R$ 7,85 (mundial)"
@@ -67,7 +67,7 @@
    "regra": "diferenca-suspeita",
    "produto": "bombom__garoto__220g",
    "ofertas": [
-    "dom-ia-364#1863",
+    "dom-ia-364#1921",
     "prezunic-encarte-0869f73e-14de#899"
    ],
    "detalhe": "Bombom Garoto: R$ 9,79 (dom) × R$ 17,99 (prezunic)"
@@ -87,7 +87,7 @@
    "regra": "diferenca-suspeita",
    "produto": "achocolatado__nescau__350g",
    "ofertas": [
-    "dom-ia-392#2533",
+    "dom-ia-392#2591",
     "prezunic-encarte-0869f73e-14de#883"
    ],
    "detalhe": "Achocolatado em Pó Nescau: R$ 9,99 (dom) × R$ 16,99 (prezunic)"
@@ -97,7 +97,7 @@
    "regra": "diferenca-suspeita",
    "produto": "tirinha__perdigao__1000g",
    "ofertas": [
-    "dom-ia-364#1916",
+    "dom-ia-364#1974",
     "prezunic-encarte-0869f73e-14de#949"
    ],
    "detalhe": "Frango Perdigão: R$ 15,90 (dom) × R$ 52,48 (prezunic)"
@@ -107,7 +107,7 @@
    "regra": "diferenca-suspeita",
    "produto": "cha-ice-tea__lipton__1500ml",
    "ofertas": [
-    "assai-ia-176547-538#1351",
+    "assai-ia-176547-538#1409",
     "prezunic-encarte-15e34151-15fe#1119"
    ],
    "detalhe": "Chá Ice Tea Lipton: R$ 4,99 (assai) × R$ 7,99 (prezunic)"
@@ -117,8 +117,8 @@
    "regra": "diferenca-suspeita",
    "produto": "fralda-rapida-absorcao__huggies__sem-tamanho",
    "ofertas": [
-    "assai-ia-38480#1552",
-    "dom-ia-392#2556"
+    "assai-ia-38480#1610",
+    "dom-ia-392#2614"
    ],
    "detalhe": "Fralda Rápida Absorção Huggies: R$ 46,89 (assai) × R$ 81,99 (dom)"
   }
