@@ -1,0 +1,111 @@
+{
+ "fonte": "prezunic-site",
+ "coletadoEm": "2026-12-29T02:57:49.581Z",
+ "encarte": {
+  "titulo": "3ª e 4ª da Feirinha",
+  "textoValidade": "Válidas de 29 a 30/12/2026",
+  "estado": "RJ",
+  "pdf": "https://prezunic.vtexassets.com/assets/vtex.file-manager-graphql/images/e4aeefd2-8978-428c-90ee-da9dc92dba0b___6d09858fad9cff650b01eb0a084e55e8.pdf",
+  "inicio": "2026-12-29",
+  "fim": "2026-12-30",
+  "lojas": []
+ },
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "ALCATRA BOVINA",
+   "detalhe": "(peça) kg",
+   "preco": 39.98,
+   "precoDe": 49.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "PICANHA BOVINA MATURATTA",
+   "detalhe": "(peça) kg",
+   "preco": 89.98,
+   "precoDe": 99.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "CONTRAFILÉ MATURATTA",
+   "detalhe": "(peça) kg",
+   "preco": 59.98,
+   "precoDe": 69.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "CONTRAFILÉ BOVINO FRIBOI",
+   "detalhe": "(peça) kg",
+   "preco": 49.98,
+   "precoDe": 59.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "PALETA OU MÚSCULO BOVINO",
+   "detalhe": "(pedaço ou moído) kg",
+   "preco": 35.98,
+   "precoDe": 42.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "LINGUIÇA DE PERNIL PERDIGÃO",
+   "detalhe": "kg",
+   "preco": 14.99,
+   "precoDe": 19.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "SORVETE TRADICIONAL NESTLÉ",
+   "detalhe": "(sabores) 1,5l",
+   "preco": 19.99,
+   "precoDe": 25.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "AZEITE DE OLIVA GALLO OU ANDORINHA",
+   "detalhe": "(extravirgem) 500ml",
+   "preco": 26.99,
+   "precoDe": 31.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "ÓLEO DE SOJA LIZA OU SOYA",
+   "detalhe": "PET 900ml",
+   "preco": 7.99,
+   "precoDe": 8.69,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "CERVEJA HEINEKEN",
+   "detalhe": "latão 473ml",
+   "preco": 5.99,
+   "precoDe": 7.29,
+   "limite": "Limite por cliente de 48 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "CERVEJA AMSTEL",
+   "detalhe": "latão 473ml",
+   "preco": 4.69,
+   "precoDe": 5.49,
+   "limite": "Limite por cliente de 48 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "REFRIGERANTE COCA-COLA",
+   "detalhe": "tradicional/zero açúcar 2,5l",
+   "preco": 10.49,
+   "precoDe": 11.79,
+   "limite": "Limite por cliente de 10 UN."
+  }
+ ]
+}

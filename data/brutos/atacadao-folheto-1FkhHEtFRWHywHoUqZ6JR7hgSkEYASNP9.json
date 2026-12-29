@@ -1,0 +1,326 @@
+{
+ "fonte": "atacadao-api",
+ "coletadoEm": "2026-12-29T02:57:46.763Z",
+ "folheto": {
+  "id": "1FkhHEtFRWHywHoUqZ6JR7hgSkEYASNP9",
+  "nome": "Açougue / Padaria / Frios e Fatiados",
+  "inicio": "2026-12-29",
+  "fim": "2026-12-31",
+  "url": "https://apigw.cloud.carrefour.com.br/api-middleware-flyer-services/api/v2/Flyer/?id=1FkhHEtFRWHywHoUqZ6JR7hgSkEYASNP9",
+  "lojas": [
+   {
+    "id": 679,
+    "nome": "Belford Roxo",
+    "bairro": "Centro",
+    "cidade": "Belford Roxo",
+    "lat": -22.77552679,
+    "lon": -43.39788906
+   },
+   {
+    "id": 102,
+    "nome": "Goytacazes Guarus",
+    "bairro": "Parque Guarus",
+    "cidade": "Campos dos Goytacazes",
+    "lat": -21.71022,
+    "lon": -41.30951
+   },
+   {
+    "id": 174,
+    "nome": "Duque de Caxias",
+    "bairro": "Vila Actura",
+    "cidade": "Duque de Caxias",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 130,
+    "nome": "Macaé",
+    "bairro": "São José do Barreto",
+    "cidade": "Macaé",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 67,
+    "nome": "Nova Iguaçu Maria da Luz",
+    "bairro": "Maria da Luz",
+    "cidade": "Nova Iguaçu",
+    "lat": -22.75756013,
+    "lon": -43.43141051
+   },
+   {
+    "id": 291,
+    "nome": "Nova Iguaçu Comendador Soares",
+    "bairro": "Comendador Soares",
+    "cidade": "Nova Iguaçu",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 207,
+    "nome": "Resende",
+    "bairro": "Jardim Aliança",
+    "cidade": "Resende",
+    "lat": -22.47413245,
+    "lon": -44.5078324
+   },
+   {
+    "id": 247,
+    "nome": "Realengo",
+    "bairro": "Realengo",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.87611969,
+    "lon": -43.42760452
+   },
+   {
+    "id": 65,
+    "nome": "Guadalupe",
+    "bairro": "Guadalupe",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.84202,
+    "lon": -43.37572
+   },
+   {
+    "id": 210,
+    "nome": "Jacarepaguá",
+    "bairro": "Jacarepaguá",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 699,
+    "nome": "Bangu",
+    "bairro": "Bangu",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.8765669,
+    "lon": -43.46765093
+   },
+   {
+    "id": 136,
+    "nome": "Santa Cruz",
+    "bairro": "Santa Cruz",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.89213,
+    "lon": -43.67765
+   },
+   {
+    "id": 691,
+    "nome": "Pilares",
+    "bairro": "Cachambi",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 202,
+    "nome": "São Gonçalo",
+    "bairro": "Alcântara",
+    "cidade": "São Gonçalo",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 681,
+    "nome": "Manilha",
+    "bairro": "Neves",
+    "cidade": "São Gonçalo",
+    "lat": -22.85264227,
+    "lon": -43.10065268
+   },
+   {
+    "id": 157,
+    "nome": "Cabo Frio 24hrs",
+    "bairro": "Campo Redondo",
+    "cidade": "São Pedro da Aldeia",
+    "lat": null,
+    "lon": null
+   }
+  ]
+ },
+ "documento": "rj (PAF) 29 a 31 dez 26 A4 1P DIG OS 2630-A.indd",
+ "paginas": [
+  {
+   "pagina": 1,
+   "itens": [
+    {
+     "numero": 1,
+     "descricao": "Carne Bovina Contrafilé Reserva Resfriada\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 72,90  por:",
+      "P": "R$67,90"
+     },
+     "skus": [
+      "85399"
+     ]
+    },
+    {
+     "numero": 2,
+     "descricao": "Carne Bovina Miolo da Alcatra Reserva Resfriada\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 67,90  por:",
+      "P": "R$64,90"
+     },
+     "skus": [
+      "85376"
+     ]
+    },
+    {
+     "numero": 3,
+     "descricao": "Carne Bovina Patinho sem Osso Reserva Resfriada\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 58,90  por:",
+      "P": "R$55,90"
+     },
+     "skus": [
+      "85413"
+     ]
+    },
+    {
+     "numero": 4,
+     "descricao": "Carne Bovina Acém/ Paleta/Ponta de Peito sem Osso Reserva Resfriada\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 48,90  por:",
+      "P": "R$45,90"
+     },
+     "skus": [
+      "85698"
+     ]
+    },
+    {
+     "numero": 5,
+     "descricao": "Carne Bovina Músculo Reserva Resfriada\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 47,90  por:",
+      "P": "R$45,90"
+     },
+     "skus": [
+      "85690"
+     ]
+    },
+    {
+     "numero": 6,
+     "descricao": "Asa de Frango Resfriada\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 17,90  por:",
+      "P": "R$15,90"
+     },
+     "skus": [
+      "85351"
+     ]
+    },
+    {
+     "numero": 7,
+     "descricao": "Coxinha da Asa de Frango Resfriada\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 16,90  por:",
+      "P": "R$14,90"
+     },
+     "skus": [
+      "85353"
+     ]
+    },
+    {
+     "numero": 8,
+     "descricao": "Carne Suína Pernil com Osso Resfriada\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 16,90  por:",
+      "P": "R$12,90"
+     },
+     "skus": [
+      "85304"
+     ]
+    },
+    {
+     "numero": 9,
+     "descricao": "Queijo Mussarela Porto Alegre/ Lira\nFatiado\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 52,90  por:",
+      "P": "R$49,90"
+     },
+     "skus": [
+      "91279"
+     ]
+    },
+    {
+     "numero": 10,
+     "descricao": "Presunto Cozido Perdigão\nFatiado\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 34,90  por:",
+      "P": "R$31,90"
+     },
+     "skus": [
+      "85499"
+     ]
+    },
+    {
+     "numero": 11,
+     "descricao": "Bacon Defumado Perdigão\nPedaço/ Fatiado\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 34,90  por:",
+      "P": "R$29,90"
+     },
+     "skus": [
+      "88102"
+     ]
+    },
+    {
+     "numero": 12,
+     "descricao": "Linguiça tipo Calabresa Perdigão Resfriada\nPeça/ Fatiada\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 28,90  por:",
+      "P": "R$25,90"
+     },
+     "skus": [
+      "85683",
+      "88879"
+     ]
+    },
+    {
+     "numero": 13,
+     "descricao": "Farinha de Rosca Marquespan\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 14,90  por:",
+      "P": "R$11,90"
+     },
+     "skus": [
+      "06669"
+     ]
+    },
+    {
+     "numero": 14,
+     "descricao": "Pão Doce Marquespan\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 17,90  por:",
+      "P": "R$14,90"
+     },
+     "skus": [
+      "06408"
+     ]
+    },
+    {
+     "numero": 15,
+     "descricao": "Pão Francês Marquespan\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 16,90  por:",
+      "P": "R$14,90"
+     },
+     "skus": [
+      "06664"
+     ]
+    },
+    {
+     "numero": 16,
+     "descricao": "Pão Rabanada Marquespan\nPreço por quilo",
+     "campos": {
+      "D": "de:  R$ 20,90  por:",
+      "P": "R$16,90"
+     },
+     "skus": [
+      "12503"
+     ]
+    }
+   ]
+  }
+ ]
+}

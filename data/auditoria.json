@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-28",
+ "geradoEm": "2026-12-29",
  "erros": [],
  "alertas": [
   {
@@ -7,8 +7,8 @@
    "regra": "diferenca-suspeita",
    "produto": "espumante__freixenet__750ml",
    "ofertas": [
-    "atacadao-folheto-1mfzbpA45UUzbmUj4dfBkUc22fc-3O65S#782",
-    "prezunic-encarte-0869f73e-14de#995"
+    "atacadao-folheto-1mfzbpA45UUzbmUj4dfBkUc22fc-3O65S#864",
+    "prezunic-encarte-0869f73e-14de#1093"
    ],
    "detalhe": "Espumante Freixenet: R$ 49,90 (atacadao) × R$ 119,90 (prezunic)"
   },
@@ -17,7 +17,7 @@
    "regra": "diferenca-suspeita",
    "produto": "whisky__jim-beam__1000ml",
    "ofertas": [
-    "dom-ia-364#1987",
+    "dom-ia-364#2099",
     "mundial-site-2026-12-28#56"
    ],
    "detalhe": "Whisky Vários Tipos Jim Beam: R$ 79,90 (dom) × R$ 129,90 (mundial)"
@@ -27,8 +27,8 @@
    "regra": "diferenca-suspeita",
    "produto": "espumante__casa-perini__750ml",
    "ofertas": [
-    "atacadao-folheto-1mfzbpA45UUzbmUj4dfBkUc22fc-3O65S#778",
-    "prezunic-encarte-0869f73e-14de#983"
+    "atacadao-folheto-1mfzbpA45UUzbmUj4dfBkUc22fc-3O65S#860",
+    "prezunic-encarte-0869f73e-14de#1081"
    ],
    "detalhe": "Espumante Casa Perini: R$ 34,90 (atacadao) × R$ 69,90 (prezunic)"
   },
@@ -37,7 +37,7 @@
    "regra": "diferenca-suspeita",
    "produto": "mortadela-defumada__sadia__1000g",
    "ofertas": [
-    "assai-ia-38481#1620",
+    "assai-ia-38481#1732",
     "mundial-site-2026-12-28#285"
    ],
    "detalhe": "Mortadela Defumada Sadia: R$ 12,90 (assai) × R$ 21,50 (mundial)"
@@ -47,7 +47,7 @@
    "regra": "diferenca-suspeita",
    "produto": "waffle__waaw__210g",
    "ofertas": [
-    "guanabara-ia-2026-11-26#3487",
+    "guanabara-ia-2026-11-26#3599",
     "mundial-site-2026-12-28#388"
    ],
    "detalhe": "Waffle Tipo Americano !waaw!: R$ 7,90 (guanabara) × R$ 12,90 (mundial)"
@@ -57,7 +57,7 @@
    "regra": "diferenca-suspeita",
    "produto": "acucar__uniao__1000g",
    "ofertas": [
-    "dom-ia-401#2958",
+    "dom-ia-401#3070",
     "mundial-site-2026-12-28#413"
    ],
    "detalhe": "Açúcar Doçúcar União: R$ 2,99 (dom) × R$ 7,85 (mundial)"
@@ -67,8 +67,8 @@
    "regra": "diferenca-suspeita",
    "produto": "achocolatado__nescau__350g",
    "ofertas": [
-    "atacadao-folheto-1aoamAvwt_ltj25FGp987xOSPaCzfcKV2#679",
-    "prezunic-encarte-0869f73e-14de#895"
+    "atacadao-folheto-1aoamAvwt_ltj25FGp987xOSPaCzfcKV2#755",
+    "prezunic-encarte-0869f73e-14de#993"
    ],
    "detalhe": "Achocolatado em Pó Nescau: R$ 9,90 (atacadao) × R$ 16,99 (prezunic)"
   },
@@ -77,8 +77,8 @@
    "regra": "diferenca-suspeita",
    "produto": "bombom__garoto__220g",
    "ofertas": [
-    "dom-ia-364#1861",
-    "prezunic-encarte-0869f73e-14de#911"
+    "dom-ia-364#1973",
+    "prezunic-encarte-0869f73e-14de#1009"
    ],
    "detalhe": "Bombom Garoto: R$ 9,79 (dom) × R$ 17,99 (prezunic)"
   },
@@ -87,8 +87,8 @@
    "regra": "diferenca-suspeita",
    "produto": "espumante__salton__750ml",
    "ofertas": [
-    "atacadao-folheto-1mfzbpA45UUzbmUj4dfBkUc22fc-3O65S#779",
-    "prezunic-encarte-15e34151-15fe#1150"
+    "atacadao-folheto-1mfzbpA45UUzbmUj4dfBkUc22fc-3O65S#861",
+    "prezunic-encarte-15e34151-15fe#1248"
    ],
    "detalhe": "Espumante Classic Salton: R$ 24,90 (atacadao) × R$ 49,99 (prezunic)"
   },
@@ -97,8 +97,8 @@
    "regra": "diferenca-suspeita",
    "produto": "tirinha__perdigao__1000g",
    "ofertas": [
-    "dom-ia-364#1914",
-    "prezunic-encarte-0869f73e-14de#961"
+    "dom-ia-364#2026",
+    "prezunic-encarte-0869f73e-14de#1059"
    ],
    "detalhe": "Frango Perdigão: R$ 15,90 (dom) × R$ 52,48 (prezunic)"
   },
@@ -107,8 +107,8 @@
    "regra": "diferenca-suspeita",
    "produto": "cha-ice-tea__lipton__1500ml",
    "ofertas": [
-    "assai-ia-176547-538#1349",
-    "prezunic-encarte-15e34151-15fe#1131"
+    "assai-ia-176547-538#1461",
+    "prezunic-encarte-15e34151-15fe#1229"
    ],
    "detalhe": "Chá Ice Tea Lipton: R$ 4,99 (assai) × R$ 7,99 (prezunic)"
   },
@@ -117,8 +117,8 @@
    "regra": "diferenca-suspeita",
    "produto": "fralda-rapida-absorcao__huggies__sem-tamanho",
    "ofertas": [
-    "assai-ia-38480#1550",
-    "dom-ia-392#2554"
+    "assai-ia-38480#1662",
+    "dom-ia-392#2666"
    ],
    "detalhe": "Fralda Rápida Absorção Huggies: R$ 46,89 (assai) × R$ 81,99 (dom)"
   }
