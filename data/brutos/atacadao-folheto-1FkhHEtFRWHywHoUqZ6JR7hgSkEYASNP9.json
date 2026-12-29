@@ -73,12 +73,12 @@
     "lon": -43.42760452
    },
    {
-    "id": 65,
-    "nome": "Guadalupe",
-    "bairro": "Guadalupe",
+    "id": 699,
+    "nome": "Bangu",
+    "bairro": "Bangu",
     "cidade": "Rio de Janeiro",
-    "lat": -22.84202,
-    "lon": -43.37572
+    "lat": -22.8765669,
+    "lon": -43.46765093
    },
    {
     "id": 210,
@@ -89,12 +89,20 @@
     "lon": null
    },
    {
-    "id": 699,
-    "nome": "Bangu",
-    "bairro": "Bangu",
+    "id": 691,
+    "nome": "Pilares",
+    "bairro": "Cachambi",
     "cidade": "Rio de Janeiro",
-    "lat": -22.8765669,
-    "lon": -43.46765093
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 65,
+    "nome": "Guadalupe",
+    "bairro": "Guadalupe",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.84202,
+    "lon": -43.37572
    },
    {
     "id": 136,
@@ -103,14 +111,6 @@
     "cidade": "Rio de Janeiro",
     "lat": -22.89213,
     "lon": -43.67765
-   },
-   {
-    "id": 691,
-    "nome": "Pilares",
-    "bairro": "Cachambi",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
    },
    {
     "id": 202,
