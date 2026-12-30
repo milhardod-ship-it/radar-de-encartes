@@ -1,6 +1,6 @@
 {
  "fonte": "guanabara-site",
- "coletadoEm": "2026-12-29T21:12:29.792Z",
+ "coletadoEm": "2026-12-30T02:41:09.858Z",
  "inicio": "2026-12-29",
  "fim": "2027-01-04",
  "encarteDoSite": {
@@ -714,6 +714,13 @@
    "preco": "3,79",
    "sufixo": "",
    "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/creme_de_leite_italac_tp_200g_copy.png"
+  },
+  {
+   "categoria": "Conservas",
+   "nome": "Milho Pramesa Lata 170g",
+   "preco": "3,76",
+   "sufixo": "",
+   "imagem": "https://www.supermercadosguanabara.com.br/sites/default/files/sistema/encarte/produtos/milho_pramesa_lata_170g_copy.png"
   },
   {
    "categoria": "Limpeza",

@@ -41,20 +41,20 @@
     "lon": null
    },
    {
-    "id": 291,
-    "nome": "Nova Iguaçu Comendador Soares",
-    "bairro": "Comendador Soares",
-    "cidade": "Nova Iguaçu",
-    "lat": null,
-    "lon": null
-   },
-   {
     "id": 67,
     "nome": "Nova Iguaçu Maria da Luz",
     "bairro": "Maria da Luz",
     "cidade": "Nova Iguaçu",
     "lat": -22.75756013,
     "lon": -43.43141051
+   },
+   {
+    "id": 291,
+    "nome": "Nova Iguaçu Comendador Soares",
+    "bairro": "Comendador Soares",
+    "cidade": "Nova Iguaçu",
+    "lat": null,
+    "lon": null
    },
    {
     "id": 207,
