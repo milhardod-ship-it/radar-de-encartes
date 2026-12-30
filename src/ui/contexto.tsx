@@ -49,7 +49,7 @@ interface Contexto {
   ofertas: Oferta[];
   produtos: Map<string, Produto>;
   lista: ItemSalvo[];
-  adicionar: (produto: Produto) => void;
+  adicionar: (produto: Produto, quantidade?: number) => void;
   /** Junta itens genéricos (lidos do texto, de uma compra pronta ou de um link) à lista. */
   adicionarItens: (itens: ItemLido[]) => void;
   substituirLista: (itens: ItemSalvo[]) => void;
@@ -234,11 +234,11 @@ export function ProvedorApp({ children }: { children: ReactNode }) {
     ofertas,
     produtos,
     lista,
-    adicionar: (produto) => {
+    adicionar: (produto, quantidade = 1) => {
       setLista((l) =>
         l.some((i) => i.produto === produto.id)
-          ? l.map((i) => (i.produto === produto.id ? { ...i, quantidade: i.quantidade + 1 } : i))
-          : [...l, { produto: produto.id, quantidade: 1, rotulo: rotuloProduto(produto) }],
+          ? l.map((i) => (i.produto === produto.id ? { ...i, quantidade: Math.min(99, i.quantidade + quantidade) } : i))
+          : [...l, { produto: produto.id, quantidade, rotulo: rotuloProduto(produto) }],
       );
       avisar('Adicionado à lista');
     },

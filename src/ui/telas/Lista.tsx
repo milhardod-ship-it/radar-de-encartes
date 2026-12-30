@@ -1,5 +1,5 @@
 // Minha compra: escolha a forma de comprar (cartões no alto) e veja os itens separados por mercado.
-import { useMemo, useState } from 'react';
+import { useMemo, useReducer, useState } from 'react';
 import { PREFIXO_LINK, codificarLista, formatarQuantidade } from '../../core/compartilhar';
 import { SO_UM_MERCADO, calcularLista, type Opcao } from '../../core/lista';
 import { formatarKm } from '../../core/locais';
@@ -10,7 +10,7 @@ import { PROGRAMAS, nomeMercado } from '../../dados';
 import { Quantidade } from '../Comparativo';
 import { FotoProduto, TODOS_PROGRAMAS, Topo, dataCurta } from '../componentes';
 import { useApp, type ItemSalvo } from '../contexto';
-import { EntradaRapida } from '../EntradaRapida';
+import { EntradaRapida, rascunho } from '../EntradaRapida';
 import { Icone } from '../Icone';
 import { Ilustracao } from '../Ilustracao';
 import { lojaDaRedeMaisPerto } from '../Regiao';
@@ -23,6 +23,7 @@ export function Lista() {
   const { lista, ofertas, resultado: r, planos, limparLista, regiao, economiaMinima, definirEconomiaMinima, avisar, hoje, irPara, redesSemEncarte } = useApp();
   const [escolhido, setEscolhido] = useState<string | null>(null);
   const [acrescentando, setAcrescentando] = useState(false);
+  const [, redesenhar] = useReducer((x: number) => x + 1, 0);
   const [confirmarLimpar, setConfirmarLimpar] = useState(false);
   const plano = planos.find((p) => p.id === escolhido) ?? planos[0];
 
@@ -32,11 +33,23 @@ export function Lista() {
     return comTudo && planos[0] && comTudo.encontrados === planos[0].encontrados ? planos[0].total - comTudo.total : 0;
   }, [lista, ofertas, economiaMinima, planos]);
 
-  if (lista.length === 0) {
+  // Escrevendo itens: tela própria, para as opções terem espaço. Continua aqui até a pessoa terminar o que escreveu.
+  if (lista.length === 0 || acrescentando || rascunho.texto.trim()) {
+    const terminar = () => {
+      rascunho.texto = '';
+      setAcrescentando(false);
+      redesenhar();
+      scrollTo(0, 0);
+    };
     return (
       <>
-        <Topo titulo="Minha compra" subtitulo="Escreva do seu jeito, o app acha os preços" />
-        <EntradaRapida />
+        <Topo titulo={lista.length ? 'Acrescentar itens' : 'Minha compra'} subtitulo={lista.length ? `${itens(lista.length)} na compra` : 'Escreva e escolha entre as ofertas de hoje'} />
+        <EntradaRapida focar={acrescentando} aoUsar={terminar} />
+        {lista.length > 0 && (
+          <button className="link" style={{ alignSelf: 'center' }} onClick={terminar}>
+            Ver minha compra
+          </button>
+        )}
       </>
     );
   }
@@ -81,7 +94,7 @@ export function Lista() {
                 <strong className="plano-nome">{nomes(p)}</strong>
                 <span className="numero plano-total">{formatarReais(p.total)}</span>
                 <span className={p.faltando.length ? 'apoio' : 'economia'}>
-                  {p.faltando.length ? `${p.encontrados} de ${lista.length} itens` : `Tem os ${lista.length} itens`}
+                  {p.faltando.length ? `${p.encontrados} de ${lista.length} itens` : lista.length === 1 ? 'Tem o item' : `Tem os ${lista.length} itens`}
                 </span>
               </button>
             ))}
@@ -129,15 +142,9 @@ export function Lista() {
         </section>
       )}
 
-      {acrescentando ? (
-        <section className="cartao" style={{ padding: 16 }}>
-          <EntradaRapida focar aoUsar={() => setAcrescentando(false)} />
-        </section>
-      ) : (
-        <button className="botao bloco" onClick={() => setAcrescentando(true)}>
-          <Icone nome="mais" tamanho={20} grosso /> Acrescentar itens
-        </button>
-      )}
+      <button className="botao bloco" onClick={() => { setAcrescentando(true); scrollTo(0, 0); }}>
+        <Icone nome="mais" tamanho={20} grosso /> Acrescentar itens
+      </button>
 
       {economiaComApps >= 1 && (
         <button className="cartao linha aviso-apps" onClick={() => irPara('perfil')}>

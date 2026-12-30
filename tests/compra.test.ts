@@ -1,6 +1,7 @@
 // Compra em um minuto: leitura do texto, necessidade × oferta, marca preferida e link da lista.
 import { describe, expect, it } from 'vitest';
 import { compararBusca, filtrarCatalogo, montarCatalogo } from '../src/core/comparar';
+import { atendeAoEscrito, opcoesDe } from '../src/core/opcoes';
 import { montarPlanos } from '../src/core/planos';
 import { estaValida } from '../src/core/precos';
 import { MAPA_ENCARTES, TODAS_OFERTAS } from '../src/dados';
@@ -10,6 +11,7 @@ import { COMPRAS_PRONTAS } from '../src/core/comprasProntas';
 import { SO_UM_MERCADO, calcularLista } from '../src/core/lista';
 import { MARCAS_CONHECIDAS } from '../src/core/marcas';
 import { NECESSIDADES, candidatas, marcasDoItem } from '../src/core/necessidades';
+import { agruparProdutos } from '../src/core/produtos';
 import { extrairTamanho } from '../src/core/texto';
 import { lerLista } from '../src/core/textoLista';
 import type { MercadoId, Oferta } from '../src/core/tipos';
@@ -43,6 +45,47 @@ const um = (t: string) => {
   expect(r, t).toHaveLength(1);
   return { q: r[0].quantidade, rotulo: r[0].rotulo, marcas: r[0].busca.marcas };
 };
+
+describe('opções enquanto a pessoa escreve', () => {
+  const lista = [
+    of('guanabara', 'Coxa com Sobrecoxa de Frango', 'Lar', 'kg', 7.99),
+    of('dom', 'Filé de Peito de Frango', 'Seara', 'kg', 17.98),
+    of('guanabara', 'Peito de Frango', 'Coopavel', 'kg', 13.98),
+    of('mundial', 'Moela de Frango', 'Levida', 'kg', 11.9),
+    of('mundial', 'Salsicha Hot Dog', 'Sadia', 'kg', 9.9),
+    of('dom', 'Sal Refinado', 'Cisne', '1kg', 2.19),
+    of('dom', 'Carne Bovina Acém', '', 'kg', 36.98),
+    of('dom', 'Cupim Bovino', 'Friboi', 'kg', 59.9),
+  ].map((o) => ({ ...o, categoria: 'Açougue' as const }));
+  const op = (t: string) => {
+    const o = opcoesDe(ler(t)[0], montarCatalogo(lista, NADA), agruparProdutos(lista).values(), lista, NADA);
+    return { tipos: o.tipos.map((x) => x.busca.nec), outras: o.outras.map((p) => p.nome), semOferta: o.semOferta };
+  };
+  it('"frango" mostra todos os cortes, sem escolher um pela pessoa', () => {
+    expect(ler('2 kg de frango')[0]).toMatchObject({ grupo: 'frango', quantidade: 2 });
+    const r = op('frango');
+    expect(r.tipos).toEqual(['file-peito', 'peito-frango', 'coxa-sobrecoxa']);
+    expect(r.outras).toEqual(['Moela de Frango']);
+    expect(r.semOferta).toContain('Frango inteiro');
+  });
+  it('já aparece com a palavra pela metade; corte escrito não é grupo', () => {
+    expect(op('fran').tipos).toEqual(expect.arrayContaining(['file-peito', 'coxa-sobrecoxa']));
+    expect(ler('peito de frango')[0].grupo).toBeUndefined();
+    expect(ler('frango a passarinho')[0]).toMatchObject({ busca: { nec: 'frango-passarinho' } });
+  });
+  it('"carne" traz cortes sem a palavra no nome e aceita quilos', () => {
+    expect(ler('2 kg de carne')[0]).toMatchObject({ grupo: 'carne', quantidade: 2 });
+    expect(op('carne')).toMatchObject({ tipos: ['acem'], outras: ['Cupim Bovino'] });
+  });
+  it('palavra completa não acha outra parecida', () => {
+    expect(op('sal')).toMatchObject({ tipos: ['sal'], outras: [] });
+  });
+  it('o corte escolhido responde ao que foi escrito', () => {
+    const [frango] = ler('frango');
+    expect(atendeAoEscrito({ produto: '~coxa-sobrecoxa||', quantidade: 1, busca: { nec: 'coxa-sobrecoxa' } }, frango)).toBe(true);
+    expect(atendeAoEscrito({ produto: '~arroz||5000', quantidade: 1, busca: { nec: 'arroz' } }, frango)).toBe(false);
+  });
+});
 
 describe('comparação justa', () => {
   it('não compara versão especial com o produto comum', () => {
@@ -113,8 +156,9 @@ describe('necessidade × ofertas', () => {
     expect(marcasDoItem({ nec: 'arroz' }, OFERTAS)).toContain('Rizzitto');
   });
   it('bandeja vira preço por quilo; porção pequena não entra', () => {
-    const c = candidatas({ nec: 'peito-frango' }, OFERTAS);
-    expect(c.map((x) => +(x.oferta.precos[0].valor * x.fator).toFixed(2))).toEqual([14.95, 19.9]);
+    const porQuilo = (nec: string) => candidatas({ nec }, OFERTAS).map((x) => +(x.oferta.precos[0].valor * x.fator).toFixed(2));
+    expect(porQuilo('peito-frango')).toEqual([14.95]); // com osso não disputa com filé
+    expect(porQuilo('file-peito')).toEqual([19.9]);
     expect(nomes('mussarela')).toEqual([]);
   });
 });
@@ -141,7 +185,9 @@ describe('calcularLista com necessidades', () => {
 describe('link da lista', () => {
   it('vai e volta igual', () => {
     const itens = ler('2 cafés pilão, 1,5 kg de frango, arroz integral 1kg, queijo coalho');
-    expect(decodificarLista(codificarLista(itens, new Map()))).toEqual(itens);
+    expect(decodificarLista(codificarLista(itens, new Map()))).toEqual(
+      itens.map(({ produto, quantidade, busca, rotulo }) => ({ produto, quantidade, busca, rotulo })),
+    );
   });
   it('ignora link quebrado ou malicioso', () => {
     const cod = (v: unknown) => Buffer.from(JSON.stringify(v)).toString('base64url');

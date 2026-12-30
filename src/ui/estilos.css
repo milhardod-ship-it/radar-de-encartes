@@ -415,8 +415,23 @@ button.cartao.linha-produto { border: 0; border-bottom: 1px solid var(--borda); 
 .entrada-rapida { display: flex; flex-direction: column; gap: 12px; }
 .entrada-rapida label { font-weight: 700; }
 .entrada-rapida h3 { margin-top: 12px; }
-.entrada-rapida textarea { width: 100%; resize: vertical; min-height: 104px; border: 1.5px solid var(--borda-forte); border-radius: 14px; padding: 12px; font: inherit; font-size: 16px; line-height: 1.45; color: var(--tinta); background: #fff; }
+.entrada-rapida textarea { width: 100%; resize: vertical; min-height: 72px; border: 1.5px solid var(--borda-forte); border-radius: 14px; padding: 12px; font: inherit; font-size: 16px; line-height: 1.45; color: var(--tinta); background: #fff; }
 .entendi { font-size: 14px; line-height: 1.5; background: var(--bom-claro); border-radius: 12px; padding: 10px 12px; max-height: 11em; overflow: auto; }
+.falta-escolher { display: block; }
+.entendi strong + .falta-escolher, .entendi .falta-escolher:not(:first-child) { margin-top: 4px; }
+.opcoes-escrita { display: flex; flex-direction: column; }
+.opcoes-escrita h3 { margin: 8px 0 4px; }
+.opcoes-escrita h4 { margin: 18px 0 4px; font-size: 15px; }
+.opcoes-escrita > .botao, .opcoes-escrita > p { margin-top: 12px; }
+.opcao-escrita { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-top: 1px solid var(--borda); }
+.opcoes-escrita h3 + .opcao-escrita, .opcoes-escrita h4 + .opcao-escrita { border-top: 0; }
+.opcao-escrita-corpo { flex: 1; min-width: 0; min-height: 48px; border: 0; background: none; padding: 0; text-align: left; display: flex; align-items: center; gap: 12px; }
+.opcao-escrita-corpo .cresce { display: flex; flex-direction: column; min-width: 0; }
+.opcao-escrita-preco { font-weight: 700; color: var(--tinta); }
+.opcao-escrita-preco .apoio { font-weight: 400; }
+.opcao-escrita .somar { flex-shrink: 0; font-size: 14px; }
+/* Com o teclado aberto sobra pouca tela: as barras fixas dão lugar às opções. */
+body:has(.entrada-rapida textarea:focus) :is(.navegacao, .barra-acao, .barra-compra) { visibility: hidden; }
 .pronta-figuras { display: flex; background: var(--figura); border-radius: 12px; padding: 8px 6px; }
 .pronta-figuras svg + svg { margin-left: -10px; }
 

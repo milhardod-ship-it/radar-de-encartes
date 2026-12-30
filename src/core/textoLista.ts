@@ -1,12 +1,18 @@
 // Lê uma lista escrita do jeito que as pessoas escrevem (digitada ou colada do WhatsApp):
 // "2 leites, arroz 5kg, café pilão e 1,5kg de frango" → itens da compra.
-import { NECESSIDADES, POR_ID, ehPorQuilo, marcasDoItem, rotuloDaBusca, type Necessidade, tamanhoDaBusca } from './necessidades';
+import { GRUPOS, NECESSIDADES, POR_ID, ehPorQuilo, marcasDoItem, rotuloDaBusca, type Necessidade, tamanhoDaBusca } from './necessidades';
 import { normalizar } from './texto';
 import type { Busca, ItemLista, Oferta } from './tipos';
 
 export interface ItemLido extends ItemLista {
   busca: Busca;
   rotulo: string;
+  /** Palavras que identificam o produto, sem quantidade, tamanho nem "de/com". Servem para listar as opções. */
+  palavras?: string[];
+  /** As mesmas palavras do jeito que foram escritas, para mostrar na tela. */
+  escrito?: string;
+  /** Escreveu só o grupo ("frango", "carne"): falta a pessoa dizer qual. */
+  grupo?: string;
 }
 
 const NUMEROS: Record<string, number> = { um: 1, uma: 1, dois: 2, duas: 2, tres: 3, quatro: 4, cinco: 5, seis: 6, sete: 7, oito: 8, nove: 9, dez: 10, meio: 0.5, meia: 0.5 };
@@ -41,7 +47,7 @@ const NAO_E_MARCA = new Set(['cristal', 'macio']);
 const TERMOS = NECESSIDADES.flatMap((nec) => nec.termos.map((t) => ({ nec, t }))).sort((a, b) => b.t.length - a.t.length);
 
 /** Singular simples, palavra por palavra: "leites" → "leite", "cafes" → "cafe", "paes" → "pao". */
-function singular(p: string): string {
+export function singular(p: string): string {
   if (p === 'paes') return 'pao';
   if (/(oes|aes)$/.test(p)) return p.slice(0, -3) + 'ao';
   if (/ais$/.test(p) && p.length > 5) return p.slice(0, -2) + 'l';
@@ -110,6 +116,7 @@ export function lerItem(linha: string, ofertas: Oferta[], marcasConhecidas: read
   if (quantidade === null && palavras.length > 1 && palavras[0] in NUMEROS) quantidade = NUMEROS[palavras.shift()!];
 
   palavras = palavras.map(singular);
+  const uteis = palavras.filter((p) => !IGNORAR.has(p) && !(p in NUMEROS) && !/^[\d.]+$/.test(p) && p.length > 1);
   const originais = linha.split(/[\s,;()]+/).filter(Boolean);
 
   const busca: Busca = {};
@@ -154,6 +161,7 @@ export function lerItem(linha: string, ofertas: Oferta[], marcasConhecidas: read
     nec = undefined;
     extras = [termoUsado, ...extras];
   }
+  const grupo = nec ? (extras.length === 0 && termoUsado in GRUPOS ? termoUsado : undefined) : extras.length === 1 && extras[0] in GRUPOS ? extras[0] : undefined;
   if (nec) busca.nec = nec.id;
   if (extras.length) {
     busca.extras = extras;
@@ -162,7 +170,8 @@ export function lerItem(linha: string, ofertas: Oferta[], marcasConhecidas: read
   if (!nec && !extras.length) return null;
 
   let q: number = quantidade ?? 1;
-  if (nec?.medida === 'kg') {
+  const porPeso = ehPorQuilo(busca) || (!!grupo && ehPorQuilo({ nec: GRUPOS[grupo].itens[0] }));
+  if (porPeso) {
     // "500g de mussarela" = 0,5 kg; "2 bandejas de 500g" = 1 kg.
     if (med && med.unidade === 'g') q = Math.max(0.5, Math.round((q * med.valor) / 500) / 2);
   } else if (nec && med && nec.medida === med.unidade) {
@@ -185,9 +194,9 @@ export function lerItem(linha: string, ofertas: Oferta[], marcasConhecidas: read
   } else if (!nec && med) busca.tam = med.valor;
   else if (pacote && quantidade === null) q = pacote;
 
-  if (!ehPorQuilo(busca)) q = Math.round(q);
-  q = Math.min(99, Math.max(ehPorQuilo(busca) ? 0.5 : 1, q));
-  return { produto: chaveDaBusca(busca), quantidade: q, busca, rotulo: rotuloDaBusca(busca) };
+  if (!porPeso) q = Math.round(q);
+  q = Math.min(99, Math.max(porPeso ? 0.5 : 1, q));
+  return { produto: chaveDaBusca(busca), quantidade: q, busca, rotulo: rotuloDaBusca(busca), palavras: uteis, escrito: uteis.map((e) => (originais.find((o) => singular(normalizar(o)) === e) ?? e).toLowerCase()).join(' '), ...(grupo ? { grupo } : {}) };
 }
 
 /** Chave estável do pedido na lista (a marca não entra: trocar a marca não cria outro item). */
@@ -205,6 +214,7 @@ export function lerLista(texto: string, ofertas: Oferta[], marcasConhecidas: rea
     const igual = itens.get(item.produto);
     if (igual) {
       igual.quantidade += item.quantidade;
+      if (!item.grupo) delete igual.grupo;
       const marcas = [...new Set([...(igual.busca.marcas ?? []), ...(item.busca.marcas ?? [])])];
       if (marcas.length) igual.busca.marcas = marcas;
     } else itens.set(item.produto, item);

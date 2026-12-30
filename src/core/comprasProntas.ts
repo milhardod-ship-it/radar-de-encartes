@@ -2,7 +2,7 @@
 export const COMPRAS_PRONTAS: { nome: string; texto: string }[] = [
   {
     nome: 'Compra da semana',
-    texto: '4 leites, 1 café, 20 ovos, 1 pão de forma, 1 manteiga, 0,5 kg de mussarela, 0,5 kg de presunto, 1 kg de peito de frango, 1 kg de carne moída, 1 kg de banana, 1 kg de batata, 1 kg de cebola, 1 kg de tomate',
+    texto: '4 leites, 1 café, 20 ovos, 1 pão de forma, 1 manteiga, 0,5 kg de mussarela, 0,5 kg de presunto, 1 kg de filé de peito de frango, 1 kg de carne moída, 1 kg de banana, 1 kg de batata, 1 kg de cebola, 1 kg de tomate',
   },
   {
     nome: 'Compra do mês',

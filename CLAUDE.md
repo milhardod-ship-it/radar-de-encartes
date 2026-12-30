@@ -185,6 +185,15 @@ Carro-chefe: **lista de compras** (total por mercado, melhor mercado, quando val
   búfala, vinagre de maçã, shampoo infantil, sal marinho, peito de frango de frios).
 - Assaí (Incapsula) e Supermarket (Cloudflare) seguem sem encarte atual: dependem das fotos enviadas pelo dono.
 
+## Opções enquanto a pessoa escreve (dono, 30/12/2026)
+- "Só consigo trocar o frango depois que eu escolher? O certo seria aparecer todas as opções quando eu pesquisar."
+  Ao escrever, a tela lista na hora o que os encartes têm: primeiro os itens comparáveis (com melhor preço e nº de
+  mercados), depois todos os outros produtos com a palavra (`src/core/opcoes.ts`).
+- Palavra que é grupo ("frango", "carne", "porco", "queijo", "biscoito", "farinha": `GRUPOS` em `necessidades.ts`) nunca
+  vira um corte sozinha: fica em "Falta escolher". Item definido ("arroz") continua entrando em 1 toque.
+- Filé de peito e peito com osso são itens separados, assim como coxinha da asa e asa: o preço por quilo é bem diferente.
+- "Acrescentar itens" é tela própria; o texto fica guardado (`rascunho`) se a pessoa abrir uma opção para comparar e voltar.
+
 ## Fotos dos produtos
 - 03/12: CATÁLOGO de fotos oficiais (`data/fotos-catalogo.json`, só cresce): ofertas do Mundial + lista de produtos do
   site do Guanabara (429 fotos). `src/core/fotos.ts` (`fotoDaOferta`): oferta sem foto pega a do MESMO produto (mesma

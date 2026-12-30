@@ -1,6 +1,6 @@
 // Comparação por necessidade: "Arroz 5 kg" em cada mercado, do mais barato ao mais caro.
 // Mesma regra da lista de compras (melhorPreco do perfil × fator de peso), para os números baterem em todo o app.
-import { NECESSIDADES, candidatas, ofertasDoTipo } from './necessidades';
+import { GRUPOS, NECESSIDADES, candidatas, ofertasDoTipo } from './necessidades';
 import { melhorPreco, menorPrecoPossivel } from './precos';
 import { normalizar } from './texto';
 import type { Busca, MercadoId, Oferta, Perfil, Preco } from './tipos';
@@ -55,7 +55,7 @@ export interface ItemCatalogo {
 
 /** Itens que mais entram numa compra de casa vêm primeiro na vitrine. */
 export const MAIS_COMPRADOS = [
-  'arroz', 'cafe', 'leite', 'feijao-preto', 'ovos', 'peito-frango', 'carne-moida', 'oleo', 'acucar', 'papel-higienico', 'mussarela',
+  'arroz', 'cafe', 'leite', 'feijao-preto', 'ovos', 'file-peito', 'peito-frango', 'carne-moida', 'oleo', 'acucar', 'papel-higienico', 'mussarela',
   'sabao-po', 'coxa-sobrecoxa', 'detergente', 'linguica', 'macarrao', 'molho-tomate', 'margarina', 'pao-forma', 'presunto',
   'achocolatado', 'refrigerante', 'banana', 'tomate', 'batata', 'cebola', 'amaciante', 'sabonete', 'creme-dental', 'cerveja',
 ];
@@ -89,6 +89,8 @@ export function montarCatalogo(ofertas: Oferta[], perfil: Perfil): ItemCatalogo[
 export function filtrarCatalogo(catalogo: ItemCatalogo[], texto: string): ItemCatalogo[] {
   const palavras = normalizar(texto).split(' ').filter((p) => p.length > 1);
   if (palavras.length === 0) return [];
+  const grupo = GRUPOS[palavras.join(' ')] ?? GRUPOS[palavras.join(' ').replace(/s$/, '')];
+  if (grupo) return grupo.itens.flatMap((id) => catalogo.filter((x) => x.busca.nec === id));
   return catalogo.filter(({ busca }) => {
     const nec = NECESSIDADES.find((x) => x.id === busca.nec)!;
     return [normalizar(nec.nome), ...nec.termos].some((t) => palavras.every((p) => t.split(' ').some((x) => x.startsWith(p))));

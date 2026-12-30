@@ -106,10 +106,14 @@ export const NECESSIDADES: Necessidade[] = [
   n('presunto', 'Presunto', 'presunto', /^presunto/, 'parma cru serrano', 'kg', [], 'Frios e Laticínios'),
   n('mortadela', 'Mortadela', 'mortadela', /^mortadela/, '', 'kg', [], 'Frios e Laticínios'),
   // Açougue (por quilo)
-  n('peito-frango', 'Peito de frango', 'peito de frango,file de peito de frango,file de peito,file de frango,peito', /^peito|^file.*(peito|frango)|frango.*\b(peito|file)\b|^filezinho/, `${AVE} frios moid temper marin tilapia merluza peixe suin mignon coxa sobrecoxa pato bovin`, 'kg', [], 'Açougue'),
+  n('file-peito', 'Filé de peito de frango', 'file de peito de frango,file de peito,file de frango,peito de frango sem osso,filezinho de frango,sassami', /^file.*(peito|frango)|frango.*\bfile\b|^filezinho|^peito.*\bfile\b/, `${AVE} frios moid temper marin tilapia merluza peixe suin mignon coxa sobrecoxa pato bovin`, 'kg', [], 'Açougue'),
+  n('peito-frango', 'Peito de frango', 'peito de frango,peito', /^peito|frango.*\bpeito\b/, `${AVE} file filezinho frios moid temper marin tilapia merluza peixe suin mignon coxa sobrecoxa pato bovin`, 'kg', [], 'Açougue'),
   n('coxa-sobrecoxa', 'Coxa e sobrecoxa', 'coxa e sobrecoxa de frango,coxa e sobrecoxa,coxa com sobrecoxa,sobrecoxa,coxa', /^(coxas?|sobrecoxas?)\b|frango.*\b(coxas?|sobrecoxas?)\b/, `${AVE} pato`, 'kg', [], 'Açougue'),
+  n('coxinha-asa', 'Coxinha da asa', 'coxinha da asa de frango,coxinha da asa,coxinha de frango', /^coxinhas? (de frango|da asa)/, `${AVE} catup massa`, 'kg', [], 'Açougue'),
+  n('asa-frango', 'Asa de frango', 'asa de frango,asinha,tulipa,asa', /\basas?\b|^tulipa/, `${AVE} coxinh catup massa`, 'kg', [], 'Açougue'),
+  n('frango-passarinho', 'Frango a passarinho', 'frango a passarinho,frango passarinho', /^frango.*passar/, `${AVE}`, 'kg', [], 'Açougue'),
   n('frango-inteiro', 'Frango inteiro', 'frango inteiro,frango', /^frango\b/, `${AVE} passar peito coxa sobrecoxa file asa desfi temper`, 'kg', [], 'Açougue'),
-  n('asa-frango', 'Asa de frango', 'asa de frango,coxinha da asa,asinha,tulipa,asa', /\basas?\b|^tulipa|^coxinhas? (de frango|da asa)/, `${AVE} catup massa`, 'kg', [], 'Açougue'),
+  n('coracao-frango', 'Coração de frango', 'coracao de frango,coracao de galinha', /^coracao.*(frango|galinha)/, '', 'kg', [], 'Açougue'),
   n('carne-moida', 'Carne moída', 'carne moida', /^(carne|patinho|acem|musculo|bovin).*moid/, 'hamb kibe frango suin', 'kg', [], 'Açougue'),
   n('acem', 'Acém', 'acem', /\bacem\b/, BOI, 'kg', [], 'Açougue'),
   n('patinho', 'Patinho', 'patinho', /\bpatinho\b/, BOI, 'kg', [], 'Açougue'),
@@ -167,6 +171,24 @@ export const NECESSIDADES: Necessidade[] = [
   n('absorvente', 'Absorvente', 'absorvente', /^absorvente/, 'interno', 'un', [8, 16, [32, 28, 32]], 'Higiene'),
   n('fralda', 'Fralda', 'fralda descartavel,fralda', /^fraldas?\b/, 'geriat adulto pano', 'livre', [], 'Higiene'),
 ];
+
+/**
+ * Palavras que são um grupo, não um produto: "frango" pode ser peito, coxa, asa… O app mostra as opções e a pessoa
+ * escolhe; nunca decide sozinho por um corte (dono, 30/12).
+ */
+export const GRUPOS: Record<string, { itens: string[]; tambem?: RegExp; fora?: RegExp }> = {
+  frango: { itens: ['file-peito', 'peito-frango', 'coxa-sobrecoxa', 'coxinha-asa', 'asa-frango', 'frango-passarinho', 'frango-inteiro', 'coracao-frango'], fora: /^(sopa|massa|caldo|tempero|condimento)|\bcaes\b/ },
+  carne: {
+    itens: ['carne-moida', 'acem', 'patinho', 'alcatra', 'contrafile', 'picanha', 'musculo', 'coxao-mole'],
+    tambem: /\b(bovin[ao]|costela|fraldinha|maminha|cupim|lagarto|file mignon|coxao duro)\b/,
+    fora: /suin|^(sopa|massa|caldo|tempero|condimento|linguica|vinho)|\bcaes\b/,
+  },
+  porco: { itens: ['bisteca', 'pernil'], tambem: /\b(suin[ao]|lombo|costelinha|panceta)\b/, fora: /bovina|bacalhau|^(condimento|linguica|charque)/ },
+  queijo: { itens: ['mussarela', 'queijo-prato', 'queijo-minas'] },
+  biscoito: { itens: ['biscoito-recheado', 'biscoito-salgado'] },
+  bolacha: { itens: ['biscoito-recheado', 'biscoito-salgado'], tambem: /^bisc/ },
+  farinha: { itens: ['farinha-trigo', 'farinha-mandioca'] },
+};
 
 export const POR_ID = new Map(NECESSIDADES.map((x) => [x.id, x]));
 
