@@ -206,6 +206,49 @@ function ehDoTipo(o: Oferta, b: Busca): boolean {
   return extras.every((e) => t.palavras.some((p) => p.startsWith(e)));
 }
 
+/** Ofertas do tipo pedido, em qualquer tamanho e marca. */
+export function ofertasDoTipo(b: Busca, ofertas: Oferta[]): Oferta[] {
+  return ofertas.filter((o) => ehDoTipo(o, b));
+}
+
+const porNome = new Map<string, string | undefined>();
+/** Que item do dicionário é um produto, só pelo nome (para escolher o desenho de quem não tem foto). */
+export function necessidadeDoNome(nome: string): string | undefined {
+  if (!porNome.has(nome)) {
+    const t = normalizar(nome);
+    const palavras = t.split(' ');
+    const achou = NECESSIDADES.find(
+      (nec) => nec.inclui.test(t) && !nec.exclui.some((x) => palavras.some((p) => (x.length <= 3 ? p === x : p.startsWith(x)))),
+    );
+    porNome.set(nome, achou?.id);
+  }
+  return porNome.get(nome);
+}
+
+/** Produtos fora do dicionário que têm um desenho parecido. Só para ilustrar: não entram em comparação. */
+const DESENHO_PARECIDO: [RegExp, string][] = [
+  [/^(guarana|pepsi|coca|fanta|sprite|soda|kuat|energetico)/, 'refrigerante'],
+  [/bovin|^(lagarto|costela|cupim|fraldinha|maminha|ancho|file mignon|carne|pa|figado)\b/, 'acem'],
+  [/suin|^(lombo|panceta|costelinha)/, 'bisteca'],
+  [/frango|^(galinha|sobrecoxa)/, 'coxa-sobrecoxa'],
+  [/^(biscoito|bisc|bolacha|cookie|rosquinha|wafer)/, 'biscoito-salgado'],
+  [/^(queijo|gorgonzola|parmesao|provolone)/, 'queijo-prato'],
+  [/^(vodka|whisky|gin|cachaca|espumante|licor|rum|aperitivo)/, 'vinho'],
+  [/^(suco|refresco|nectar|cha|bebida)/, 'suco'],
+  [/^(massa|macarrao|lasanha)/, 'macarrao'],
+  [/^(lava roupas?|sabao|tira manchas?)/, 'sabao-liquido'],
+  [/^(limpador|limpa|desengordurante|inseticida|lustra)/, 'multiuso'],
+  [/^(creme para|creme de tratamento|hidratante|tratamento|kit|mascara)/, 'condicionador'],
+  [/^(molho|catchup|polpa)/, 'molho-tomate'],
+  [/^(farinha|mistura|polvilho|amido|granola|cereal)/, 'farinha-trigo'],
+  [/^(iogurte|leite|bebida lactea|creme)/, 'requeijao'],
+  [/^(pao|torrada|bolo)/, 'pao-forma'],
+];
+export function desenhoDoNome(nome: string): string | undefined {
+  const t = normalizar(nome);
+  return necessidadeDoNome(nome) ?? DESENHO_PARECIDO.find(([r]) => r.test(t))?.[1];
+}
+
 /** Tamanho escolhido (ou o 1º da lista, que é o mais comum numa compra). */
 export function tamanhoDaBusca(b: Busca): TamanhoAceito | null {
   const nec = b.nec ? POR_ID.get(b.nec) : undefined;

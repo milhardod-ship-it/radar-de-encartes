@@ -17,6 +17,9 @@ const CAMINHOS: Record<string, string> = {
   local: 'M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11zm0-8.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z',
   compartilhar: 'M18 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm12 7a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8.6 13.5l6.8 4M15.4 6.5l-6.8 4',
   menu: 'M12 5h.01M12 12h.01M12 19h.01',
+  abaixo: 'M6 9l6 6 6-6',
+  sacola: 'M5 8h14l-1 13H6L5 8zM9 8V7a3 3 0 0 1 6 0v1',
+  lapis: 'M4 20l1-4L16 5l3 3L8 19l-4 1z',
   etiqueta: 'M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9zM7.5 7.5h.01',
 };
 

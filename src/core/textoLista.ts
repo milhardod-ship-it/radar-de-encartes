@@ -1,6 +1,6 @@
 // Lê uma lista escrita do jeito que as pessoas escrevem (digitada ou colada do WhatsApp):
 // "2 leites, arroz 5kg, café pilão e 1,5kg de frango" → itens da compra.
-import { NECESSIDADES, POR_ID, ehPorQuilo, marcasDoItem, rotuloDaBusca, type Necessidade } from './necessidades';
+import { NECESSIDADES, POR_ID, ehPorQuilo, marcasDoItem, rotuloDaBusca, type Necessidade, tamanhoDaBusca } from './necessidades';
 import { normalizar } from './texto';
 import type { Busca, ItemLista, Oferta } from './tipos';
 
@@ -192,7 +192,8 @@ export function lerItem(linha: string, ofertas: Oferta[], marcasConhecidas: read
 
 /** Chave estável do pedido na lista (a marca não entra: trocar a marca não cria outro item). */
 export function chaveDaBusca(b: Busca): string {
-  return `~${b.nec ?? ''}|${(b.extras ?? []).join('-')}|${b.tam ?? ''}`;
+  // O tamanho mais comum e o não informado são o mesmo pedido ("arroz" = "arroz 5 kg").
+  return `~${b.nec ?? ''}|${(b.extras ?? []).join('-')}|${tamanhoDaBusca(b)?.alvo ?? ''}`;
 }
 
 /** Lê a lista inteira, juntando itens repetidos. */

@@ -1,5 +1,10 @@
 // Compra em um minuto: leitura do texto, necessidade × oferta, marca preferida e link da lista.
 import { describe, expect, it } from 'vitest';
+import { compararBusca, filtrarCatalogo, montarCatalogo } from '../src/core/comparar';
+import { montarPlanos } from '../src/core/planos';
+import { estaValida } from '../src/core/precos';
+import { MAPA_ENCARTES, TODAS_OFERTAS } from '../src/dados';
+import { IDS_ILUSTRADOS } from '../src/ui/Ilustracao';
 import { codificarLista, decodificarLista } from '../src/core/compartilhar';
 import { COMPRAS_PRONTAS } from '../src/core/comprasProntas';
 import { SO_UM_MERCADO, calcularLista } from '../src/core/lista';
@@ -139,5 +144,40 @@ describe('dicionário', () => {
     const itens = ler(texto);
     expect(itens).toHaveLength(texto.replace(/(\d),(\d)/g, '$1.$2').split(',').length);
     for (const i of itens) expect(i.busca.nec && !i.busca.extras, i.rotulo).toBeTruthy();
+  });
+});
+
+describe('comparação e planos', () => {
+  it('ordena os mercados do mais barato ao mais caro e avisa do preço de app', () => {
+    const l = compararBusca({ nec: 'cafe' }, OFERTAS, NADA);
+    expect(l.map((x) => [x.mercado, x.melhor.valor])).toEqual([['dom', 15.9], ['guanabara', 21.9], ['mundial', 24.9]]);
+    expect(l[2].comApp?.valor).toBe(19.9);
+    expect(compararBusca({ nec: 'cafe' }, OFERTAS, { programas: ['mundial-total'] })[1]).toMatchObject({ mercado: 'mundial', melhor: { valor: 19.9 }, comApp: null });
+  });
+  it('"arroz" e "arroz 5 kg" são o mesmo item na lista', () => {
+    expect(ler('arroz\n2 arroz 5kg').map((i) => i.quantidade)).toEqual([3]);
+  });
+  it('busca acha pelo começo da palavra', () => {
+    expect(filtrarCatalogo(montarCatalogo(OFERTAS, NADA), 'arr').map((x) => x.busca.nec)).toEqual(['arroz']);
+  });
+  it('todo item do dicionário tem desenho', () => {
+    expect(NECESSIDADES.filter((n) => !IDS_ILUSTRADOS.includes(n.id)).map((n) => n.id)).toEqual([]);
+  });
+  // Dados reais: o preço da linha do Início, o da comparação e o da compra têm que ser o mesmo.
+  it.each(['2026-12-03', '2026-12-08', '2026-12-30'])('números batem em todo o app (%s)', (dia) => {
+    const validas = TODAS_OFERTAS.filter((o) => estaValida(o, MAPA_ENCARTES, dia));
+    const catalogo = montarCatalogo(validas, NADA);
+    expect(catalogo.length).toBeGreaterThan(20);
+    const itens = catalogo.map((c, i) => ({ produto: `i${i}`, quantidade: 1, busca: c.busca }));
+    const r = calcularLista(itens, validas, NADA);
+    catalogo.forEach((c, i) => expect(r.itens[i].opcoes.map((o) => [o.mercado, o.unitario]).sort()).toEqual(c.linhas.map((l) => [l.mercado, l.melhor.valor]).sort()));
+    const planos = montarPlanos(r, 10);
+    for (const p of planos) {
+      expect(p.encontrados + p.faltando.length).toBe(itens.length);
+      if (p.mercados.length === 1) expect(p.total).toBeCloseTo(r.porMercado.find((m) => m.mercado === p.mercados[0])!.total, 2);
+      else expect(p.total).toBeCloseTo(r.melhorDivisao!.total, 2);
+    }
+    expect(planos.filter((p) => p.recomendado)).toHaveLength(1);
+    expect(planos[0].recomendado).toBe(true);
   });
 });

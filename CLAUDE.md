@@ -151,8 +151,22 @@ Carro-chefe: **lista de compras** (total por mercado, melhor mercado, quando val
 - `src/core/compartilhar.ts`: texto para WhatsApp + link `#lista=` (a lista fica depois do #, não vai a servidor). Quem
   recebe escolhe juntar, trocar ou ignorar. O link é conferido como dado externo.
 - Economia mínima para ir a 2 mercados é da pessoa (`radar:viagem:v1`, padrão R$ 10; `SO_UM_MERCADO` nunca divide).
-- `AvisoRedes`: mostra as redes sem oferta válida no dia (a comparação não as inclui).
-- Testar com dia cheio: `?data=2026-12-03` no endereço (Assaí, Dom e Guanabara valendo).
+- Redes sem oferta válida no dia aparecem no Início (Mercados), na comparação e na compra como fora da comparação.
+- Testar com dia cheio: `?data=2026-12-03` no endereço (Assaí, Dom e Guanabara valendo). A prévia da Vercel
+  (`VERCEL_ENV=preview`) ou `VERSAO_DE_TESTE=1 npm run build` já abre nesse dia, com faixa amarela e botão "Ver hoje".
+
+## Redesenho "nível iFood" (30/12, pedido do dono)
+- Regra: a COMPARAÇÃO aparece antes de qualquer toque. `LinhaComparativa` mostra o item ("Arroz 5 kg", qualquer marca) e o
+  menor preço de até 3 mercados lado a lado, o mais barato em verde. Tocar abre `telas/Comparar.tsx`: tamanho, marca e os
+  mercados do mais barato ao mais caro, com a diferença em R$ e todas as ofertas de cada um.
+- `src/core/comparar.ts` (catálogo do dia e comparação) e `src/core/planos.ts` (formas de fazer a compra) são puros e usam a
+  mesma conta da lista (`tests/compra.test.ts` confere que batem).
+- 4 abas: Início, Buscar, Compra, Perfil. Encartes fica no Perfil. A compra vive numa barra fixa (sacola) com total e mercado.
+- Compra: cartões com cada forma de comprar (recomendada primeiro), uma frase com o porquê e os itens separados por mercado.
+- `src/ui/Ilustracao.tsx`: desenhos próprios, sem marca, para item genérico ou oferta sem foto. Foto de uma marca ao lado do
+  preço de outra enganaria. Oferta específica usa a foto real.
+- Telas por cima da aba formam uma pilha (`tela`); voltar mantém filtros e rolagem.
+- Visual: fundo branco, azul-marinho para ação, verde só para "mais barato", amarelo para desconto e aviso.
 
 ## Busca (10/12, dono)
 - Sem texto, a Busca mostra TODOS os produtos: primeiro os que têm preço de app/clube, depois por corredor (ordem de

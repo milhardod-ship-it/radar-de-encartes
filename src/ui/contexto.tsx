@@ -1,6 +1,8 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { lojaMaisPerto, ofertasPerto, type LojaPerto, type Ponto } from '../core/locais';
-import { ECONOMIA_MINIMA_PARA_DIVIDIR } from '../core/lista';
+import { montarCatalogo, type ItemCatalogo } from '../core/comparar';
+import { ECONOMIA_MINIMA_PARA_DIVIDIR, calcularLista, type ResultadoLista } from '../core/lista';
+import { montarPlanos, type Plano } from '../core/planos';
 import { rotuloDaBusca } from '../core/necessidades';
 import { estaValida } from '../core/precos';
 import { agruparProdutos, type Produto } from '../core/produtos';
@@ -23,8 +25,19 @@ export interface ItemSalvo extends ItemLista {
   rotulo: string;
 }
 
+/** Tela aberta por cima da aba: um produto do encarte ou a comparação de um item ("Arroz 5 kg"). */
+export type Tela = { tipo: 'produto'; id: string } | { tipo: 'comparar'; busca: Busca };
+
 interface Contexto {
   hoje: string;
+  /** Itens comparáveis de hoje ("Arroz 5 kg" em cada mercado). */
+  catalogo: ItemCatalogo[];
+  resultado: ResultadoLista;
+  /** Formas de fazer a compra; a recomendada é a primeira. */
+  planos: Plano[];
+  marcasLembradas: (nec: string | undefined) => string[];
+  tela: Tela | null;
+  abrirComparacao: (busca: Busca) => void;
   regiao: Regiao | null;
   definirRegiao: (r: Regiao | null) => void;
   /** Loja mais perto (onde o encarte vale), se a região estiver definida. */
@@ -51,7 +64,9 @@ interface Contexto {
   remover: (produto: string) => void;
   limparLista: () => void;
   aba: Aba;
-  irPara: (aba: Aba, opcoes?: { categoria?: Categoria | null; focarBusca?: boolean; texto?: string; comparar?: boolean; soHoje?: boolean }) => void;
+  irPara: (aba: Aba, opcoes?: { categoria?: Categoria | null; focarBusca?: boolean; texto?: string; comparar?: boolean; soHoje?: boolean; mercado?: MercadoId | null }) => void;
+  /** Busca aberta já mostrando só um mercado. */
+  mercadoBusca: MercadoId | null;
   /** Busca aberta já filtrando só ofertas que valem só hoje. */
   soHojeBusca: boolean;
   /** Busca aberta já filtrando só produtos que estão em 2+ mercados. */
@@ -60,7 +75,6 @@ interface Contexto {
   /** Texto já preenchido na busca (atalhos do Início). */
   textoBusca: { texto: string; vez: number } | null;
   focarBusca: boolean;
-  produtoAberto: string | null;
   /** Aba em que o produto abre: 'app' quando a pessoa tocou no preço com app da linha. */
   modoProduto: 'todos' | 'app' | null;
   abrirProduto: (id: string, modo?: 'todos' | 'app') => void;
@@ -95,10 +109,14 @@ function salvarLocal(chave: string, valor: unknown) {
 
 /** Modo de teste: fixa a data para ver os encartes desta versão mesmo depois que vencerem. */
 export const CHAVE_DATA_TESTE = 'radar:data-teste:v1';
-export const DATA_DE_TESTE = '2026-11-23';
+export const DATA_DE_TESTE = '2026-12-03';
+/** Versão de teste (prévia da Vercel): abre no dia com mais mercados, para dar para avaliar o app cheio. */
+declare const __VERSAO_DE_TESTE__: boolean;
+export const VERSAO_DE_TESTE = typeof __VERSAO_DE_TESTE__ !== 'undefined' && __VERSAO_DE_TESTE__;
 
 export function definirDataDeTeste(ligar: boolean) {
   if (ligar) salvarLocal(CHAVE_DATA_TESTE, DATA_DE_TESTE);
+  else if (VERSAO_DE_TESTE) salvarLocal(CHAVE_DATA_TESTE, 'hoje');
   else
     try {
       localStorage.removeItem(CHAVE_DATA_TESTE);
@@ -108,9 +126,9 @@ export function definirDataDeTeste(ligar: boolean) {
   location.reload();
 }
 
-/** Data de hoje no aparelho (AAAA-MM-DD). Para testes: ?data=2026-11-23 na URL. */
+/** Data de hoje no aparelho (AAAA-MM-DD). Para testes: ?data=2026-12-03 na URL. */
 function dataDeHoje(): string {
-  const p = new URLSearchParams(location.search).get('data') ?? lerLocal<string | null>(CHAVE_DATA_TESTE, null);
+  const p = new URLSearchParams(location.search).get('data') ?? lerLocal<string | null>(CHAVE_DATA_TESTE, VERSAO_DE_TESTE ? DATA_DE_TESTE : null);
   if (p && /^\d{4}-\d{2}-\d{2}$/.test(p)) return p;
   const d = new Date();
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -132,7 +150,12 @@ export function ProvedorApp({ children }: { children: ReactNode }) {
   const [compararBusca, setCompararBusca] = useState(false);
   const [soHojeBusca, setSoHojeBusca] = useState(false);
   const [textoBusca, setTextoBusca] = useState<{ texto: string; vez: number } | null>(null);
-  const [produtoAberto, setProdutoAberto] = useState<string | null>(null);
+  const [mercadoBusca, setMercadoBusca] = useState<MercadoId | null>(null);
+  // Telas abertas por cima da aba; cada uma guarda a posição da rolagem de onde a pessoa saiu.
+  const [pilha, setPilha] = useState<{ tela: Tela; rolagemAntes: number }[]>([]);
+  const pilhaAtual = useRef(pilha);
+  pilhaAtual.current = pilha;
+  const tela = pilha.length ? pilha[pilha.length - 1].tela : null;
   const [modoProduto, setModoProduto] = useState<'todos' | 'app' | null>(null);
   const [aviso, setAviso] = useState<string | null>(null);
   const historicoOk = useRef(false);
@@ -164,16 +187,37 @@ export function ProvedorApp({ children }: { children: ReactNode }) {
   }, [regiao]);
   const produtos = useMemo(() => agruparProdutos(ofertas), [ofertas]);
 
-  // Botão "voltar" do celular fecha a tela de produto.
-  useEffect(() => {
-    const aoVoltar = () => setProdutoAberto(null);
-    addEventListener('popstate', aoVoltar);
-    return () => removeEventListener('popstate', aoVoltar);
+  const catalogo = useMemo(() => montarCatalogo(ofertas, perfil), [ofertas, perfil]);
+  const resultado = useMemo(() => calcularLista(lista, ofertas, perfil, economiaMinima), [lista, ofertas, perfil, economiaMinima]);
+  const planos = useMemo(() => montarPlanos(resultado, economiaMinima), [resultado, economiaMinima]);
+
+  const fecharTela = useCallback(() => {
+    const topo = pilhaAtual.current[pilhaAtual.current.length - 1];
+    if (!topo) return;
+    setPilha((p) => p.slice(0, -1));
+    requestAnimationFrame(() => scrollTo(0, topo.rolagemAntes));
   }, []);
+  function abrirTela(nova: Tela) {
+    const rolagemAntes = scrollY;
+    try {
+      history.pushState({ tela: true }, '');
+      historicoOk.current = true;
+    } catch {
+      historicoOk.current = false; // visualizador sem histórico: o botão Voltar fecha direto
+    }
+    setPilha((p) => [...p, { tela: nova, rolagemAntes }]);
+    requestAnimationFrame(() => scrollTo(0, 0));
+  }
+
+  // Botão "voltar" do celular fecha a tela que está por cima.
+  useEffect(() => {
+    addEventListener('popstate', fecharTela);
+    return () => removeEventListener('popstate', fecharTela);
+  }, [fecharTela]);
 
   const avisar = useCallback((texto: string) => {
     setAviso(texto);
-    setTimeout(() => setAviso((a) => (a === texto ? null : a)), 2200);
+    setTimeout(() => setAviso((a) => (a === texto ? null : a)), 1700);
   }, []);
 
   const valor: Contexto = {
@@ -203,6 +247,7 @@ export function ProvedorApp({ children }: { children: ReactNode }) {
       const novos = itens.map((i) => {
         const nec = i.busca.nec;
         if (nec && i.busca.marcas?.length) lembradas[nec] = i.busca.marcas;
+        else if (nec && i.busca.marcas) lembradas[nec] = []; // escolheu "qualquer marca"
         else if (nec && lembradas[nec]?.length) return { ...i, busca: { ...i.busca, marcas: lembradas[nec] } };
         return i;
       });
@@ -255,30 +300,30 @@ export function ProvedorApp({ children }: { children: ReactNode }) {
       setCompararBusca(!!opcoes?.comparar);
       setSoHojeBusca(!!opcoes?.soHoje);
       setTextoBusca(opcoes?.texto ? { texto: opcoes.texto, vez: Date.now() } : null);
-      setProdutoAberto(null);
+      setMercadoBusca(opcoes?.mercado ?? null);
+      setPilha([]);
       scrollTo(0, 0);
     },
     categoriaBusca,
+    mercadoBusca,
+    catalogo,
+    resultado,
+    planos,
+    marcasLembradas: (nec) => (nec ? (marcasPreferidas[nec] ?? []) : []),
+    tela,
+    abrirComparacao: (busca) => abrirTela({ tipo: 'comparar', busca }),
     compararBusca,
     soHojeBusca,
     textoBusca,
     focarBusca,
-    produtoAberto,
     modoProduto,
     abrirProduto: (id, modo) => {
       setModoProduto(modo ?? null);
-      try {
-        history.pushState({ produto: id }, '');
-        historicoOk.current = true;
-      } catch {
-        historicoOk.current = false; // visualizador sem histórico: o botão Voltar fecha direto
-      }
-      setProdutoAberto(id);
-      scrollTo(0, 0);
+      abrirTela({ tipo: 'produto', id });
     },
     fecharProduto: () => {
       if (historicoOk.current) history.back();
-      else setProdutoAberto(null);
+      else fecharTela();
     },
     avisar,
     aviso,

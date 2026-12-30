@@ -1,4 +1,5 @@
 import { useState, type ReactNode } from 'react';
+import { desenhoDoNome } from '../core/necessidades';
 import { ehSoHoje, melhorPreco } from '../core/precos';
 import { type Produto } from '../core/produtos';
 import { resumoLinha } from '../core/resumo';
@@ -6,7 +7,8 @@ import { formatarPorMedida, formatarReais, formatarTamanho } from '../core/texto
 import type { Categoria, Oferta, Perfil } from '../core/tipos';
 import { MAPA_ENCARTES, PROGRAMAS, nomeMercado } from '../dados';
 import { useApp } from './contexto';
-import { Icone, IconeCategoria, Logo } from './Icone';
+import { Icone, IconeCategoria } from './Icone';
+import { Ilustracao } from './Ilustracao';
 
 /** Melhor oferta do produto para o perfil (e o mercado dela). */
 export function melhorOfertaDoProduto(p: Produto, perfil: Perfil): { oferta: Oferta; valor: number; comApp: boolean } | null {
@@ -24,14 +26,18 @@ export function descricaoCurta(p: Pick<Produto, 'marca' | 'tamanho' | 'porKg'>):
 
 /**
  * Foto do produto (publicada pelo próprio mercado). Sem foto, ou se ela não carregar,
- * mostra o ícone da categoria.
+ * mostra o desenho do item (sem marca) ou o ícone da categoria.
  */
-export function FotoProduto({ src, categoria, tamanhoIcone = 40 }: { src?: string; categoria: Categoria; tamanhoIcone?: number }) {
+export function FotoProduto({ src, categoria, nome, tamanhoIcone = 40 }: { src?: string; categoria: Categoria; nome?: string; tamanhoIcone?: number }) {
   const [falhou, setFalhou] = useState(false);
   if (!src || falhou) {
     return (
       <span className="foto-vazia">
-        <IconeCategoria categoria={categoria} tamanho={tamanhoIcone} />
+        {nome && desenhoDoNome(nome) ? (
+          <Ilustracao nec={desenhoDoNome(nome)} tamanho={tamanhoIcone * 1.35} />
+        ) : (
+          <IconeCategoria categoria={categoria} tamanho={tamanhoIcone} />
+        )}
       </span>
     );
   }
@@ -48,9 +54,30 @@ export function FotoProduto({ src, categoria, tamanhoIcone = 40 }: { src?: strin
   );
 }
 
-/** Topo azul com a curva. `marca` mostra o logo e o nome do app (tela inicial). */
-export function Topo({ titulo, subtitulo, marca, voltar, children }: { titulo?: string; subtitulo?: string; marca?: boolean; voltar?: boolean; children?: ReactNode }) {
-  const { fecharProduto, irPara, avisar } = useApp();
+/** Topo branco, igual em todas as telas (fica preso no alto ao rolar). */
+export function Topo({ titulo, subtitulo, voltar, children }: { titulo: string; subtitulo?: string; voltar?: boolean; children?: ReactNode }) {
+  const { fecharProduto } = useApp();
+  return (
+    <header className="topo">
+      <div className="barra-topo">
+        {voltar && (
+          <button className="botao-topo" aria-label="Voltar" onClick={fecharProduto}>
+            <Icone nome="voltar" tamanho={24} grosso />
+          </button>
+        )}
+        <div className="cresce">
+          <h1 className="titulo-tela">{titulo}</h1>
+          {subtitulo && <p className="subtitulo">{subtitulo}</p>}
+        </div>
+      </div>
+      {children}
+    </header>
+  );
+}
+
+/** Indica o app para outra pessoa (fica no Perfil). */
+export function BotaoIndicar() {
+  const { avisar } = useApp();
   async function compartilhar() {
     const dados = { title: 'Radar de Encartes', text: 'Compare os encartes dos mercados do Rio e veja onde sua lista sai mais barata.', url: location.origin + location.pathname };
     try {
@@ -64,39 +91,9 @@ export function Topo({ titulo, subtitulo, marca, voltar, children }: { titulo?: 
     }
   }
   return (
-    <header className="topo">
-      <div className="barra-topo">
-        {voltar && (
-          <button className="botao-topo" aria-label="Voltar" onClick={fecharProduto}>
-            <Icone nome="voltar" tamanho={26} />
-          </button>
-        )}
-        {marca ? (
-          <>
-            <Logo tamanho={58} claro />
-            <span className="nome-app">
-              Radar de
-              <br />
-              Encartes
-            </span>
-          </>
-        ) : (
-          <div className="cresce">
-            <h1 className="titulo-tela">{titulo}</h1>
-            {subtitulo && <p className="subtitulo">{subtitulo}</p>}
-          </div>
-        )}
-        <button className="botao-topo" aria-label="Compartilhar o app" onClick={compartilhar}>
-          <Icone nome="compartilhar" tamanho={24} />
-        </button>
-        {marca && (
-          <button className="botao-topo" aria-label="Perfil e configurações" onClick={() => irPara('perfil')}>
-            <Icone nome="menu" tamanho={26} grosso />
-          </button>
-        )}
-      </div>
-      {children}
-    </header>
+    <button className="botao bloco" onClick={compartilhar}>
+      <Icone nome="compartilhar" tamanho={20} /> Indicar o app para alguém
+    </button>
   );
 }
 
@@ -135,7 +132,7 @@ export function LinhaProduto({ produto }: { produto: Produto }) {
     >
       <span className="linha" style={{ padding: 14, alignItems: 'center' }}>
         <span className="miniatura">
-          <FotoProduto src={produto.imagem} categoria={produto.categoria} tamanhoIcone={28} />
+          <FotoProduto src={produto.imagem} categoria={produto.categoria} nome={produto.nome} tamanhoIcone={34} />
         </span>
         <span className="cresce" style={{ display: 'flex', flexDirection: 'column', gap: 4, minWidth: 0 }}>
           <span style={{ fontWeight: 600 }}>{produto.nome}</span>
@@ -189,27 +186,18 @@ export function CartaoOferta({ oferta, valor, destaque }: { oferta: Oferta; valo
   const { abrirProduto, produtos } = useApp();
   const foto = oferta.imagem ?? produtos.get(oferta.produto)?.imagem;
   return (
-    <button className="cartao cartao-oferta" onClick={() => abrirProduto(oferta.produto)}>
-      <span className="nome">
-        {destaque && (
-          <>
-            <span className="chip desconto">{destaque}</span>
-            <br />
-          </>
-        )}
-        {oferta.nome}
+    <button className="cartao-oferta" onClick={() => abrirProduto(oferta.produto)}>
+      <span className="foto">
+        <FotoProduto src={foto} categoria={oferta.categoria} nome={oferta.nome} tamanhoIcone={64} />
+        {destaque && <span className="chip desconto">{destaque}</span>}
       </span>
-      <span className="info">
-        <span className="apoio">{descricaoCurta(oferta)}</span>
+      <span className="linha" style={{ gap: 6, alignItems: 'baseline', flexWrap: 'wrap' }}>
+        <span className="numero preco">{formatarReais(valor)}</span>
         {oferta.precoDe && <span className="preco-de">{formatarReais(oferta.precoDe)}</span>}
       </span>
-      <span className="foto">
-        <FotoProduto src={foto} categoria={oferta.categoria} tamanhoIcone={38} />
-      </span>
-      <span className="numero preco">{formatarReais(valor)}</span>
-      <span className="rodape">
-        <span className="chip">{nomeMercado(oferta.mercado)}</span>
-      </span>
+      <span className="nome">{oferta.nome}</span>
+      <span className="apoio">{descricaoCurta(oferta)}</span>
+      <span className="chip">{nomeMercado(oferta.mercado)}</span>
     </button>
   );
 }

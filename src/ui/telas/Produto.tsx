@@ -8,13 +8,16 @@ import type { Perfil, ProgramaId } from '../../core/tipos';
 import { MAPA_ENCARTES, PROGRAMAS, nomeMercado } from '../../dados';
 import { FotoProduto, LinhaProduto, Topo, dataCurta } from '../componentes';
 import { useApp } from '../contexto';
+import { Quantidade } from '../Comparativo';
 import { Icone } from '../Icone';
+import { Ilustracao } from '../Ilustracao';
+import { POR_ID, candidatas, necessidadeDoNome, rotuloDaBusca } from '../../core/necessidades';
 
 /** Todos os apps, clubes e cartões: a aba "Com app" mostra o preço de cada mercado com o programa dele. */
 const TODOS_PROGRAMAS: Perfil = { programas: Object.keys(PROGRAMAS) as ProgramaId[] };
 
 export function Produto({ id }: { id: string }) {
-  const { produtos, perfil, ofertas, lista, adicionar, mudarQuantidade, lojaPerto, modoProduto, alternarPrograma, avisar } = useApp();
+  const { produtos, perfil, ofertas, lista, adicionar, mudarQuantidade, lojaPerto, modoProduto, alternarPrograma, avisar, abrirComparacao, fecharProduto } = useApp();
   const produto = produtos.get(id);
   const temApps = perfil.programas.length > 0;
   // Abre em "Com app" se a pessoa tocou no preço com app, ou se ela já marcou algum app no Perfil.
@@ -43,6 +46,15 @@ export function Produto({ id }: { id: string }) {
     return [...ativos].map(nomeMercado);
   }, [ofertas, linhas, soComPrograma]);
 
+  // O mesmo tipo e tamanho, em qualquer marca ("Café 500 g").
+  const necessidade = useMemo(() => {
+    const nec = produto ? necessidadeDoNome(produto.nome) : undefined;
+    if (!nec || !produto) return null;
+    const tams = POR_ID.get(nec)!.tamanhos;
+    const b = (tams.length ? tams.map((x) => ({ nec, tam: x.alvo })) : [{ nec }]).find((x) => candidatas(x, produto.ofertas).length > 0);
+    return b ?? null;
+  }, [produto]);
+
   if (!produto) {
     return (
       <>
@@ -59,11 +71,11 @@ export function Produto({ id }: { id: string }) {
 
   return (
     <>
-      <Topo titulo="Comparar preços" voltar />
+      <Topo titulo="Produto do encarte" voltar />
 
-      <section className="cartao linha" style={{ gap: 14, padding: 14 }}>
+      <section className="linha" style={{ gap: 14 }}>
         <span className="miniatura" style={{ width: 96, height: 96, borderRadius: 18 }}>
-          <FotoProduto src={produto.imagem} categoria={produto.categoria} tamanhoIcone={48} />
+          <FotoProduto src={produto.imagem} categoria={produto.categoria} nome={produto.nome} tamanhoIcone={56} />
         </span>
         <div className="cresce" style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
           <h2 className="titulo-tela" style={{ fontSize: 21, lineHeight: 1.2, color: 'var(--marinho)' }}>{produto.nome}</h2>
@@ -192,6 +204,17 @@ export function Produto({ id }: { id: string }) {
         )}
       </section>
 
+      {necessidade && (
+        <button className="cartao linha" onClick={() => abrirComparacao(necessidade)}>
+          <Ilustracao nec={necessidade.nec} tamanho={44} />
+          <span className="cresce">
+            <strong>Comparar com outras marcas</strong>
+            <span className="apoio" style={{ display: 'block' }}>{rotuloDaBusca(necessidade)} em todos os mercados</span>
+          </span>
+          <Icone nome="seta" />
+        </button>
+      )}
+
       {similares.length > 0 && (
         <section className="secao">
           <h2>Parecido e mais barato</h2>
@@ -201,25 +224,24 @@ export function Produto({ id }: { id: string }) {
         </section>
       )}
 
-      {naLista ? (
-        <div className="cartao linha">
-          <Icone nome="check" />
-          <span className="cresce" style={{ fontWeight: 600 }}>Na sua lista</span>
-          <div className="quantidade">
-            <button aria-label="Diminuir" onClick={() => mudarQuantidade(id, -1)}>−</button>
-            <span>{naLista.quantidade}</span>
-            <button aria-label="Aumentar" onClick={() => mudarQuantidade(id, 1)}>+</button>
-          </div>
-        </div>
-      ) : (
-        <button className="botao primario bloco" onClick={() => adicionar(produto)}>
-          <Icone nome="mais" grosso /> Adicionar à lista
-        </button>
-      )}
-
       <p className="apoio" style={{ fontSize: 12 }}>
         Preços tirados dos encartes oficiais. Valem enquanto durarem os estoques; confira na loja. Dados ainda não revisados.
       </p>
+
+      <div className="barra-acao">
+        {naLista ? (
+          <>
+            <Quantidade rotulo={produto.nome} valor={naLista.quantidade} porQuilo={false} mudar={(d) => mudarQuantidade(id, d)} />
+            <button className="botao primario cresce" onClick={fecharProduto}>
+              <Icone nome="check" tamanho={20} /> Pronto
+            </button>
+          </>
+        ) : (
+          <button className="botao primario bloco" onClick={() => adicionar(produto)}>
+            Adicionar só este produto
+          </button>
+        )}
+      </div>
     </>
   );
 }

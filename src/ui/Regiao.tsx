@@ -117,26 +117,22 @@ export function EditorRegiao() {
   );
 }
 
-/** Faixa do Início: mostra a região escolhida ou convida a escolher. */
+/** Linha no alto do Início: mostra a região escolhida ou convida a escolher. */
 export function ChipRegiao() {
   const { regiao, irPara } = useApp();
   return (
-    <button className="cartao linha" onClick={() => irPara('perfil')} style={{ padding: '10px 14px' }}>
-      <span style={{ color: 'var(--marinho)' }}>
-        <Icone nome="local" />
+    <button className="regiao" onClick={() => irPara('perfil')}>
+      <Icone nome="local" tamanho={18} />
+      <span>
+        {regiao ? (
+          <>
+            <strong>{regiao.rotulo}</strong> · até {regiao.raioKm} km
+          </>
+        ) : (
+          <strong>Escolher minha região</strong>
+        )}
       </span>
-      {regiao ? (
-        <span className="cresce">
-          <strong>Perto de {regiao.rotulo === 'Minha localização' ? 'você' : regiao.rotulo}</strong>
-          <span className="apoio"> · lojas a até {regiao.raioKm} km</span>
-        </span>
-      ) : (
-        <span className="cresce">
-          <strong>Onde você faz compras?</strong>
-          <span className="apoio"> Escolha sua região para ver só as lojas perto de você.</span>
-        </span>
-      )}
-      <span className="apoio" style={{ fontWeight: 600 }}>{regiao ? 'Alterar' : 'Escolher'}</span>
+      <Icone nome="abaixo" tamanho={16} grosso />
     </button>
   );
 }
