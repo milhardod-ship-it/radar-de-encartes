@@ -73,20 +73,20 @@
     "lon": -43.42760452
    },
    {
-    "id": 210,
-    "nome": "Jacarepaguá",
-    "bairro": "Jacarepaguá",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
-   },
-   {
     "id": 65,
     "nome": "Guadalupe",
     "bairro": "Guadalupe",
     "cidade": "Rio de Janeiro",
     "lat": -22.84202,
     "lon": -43.37572
+   },
+   {
+    "id": 210,
+    "nome": "Jacarepaguá",
+    "bairro": "Jacarepaguá",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
    },
    {
     "id": 136,
@@ -97,20 +97,20 @@
     "lon": -43.67765
    },
    {
-    "id": 691,
-    "nome": "Pilares",
-    "bairro": "Cachambi",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
-   },
-   {
     "id": 699,
     "nome": "Bangu",
     "bairro": "Bangu",
     "cidade": "Rio de Janeiro",
     "lat": -22.8765669,
     "lon": -43.46765093
+   },
+   {
+    "id": 691,
+    "nome": "Pilares",
+    "bairro": "Cachambi",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
    },
    {
     "id": 202,
