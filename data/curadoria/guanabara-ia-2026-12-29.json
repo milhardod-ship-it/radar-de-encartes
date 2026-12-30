@@ -1,0 +1,2449 @@
+{
+ "encarte": "guanabara-ia-2026-12-29",
+ "mercado": "guanabara",
+ "programaClube": "guana-clube",
+ "nomeClube": "Guana Clube",
+ "encarteInfo": {
+  "id": "guanabara-ia-2026-12-29",
+  "mercado": "guanabara",
+  "titulo": "Encarte Guanabara",
+  "inicio": "2026-12-29",
+  "fim": "2027-01-04",
+  "lojas": [],
+  "fonte": "PDF do encarte do site do Guanabara, lido pelo Claude em conversa com o dono em 2026-12-30 (sem a chave da IA)"
+ },
+ "observacao": "Lido pelo Claude em conversa em 30/12/2026, página a página. Produtos repetidos na capa e nas páginas internas entram uma vez só. Não revisado.",
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "Alcatra Bovina a Vácuo (Peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 39.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Queijo Minas Frescal",
+   "marcas": [
+    "Minas Bom",
+    "Barão"
+   ],
+   "tamanho": "kg",
+   "preco": 35.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Chester Tradicional ou Azeite com Ervas",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 24.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Avefest Temperada",
+   "marcas": [
+    "Rivelli"
+   ],
+   "tamanho": "kg",
+   "preco": 13.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Chocolate Belga (exceto Amargo 70%, 85% e 90%)",
+   "marcas": [
+    "Cachet"
+   ],
+   "tamanho": "100g",
+   "preco": 18.71,
+   "clube": 14.97
+  },
+  {
+   "pagina": 1,
+   "nome": "Cerveja Extra Long Neck",
+   "marcas": [
+    "Coronita"
+   ],
+   "tamanho": "210ml",
+   "preco": 5.99
+  },
+  {
+   "pagina": 1,
+   "nome": "Vinho Português Tinto",
+   "marcas": [
+    "Maria Maior"
+   ],
+   "tamanho": "750ml",
+   "preco": 32.9
+  },
+  {
+   "pagina": 2,
+   "nome": "Arroz",
+   "marcas": [
+    "Tio João"
+   ],
+   "tamanho": "5kg",
+   "preco": 29.9
+  },
+  {
+   "pagina": 2,
+   "nome": "Arroz Branco",
+   "marcas": [
+    "Ouro Nobre"
+   ],
+   "tamanho": "5kg",
+   "preco": 20.95
+  },
+  {
+   "pagina": 2,
+   "nome": "Leite em Pó Instantâneo Integral Sachê",
+   "marcas": [
+    "Glória"
+   ],
+   "tamanho": "360g",
+   "preco": 12.98
+  },
+  {
+   "pagina": 2,
+   "nome": "Leite em Pó Molico Desnatado Lata",
+   "marcas": [
+    "Nestlé"
+   ],
+   "tamanho": "280g",
+   "preco": 15.98,
+   "condicao": "leve 280g, pague 252g"
+  },
+  {
+   "pagina": 2,
+   "nome": "Arroz Seleções",
+   "marcas": [
+    "Camil"
+   ],
+   "tamanho": "5kg",
+   "preco": 28.95
+  },
+  {
+   "pagina": 2,
+   "nome": "Feijão Preto",
+   "marcas": [
+    "Panela de Barro"
+   ],
+   "tamanho": "1kg",
+   "preco": 6.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Café Tradicional",
+   "marcas": [
+    "Pilão"
+   ],
+   "tamanho": "500g",
+   "preco": 23.8
+  },
+  {
+   "pagina": 2,
+   "nome": "Café Golden",
+   "marcas": [
+    "Pimpinela"
+   ],
+   "tamanho": "500g",
+   "preco": 23.8
+  },
+  {
+   "pagina": 2,
+   "nome": "Açúcar Refinado",
+   "marcas": [
+    "União"
+   ],
+   "tamanho": "1kg",
+   "preco": 4.49
+  },
+  {
+   "pagina": 2,
+   "nome": "Leite em Pó Instantâneo Integral Sachê",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "360g",
+   "preco": 13.98
+  },
+  {
+   "pagina": 2,
+   "nome": "Feijão Fradinho",
+   "marcas": [
+    "Granfino"
+   ],
+   "tamanho": "500g",
+   "preco": 4.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Arroz Integral",
+   "marcas": [
+    "Tio João",
+    "Prato Fino"
+   ],
+   "tamanho": "1kg",
+   "preco": 6.49
+  },
+  {
+   "pagina": 2,
+   "nome": "Açúcar Demerara",
+   "marcas": [
+    "Guarani"
+   ],
+   "tamanho": "1kg",
+   "preco": 6.79
+  },
+  {
+   "pagina": 2,
+   "nome": "Açúcar Light Fit",
+   "marcas": [
+    "União"
+   ],
+   "tamanho": "500g",
+   "preco": 4.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Milho de Pipoca",
+   "marcas": [
+    "Granfino"
+   ],
+   "tamanho": "500g",
+   "preco": 3.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Milho de Pipoca Premium",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "400g",
+   "preco": 4.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Milho de Pipoca para Micro-ondas",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "90g/100g",
+   "preco": 3.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Fubá",
+   "marcas": [
+    "Granfino"
+   ],
+   "tamanho": "1kg",
+   "preco": 3.79
+  },
+  {
+   "pagina": 2,
+   "nome": "Farinha de Mandioca Crua",
+   "marcas": [
+    "Campista"
+   ],
+   "tamanho": "1kg",
+   "preco": 4.82
+  },
+  {
+   "pagina": 2,
+   "nome": "Farofa Tradicional",
+   "marcas": [
+    "Bom Gosto"
+   ],
+   "tamanho": "900g",
+   "preco": 19.98
+  },
+  {
+   "pagina": 2,
+   "nome": "Farofa Pronta Temperada",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "400g",
+   "preco": 7.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Batata Palha",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "100g/105g",
+   "preco": 6.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Flocão de Milho",
+   "marcas": [
+    "Granfino"
+   ],
+   "tamanho": "500g",
+   "preco": 3.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Café Tradicional",
+   "marcas": [
+    "União"
+   ],
+   "tamanho": "500g",
+   "preco": 20.9
+  },
+  {
+   "pagina": 2,
+   "nome": "Mistura para Bolo",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "400g",
+   "preco": 4.3
+  },
+  {
+   "pagina": 2,
+   "nome": "Farinha de Trigo",
+   "marcas": [
+    "Farina"
+   ],
+   "tamanho": "1kg",
+   "preco": 2.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Aveia",
+   "marcas": [
+    "Yoki"
+   ],
+   "tamanho": "170g",
+   "preco": 2.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Mucilon Sachê",
+   "marcas": [
+    "Nestlé"
+   ],
+   "tamanho": "180g",
+   "preco": 4.99,
+   "condicao": "leve 180g, pague 160g"
+  },
+  {
+   "pagina": 2,
+   "nome": "Achocolatado em Pó Chocky",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "1kg",
+   "preco": 13.98
+  },
+  {
+   "pagina": 2,
+   "nome": "Achocolatado em Pó Sachê",
+   "marcas": [
+    "Nescau"
+   ],
+   "tamanho": "550g",
+   "preco": 12.79
+  },
+  {
+   "pagina": 2,
+   "nome": "Achocolatado em Pó Lata",
+   "marcas": [
+    "Nescau"
+   ],
+   "tamanho": "350g",
+   "preco": 9.99,
+   "condicao": "leve 350g, pague 330g"
+  },
+  {
+   "pagina": 2,
+   "nome": "Cereal Matinal Nescau",
+   "marcas": [
+    "Nestlé"
+   ],
+   "tamanho": "210g",
+   "preco": 8.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Cereal Matinal Sucrilhos Original",
+   "marcas": [
+    "Kellogg's"
+   ],
+   "tamanho": "700g",
+   "preco": 16.79
+  },
+  {
+   "pagina": 2,
+   "nome": "Cereal Matinal Snow Flakes",
+   "marcas": [
+    "Nestlé"
+   ],
+   "tamanho": "230g",
+   "preco": 6.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Pão de Forma Tradicional",
+   "marcas": [
+    "Bauducco"
+   ],
+   "tamanho": "390g",
+   "preco": 6.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Bisnaguinha",
+   "marcas": [
+    "Visconti"
+   ],
+   "tamanho": "240g",
+   "preco": 5.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Macarrão Espaguete de Sêmola",
+   "marcas": [
+    "Galo"
+   ],
+   "tamanho": "1kg",
+   "preco": 5.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Macarrão Massa Italiana",
+   "marcas": [
+    "Tutto"
+   ],
+   "tamanho": "500g",
+   "preco": 7.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Salgadinho de Batata",
+   "marcas": [
+    "Crocca"
+   ],
+   "tamanho": "100g",
+   "preco": 9.99,
+   "clube": 7.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Panettone Frutas ou Chocolate Saco",
+   "marcas": [
+    "Guanabara"
+   ],
+   "tamanho": "500g",
+   "preco": 10.98
+  },
+  {
+   "pagina": 2,
+   "nome": "Panettone Frutas ou Chocolate Caixa",
+   "marcas": [
+    "Guanabara"
+   ],
+   "tamanho": "500g",
+   "preco": 13.79
+  },
+  {
+   "pagina": 2,
+   "nome": "Panettone Frutas ou Chocolate Tradicional Caixa",
+   "marcas": [
+    "Realle"
+   ],
+   "tamanho": "500g",
+   "preco": 13.79
+  },
+  {
+   "pagina": 2,
+   "nome": "Panettone ou Chocottone Tradicional",
+   "marcas": [
+    "Bauducco"
+   ],
+   "tamanho": "400g",
+   "preco": 19.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Leite Condensado Semidesnatado TP",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "395g",
+   "preco": 4.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Doce de Leite Argentino",
+   "marcas": [
+    "San Ignacio"
+   ],
+   "tamanho": "450g",
+   "preco": 29.9,
+   "clube": 23.92
+  },
+  {
+   "pagina": 3,
+   "nome": "Leite Condensado Integral Confeitaria TP",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "395g",
+   "preco": 5.67
+  },
+  {
+   "pagina": 3,
+   "nome": "Creme Italiano de Avelã",
+   "marcas": [
+    "Tutto"
+   ],
+   "tamanho": "350g",
+   "preco": 29.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Goiabada",
+   "marcas": [
+    "Tomarelli"
+   ],
+   "tamanho": "250g",
+   "preco": 2.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Pêssego em Calda Especial Lata",
+   "marcas": [
+    "Schramm"
+   ],
+   "tamanho": "450g",
+   "preco": 13.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Pêssegos em Calda",
+   "marcas": [
+    "Pomaro"
+   ],
+   "tamanho": "320g",
+   "preco": 17.98,
+   "clube": 16.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Leite de Coco Tradicional",
+   "marcas": [
+    "Sococo"
+   ],
+   "tamanho": "200ml",
+   "preco": 6.48
+  },
+  {
+   "pagina": 3,
+   "nome": "Leite de Coco",
+   "marcas": [
+    "Menina"
+   ],
+   "tamanho": "200ml",
+   "preco": 3.35
+  },
+  {
+   "pagina": 3,
+   "nome": "Leite de Coco",
+   "marcas": [
+    "Sabor do Nordeste"
+   ],
+   "tamanho": "200ml",
+   "preco": 4.79
+  },
+  {
+   "pagina": 3,
+   "nome": "Leite de Coco",
+   "marcas": [
+    "Fredão"
+   ],
+   "tamanho": "200ml",
+   "preco": 2.3
+  },
+  {
+   "pagina": 3,
+   "nome": "Leite de Coco",
+   "marcas": [
+    "Imperial"
+   ],
+   "tamanho": "200ml",
+   "preco": 2.25
+  },
+  {
+   "pagina": 3,
+   "nome": "Leite de Coco",
+   "marcas": [
+    "Ducoco"
+   ],
+   "tamanho": "200ml",
+   "preco": 3.95
+  },
+  {
+   "pagina": 3,
+   "nome": "Coco Ralado Úmido e Adoçado",
+   "marcas": [
+    "Sabor Nordeste"
+   ],
+   "tamanho": "100g",
+   "preco": 4.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Coco Ralado Úmido e Adoçado",
+   "marcas": [
+    "Menina"
+   ],
+   "tamanho": "100g",
+   "preco": 2.95
+  },
+  {
+   "pagina": 3,
+   "nome": "Coco Ralado Sweet",
+   "marcas": [
+    "Sococo"
+   ],
+   "tamanho": "100g",
+   "preco": 6.48
+  },
+  {
+   "pagina": 3,
+   "nome": "Molho de Tomate Refogado Tradicional Sachê",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "300g",
+   "preco": 1.29
+  },
+  {
+   "pagina": 3,
+   "nome": "Molho de Tomate Saborizado Sachê",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "300g",
+   "preco": 1.79
+  },
+  {
+   "pagina": 3,
+   "nome": "Molho de Tomate Tradicional Sachê",
+   "marcas": [
+    "Heinz"
+   ],
+   "tamanho": "240g",
+   "preco": 2.89
+  },
+  {
+   "pagina": 3,
+   "nome": "Molho de Tomate Saborizado Sachê",
+   "marcas": [
+    "Predilecta"
+   ],
+   "tamanho": "300g",
+   "preco": 2.49
+  },
+  {
+   "pagina": 3,
+   "nome": "Molho de Tomate Tradicional",
+   "marcas": [
+    "Predilecta"
+   ],
+   "tamanho": "300g",
+   "preco": 1.59
+  },
+  {
+   "pagina": 3,
+   "nome": "Molho de Tomate Tradicional",
+   "marcas": [
+    "Hemmer"
+   ],
+   "tamanho": "300g",
+   "preco": 2.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Molho de Tomate Tradicional Sachê",
+   "marcas": [
+    "Quero"
+   ],
+   "tamanho": "240g",
+   "preco": 2.59
+  },
+  {
+   "pagina": 3,
+   "nome": "Atum Ralado",
+   "marcas": [
+    "Gomes da Costa"
+   ],
+   "tamanho": "170g",
+   "preco": 8.89
+  },
+  {
+   "pagina": 3,
+   "nome": "Atum Ralado Natural",
+   "marcas": [
+    "88"
+   ],
+   "tamanho": "140g",
+   "preco": 7.69
+  },
+  {
+   "pagina": 3,
+   "nome": "Ketchup",
+   "marcas": [
+    "Heinz"
+   ],
+   "tamanho": "397g/373g",
+   "preco": 13.9
+  },
+  {
+   "pagina": 3,
+   "nome": "Ketchup",
+   "marcas": [
+    "Hellmann's"
+   ],
+   "tamanho": "380g",
+   "preco": 9.9
+  },
+  {
+   "pagina": 3,
+   "nome": "Mostarda",
+   "marcas": [
+    "Hellmann's"
+   ],
+   "tamanho": "170g",
+   "preco": 8.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Maionese Tradicional ou Light",
+   "marcas": [
+    "Hellmann's"
+   ],
+   "tamanho": "500g",
+   "preco": 9.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Maionese Tradicional",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "500g",
+   "preco": 5.46
+  },
+  {
+   "pagina": 3,
+   "nome": "Molho de Pimenta (exceto Habanero)",
+   "marcas": [
+    "Tabasco"
+   ],
+   "tamanho": "60ml",
+   "preco": 26.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Passata Italiana de Tomate (exceto Tomate com Manjericão)",
+   "marcas": [
+    "Tutto",
+    "Suprema",
+    "Ottima"
+   ],
+   "tamanho": "680g",
+   "preco": 13.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeite Extravirgem Seleção",
+   "marcas": [
+    "Andorinha"
+   ],
+   "tamanho": "500ml",
+   "preco": 29.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeite Extravirgem Reserva",
+   "marcas": [
+    "Gallo"
+   ],
+   "tamanho": "500ml",
+   "preco": 29.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeite Extravirgem Greek Classic ou Golden Selection",
+   "marcas": [
+    "Iliada"
+   ],
+   "tamanho": "500ml",
+   "preco": 39.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeite Extravirgem",
+   "marcas": [
+    "Andorinha"
+   ],
+   "tamanho": "500ml",
+   "preco": 24.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Ervilha Lata",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "170g",
+   "preco": 2.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Champignon Doypack",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "100g",
+   "preco": 6.89
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeitona Verde Doypack (exceto Recheada e Preta)",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "150g",
+   "preco": 4.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeitona Verde",
+   "marcas": [
+    "Pramesa"
+   ],
+   "tamanho": "420g",
+   "preco": 18.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Palmito",
+   "marcas": [
+    "Royal Palms"
+   ],
+   "tamanho": "300g",
+   "preco": 23.75
+  },
+  {
+   "pagina": 3,
+   "nome": "Tempero",
+   "marcas": [
+    "Sazón"
+   ],
+   "tamanho": "60g",
+   "preco": 5.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Tempero Mais Sabor",
+   "marcas": [
+    "Kitano"
+   ],
+   "tamanho": "60g",
+   "preco": 3.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Tempero Meu Segredo",
+   "marcas": [
+    "Maggi"
+   ],
+   "tamanho": "49g",
+   "preco": 3.76
+  },
+  {
+   "pagina": 3,
+   "nome": "Caldo",
+   "marcas": [
+    "Knorr"
+   ],
+   "tamanho": "57g",
+   "preco": 2.39
+  },
+  {
+   "pagina": 4,
+   "nome": "Mortadela Ouro",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 19.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Presunto Cozido",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 26.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Mortadela Defumada",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "kg",
+   "preco": 16.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Peito de Frango (frios)",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "kg",
+   "preco": 35.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Salsicha Hot Dog",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "kg",
+   "preco": 10.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Salsicha Hot Dog",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 10.75
+  },
+  {
+   "pagina": 4,
+   "nome": "Nhoque de Batata Italiano",
+   "marcas": [
+    "Tutto"
+   ],
+   "tamanho": "500g",
+   "preco": 8.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Salame Fatiado Tipo Italiano",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "100g",
+   "preco": 13.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Queijo Tipo Brie Fracionado",
+   "marcas": [
+    "Quatá"
+   ],
+   "tamanho": "125g",
+   "preco": 17.58
+  },
+  {
+   "pagina": 4,
+   "nome": "Sorvete",
+   "marcas": [
+    "Lacta"
+   ],
+   "tamanho": "1,5L",
+   "preco": 29.9
+  },
+  {
+   "pagina": 4,
+   "nome": "Requeijão Tradicional ou Light",
+   "marcas": [
+    "Danone"
+   ],
+   "tamanho": "200g",
+   "preco": 7.89
+  },
+  {
+   "pagina": 4,
+   "nome": "Queijo Prato ou Muçarela Fatiado",
+   "marcas": [
+    "Tirolez"
+   ],
+   "tamanho": "150g",
+   "preco": 11.49
+  },
+  {
+   "pagina": 4,
+   "nome": "Petit Suisse",
+   "marcas": [
+    "Danoninho"
+   ],
+   "tamanho": "320g",
+   "preco": 9.79
+  },
+  {
+   "pagina": 4,
+   "nome": "Iogurte Líquido",
+   "marcas": [
+    "Danone"
+   ],
+   "tamanho": "850g",
+   "preco": 9.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Creme de Ricota Tradicional ou Light",
+   "marcas": [
+    "Président"
+   ],
+   "tamanho": "200g",
+   "preco": 8.4
+  },
+  {
+   "pagina": 4,
+   "nome": "Queijo Parmesão Ralado",
+   "marcas": [
+    "Galbani"
+   ],
+   "tamanho": "50g",
+   "preco": 5.59
+  },
+  {
+   "pagina": 4,
+   "nome": "Massa para Pastel",
+   "marcas": [
+    "Nápoles"
+   ],
+   "tamanho": "400g",
+   "preco": 5.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Massa para Pastel Tradicional",
+   "marcas": [
+    "Ingrid"
+   ],
+   "tamanho": "400g",
+   "preco": 5.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Batata Palito Congelada",
+   "marcas": [
+    "Prime Fries"
+   ],
+   "tamanho": "2kg",
+   "preco": 21.9
+  },
+  {
+   "pagina": 4,
+   "nome": "Batata Palito Congelada",
+   "marcas": [
+    "EasyChef"
+   ],
+   "tamanho": "2kg",
+   "preco": 21.9
+  },
+  {
+   "pagina": 4,
+   "nome": "Batata Palito Congelada",
+   "marcas": [
+    "EasyChef"
+   ],
+   "tamanho": "1,5kg",
+   "preco": 16.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Batata Palito Congelada",
+   "marcas": [
+    "Bob's"
+   ],
+   "tamanho": "1,05kg",
+   "preco": 21.0,
+   "clube": 19.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Batata Palito Air Fryer Congelada",
+   "marcas": [
+    "McCain"
+   ],
+   "tamanho": "600g",
+   "preco": 16.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Salsicha Congelada Pacote",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "3kg",
+   "preco": 25.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Tirinhas de Frango Tradicional",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "1kg",
+   "preco": 17.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Mini Chicken Tradicional",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "1kg",
+   "preco": 17.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Empanado de Frango Tekitos",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "1kg",
+   "preco": 19.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Isca de Frango Tradicional",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "300g",
+   "preco": 12.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Mini Lasanha",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "350g",
+   "preco": 9.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Prato Pronto Meu Menu",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "300g",
+   "preco": 10.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Empadão",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "500g",
+   "preco": 19.9
+  },
+  {
+   "pagina": 4,
+   "nome": "Torta Chester",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "500g",
+   "preco": 25.59
+  },
+  {
+   "pagina": 4,
+   "nome": "Sobrecoxa de Frango Assa Fácil",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "1,2kg",
+   "preco": 21.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Sobrecoxa de Frango Assa Fácil",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "800g",
+   "preco": 15.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Steak de Frango",
+   "marcas": [
+    "Sadia",
+    "Perdigão"
+   ],
+   "tamanho": "100g",
+   "preco": 2.35
+  },
+  {
+   "pagina": 4,
+   "nome": "Steak de Frango",
+   "marcas": [
+    "Lar"
+   ],
+   "tamanho": "100g",
+   "preco": 1.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Waffle",
+   "marcas": [
+    "Waaw!"
+   ],
+   "tamanho": "210g",
+   "preco": 9.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Pão de Queijo Waffle",
+   "marcas": [
+    "Forno de Minas"
+   ],
+   "tamanho": "400g",
+   "preco": 26.98,
+   "condicao": "50% de desconto na 2ª unidade"
+  },
+  {
+   "pagina": 4,
+   "nome": "Pão de Queijo",
+   "marcas": [
+    "São Geraldo"
+   ],
+   "tamanho": "800g",
+   "preco": 11.98
+  },
+  {
+   "pagina": 4,
+   "nome": "Morango Congelado Masterchef",
+   "marcas": [
+    "EasyChef"
+   ],
+   "tamanho": "1,01kg",
+   "preco": 15.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Filé de Peito de Frango Envelopado",
+   "marcas": [
+    "Lar"
+   ],
+   "tamanho": "kg",
+   "preco": 15.97
+  },
+  {
+   "pagina": 5,
+   "nome": "Filé de Peito de Frango Bandeja",
+   "marcas": [
+    "Rivelli"
+   ],
+   "tamanho": "kg",
+   "preco": 16.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Picanha Bovina a Vácuo Maturatta (Peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 79.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Picanha Bovina a Vácuo (Peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 69.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Contrafilé Bovino a Vácuo (Peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 49.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Contrafilé ou Coração da Alcatra Maturatta (Peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 59.9
+  },
+  {
+   "pagina": 5,
+   "nome": "Coxinha da Asa de Frango Envelopada",
+   "marcas": [
+    "Copacol"
+   ],
+   "tamanho": "kg",
+   "preco": 11.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Frango a Passarinho Pacote",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "kg",
+   "preco": 12.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Linguiça de Pernil",
+   "marcas": [
+    "Perdigão"
+   ],
+   "tamanho": "kg",
+   "preco": 14.97
+  },
+  {
+   "pagina": 5,
+   "nome": "Filé de Costela Maturatta (Peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 49.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Paleta, Peito ou Acém Bovino a Vácuo (Peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 36.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Coxa com Sobrecoxa de Frango com Porção Dorsal",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 7.99
+  },
+  {
+   "pagina": 5,
+   "nome": "Peito de Frango",
+   "marcas": [
+    "Coopavel"
+   ],
+   "tamanho": "kg",
+   "preco": 13.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Peito de Frango sem Osso e com Pele",
+   "marcas": [
+    "Guibon"
+   ],
+   "tamanho": "kg",
+   "preco": 14.95
+  },
+  {
+   "pagina": 5,
+   "nome": "Coxa e Sobrecoxa de Frango Bandeja",
+   "marcas": [
+    "Lar"
+   ],
+   "tamanho": "kg",
+   "preco": 9.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Filé de Coxa e Sobrecoxa de Frango com Pele Pacote",
+   "marcas": [
+    "Rivelli"
+   ],
+   "tamanho": "kg",
+   "preco": 13.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Peixe Salgado Seco Saithe",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 78.9
+  },
+  {
+   "pagina": 5,
+   "nome": "Bacalhau do Porto",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 159.9
+  },
+  {
+   "pagina": 5,
+   "nome": "Lombo de Bacalhau com Flor de Sal",
+   "marcas": [
+    "Riberalves"
+   ],
+   "tamanho": "kg",
+   "preco": 199.0
+  },
+  {
+   "pagina": 5,
+   "nome": "Lombo de Bacalhau",
+   "marcas": [
+    "Riberalves"
+   ],
+   "tamanho": "800g",
+   "preco": 148.9
+  },
+  {
+   "pagina": 5,
+   "nome": "Pernil In Natura com Osso",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "kg",
+   "preco": 19.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Pernil In Natura com Osso",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "kg",
+   "preco": 19.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Lombo Suíno Congelado",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "kg",
+   "preco": 23.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Bolinho de Bacalhau",
+   "marcas": [
+    "Riberalves"
+   ],
+   "tamanho": "300g",
+   "preco": 29.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Bolinho de Bacalhau",
+   "marcas": [
+    "Saboreah"
+   ],
+   "tamanho": "600g",
+   "preco": 24.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Camarão Inteiro Congelado",
+   "marcas": [
+    "Pescados da Cruz"
+   ],
+   "tamanho": "1kg",
+   "preco": 34.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Filé de Salmão",
+   "marcas": [
+    "Buona Pesca"
+   ],
+   "tamanho": "kg",
+   "preco": 79.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Filé de Polaca",
+   "marcas": [
+    "Dhfish",
+    "Do Cheff"
+   ],
+   "tamanho": "500g",
+   "preco": 18.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Filé de Tilápia",
+   "marcas": [
+    "Sadia"
+   ],
+   "tamanho": "400g",
+   "preco": 23.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Filé de Polaca",
+   "marcas": [
+    "Planalto"
+   ],
+   "tamanho": "500g",
+   "preco": 17.98
+  },
+  {
+   "pagina": 5,
+   "nome": "Filé de Merluza",
+   "marcas": [
+    "Seara"
+   ],
+   "tamanho": "500g",
+   "preco": 21.98
+  },
+  {
+   "pagina": 6,
+   "nome": "Água Mineral sem Gás",
+   "marcas": [
+    "Donna"
+   ],
+   "tamanho": "1,5L",
+   "preco": 2.34
+  },
+  {
+   "pagina": 6,
+   "nome": "Concentrado de Guaraná",
+   "marcas": [
+    "Guaraplus"
+   ],
+   "tamanho": "1L",
+   "preco": 5.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Chá Pronto",
+   "marcas": [
+    "Natural Tea"
+   ],
+   "tamanho": "1L",
+   "preco": 4.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Refrigerante Pepsi",
+   "marcas": [
+    "Pepsi"
+   ],
+   "tamanho": "2,25L",
+   "preco": 6.99,
+   "condicao": "garrafa de 2 litros + 250ml grátis"
+  },
+  {
+   "pagina": 6,
+   "nome": "Água de Coco",
+   "marcas": [
+    "Coco Quadrado"
+   ],
+   "tamanho": "1L",
+   "preco": 7.89
+  },
+  {
+   "pagina": 6,
+   "nome": "Concentrado de Caju",
+   "marcas": [
+    "Dafruta"
+   ],
+   "tamanho": "1L",
+   "preco": 4.85,
+   "condicao": "leve 1 litro, pague 750ml"
+  },
+  {
+   "pagina": 6,
+   "nome": "Suco de Uva",
+   "marcas": [
+    "Campo Largo"
+   ],
+   "tamanho": "1,35L",
+   "preco": 15.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Refresco em Pó",
+   "marcas": [
+    "Frisco"
+   ],
+   "tamanho": "18g",
+   "preco": 0.79
+  },
+  {
+   "pagina": 6,
+   "nome": "Suco de Uva",
+   "marcas": [
+    "Tradição do Sul"
+   ],
+   "tamanho": "1,35L",
+   "preco": 12.89
+  },
+  {
+   "pagina": 6,
+   "nome": "Suco de Uva",
+   "marcas": [
+    "Alma do Sul"
+   ],
+   "tamanho": "1,35L",
+   "preco": 12.79
+  },
+  {
+   "pagina": 6,
+   "nome": "Refresco de Guaraná Copo",
+   "marcas": [
+    "Guaraplus"
+   ],
+   "tamanho": "290ml",
+   "preco": 0.69
+  },
+  {
+   "pagina": 6,
+   "nome": "Bebida de Fruta Fruit Shoot",
+   "marcas": [
+    "Maguary"
+   ],
+   "tamanho": "150ml",
+   "preco": 1.19
+  },
+  {
+   "pagina": 6,
+   "nome": "Néctar",
+   "marcas": [
+    "Yummy!"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.89
+  },
+  {
+   "pagina": 6,
+   "nome": "Refresco",
+   "marcas": [
+    "Dafruta"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.5
+  },
+  {
+   "pagina": 6,
+   "nome": "Refresco",
+   "marcas": [
+    "Tofii"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.68
+  },
+  {
+   "pagina": 6,
+   "nome": "Chá Lata",
+   "marcas": [
+    "Lipton"
+   ],
+   "tamanho": "340ml",
+   "preco": 3.69
+  },
+  {
+   "pagina": 6,
+   "nome": "Refrigerante Guaraná Tradicional ou Zero",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Refrigerante Pepsi Tradicional ou Zero",
+   "marcas": [
+    "Pepsi"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Cerveja Latão Pack c/12 Unids.",
+   "marcas": [
+    "Brahma"
+   ],
+   "tamanho": "473ml c/12 unidades",
+   "preco": 52.68
+  },
+  {
+   "pagina": 6,
+   "nome": "Cerveja Lata",
+   "marcas": [
+    "Brahma"
+   ],
+   "tamanho": "269ml",
+   "preco": 2.39
+  },
+  {
+   "pagina": 6,
+   "nome": "Cerveja Lata",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "269ml",
+   "preco": 2.39
+  },
+  {
+   "pagina": 6,
+   "nome": "Cerveja Lata",
+   "marcas": [
+    "Spaten"
+   ],
+   "tamanho": "269ml",
+   "preco": 2.59
+  },
+  {
+   "pagina": 6,
+   "nome": "Cerveja Extra Latão",
+   "marcas": [
+    "Corona"
+   ],
+   "tamanho": "473ml",
+   "preco": 5.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Whisky",
+   "marcas": [
+    "Jack Daniel's"
+   ],
+   "tamanho": "1L",
+   "preco": 129.9,
+   "clube": 119.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Whisky 12 Anos",
+   "marcas": [
+    "Chivas"
+   ],
+   "tamanho": "750ml",
+   "preco": 89.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Whisky Finest Tradicional",
+   "marcas": [
+    "Ballantine's"
+   ],
+   "tamanho": "750ml",
+   "preco": 49.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Whisky Sunshine Abacaxi",
+   "marcas": [
+    "Ballantine's"
+   ],
+   "tamanho": "700ml",
+   "preco": 76.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Cerveja Long Neck",
+   "marcas": [
+    "Spaten"
+   ],
+   "tamanho": "330ml",
+   "preco": 4.49
+  },
+  {
+   "pagina": 6,
+   "nome": "Cerveja Long Neck",
+   "marcas": [
+    "Budweiser"
+   ],
+   "tamanho": "330ml",
+   "preco": 5.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Cerveja Extra ou Cero Long Neck",
+   "marcas": [
+    "Corona"
+   ],
+   "tamanho": "330ml",
+   "preco": 6.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Whisky 12 Anos",
+   "marcas": [
+    "Grand Old Parr"
+   ],
+   "tamanho": "500ml",
+   "preco": 99.99,
+   "condicao": "20% de desconto na compra da 2ª unidade"
+  },
+  {
+   "pagina": 6,
+   "nome": "Whisky Red Label",
+   "marcas": [
+    "Johnnie Walker"
+   ],
+   "tamanho": "1L",
+   "preco": 89.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Whisky Red Label",
+   "marcas": [
+    "Johnnie Walker"
+   ],
+   "tamanho": "500ml",
+   "preco": 59.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Whisky",
+   "marcas": [
+    "Grant's"
+   ],
+   "tamanho": "1L",
+   "preco": 59.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Gin London Dry",
+   "marcas": [
+    "Tanqueray"
+   ],
+   "tamanho": "750ml",
+   "preco": 99.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Gin Bossa Nova",
+   "marcas": [
+    "Tanqueray"
+   ],
+   "tamanho": "700ml",
+   "preco": 99.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Vodka Natural",
+   "marcas": [
+    "Absolut"
+   ],
+   "tamanho": "750ml",
+   "preco": 62.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Gin Tradicional ou Botanics",
+   "marcas": [
+    "Beefeater"
+   ],
+   "tamanho": "750ml",
+   "preco": 79.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Gin Pink",
+   "marcas": [
+    "Beefeater"
+   ],
+   "tamanho": "700ml",
+   "preco": 79.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Aperitivo",
+   "marcas": [
+    "Aperol"
+   ],
+   "tamanho": "750ml",
+   "preco": 49.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Energético",
+   "marcas": [
+    "Red Bull"
+   ],
+   "tamanho": "473ml",
+   "preco": 12.99
+  },
+  {
+   "pagina": 6,
+   "nome": "Espumante Argentino",
+   "marcas": [
+    "Mumm"
+   ],
+   "tamanho": "750ml",
+   "preco": 39.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Espumante Italiano Brut Branco ou Rosé",
+   "marcas": [
+    "La Marchesina"
+   ],
+   "tamanho": "750ml",
+   "preco": 29.9
+  },
+  {
+   "pagina": 6,
+   "nome": "Espumante",
+   "marcas": [
+    "Casa Perini"
+   ],
+   "tamanho": "750ml",
+   "preco": 49.75
+  },
+  {
+   "pagina": 6,
+   "nome": "Espumante Moscatel, Branco ou Rosé",
+   "marcas": [
+    "Garibaldi"
+   ],
+   "tamanho": "750ml",
+   "preco": 36.51
+  },
+  {
+   "pagina": 6,
+   "nome": "Espumante Vero Brut ou Branco",
+   "marcas": [
+    "Garibaldi"
+   ],
+   "tamanho": "750ml",
+   "preco": 29.1
+  },
+  {
+   "pagina": 6,
+   "nome": "Espumante Primícias Brut ou Meio Doce",
+   "marcas": [
+    "Garibaldi"
+   ],
+   "tamanho": "660ml",
+   "preco": 21.45
+  },
+  {
+   "pagina": 6,
+   "nome": "Fermentado sem Álcool Tradicional",
+   "marcas": [
+    "Chuva de Prata"
+   ],
+   "tamanho": "660ml",
+   "preco": 24.8
+  },
+  {
+   "pagina": 6,
+   "nome": "Sidra Tradicional",
+   "marcas": [
+    "Cereser"
+   ],
+   "tamanho": "660ml",
+   "preco": 19.98
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Português Tinto",
+   "marcas": [
+    "Iron Maiden"
+   ],
+   "tamanho": "750ml",
+   "preco": 145.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Português Tinto",
+   "marcas": [
+    "Bairro de Cal"
+   ],
+   "tamanho": "750ml",
+   "preco": 39.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Português IGP Tejo Tinto",
+   "marcas": [
+    "Casal do Conde"
+   ],
+   "tamanho": "750ml",
+   "preco": 50.9,
+   "clube": 33.99
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Português Tinto ou Branco (exceto Reserva)",
+   "marcas": [
+    "Chapéu do Louco"
+   ],
+   "tamanho": "750ml",
+   "preco": 59.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Português Beira Interior D.O.C. Signature",
+   "marcas": [
+    "Compadrio"
+   ],
+   "tamanho": "750ml",
+   "preco": 53.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Português",
+   "marcas": [
+    "Alforge"
+   ],
+   "tamanho": "750ml",
+   "preco": 34.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Português Frisante Branco",
+   "marcas": [
+    "Chamego"
+   ],
+   "tamanho": "750ml",
+   "preco": 30.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Português Tinto (exceto Superior e Reserva)",
+   "marcas": [
+    "Uivar dos Lobos"
+   ],
+   "tamanho": "750ml",
+   "preco": 36.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Português Premium Tinto",
+   "marcas": [
+    "Quinta do Vale do Ribeiro do Castelo"
+   ],
+   "tamanho": "750ml",
+   "preco": 63.9,
+   "clube": 42.49
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Francês Chardonnay",
+   "marcas": [
+    "La Croisade"
+   ],
+   "tamanho": "750ml",
+   "preco": 70.9,
+   "clube": 55.09
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Francês Grande Réserve Cabernet",
+   "marcas": [
+    "La Croisade"
+   ],
+   "tamanho": "750ml",
+   "preco": 76.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Francês Tinto",
+   "marcas": [
+    "Château Bru Lagardette"
+   ],
+   "tamanho": "750ml",
+   "preco": 95.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Espanhol Crianza Tinto (exceto Ribera Del Duero)",
+   "marcas": [
+    "Boyante"
+   ],
+   "tamanho": "750ml",
+   "preco": 98.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Espanhol Roble Tempranillo Tinto",
+   "marcas": [
+    "Pecatis Tuis"
+   ],
+   "tamanho": "750ml",
+   "preco": 51.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Espanhol Tempranillo Tinto",
+   "marcas": [
+    "Boyante"
+   ],
+   "tamanho": "750ml",
+   "preco": 63.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Espanhol",
+   "marcas": [
+    "Les Dunes"
+   ],
+   "tamanho": "750ml",
+   "preco": 31.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Espanhol Tinto",
+   "marcas": [
+    "High Mountains"
+   ],
+   "tamanho": "750ml",
+   "preco": 32.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Espumante Espanhol Cuvée Clássico Branco",
+   "marcas": [
+    "Codorníu"
+   ],
+   "tamanho": "750ml",
+   "preco": 59.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Espanhol Tempranillo Tinto",
+   "marcas": [
+    "Ibero de Paniza"
+   ],
+   "tamanho": "750ml",
+   "preco": 47.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Italiano Negroamaro Salento Tinto",
+   "marcas": [
+    "Primavoce"
+   ],
+   "tamanho": "750ml",
+   "preco": 75.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Italiano Rosso Di Montalcino Tinto",
+   "marcas": [],
+   "tamanho": "750ml",
+   "preco": 140.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Italiano Chianti Nuova Generazione",
+   "marcas": [
+    "Borgo Al Pascolo"
+   ],
+   "tamanho": "750ml",
+   "preco": 58.4
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Italiano Barolo Tinto",
+   "marcas": [
+    "Borgogno"
+   ],
+   "tamanho": "750ml",
+   "preco": 299.98
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Italiano Dumì Montepulciano D'Abruzzo Tinto",
+   "marcas": [
+    "Terzini"
+   ],
+   "tamanho": "750ml",
+   "preco": 69.9,
+   "clube": 54.35
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Italiano Frisante Lambrusco Dell'Emilia Branco",
+   "marcas": [],
+   "tamanho": "750ml",
+   "preco": 33.9,
+   "clube": 26.45
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Italiano Nerello Mascalese",
+   "marcas": [
+    "Zizzà Paolini"
+   ],
+   "tamanho": "750ml",
+   "preco": 85.9,
+   "clube": 69.45
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Italiano Brunello Di Montalcino",
+   "marcas": [
+    "Palazzo Rivolo"
+   ],
+   "tamanho": "750ml",
+   "preco": 299.98
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Chileno Cabernet Sauvignon Varietal (exceto Reserva)",
+   "marcas": [
+    "AS3"
+   ],
+   "tamanho": "750ml",
+   "preco": 22.45
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Chileno Cabernet Sauvignon (exceto Gran Reserva)",
+   "marcas": [
+    "Alicampo"
+   ],
+   "tamanho": "750ml",
+   "preco": 34.35
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Chileno Altamana Tinto ou Branco (exceto Gran Reserva)",
+   "marcas": [
+    "Pura Vida"
+   ],
+   "tamanho": "750ml",
+   "preco": 27.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Chileno Reserva Chardonnay, Blend ou Blanc",
+   "marcas": [
+    "Yenú"
+   ],
+   "tamanho": "750ml",
+   "preco": 34.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Chileno Gran Reserva",
+   "marcas": [
+    "Yenú"
+   ],
+   "tamanho": "750ml",
+   "preco": 48.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Chileno Nepus Carménère Tinto",
+   "marcas": [
+    "Court Rollan"
+   ],
+   "tamanho": "750ml",
+   "preco": 57.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Chileno Genus Carménère Tinto",
+   "marcas": [
+    "Court Rollan"
+   ],
+   "tamanho": "750ml",
+   "preco": 108.9,
+   "clube": 83.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Argentino",
+   "marcas": [
+    "San Huberto"
+   ],
+   "tamanho": "750ml",
+   "preco": 36.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Argentino Varietal Tinto",
+   "marcas": [
+    "Hinojosa"
+   ],
+   "tamanho": "750ml",
+   "preco": 41.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Argentino Cabernet Sauvignon ou Malbec Tinto (exceto Reserva)",
+   "marcas": [
+    "Hinojosa"
+   ],
+   "tamanho": "750ml",
+   "preco": 54.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Argentino Tinto ou Branco",
+   "marcas": [
+    "La Vanguardia"
+   ],
+   "tamanho": "750ml",
+   "preco": 25.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Argentino (exceto Platinum Edition)",
+   "marcas": [
+    "Uno"
+   ],
+   "tamanho": "750ml",
+   "preco": 87.9
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Uruguaio Reserva",
+   "marcas": [
+    "Abasto"
+   ],
+   "tamanho": "750ml",
+   "preco": 63.9,
+   "clube": 49.75
+  },
+  {
+   "pagina": 7,
+   "nome": "Vinho Uruguaio Tannat Merlot ou Tinto",
+   "marcas": [
+    "Mercado de Carnes"
+   ],
+   "tamanho": "750ml",
+   "preco": 44.9,
+   "clube": 34.69
+  },
+  {
+   "pagina": 8,
+   "nome": "Vinho Italiano Primitivo Di Manduria",
+   "marcas": [
+    "Borgo Al Pascolo"
+   ],
+   "tamanho": "750ml",
+   "preco": 176.9
+  },
+  {
+   "pagina": 8,
+   "nome": "Vinho Português Branco ou Rosé",
+   "marcas": [
+    "Lago Cerqueira"
+   ],
+   "tamanho": "750ml",
+   "preco": 41.9
+  },
+  {
+   "pagina": 8,
+   "nome": "Vinho Argentino Cabernet Sauvignon ou Malbec (exceto Private Collection)",
+   "marcas": [
+    "Estímulo"
+   ],
+   "tamanho": "750ml",
+   "preco": 52.9
+  },
+  {
+   "pagina": 8,
+   "nome": "Vinho Português Reserva Tinto",
+   "marcas": [
+    "Chapéu do Louco"
+   ],
+   "tamanho": "750ml",
+   "preco": 90.9,
+   "clube": 63.69
+  },
+  {
+   "pagina": 8,
+   "nome": "Vinho Português Branco ou Tinto (exceto Premium)",
+   "marcas": [
+    "Quinta do Vale do Ribeiro do Castelo"
+   ],
+   "tamanho": "750ml",
+   "preco": 56.9
+  },
+  {
+   "pagina": 8,
+   "nome": "Vinho Português Alvarinho Branco",
+   "marcas": [
+    "Lago Cerqueira"
+   ],
+   "tamanho": "750ml",
+   "preco": 75.9
+  },
+  {
+   "pagina": 8,
+   "nome": "Vinho Francês",
+   "marcas": [
+    "Les Terrasses D'Ardèche"
+   ],
+   "tamanho": "750ml",
+   "preco": 61.9
+  },
+  {
+   "pagina": 8,
+   "nome": "Vinho Espanhol Garnacha From Slate",
+   "marcas": [
+    "Paniza"
+   ],
+   "tamanho": "750ml",
+   "preco": 95.9
+  },
+  {
+   "pagina": 8,
+   "nome": "Vinho Português Tinto",
+   "marcas": [
+    "Encostas de Favaios"
+   ],
+   "tamanho": "750ml",
+   "preco": 39.9
+  },
+  {
+   "pagina": 8,
+   "nome": "Vinho Italiano Sangiovese Toscana",
+   "marcas": [
+    "I Ricordi"
+   ],
+   "tamanho": "750ml",
+   "preco": 62.9
+  },
+  {
+   "pagina": 8,
+   "nome": "Vinho Português Colheita Tinto",
+   "marcas": [
+    "António Saramago"
+   ],
+   "tamanho": "750ml",
+   "preco": 64.9
+  },
+  {
+   "pagina": 8,
+   "nome": "Vinho Chileno Chardonnay (exceto Reserva)",
+   "marcas": [
+    "Casa Viva"
+   ],
+   "tamanho": "750ml",
+   "preco": 52.9
+  }
+ ]
+}

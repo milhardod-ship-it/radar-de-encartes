@@ -61,7 +61,7 @@ export function Perfil() {
         <label className="cartao opcao">
           <input type="checkbox" checked={hoje === DATA_DE_TESTE} onChange={(e) => definirDataDeTeste(e.target.checked)} />
           <span style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
-            <span style={{ fontWeight: 600 }}>Modo de teste: fingir que hoje é 03/12/2026</span>
+            <span style={{ fontWeight: 600 }}>Modo de teste: fingir que hoje é 30/12/2026</span>
             <span className="apoio">Um dia com Assaí, Dom e Guanabara valendo, para ver o app cheio.</span>
           </span>
         </label>

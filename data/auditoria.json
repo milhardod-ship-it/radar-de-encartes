@@ -37,7 +37,7 @@
    "regra": "diferenca-suspeita",
    "produto": "waffle__waaw__210g",
    "ofertas": [
-    "guanabara-ia-2026-11-26#3541",
+    "guanabara-ia-2026-11-26#3980",
     "mundial-site-2026-12-30#401"
    ],
    "detalhe": "Waffle Tipo Americano !waaw!: R$ 7,90 (guanabara) × R$ 12,90 (mundial)"
@@ -101,6 +101,16 @@
     "prezunic-encarte-0869f73e-14de#943"
    ],
    "detalhe": "Frango Perdigão: R$ 15,90 (dom) × R$ 52,48 (prezunic)"
+  },
+  {
+   "nivel": "alerta",
+   "regra": "diferenca-suspeita",
+   "produto": "feijao-fradinho__chinezinho__500g",
+   "ofertas": [
+    "dom-ia-437#3470",
+    "prezunic-encarte-15e34151-15fe#1059"
+   ],
+   "detalhe": "Feijão Fradinho Combrasil Chinezinho: R$ 3,99 (dom) × R$ 6,99 (prezunic)"
   },
   {
    "nivel": "alerta",

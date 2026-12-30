@@ -44,6 +44,23 @@ const um = (t: string) => {
   return { q: r[0].quantidade, rotulo: r[0].rotulo, marcas: r[0].busca.marcas };
 };
 
+describe('comparação justa', () => {
+  it('não compara versão especial com o produto comum', () => {
+    const lista = [
+      of('guanabara', 'Leite Condensado Semidesnatado', 'Italac', '395g', 4.99),
+      of('mundial', 'Leite Condensado Zero', 'São Lourenço', '335g', 23.5),
+      of('guanabara', 'Queijo Minas Frescal', 'Barão', 'kg', 35.98),
+      of('mundial', 'Queijo Minas Padrão', 'Cambuquira', 'kg', 63),
+      of('guanabara', 'Peito de Frango (frios)', 'Sadia', 'kg', 35.99),
+      of('dom', 'Shampoo Kids', 'Huggies', '360ml', 17.99),
+    ];
+    expect(compararBusca({ nec: 'leite-condensado', tam: 395 }, lista, NADA).map((l) => l.mercado)).toEqual(['guanabara']);
+    expect(compararBusca({ nec: 'queijo-minas' }, lista, NADA).map((l) => l.mercado)).toEqual(['guanabara']);
+    expect(compararBusca({ nec: 'peito-frango' }, lista, NADA)).toEqual([]);
+    expect(compararBusca({ nec: 'shampoo', tam: 350 }, lista, NADA)).toEqual([]);
+  });
+});
+
 describe('lerLista', () => {
   it.each([
     ['2 leites', 2, 'Leite 1 L'],
@@ -164,7 +181,7 @@ describe('comparação e planos', () => {
     expect(NECESSIDADES.filter((n) => !IDS_ILUSTRADOS.includes(n.id)).map((n) => n.id)).toEqual([]);
   });
   // Dados reais: o preço da linha do Início, o da comparação e o da compra têm que ser o mesmo.
-  it.each(['2026-12-03', '2026-12-08', '2026-12-30'])('números batem em todo o app (%s)', (dia) => {
+  it.each(['2026-12-03', '2026-12-08', '2026-12-30', '2027-01-02'])('números batem em todo o app (%s)', (dia) => {
     const validas = TODAS_OFERTAS.filter((o) => estaValida(o, MAPA_ENCARTES, dia));
     const catalogo = montarCatalogo(validas, NADA);
     expect(catalogo.length).toBeGreaterThan(20);

@@ -1,0 +1,1067 @@
+{
+ "encarte": "dom-ia-437",
+ "mercado": "dom",
+ "programaClube": "meu-dom",
+ "nomeClube": "app Meu Dom",
+ "encarteInfo": {
+  "id": "dom-ia-437",
+  "mercado": "dom",
+  "titulo": "Mais Economia Para Sua Semana",
+  "inicio": "2026-12-30",
+  "fim": "2027-01-03",
+  "lojas": [],
+  "fonte": "site do Dom Atacadista (imagens do encarte), lido pelo Claude em conversa com o dono em 2026-12-30 (sem a chave da IA)"
+ },
+ "observacao": "Lido pelo Claude em conversa em 30/12/2026, página a página. Não revisado. Só entram aqui as ofertas que não estão com o mesmo preço no encarte principal (dom-ia-440), que vale nos mesmos dias e lojas.",
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "Coração da Alcatra Bovina Maturatta (Peça)",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "kg",
+   "preco": 59.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Coração de Frango Bandeja",
+   "marcas": [
+    "Copacol"
+   ],
+   "tamanho": "1kg",
+   "preco": 39.98
+  },
+  {
+   "pagina": 1,
+   "nome": "Cerveja Lata",
+   "marcas": [
+    "Heineken"
+   ],
+   "tamanho": "473ml",
+   "preco": 5.49
+  },
+  {
+   "pagina": 1,
+   "nome": "Cerveja Lata",
+   "marcas": [
+    "Amstel"
+   ],
+   "tamanho": "473ml",
+   "preco": 4.39
+  },
+  {
+   "pagina": 1,
+   "nome": "Cerveja Lata",
+   "marcas": [
+    "Brahma"
+   ],
+   "tamanho": "550ml",
+   "preco": 4.89
+  },
+  {
+   "pagina": 1,
+   "nome": "Cerveja Pilsen Boa Lata",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "550ml",
+   "preco": 5.09,
+   "condicao": "leve 12, pague 10 (cada uma sai a 4,24)",
+   "limite": "96 unidades por CPF"
+  },
+  {
+   "pagina": 1,
+   "nome": "Bebida Alcoólica Ice Garrafa",
+   "marcas": [
+    "Smirnoff"
+   ],
+   "tamanho": "275ml",
+   "preco": 6.49
+  },
+  {
+   "pagina": 1,
+   "nome": "Vodka",
+   "marcas": [
+    "Smirnoff"
+   ],
+   "tamanho": "998ml",
+   "preco": 39.98,
+   "duvida": "os dois encartes do Dom de hoje mostram preços diferentes (39,98 e 42,90)"
+  },
+  {
+   "pagina": 1,
+   "nome": "Espumante Branco Brut",
+   "marcas": [
+    "Chandon"
+   ],
+   "tamanho": "750ml",
+   "preco": 79.9
+  },
+  {
+   "pagina": 1,
+   "nome": "Espumante",
+   "marcas": [
+    "Casa Perini"
+   ],
+   "tamanho": "750ml",
+   "preco": 47.9,
+   "clube": 43.8,
+   "duvida": "os dois encartes do Dom de hoje mostram preços normais diferentes (47,90 e 54,90)"
+  },
+  {
+   "pagina": 1,
+   "nome": "Vinho Frisante",
+   "marcas": [
+    "Pink Moon"
+   ],
+   "tamanho": "750ml",
+   "preco": 15.99
+  },
+  {
+   "pagina": 1,
+   "nome": "Vinho Chileno Casillero del Diablo Sauvignon Blanc ou Cabernet Sauvignon",
+   "marcas": [
+    "Concha y Toro"
+   ],
+   "tamanho": "750ml",
+   "preco": 39.99
+  },
+  {
+   "pagina": 1,
+   "nome": "Energético (Sabores)",
+   "marcas": [
+    "Baly"
+   ],
+   "tamanho": "2L",
+   "preco": 9.99
+  },
+  {
+   "pagina": 1,
+   "nome": "Refrigerante (Sabores)",
+   "marcas": [
+    "Sukita"
+   ],
+   "tamanho": "2L",
+   "preco": 4.99
+  },
+  {
+   "pagina": 1,
+   "nome": "Refrigerante Guaraná Tradicional ou Diet Lata",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "350ml",
+   "preco": 3.49,
+   "condicao": "leve 12, pague 10 (cada um sai a 2,91)"
+  },
+  {
+   "pagina": 1,
+   "nome": "Suco de Uva Integral",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "1,5L",
+   "preco": 16.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Alho a Granel",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 17.9,
+   "clube": 16.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Limão Tahiti",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 5.99,
+   "clube": 4.99,
+   "duvida": "o encarte não escreve se o preço é por quilo"
+  },
+  {
+   "pagina": 2,
+   "nome": "Banana-Prata",
+   "marcas": [],
+   "tamanho": "kg",
+   "preco": 8.99,
+   "clube": 7.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Uva Thompson sem Caroço",
+   "marcas": [],
+   "tamanho": "500g",
+   "preco": 9.99,
+   "clube": 8.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Ovos Brancos",
+   "marcas": [
+    "Mantiqueira"
+   ],
+   "tamanho": "c/20 unidades",
+   "preco": 10.7
+  },
+  {
+   "pagina": 2,
+   "nome": "Ovos Brancos",
+   "marcas": [
+    "Mantiqueira"
+   ],
+   "tamanho": "c/30 unidades",
+   "preco": 15.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Linguiça de Costela Bovina Congelada Maturatta",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "300g",
+   "preco": 11.98
+  },
+  {
+   "pagina": 2,
+   "nome": "Pão de Alho Maturatta Tradicional",
+   "marcas": [
+    "Friboi"
+   ],
+   "tamanho": "300g",
+   "preco": 13.49
+  },
+  {
+   "pagina": 2,
+   "nome": "Bisteca Suína",
+   "marcas": [
+    "Aurora"
+   ],
+   "tamanho": "kg",
+   "preco": 15.98
+  },
+  {
+   "pagina": 2,
+   "nome": "Pão de Queijo",
+   "marcas": [
+    "Tinô"
+   ],
+   "tamanho": "800g",
+   "preco": 11.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Iogurte Líquido (Sabores)",
+   "marcas": [
+    "Porto Alegre"
+   ],
+   "tamanho": "1150g",
+   "preco": 12.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Queijo Minas Frescal",
+   "marcas": [
+    "Porto Alegre"
+   ],
+   "tamanho": "kg",
+   "preco": 35.98
+  },
+  {
+   "pagina": 2,
+   "nome": "Massa para Pastel",
+   "marcas": [
+    "Ingrid"
+   ],
+   "tamanho": "400g",
+   "preco": 5.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Castanha Portuguesa",
+   "marcas": [],
+   "tamanho": "100g",
+   "preco": 2.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Pão de Rabanada",
+   "marcas": [
+    "Q-Pão"
+   ],
+   "tamanho": "400g",
+   "preco": 3.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Requeijão Tradicional ou Light",
+   "marcas": [
+    "Porto Alegre"
+   ],
+   "tamanho": "400g",
+   "preco": 14.98
+  },
+  {
+   "pagina": 2,
+   "nome": "Pão de Forma",
+   "marcas": [
+    "Seven Boys"
+   ],
+   "tamanho": "450g",
+   "preco": 5.98
+  },
+  {
+   "pagina": 2,
+   "nome": "Pão de Forma Tradicional",
+   "marcas": [
+    "Visconti"
+   ],
+   "tamanho": "400g",
+   "preco": 6.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Queijo Muçarela (Peça)",
+   "marcas": [
+    "Gran Filata"
+   ],
+   "tamanho": "kg",
+   "preco": 33.98
+  },
+  {
+   "pagina": 2,
+   "nome": "Leite UHT Integral",
+   "marcas": [
+    "Tirol"
+   ],
+   "tamanho": "1L",
+   "preco": 4.89
+  },
+  {
+   "pagina": 2,
+   "nome": "Leite UHT Desnatado ou Semidesnatado",
+   "marcas": [
+    "Italac"
+   ],
+   "tamanho": "1L",
+   "preco": 4.19,
+   "clube": 3.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Leite UHT Semidesnatado",
+   "marcas": [
+    "Tirol"
+   ],
+   "tamanho": "1L",
+   "preco": 4.19,
+   "clube": 3.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Leite UHT Desnatado",
+   "marcas": [
+    "Elegê"
+   ],
+   "tamanho": "1L",
+   "preco": 4.19,
+   "clube": 3.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Açúcar Refinado",
+   "marcas": [
+    "Guarani",
+    "Neve"
+   ],
+   "tamanho": "1kg",
+   "preco": 3.89
+  },
+  {
+   "pagina": 2,
+   "nome": "Farinha de Trigo",
+   "marcas": [
+    "Farina"
+   ],
+   "tamanho": "1kg",
+   "preco": 3.19
+  },
+  {
+   "pagina": 2,
+   "nome": "Arroz Agulhinha",
+   "marcas": [
+    "Tche"
+   ],
+   "tamanho": "5kg",
+   "preco": 15.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Arroz Branco",
+   "marcas": [
+    "Rizzito"
+   ],
+   "tamanho": "5kg",
+   "preco": 18.98
+  },
+  {
+   "pagina": 2,
+   "nome": "Arroz Tipo 2",
+   "marcas": [
+    "Palmares"
+   ],
+   "tamanho": "5kg",
+   "preco": 19.99
+  },
+  {
+   "pagina": 2,
+   "nome": "Arroz Plus Tipo 1",
+   "marcas": [
+    "Palmares"
+   ],
+   "tamanho": "5kg",
+   "preco": 22.9,
+   "clube": 21.79
+  },
+  {
+   "pagina": 2,
+   "nome": "Farofa Tradicional",
+   "marcas": [
+    "Bom Gosto"
+   ],
+   "tamanho": "900g",
+   "preco": 19.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeite Extravirgem",
+   "marcas": [
+    "Alma Lusa",
+    "Cocinero"
+   ],
+   "tamanho": "500ml",
+   "preco": 22.99,
+   "clube": 21.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeite Virgem Mediterrâneo",
+   "marcas": [
+    "Gallo"
+   ],
+   "tamanho": "500ml",
+   "preco": 26.99,
+   "clube": 24.98,
+   "duvida": "o outro encarte do Dom de hoje diz 24,98 para todos"
+  },
+  {
+   "pagina": 3,
+   "nome": "Azeite Extravirgem",
+   "marcas": [
+    "O-Live"
+   ],
+   "tamanho": "450ml",
+   "preco": 25.85
+  },
+  {
+   "pagina": 3,
+   "nome": "Lentilha",
+   "marcas": [
+    "Granfino"
+   ],
+   "tamanho": "500g",
+   "preco": 6.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Lentilha",
+   "marcas": [
+    "Chinezinho"
+   ],
+   "tamanho": "400g",
+   "preco": 6.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Grão-de-Bico",
+   "marcas": [
+    "Urbano"
+   ],
+   "tamanho": "500g",
+   "preco": 7.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Grão-de-Bico",
+   "marcas": [
+    "Chinezinho"
+   ],
+   "tamanho": "400g",
+   "preco": 7.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Feijão Fradinho",
+   "marcas": [
+    "Chinezinho"
+   ],
+   "tamanho": "500g",
+   "preco": 3.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Batata Palha",
+   "marcas": [
+    "Ruback"
+   ],
+   "tamanho": "900g",
+   "preco": 21.9
+  },
+  {
+   "pagina": 3,
+   "nome": "Maionese",
+   "marcas": [
+    "Hellmann's"
+   ],
+   "tamanho": "1kg",
+   "preco": 18.98
+  },
+  {
+   "pagina": 3,
+   "nome": "Ervilha Sachê",
+   "marcas": [
+    "Quero"
+   ],
+   "tamanho": "170g",
+   "preco": 1.49
+  },
+  {
+   "pagina": 3,
+   "nome": "Ketchup Tradicional",
+   "marcas": [
+    "Etti"
+   ],
+   "tamanho": "380g",
+   "preco": 3.49
+  },
+  {
+   "pagina": 3,
+   "nome": "Molho Passata Rústica",
+   "marcas": [
+    "Sacciali"
+   ],
+   "tamanho": "520g",
+   "preco": 10.99,
+   "duvida": "os dois encartes do Dom de hoje mostram preços diferentes (9,99 e 10,99)"
+  },
+  {
+   "pagina": 3,
+   "nome": "Macarrão com Ovos Tagliatelle ou Talharim",
+   "marcas": [
+    "Sacciali"
+   ],
+   "tamanho": "500g",
+   "preco": 7.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Macarrão com Ovos Pappardelle",
+   "marcas": [
+    "Sacciali"
+   ],
+   "tamanho": "400g",
+   "preco": 7.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Macarrão Espaguete de Sêmola",
+   "marcas": [
+    "Galo"
+   ],
+   "tamanho": "1kg",
+   "preco": 5.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Café Tradicional",
+   "marcas": [
+    "Pilão"
+   ],
+   "tamanho": "500g",
+   "preco": 23.8
+  },
+  {
+   "pagina": 3,
+   "nome": "Café Golden",
+   "marcas": [
+    "Pimpinela"
+   ],
+   "tamanho": "500g",
+   "preco": 23.8
+  },
+  {
+   "pagina": 3,
+   "nome": "Café em Pó",
+   "marcas": [
+    "Pelé"
+   ],
+   "tamanho": "500g",
+   "preco": 17.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Leite em Pó Integral",
+   "marcas": [
+    "Camponesa",
+    "Petit Formaggio"
+   ],
+   "tamanho": "360g",
+   "preco": 11.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Cereal Matinal Sucrilhos",
+   "marcas": [
+    "Kellogg's"
+   ],
+   "tamanho": "280g",
+   "preco": 8.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Biscoito Maizena",
+   "marcas": [
+    "Rancheiro"
+   ],
+   "tamanho": "150g",
+   "preco": 1.79
+  },
+  {
+   "pagina": 3,
+   "nome": "Biscoito Maizena Pack c/4",
+   "marcas": [
+    "Piraquê"
+   ],
+   "tamanho": "4x175g",
+   "preco": 11.56
+  },
+  {
+   "pagina": 3,
+   "nome": "Biscoito Champanhe",
+   "marcas": [
+    "Ninfa"
+   ],
+   "tamanho": "150g",
+   "preco": 6.49
+  },
+  {
+   "pagina": 3,
+   "nome": "Biscoito Cream Cracker Tradicional",
+   "marcas": [
+    "Rancheiro"
+   ],
+   "tamanho": "216g/300g",
+   "preco": 3.79,
+   "duvida": "o encarte mostra 216g e 300g com um preço só"
+  },
+  {
+   "pagina": 3,
+   "nome": "Mix de Frutas Secas",
+   "marcas": [
+    "Macieira"
+   ],
+   "tamanho": "200g",
+   "preco": 17.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Leite de Coco",
+   "marcas": [
+    "Yuka"
+   ],
+   "tamanho": "200ml",
+   "preco": 1.79
+  },
+  {
+   "pagina": 3,
+   "nome": "Leite de Coco",
+   "marcas": [
+    "Yuka"
+   ],
+   "tamanho": "500ml",
+   "preco": 3.59
+  },
+  {
+   "pagina": 3,
+   "nome": "Goiabada",
+   "marcas": [
+    "Predilecta"
+   ],
+   "tamanho": "1,01kg",
+   "preco": 11.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Geleia Premium (Sabores)",
+   "marcas": [
+    "Sacciali"
+   ],
+   "tamanho": "320g",
+   "preco": 22.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Gelatina (Sabores)",
+   "marcas": [
+    "Predilecta",
+    "Guaraplus"
+   ],
+   "tamanho": "20g",
+   "preco": 1.19
+  },
+  {
+   "pagina": 3,
+   "nome": "Caixa de Bombom Amor Carioca Tradicional",
+   "marcas": [
+    "Neugebauer"
+   ],
+   "tamanho": "200g",
+   "preco": 7.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Caixa de Bombom Sortido",
+   "marcas": [
+    "Garoto"
+   ],
+   "tamanho": "220g",
+   "preco": 10.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Chocolate em Barra (Sabores)",
+   "marcas": [
+    "Neugebauer"
+   ],
+   "tamanho": "80g",
+   "preco": 6.49
+  },
+  {
+   "pagina": 3,
+   "nome": "Detergente Líquido",
+   "marcas": [
+    "Odd"
+   ],
+   "tamanho": "500ml",
+   "preco": 2.19
+  },
+  {
+   "pagina": 3,
+   "nome": "Inseticida Aerossol Multi",
+   "marcas": [
+    "Pro Inset"
+   ],
+   "tamanho": "630ml",
+   "preco": 14.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Sabonete (Fragrâncias)",
+   "marcas": [
+    "Johnson's"
+   ],
+   "tamanho": "80g",
+   "preco": 1.99
+  },
+  {
+   "pagina": 3,
+   "nome": "Guardanapo de Papel",
+   "marcas": [
+    "Face a Face",
+    "Bom Pety"
+   ],
+   "tamanho": "c/50 unidades",
+   "preco": 1.69
+  },
+  {
+   "pagina": 3,
+   "nome": "Papel Toalha 50 Folhas",
+   "marcas": [
+    "Yuri",
+    "Bom Pety"
+   ],
+   "tamanho": "c/2 unidades",
+   "preco": 3.69
+  },
+  {
+   "pagina": 3,
+   "nome": "Ventilador 30cm VSP-30B",
+   "marcas": [
+    "Mondial"
+   ],
+   "tamanho": "",
+   "preco": 149.9,
+   "duvida": "o outro encarte do Dom de hoje diz 159,90 (149,90 só no clube)"
+  },
+  {
+   "pagina": 3,
+   "nome": "Ventilador 40cm 6 Pás 127V",
+   "marcas": [
+    "Mondial"
+   ],
+   "tamanho": "",
+   "preco": 179.9
+  },
+  {
+   "pagina": 3,
+   "nome": "Ventilador 40cm 8 Pás Turbo 220V",
+   "marcas": [
+    "Mondial"
+   ],
+   "tamanho": "",
+   "preco": 219.9
+  },
+  {
+   "pagina": 4,
+   "nome": "Guarda-Sol 1,8m",
+   "marcas": [
+    "Mor"
+   ],
+   "tamanho": "",
+   "preco": 59.99,
+   "duvida": "o outro encarte do Dom de hoje diz 69,99 (59,99 só no clube)"
+  },
+  {
+   "pagina": 4,
+   "nome": "Cadeira de Alumínio Varanda Alta",
+   "marcas": [
+    "Botafogo"
+   ],
+   "tamanho": "",
+   "preco": 69.9,
+   "duvida": "o outro encarte do Dom de hoje diz 79,90 (69,99 só no clube)"
+  },
+  {
+   "pagina": 4,
+   "nome": "Caixa Térmica 34L",
+   "marcas": [
+    "Botafogo"
+   ],
+   "tamanho": "",
+   "preco": 84.99,
+   "duvida": "o outro encarte do Dom de hoje diz 89,99 (84,99 só no clube)"
+  },
+  {
+   "pagina": 4,
+   "nome": "Carvão Vegetal",
+   "marcas": [
+    "Manda Brasa"
+   ],
+   "tamanho": "2,5kg",
+   "preco": 19.99,
+   "clube": 17.9
+  },
+  {
+   "pagina": 4,
+   "nome": "Whisky Red Label",
+   "marcas": [
+    "Johnnie Walker"
+   ],
+   "tamanho": "750ml",
+   "preco": 79.9
+  },
+  {
+   "pagina": 4,
+   "nome": "Vodka Natural",
+   "marcas": [
+    "Absolut"
+   ],
+   "tamanho": "750ml",
+   "preco": 62.9
+  },
+  {
+   "pagina": 4,
+   "nome": "Rum",
+   "marcas": [
+    "Capitain Narciso"
+   ],
+   "tamanho": "980ml",
+   "preco": 25.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Bebida Alcoólica Ice Lata (Sabores)",
+   "marcas": [
+    "Smirnoff"
+   ],
+   "tamanho": "269ml",
+   "preco": 5.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Aperitivo",
+   "marcas": [
+    "Aperol"
+   ],
+   "tamanho": "750ml",
+   "preco": 59.9
+  },
+  {
+   "pagina": 4,
+   "nome": "Licor Doce de Leite",
+   "marcas": [
+    "Dom Narciso"
+   ],
+   "tamanho": "900ml",
+   "preco": 39.9
+  },
+  {
+   "pagina": 4,
+   "nome": "Vinho Chileno Cabernet Sauvignon, Carménère ou Rosé",
+   "marcas": [
+    "AS3"
+   ],
+   "tamanho": "750ml",
+   "preco": 21.9
+  },
+  {
+   "pagina": 4,
+   "nome": "Vinho Nacional",
+   "marcas": [
+    "Richelieu"
+   ],
+   "tamanho": "750ml",
+   "preco": 11.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Chopp de Vinho",
+   "marcas": [
+    "Pink Moon"
+   ],
+   "tamanho": "600ml",
+   "preco": 7.49
+  },
+  {
+   "pagina": 4,
+   "nome": "Vinho Francês Chablis Branco Seco",
+   "marcas": [
+    "Domaine du Colombier"
+   ],
+   "tamanho": "750ml",
+   "preco": 229.99,
+   "duvida": "marca lida no rótulo da garrafa; o texto do encarte só diz \"Chablis Domaine\""
+  },
+  {
+   "pagina": 4,
+   "nome": "Cerveja Long Neck",
+   "marcas": [
+    "Heineken"
+   ],
+   "tamanho": "330ml",
+   "preco": 6.79
+  },
+  {
+   "pagina": 4,
+   "nome": "Cerveja Lager Lata",
+   "marcas": [
+    "Império"
+   ],
+   "tamanho": "473ml",
+   "preco": 3.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Refrigerante Guaraná",
+   "marcas": [
+    "Antarctica"
+   ],
+   "tamanho": "1,5L",
+   "preco": 4.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Água Saborizada",
+   "marcas": [
+    "H2OH!"
+   ],
+   "tamanho": "500ml",
+   "preco": 4.49
+  },
+  {
+   "pagina": 4,
+   "nome": "Refrigerante Coca-Cola Tradicional ou Zero Lata Pack c/12",
+   "marcas": [
+    "Coca-Cola"
+   ],
+   "tamanho": "350ml c/12 unidades",
+   "preco": 44.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Energético",
+   "marcas": [
+    "EnergyPlus",
+    "Black Belt"
+   ],
+   "tamanho": "2L",
+   "preco": 3.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Energético Lata (Sabores)",
+   "marcas": [
+    "Red Bull"
+   ],
+   "tamanho": "250ml",
+   "preco": 8.69
+  },
+  {
+   "pagina": 4,
+   "nome": "Energético Lata",
+   "marcas": [
+    "Baly"
+   ],
+   "tamanho": "473ml",
+   "preco": 5.99
+  },
+  {
+   "pagina": 4,
+   "nome": "Água de Coco",
+   "marcas": [
+    "Kero Coco"
+   ],
+   "tamanho": "1L",
+   "preco": 11.49
+  },
+  {
+   "pagina": 4,
+   "nome": "Água de Coco",
+   "marcas": [
+    "Kero Coco"
+   ],
+   "tamanho": "200ml",
+   "preco": 2.89
+  },
+  {
+   "pagina": 4,
+   "nome": "Bebida Mista Açaí ou Guaraná Copo",
+   "marcas": [
+    "Guaraplus"
+   ],
+   "tamanho": "290ml",
+   "preco": 0.79
+  },
+  {
+   "pagina": 4,
+   "nome": "Suco de Uva Integral Seleção",
+   "marcas": [
+    "Maguary"
+   ],
+   "tamanho": "950ml",
+   "preco": 8.49
+  }
+ ]
+}

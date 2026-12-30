@@ -68,7 +68,7 @@ export const NECESSIDADES: Necessidade[] = [
   n('leite', 'Leite', 'leite integral,leite uht,leite de caixa,leite', /^leite\b/, 'po condens coco ferment rosa lactose cabra amend soja aveia instant hidrat magnes instantaneo castanha colonia limpeza', 'ml', [1000], 'Frios e Laticínios'),
   n('leite-sem-lactose', 'Leite sem lactose', 'leite sem lactose,leite zero lactose', /^leite.*lactose/, 'po condens creme', 'ml', [1000], 'Frios e Laticínios'),
   n('leite-po', 'Leite em pó', 'leite em po', /^leite.*\bpo\b/, 'coco', 'g', [[400, 350, 410], [800, 700, 820], [200, 180, 210]], 'Mercearia'),
-  n('leite-condensado', 'Leite condensado', 'leite condensado', /^leite condens|^mistura.*condens/, '', 'g', [[395, 300, 400]], 'Mercearia'),
+  n('leite-condensado', 'Leite condensado', 'leite condensado', /^leite condens|^mistura.*condens/, 'zero diet', 'g', [[395, 300, 400]], 'Mercearia'),
   n('creme-leite', 'Creme de leite', 'creme de leite', /^creme de leite|^mistura.*creme de leite/, 'fresco', 'g', [[200, 180, 210]], 'Mercearia'),
   n('leite-coco', 'Leite de coco', 'leite de coco', /^leite de coco/, '', 'ml', [200, 500], 'Mercearia'),
   n('macarrao', 'Macarrão', 'macarrao,espaguete,massa', /^(macarrao|massa|espaguete|spaghetti|talharim|penne|parafuso)\b/, 'instant lamen pastel pizza lasanha bolo tomate fresc nhoque gnocchi integral gluten panqueca yakis model pao recheada capelet ravioli', 'g', [[500, 400, 510], 1000], 'Mercearia'),
@@ -78,9 +78,9 @@ export const NECESSIDADES: Necessidade[] = [
   n('farinha-trigo', 'Farinha de trigo', 'farinha de trigo,farinha', /^farinha.*trigo/, 'integral', 'g', [1000, 5000], 'Mercearia'),
   n('farinha-mandioca', 'Farinha de mandioca', 'farinha de mandioca,farinha de mesa', /^farinha.*(mandioca|mesa)/, 'temper', 'g', [1000, 500], 'Mercearia'),
   n('fuba', 'Fubá', 'fuba', /^fuba/, '', 'g', [1000, 500], 'Mercearia'),
-  n('sal', 'Sal', 'sal refinado,sal', /^sal\b/, 'gross churras himal light fruta amonia rosa', 'g', [1000], 'Mercearia'),
+  n('sal', 'Sal', 'sal refinado,sal', /^sal\b/, 'gross churras himal light fruta amonia rosa marinho', 'g', [1000], 'Mercearia'),
   n('sal-grosso', 'Sal grosso', 'sal grosso,sal para churrasco', /^sal\b.*(gross|churras)/, '', 'g', [1000], 'Mercearia'),
-  n('vinagre', 'Vinagre', 'vinagre', /^vinagre/, 'balsam', 'ml', [[750, 700, 760], 500], 'Mercearia'),
+  n('vinagre', 'Vinagre', 'vinagre', /^vinagre/, 'balsam maca vinho arroz', 'ml', [[750, 700, 760], 500], 'Mercearia'),
   n('maionese', 'Maionese', 'maionese', /^maionese/, '', 'g', [[500, 450, 550], [250, 190, 260], 1000], 'Mercearia'),
   n('ketchup', 'Ketchup', 'ketchup,catchup', /^(ketchup|catchup)/, '', 'g', [[400, 350, 450]], 'Mercearia'),
   n('mostarda', 'Mostarda', 'mostarda', /^mostarda/, '', 'g', [[200, 170, 260]], 'Mercearia'),
@@ -99,14 +99,14 @@ export const NECESSIDADES: Necessidade[] = [
   n('ovos', 'Ovos', 'ovos,ovo', /^ovos?\b/, 'pascoa chocol codorna caipir organic', 'un', [20, 30, 12, 10], 'Hortifrúti'),
   n('manteiga', 'Manteiga', 'manteiga', /^manteiga/, 'amend cacau corpo garrafa', 'g', [200, 500], 'Frios e Laticínios'),
   n('margarina', 'Margarina', 'margarina', /^margarina/, '', 'g', [500, 250, 1000], 'Frios e Laticínios'),
-  n('requeijao', 'Requeijão', 'requeijao cremoso,requeijao', /^requeijao/, '', 'g', [[200, 180, 220], [400, 380, 420]], 'Frios e Laticínios'),
+  n('requeijao', 'Requeijão', 'requeijao cremoso,requeijao', /^requeijao/, 'bufal', 'g', [[200, 180, 220], [400, 380, 420]], 'Frios e Laticínios'),
   n('mussarela', 'Queijo mussarela', 'queijo mussarela,mussarela,mucarela,mozarela,muzzarela,queijo', /mussarela|mucarela|muzzarela|mozzarela/, 'bufala pao pizza ralad empan lasanha palito burrata', 'kg', [], 'Frios e Laticínios'),
   n('queijo-prato', 'Queijo prato', 'queijo prato', /^queijo.*prato/, 'mussarela mucarela', 'kg', [], 'Frios e Laticínios'),
-  n('queijo-minas', 'Queijo minas', 'queijo minas', /^queijo.*minas/, '', 'kg', [], 'Frios e Laticínios'),
+  n('queijo-minas', 'Queijo minas', 'queijo minas', /^queijo.*minas/, 'padrao', 'kg', [], 'Frios e Laticínios'),
   n('presunto', 'Presunto', 'presunto', /^presunto/, 'parma cru serrano', 'kg', [], 'Frios e Laticínios'),
   n('mortadela', 'Mortadela', 'mortadela', /^mortadela/, '', 'kg', [], 'Frios e Laticínios'),
   // Açougue (por quilo)
-  n('peito-frango', 'Peito de frango', 'peito de frango,file de peito de frango,file de peito,file de frango,peito', /^peito|^file.*(peito|frango)|frango.*\b(peito|file)\b|^filezinho/, `${AVE} moid temper marin tilapia merluza peixe suin mignon coxa sobrecoxa pato bovin`, 'kg', [], 'Açougue'),
+  n('peito-frango', 'Peito de frango', 'peito de frango,file de peito de frango,file de peito,file de frango,peito', /^peito|^file.*(peito|frango)|frango.*\b(peito|file)\b|^filezinho/, `${AVE} frios moid temper marin tilapia merluza peixe suin mignon coxa sobrecoxa pato bovin`, 'kg', [], 'Açougue'),
   n('coxa-sobrecoxa', 'Coxa e sobrecoxa', 'coxa e sobrecoxa de frango,coxa e sobrecoxa,coxa com sobrecoxa,sobrecoxa,coxa', /^(coxas?|sobrecoxas?)\b|frango.*\b(coxas?|sobrecoxas?)\b/, `${AVE} pato`, 'kg', [], 'Açougue'),
   n('frango-inteiro', 'Frango inteiro', 'frango inteiro,frango', /^frango\b/, `${AVE} passar peito coxa sobrecoxa file asa desfi temper`, 'kg', [], 'Açougue'),
   n('asa-frango', 'Asa de frango', 'asa de frango,coxinha da asa,asinha,tulipa,asa', /\basas?\b|^tulipa|^coxinhas? (de frango|da asa)/, `${AVE} catup massa`, 'kg', [], 'Açougue'),
@@ -161,8 +161,8 @@ export const NECESSIDADES: Necessidade[] = [
   n('guardanapo', 'Guardanapo', 'guardanapo', /^guardanapo/, 'pano tecido', 'un', [50, 100], 'Limpeza'),
   n('sabonete', 'Sabonete', 'sabonete em barra,sabonete', /^sabonete/, 'liquid intim', 'g', [[85, 75, 95]], 'Higiene'),
   n('creme-dental', 'Creme dental', 'creme dental,pasta de dente,pasta de dentes', /^(creme|gel) dental|^pasta de dente/, 'infantil kids', 'g', [[90, 70, 100], [120, 115, 130], [180, 150, 210]], 'Higiene'),
-  n('shampoo', 'Shampoo', 'shampoo,xampu', /^shampoo/, 'pet cao caes automot', 'ml', [[350, 300, 400], [200, 180, 250]], 'Higiene'),
-  n('condicionador', 'Condicionador', 'condicionador', /^condicionador/, 'pet', 'ml', [[350, 300, 400], [200, 170, 250]], 'Higiene'),
+  n('shampoo', 'Shampoo', 'shampoo,xampu', /^shampoo/, 'pet cao caes automot kids baby infantil', 'ml', [[350, 300, 400], [200, 180, 250]], 'Higiene'),
+  n('condicionador', 'Condicionador', 'condicionador', /^condicionador/, 'pet kids baby infantil', 'ml', [[350, 300, 400], [200, 170, 250]], 'Higiene'),
   n('desodorante', 'Desodorante', 'desodorante', /^desodorante/, 'pes', 'ml', [[150, 145, 155], [200, 195, 250], [50, 50, 85]], 'Higiene'),
   n('absorvente', 'Absorvente', 'absorvente', /^absorvente/, 'interno', 'un', [8, 16, [32, 28, 32]], 'Higiene'),
   n('fralda', 'Fralda', 'fralda descartavel,fralda', /^fraldas?\b/, 'geriat adulto pano', 'livre', [], 'Higiene'),
@@ -201,7 +201,8 @@ function ehDoTipo(o: Oferta, b: Busca): boolean {
     // O que a pessoa escreveu ("integral") deixa de ser motivo para excluir.
     const exclui = nec.exclui.filter((x) => !extras.some((e) => e.startsWith(x)));
     const doNome = t.nome.split(' ');
-    if (exclui.some((x) => doNome.some((p) => (x.length <= 3 ? p === x : p.startsWith(x))))) return false;
+    // "Zero"/"diet" às vezes só aparece no texto completo do encarte, não no nome.
+    if (exclui.some((x) => (x === 'zero' || x === 'diet' ? t.palavras : doNome).some((p) => (x.length <= 3 ? p === x : p.startsWith(x))))) return false;
   } else if (extras.length === 0 || !t.nome.split(' ').some((p) => p.startsWith(extras[0]))) return false;
   return extras.every((e) => t.palavras.some((p) => p.startsWith(e)));
 }

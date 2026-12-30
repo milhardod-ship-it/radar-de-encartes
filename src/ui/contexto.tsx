@@ -109,7 +109,7 @@ function salvarLocal(chave: string, valor: unknown) {
 
 /** Modo de teste: fixa a data para ver os encartes desta versão mesmo depois que vencerem. */
 export const CHAVE_DATA_TESTE = 'radar:data-teste:v1';
-export const DATA_DE_TESTE = '2026-12-03';
+export const DATA_DE_TESTE = '2026-12-30';
 /** Versão de teste (prévia da Vercel): abre no dia com mais mercados, para dar para avaliar o app cheio. */
 declare const __VERSAO_DE_TESTE__: boolean;
 export const VERSAO_DE_TESTE = typeof __VERSAO_DE_TESTE__ !== 'undefined' && __VERSAO_DE_TESTE__;
@@ -126,7 +126,7 @@ export function definirDataDeTeste(ligar: boolean) {
   location.reload();
 }
 
-/** Data de hoje no aparelho (AAAA-MM-DD). Para testes: ?data=2026-12-03 na URL. */
+/** Data de hoje no aparelho (AAAA-MM-DD). Para testes: ?data=2026-12-30 na URL. */
 function dataDeHoje(): string {
   const p = new URLSearchParams(location.search).get('data') ?? lerLocal<string | null>(CHAVE_DATA_TESTE, VERSAO_DE_TESTE ? DATA_DE_TESTE : null);
   if (p && /^\d{4}-\d{2}-\d{2}$/.test(p)) return p;

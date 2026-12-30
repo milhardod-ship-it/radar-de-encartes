@@ -174,6 +174,17 @@ Carro-chefe: **lista de compras** (total por mercado, melhor mercado, quando val
   "Dá para comparar" (este ordenado pela maior economia em R$). 60 por vez + "Mostrar mais".
 - Oferta com várias marcas ("Pepsi ou Guaraná Antarctica…"): cada marca vira oferta com o nome só dela (`nomeSoDaMarca`).
 
+## Leitura feita em conversa, sem a chave da IA (30/12/2026)
+- O crédito da IA do robô acabou em 10/12 e a chave deixou de valer em 25/12. Enquanto não há chave nova, o Claude lê o
+  encarte na própria conversa e grava em `data/curadoria/` com o MESMO nome que o robô usaria (`guanabara-ia-<início>`,
+  `dom-ia-<id>`), para o robô não ler de novo quando a chave voltar. A `fonte` diz que foi lido em conversa.
+- Regra da transcrição: oferta repetida (capa × página interna, ou dois encartes com o mesmo preço, dias e lojas) entra uma
+  vez. Se dois encartes do mesmo mercado mostram preços diferentes, entram os dois com `duvida`.
+- Pack: escrever o tamanho como "473ml c/12 unidades" (só "c/12" faz o preço do pack parecer o de uma lata).
+- Comparação: versão especial não disputa com o produto comum (leite condensado zero, queijo minas padrão, requeijão de
+  búfala, vinagre de maçã, shampoo infantil, sal marinho, peito de frango de frios).
+- Assaí (Incapsula) e Supermarket (Cloudflare) seguem sem encarte atual: dependem das fotos enviadas pelo dono.
+
 ## Fotos dos produtos
 - 03/12: CATÁLOGO de fotos oficiais (`data/fotos-catalogo.json`, só cresce): ofertas do Mundial + lista de produtos do
   site do Guanabara (429 fotos). `src/core/fotos.ts` (`fotoDaOferta`): oferta sem foto pega a do MESMO produto (mesma
