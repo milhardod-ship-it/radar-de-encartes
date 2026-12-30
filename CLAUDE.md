@@ -140,6 +140,20 @@ Carro-chefe: **lista de compras** (total por mercado, melhor mercado, quando val
 - `tests/consistencia.test.ts` roda com os dados reais em todos os dias com encarte: linha = tela do produto, todo
   preço das vitrines aparece na tela do produto, sem erros de auditoria. Se falhar, o build não vai ao ar.
 
+## Compra em um minuto (30/12)
+- Por quê: só 3% dos produtos tinham a mesma marca+tamanho em 2 mercados (08/12). Comparando a NECESSIDADE ("arroz 5 kg"),
+  18 de 21 itens comuns de uma compra davam. O item da lista pode ser produto exato (como antes) ou `busca` genérica.
+- `src/core/necessidades.ts`: dicionário (~100 itens) com como as pessoas escrevem, o que inclui/exclui, tamanhos aceitos e
+  itens por quilo (bandeja vira preço por quilo; porção < 400 g não entra). Fora do dicionário = busca pelas palavras.
+- Marca preferida: `busca.marcas` (vazio = qualquer; pode marcar várias). Fica lembrada por item em `radar:marcas:v1`.
+  Sem oferta da marca, o app diz isso e oferece aceitar outra; nunca troca sozinho.
+- `src/core/textoLista.ts` lê a lista digitada/colada ("2 leites, café pilão e 1,5kg de frango"), sem IA e sem servidor.
+- `src/core/compartilhar.ts`: texto para WhatsApp + link `#lista=` (a lista fica depois do #, não vai a servidor). Quem
+  recebe escolhe juntar, trocar ou ignorar. O link é conferido como dado externo.
+- Economia mínima para ir a 2 mercados é da pessoa (`radar:viagem:v1`, padrão R$ 10; `SO_UM_MERCADO` nunca divide).
+- `AvisoRedes`: mostra as redes sem oferta válida no dia (a comparação não as inclui).
+- Testar com dia cheio: `?data=2026-12-03` no endereço (Assaí, Dom e Guanabara valendo).
+
 ## Busca (10/12, dono)
 - Sem texto, a Busca mostra TODOS os produtos: primeiro os que têm preço de app/clube, depois por corredor (ordem de
   `CATEGORIAS`), e dentro de cada grupo por marca (sem marca no fim) e nome, com título por grupo. Filtros "Só hoje" e

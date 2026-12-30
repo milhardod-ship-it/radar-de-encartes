@@ -1,14 +1,20 @@
+import { candidatas, type Candidata } from './necessidades';
 import { melhorPreco } from './precos';
 import type { ItemLista, MercadoId, Oferta, Perfil, Preco } from './tipos';
 
 /** Abaixo desta economia, dividir a compra entre 2 mercados "não compensa a viagem". */
 export const ECONOMIA_MINIMA_PARA_DIVIDIR = 10;
 
+/** Valor de `economiaMinima` para quem só quer ir a um mercado. */
+export const SO_UM_MERCADO = 9999;
+
 export interface Opcao {
   mercado: MercadoId;
   oferta: Oferta;
   preco: Preco;
-  /** preço × quantidade */
+  /** Preço que entra na conta: o da embalagem ou, em item por peso, o do quilo. */
+  unitario: number;
+  /** unitário × quantidade */
   subtotal: number;
 }
 
@@ -42,6 +48,8 @@ export interface ResultadoLista {
   melhorDivisao: Divisao | null;
   /** Quanto a divisão economiza em relação ao melhor mercado único (mesmos itens). */
   economiaDivisao: number;
+  /** Economia só nos itens que o mercado único também tem (vale mesmo quando a divisão encontra mais itens). */
+  economiaMesmosItens: number;
   /** A divisão encontra itens que o mercado único não tem. */
   divisaoCobreMais: boolean;
   compensaDividir: boolean;
@@ -66,16 +74,21 @@ export function calcularLista(
 
   const resultadoItens: ResultadoItem[] = itens.map((item) => {
     const melhorPorMercado = new Map<MercadoId, Opcao>();
-    for (const oferta of porProduto.get(item.produto) ?? []) {
+    const possiveis: Candidata[] = item.busca
+      ? candidatas(item.busca, ofertas)
+      : (porProduto.get(item.produto) ?? []).map((oferta) => ({ oferta, fator: 1 }));
+    for (const { oferta, fator } of possiveis) {
       const preco = melhorPreco(oferta, perfil);
       if (!preco) continue;
+      const unitario = arred(preco.valor * fator);
       const atual = melhorPorMercado.get(oferta.mercado);
-      if (!atual || preco.valor < atual.preco.valor) {
+      if (!atual || unitario < atual.unitario) {
         melhorPorMercado.set(oferta.mercado, {
           mercado: oferta.mercado,
           oferta,
           preco,
-          subtotal: arred(preco.valor * item.quantidade),
+          unitario,
+          subtotal: arred(unitario * item.quantidade),
         });
       }
     }
@@ -134,12 +147,20 @@ export function calcularLista(
   }
 
   let economiaDivisao = 0;
+  let economiaMesmosItens = 0;
   let divisaoCobreMais = false;
   if (melhorDivisao && melhorUnico && melhorDivisao.mercados.length > 1) {
     divisaoCobreMais = melhorDivisao.encontrados > melhorUnico.encontrados;
     if (!divisaoCobreMais) economiaDivisao = arred(melhorUnico.total - melhorDivisao.total);
+    for (const r of resultadoItens) {
+      const noUnico = r.opcoes.find((o) => o.mercado === melhorUnico.mercado);
+      const naDivisao = r.opcoes.find((o) => o.mercado === melhorDivisao!.onde[r.item.produto]);
+      if (noUnico && naDivisao) economiaMesmosItens += noUnico.subtotal - naDivisao.subtotal;
+    }
+    economiaMesmosItens = arred(economiaMesmosItens);
   }
   const compensaDividir =
+    economiaMinima < SO_UM_MERCADO &&
     !!melhorDivisao && melhorDivisao.mercados.length > 1 && (divisaoCobreMais || economiaDivisao >= economiaMinima);
 
   return {
@@ -148,6 +169,7 @@ export function calcularLista(
     melhorUnico,
     melhorDivisao,
     economiaDivisao,
+    economiaMesmosItens,
     divisaoCobreMais,
     compensaDividir,
   };

@@ -11,7 +11,9 @@ import { formatarReais } from '../../core/texto';
 import { CATEGORIAS, type Oferta } from '../../core/tipos';
 import { MAPA_ENCARTES, nomeMercado } from '../../dados';
 import { CartaoOferta, LinhaProduto, Topo, comparacaoEntreMercados, dataCurta } from '../componentes';
+import { AvisoRedes } from '../AvisoRedes';
 import { useApp } from '../contexto';
+import { EntradaRapida } from '../EntradaRapida';
 import { Icone, IconeCategoria } from '../Icone';
 import { ChipRegiao } from '../Regiao';
 
@@ -46,7 +48,7 @@ function variadas<T extends { o: Oferta }>(lista: T[], limite: number): T[] {
 }
 
 export function Inicio() {
-  const { hoje, ofertas, produtos, irPara, lista, perfil } = useApp();
+  const { hoje, ofertas, produtos, irPara, lista, perfil, economiaMinima } = useApp();
 
   // Ofertas de um dia só; as relâmpago do Mundial ("Imperdível") vêm primeiro (pedido do dono), depois as de maior desconto.
   const soHoje = useMemo(
@@ -84,7 +86,7 @@ export function Inicio() {
       .slice(0, 5);
   }, [comparaveis]);
 
-  const resumoLista = useMemo(() => (lista.length ? calcularLista(lista, ofertas, perfil) : null), [lista, ofertas, perfil]);
+  const resumoLista = useMemo(() => (lista.length ? calcularLista(lista, ofertas, perfil, economiaMinima) : null), [lista, ofertas, perfil, economiaMinima]);
   const nMercados = useMemo(() => new Set(ofertas.map((o) => o.mercado)).size, [ofertas]);
 
   const dia = new Date(`${hoje}T12:00:00`);
@@ -109,6 +111,8 @@ export function Inicio() {
           Hoje: <strong>{ofertas.length.toLocaleString('pt-BR')} ofertas</strong> de {nMercados} mercados, só o que está nos encartes
         </p>
       )}
+
+      <AvisoRedes />
 
       {/* 2. Atalhos de busca. */}
       <section className="secao">
@@ -197,12 +201,8 @@ function CartaoLista({ resumo, n }: { resumo: ReturnType<typeof calcularLista> |
   if (!resumo || n === 0) {
     return (
       <section className="destaque">
-        <span className="rotulo">Sua lista de compras</span>
-        <span style={{ fontSize: 20, fontWeight: 700, lineHeight: 1.25 }}>Descubra em qual mercado sua compra sai mais barata</span>
-        <span style={{ opacity: 0.85 }}>Adicione os produtos e o radar compara os encartes de todos os mercados.</span>
-        <button className="botao bloco botao-claro" style={{ marginTop: 8 }} onClick={() => irPara('buscar', { focarBusca: true })}>
-          <Icone nome="lista" /> Montar minha lista
-        </button>
+        <span className="chamada">Escreva sua compra e veja onde sai mais barato</span>
+        <EntradaRapida />
       </section>
     );
   }
@@ -220,7 +220,8 @@ function CartaoLista({ resumo, n }: { resumo: ReturnType<typeof calcularLista> |
           <span style={{ fontSize: 17 }}>Mais barato hoje: {resumo.melhorDivisao!.mercados.map(nomeMercado).join(' + ')}</span>
           <span className="valor">{formatarReais(resumo.melhorDivisao!.total)}</span>
           <span style={{ opacity: 0.85 }}>
-            {resumo.melhorDivisao!.encontrados} de {n} itens em oferta · economia de {formatarReais(resumo.economiaDivisao)} dividindo
+            {resumo.melhorDivisao!.encontrados} de {n} itens em oferta
+            {resumo.economiaMesmosItens > 0 ? ` · economia de ${formatarReais(resumo.economiaMesmosItens)} dividindo` : ''}
           </span>
         </>
       ) : (

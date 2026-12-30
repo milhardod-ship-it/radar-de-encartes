@@ -128,7 +128,24 @@ export interface Perfil {
   programas: ProgramaId[];
 }
 
+/** Um pedido genérico da lista ("arroz 5 kg, qualquer marca"). Ver src/core/necessidades.ts. */
+export interface Busca {
+  /** Id em NECESSIDADES; ausente = busca só pelas palavras de `extras`. */
+  nec?: string;
+  /** Palavras a mais que a oferta precisa ter, normalizadas ("integral"). */
+  extras?: string[];
+  /** As mesmas palavras do jeito que a pessoa escreveu, só para mostrar. */
+  extrasTexto?: string[];
+  /** Tamanho em g, ml ou unidades; ausente = o mais comum do item. */
+  tam?: number;
+  /** Marcas aceitas; vazio ou ausente = qualquer marca. */
+  marcas?: string[];
+}
+
 export interface ItemLista {
+  /** Id do produto exato, ou uma chave "~…" quando o item é uma necessidade (`busca`). */
   produto: string;
+  /** Unidades; em item por peso, quilos. */
   quantidade: number;
+  busca?: Busca;
 }

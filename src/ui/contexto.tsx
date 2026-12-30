@@ -1,8 +1,11 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { lojaMaisPerto, ofertasPerto, type LojaPerto, type Ponto } from '../core/locais';
+import { ECONOMIA_MINIMA_PARA_DIVIDIR } from '../core/lista';
+import { rotuloDaBusca } from '../core/necessidades';
 import { estaValida } from '../core/precos';
 import { agruparProdutos, type Produto } from '../core/produtos';
-import type { Categoria, ItemLista, Oferta, Perfil, ProgramaId } from '../core/tipos';
+import { chaveDaBusca, type ItemLido } from '../core/textoLista';
+import type { Busca, Categoria, ItemLista, MercadoId, Oferta, Perfil, ProgramaId } from '../core/tipos';
 import { LOJAS, MAPA_ENCARTES, MERCADOS, TODAS_OFERTAS } from '../dados';
 
 export type Aba = 'inicio' | 'buscar' | 'lista' | 'encartes' | 'perfil';
@@ -34,6 +37,16 @@ interface Contexto {
   produtos: Map<string, Produto>;
   lista: ItemSalvo[];
   adicionar: (produto: Produto) => void;
+  /** Junta itens genéricos (lidos do texto, de uma compra pronta ou de um link) à lista. */
+  adicionarItens: (itens: ItemLido[]) => void;
+  substituirLista: (itens: ItemSalvo[]) => void;
+  /** Muda marca ou tamanho de um item genérico; a marca escolhida fica lembrada para as próximas listas. */
+  mudarBusca: (chave: string, mudanca: Partial<Busca>) => void;
+  /** Economia mínima (R$) para valer ir a um segundo mercado. */
+  economiaMinima: number;
+  definirEconomiaMinima: (v: number) => void;
+  /** Redes que o Radar acompanha e que estão sem nenhuma oferta válida hoje. */
+  redesSemEncarte: MercadoId[];
   mudarQuantidade: (produto: string, delta: number) => void;
   remover: (produto: string) => void;
   limparLista: () => void;
@@ -127,12 +140,23 @@ export function ProvedorApp({ children }: { children: ReactNode }) {
   useEffect(() => salvarLocal('radar:perfil:v1', perfil), [perfil]);
   useEffect(() => salvarLocal('radar:lista:v1', lista), [lista]);
   useEffect(() => salvarLocal('radar:regiao:v1', regiao), [regiao]);
+  const [economiaMinima, setEconomiaMinima] = useState<number>(() => {
+    const v = lerLocal<unknown>('radar:viagem:v1', ECONOMIA_MINIMA_PARA_DIVIDIR);
+    return typeof v === 'number' && v >= 0 ? v : ECONOMIA_MINIMA_PARA_DIVIDIR;
+  });
+  const [marcasPreferidas, setMarcasPreferidas] = useState<Record<string, string[]>>(() => lerLocal('radar:marcas:v1', {}));
+  useEffect(() => salvarLocal('radar:viagem:v1', economiaMinima), [economiaMinima]);
+  useEffect(() => salvarLocal('radar:marcas:v1', marcasPreferidas), [marcasPreferidas]);
 
   const validas = useMemo(() => TODAS_OFERTAS.filter((o) => estaValida(o, MAPA_ENCARTES, hoje)), [hoje]);
   const ofertas = useMemo(
     () => (regiao ? ofertasPerto(validas, MAPA_ENCARTES, LOJAS, regiao.ponto, regiao.raioKm) : validas),
     [validas, regiao],
   );
+  const redesSemEncarte = useMemo(() => {
+    const comOferta = new Set(validas.map((o) => o.mercado));
+    return (Object.keys(MERCADOS) as MercadoId[]).filter((m) => m !== 'redeconomia' && !comOferta.has(m));
+  }, [validas]);
   const lojasPerto = useMemo(() => {
     const m = new Map<string, LojaPerto | null>();
     if (regiao) for (const e of MAPA_ENCARTES.values()) m.set(e.id, lojaMaisPerto(e, LOJAS, regiao.ponto));
@@ -174,6 +198,47 @@ export function ProvedorApp({ children }: { children: ReactNode }) {
       );
       avisar('Adicionado à lista');
     },
+    adicionarItens: (itens) => {
+      const lembradas = { ...marcasPreferidas };
+      const novos = itens.map((i) => {
+        const nec = i.busca.nec;
+        if (nec && i.busca.marcas?.length) lembradas[nec] = i.busca.marcas;
+        else if (nec && lembradas[nec]?.length) return { ...i, busca: { ...i.busca, marcas: lembradas[nec] } };
+        return i;
+      });
+      setMarcasPreferidas(lembradas);
+      setLista((l) => {
+        const r = [...l];
+        for (const n of novos) {
+          const k = r.findIndex((i) => i.produto === n.produto);
+          if (k >= 0) r[k] = { ...n, quantidade: Math.min(99, r[k].quantidade + n.quantidade) };
+          else r.push(n);
+        }
+        return r;
+      });
+    },
+    substituirLista: setLista,
+    mudarBusca: (chave, mudanca) => {
+      const atual = lista.find((i) => i.produto === chave);
+      if (!atual?.busca) return;
+      const busca: Busca = { ...atual.busca, ...mudanca };
+      if (mudanca.marcas && busca.nec) setMarcasPreferidas((m) => ({ ...m, [busca.nec!]: mudanca.marcas! }));
+      const nova = chaveDaBusca(busca);
+      // Mudou para um tamanho que já está na lista: junta os dois.
+      setLista((l) => {
+        const repetido = nova !== chave ? l.find((i) => i.produto === nova) : undefined;
+        return l
+          .filter((i) => i !== repetido)
+          .map((i) =>
+            i.produto === chave
+              ? { ...i, produto: nova, busca, rotulo: rotuloDaBusca(busca), quantidade: Math.min(99, i.quantidade + (repetido?.quantidade ?? 0)) }
+              : i,
+          );
+      });
+    },
+    economiaMinima,
+    definirEconomiaMinima: setEconomiaMinima,
+    redesSemEncarte,
     mudarQuantidade: (produto, delta) =>
       setLista((l) =>
         l

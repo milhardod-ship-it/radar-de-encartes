@@ -1,0 +1,143 @@
+// Compra em um minuto: leitura do texto, necessidade × oferta, marca preferida e link da lista.
+import { describe, expect, it } from 'vitest';
+import { codificarLista, decodificarLista } from '../src/core/compartilhar';
+import { COMPRAS_PRONTAS } from '../src/core/comprasProntas';
+import { SO_UM_MERCADO, calcularLista } from '../src/core/lista';
+import { MARCAS_CONHECIDAS } from '../src/core/marcas';
+import { NECESSIDADES, candidatas, marcasDoItem } from '../src/core/necessidades';
+import { extrairTamanho } from '../src/core/texto';
+import { lerLista } from '../src/core/textoLista';
+import type { MercadoId, Oferta } from '../src/core/tipos';
+
+let seq = 0;
+function of(mercado: MercadoId, nome: string, marca: string, tam: string, valor: number, app?: number): Oferta {
+  const { tamanho, porKg } = extrairTamanho(tam);
+  return {
+    id: `o${++seq}`, mercado, encarte: 'e', produto: `${nome}-${marca}-${tam}`, nome, marca, original: `${nome} ${marca} ${tam}`,
+    categoria: 'Mercearia', tamanho, porKg, revisado: true,
+    precos: [{ valor, exige: [] }, ...(app ? [{ valor: app, exige: ['mundial-total' as const] }] : [])],
+  };
+}
+const OFERTAS = [
+  of('guanabara', 'Arroz', 'Ouro Nobre', '5kg', 19.95),
+  of('dom', 'Arroz LF', 'Rizzitto', '5kg', 18.99),
+  of('mundial', 'Arroz Integral', 'Tio João', '1kg', 9.99),
+  of('guanabara', 'Café Tradicional', 'Pilão', '500g', 21.9),
+  of('dom', 'Café Tradicional', 'Bom Dia', '500g', 15.9),
+  of('mundial', 'Café em Cápsulas', 'Pilão', '52g', 16.27),
+  of('mundial', 'Café', '3 Corações', '500g', 24.9, 19.9),
+  of('guanabara', 'Peito de Frango', 'Sadia', 'kg', 14.95),
+  of('dom', 'Filé de Peito de Frango', 'Seara', '800g', 15.92),
+  of('dom', 'Sabonete Tab', 'Dove', '85g', 3.49),
+  of('guanabara', 'Queijo Mussarela', 'Scala', '150g', 9.9),
+];
+const NADA = { programas: [] };
+const ler = (t: string) => lerLista(t, OFERTAS, MARCAS_CONHECIDAS);
+const um = (t: string) => {
+  const r = ler(t);
+  expect(r, t).toHaveLength(1);
+  return { q: r[0].quantidade, rotulo: r[0].rotulo, marcas: r[0].busca.marcas };
+};
+
+describe('lerLista', () => {
+  it.each([
+    ['2 leites', 2, 'Leite 1 L'],
+    ['arroz 5kg', 1, 'Arroz 5 kg'],
+    ['3 kg de açúcar', 3, 'Açúcar 1 kg'],
+    ['açúcar cristal', 1, 'Açúcar cristal 1 kg'],
+    ['1,5kg de frango', 1.5, 'Frango inteiro'],
+    ['500g de mussarela', 0.5, 'Queijo mussarela'],
+    ['30 ovos', 1, 'Ovos 30 un'],
+    ['duas dúzias de ovos', 1, 'Ovos 24 un'],
+    ['- [ ] 3x detergente', 3, 'Detergente 500 ml'],
+    ['biscoito água e sal', 1, 'Biscoito cream cracker 170 g'],
+    ['coxa e sobrecoxa 2kg', 2, 'Coxa e sobrecoxa'],
+    ['pão de queijo', 1, 'Pão de queijo 1 kg'],
+    ['queijo coalho', 1, 'Queijo coalho'],
+    ['ração', 1, 'Ração'],
+  ])('%s', (texto, q, rotulo) => expect(um(texto)).toMatchObject({ q, rotulo }));
+
+  it('separa por linha, vírgula e "e", e junta repetidos', () => {
+    expect(ler('arroz, feijão e café\n2 cafés').map((i) => [i.quantidade, i.rotulo])).toEqual([
+      [1, 'Arroz 5 kg'], [1, 'Feijão preto 1 kg'], [3, 'Café 500 g'],
+    ]);
+  });
+
+  it('entende a marca preferida', () => {
+    expect(um('café pilão')).toMatchObject({ rotulo: 'Café 500 g', marcas: ['Pilão'] });
+    expect(um('2 cafés 3 corações')).toMatchObject({ q: 2, marcas: ['3 Corações'] });
+    expect(um('coca cola 2l')).toMatchObject({ rotulo: 'Refrigerante 2 L', marcas: ['Coca-Cola'] });
+    expect(um('leite ninho')).toMatchObject({ rotulo: 'Leite em pó 400 g', marcas: ['Ninho'] });
+    expect(um('arroz').marcas).toBeUndefined();
+  });
+
+  it('não quebra com texto estranho', () => {
+    for (const t of ['', '   ', ',,,;', '123', '🛒🛒', '((((', 'x', '9999999 arroz']) expect(() => ler(t)).not.toThrow();
+    expect(ler('9999999 arroz')[0].quantidade).toBe(99);
+  });
+});
+
+describe('necessidade × ofertas', () => {
+  const nomes = (nec: string, mais = {}) => candidatas({ nec, ...mais }, OFERTAS).map((c) => c.oferta.marca);
+  it('qualquer marca compara mercados diferentes; tipos diferentes ficam fora', () => {
+    expect(nomes('arroz')).toEqual(['Ouro Nobre', 'Rizzitto']);
+    expect(nomes('cafe')).toEqual(['Pilão', 'Bom Dia', '3 Corações']); // sem a cápsula
+    expect(nomes('arroz', { extras: ['integral'], tam: 1000 })).toEqual(['Tio João']);
+  });
+  it('marca presa só aceita as marcas escolhidas', () => {
+    expect(nomes('cafe', { marcas: ['Pilão'] })).toEqual(['Pilão']);
+    expect(nomes('cafe', { marcas: ['pilao', '3 Corações'] })).toEqual(['Pilão', '3 Corações']);
+    expect(nomes('cafe', { marcas: ['Melitta'] })).toEqual([]);
+    expect(marcasDoItem({ nec: 'arroz' }, OFERTAS)).toContain('Rizzitto');
+  });
+  it('bandeja vira preço por quilo; porção pequena não entra', () => {
+    const c = candidatas({ nec: 'peito-frango' }, OFERTAS);
+    expect(c.map((x) => +(x.oferta.precos[0].valor * x.fator).toFixed(2))).toEqual([14.95, 19.9]);
+    expect(nomes('mussarela')).toEqual([]);
+  });
+});
+
+describe('calcularLista com necessidades', () => {
+  it('escolhe a oferta mais barata de cada mercado e respeita a marca', () => {
+    const livre = calcularLista(ler('arroz, 2 cafés'), OFERTAS, NADA);
+    expect(livre.melhorUnico).toMatchObject({ mercado: 'dom', total: 50.79, encontrados: 2 });
+    const pilao = calcularLista(ler('arroz, 2 cafés pilão'), OFERTAS, NADA);
+    expect(pilao.melhorUnico).toMatchObject({ mercado: 'guanabara', total: 63.75, encontrados: 2 });
+  });
+  it('preço de app só entra para quem tem o app', () => {
+    const itens = ler('café 3 corações');
+    expect(calcularLista(itens, OFERTAS, NADA).melhorUnico?.total).toBe(24.9);
+    expect(calcularLista(itens, OFERTAS, { programas: ['mundial-total'] }).melhorUnico?.total).toBe(19.9);
+  });
+  it('quem só quer um mercado nunca recebe divisão', () => {
+    const itens = ler('café 3 corações, arroz 5kg, peito de frango');
+    expect(calcularLista(itens, OFERTAS, NADA).compensaDividir).toBe(true);
+    expect(calcularLista(itens, OFERTAS, NADA, SO_UM_MERCADO).compensaDividir).toBe(false);
+  });
+});
+
+describe('link da lista', () => {
+  it('vai e volta igual', () => {
+    const itens = ler('2 cafés pilão, 1,5 kg de frango, arroz integral 1kg, queijo coalho');
+    expect(decodificarLista(codificarLista(itens, new Map()))).toEqual(itens);
+  });
+  it('ignora link quebrado ou malicioso', () => {
+    const cod = (v: unknown) => Buffer.from(JSON.stringify(v)).toString('base64url');
+    for (const c of ['', '%%%', 'abc', cod({ a: 1 }), cod([1, null, []]), cod([[1, 'naoexiste', [], 0, []]]), 'a'.repeat(20000)]) expect(decodificarLista(c)).toEqual([]);
+    const [i] = decodificarLista(cod([[1e9, 'arroz', [{}, 'x'.repeat(99)], -5, [7]]]));
+    expect(i).toMatchObject({ quantidade: 99, busca: { nec: 'arroz' }, rotulo: 'Arroz 5 kg' });
+  });
+});
+
+describe('dicionário', () => {
+  it('ids e termos não se repetem', () => {
+    const termos = NECESSIDADES.flatMap((n) => n.termos);
+    expect(new Set(NECESSIDADES.map((n) => n.id)).size).toBe(NECESSIDADES.length);
+    expect(termos.filter((t, i) => termos.indexOf(t) !== i)).toEqual([]);
+  });
+  it.each(COMPRAS_PRONTAS.map((c) => [c.nome, c.texto]))('compra pronta "%s" é toda entendida', (_, texto) => {
+    const itens = ler(texto);
+    expect(itens).toHaveLength(texto.replace(/(\d),(\d)/g, '$1.$2').split(',').length);
+    for (const i of itens) expect(i.busca.nec && !i.busca.extras, i.rotulo).toBeTruthy();
+  });
+});

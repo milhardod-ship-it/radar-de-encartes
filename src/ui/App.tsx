@@ -7,6 +7,7 @@ import { Lista } from './telas/Lista';
 import { Perfil } from './telas/Perfil';
 import { Produto } from './telas/Produto';
 import { Revisao } from './telas/Revisao';
+import { ListaRecebida } from './ListaRecebida';
 import { useEffect, useState } from 'react';
 
 const ABAS: { id: Aba; rotulo: string; icone: string }[] = [
@@ -61,6 +62,8 @@ export function App() {
           ))}
         </div>
       </nav>
+
+      <ListaRecebida />
 
       {aviso && (
         <div className="toast" role="status">
