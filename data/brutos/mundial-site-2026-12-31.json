@@ -1,6 +1,6 @@
 {
  "fonte": "mundial-site",
- "coletadoEm": "2026-12-31T01:02:05.359Z",
+ "coletadoEm": "2026-12-31T09:23:14.621Z",
  "encartes": [
   {
    "id": "73",
@@ -6142,7 +6142,7 @@
    "percent": 0,
    "description": null,
    "price": "R$ 39,50",
-   "oldPrice": null,
+   "oldPrice": "R$ 59,90",
    "unpublishedIn": "2027-01-03T23:59:00.000Z",
    "product": {
     "sku": "004908",
@@ -6552,7 +6552,7 @@
    "percent": 0,
    "description": null,
    "price": "R$ 37,50",
-   "oldPrice": null,
+   "oldPrice": "R$ 43,90",
    "unpublishedIn": "2026-12-31T23:59:00.000Z",
    "product": {
     "sku": "011175",
