@@ -1,0 +1,119 @@
+{
+ "fonte": "prezunic-site",
+ "coletadoEm": "2026-12-31T17:54:39.668Z",
+ "encarte": {
+  "titulo": "Oferta 2ª do Laticínio",
+  "textoValidade": "Válidas de 04/01/2027",
+  "estado": "RJ",
+  "pdf": "https://prezunic.vtexassets.com/assets/vtex.file-manager-graphql/images/950ac0b3-60b9-412d-98fe-bfeaa5aea902___e25961d9742229e0ea1731b7139bfac6.pdf",
+  "inicio": "2027-01-04",
+  "fim": "2027-01-04",
+  "lojas": []
+ },
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "MUÇARELA NACIONAL OU IMPORTADA",
+   "detalhe": "(peça ou pedaço) kg",
+   "preco": 29.99,
+   "precoDe": 39.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "QUEIJO MINAS FRESCAL VISCONDE DE MAUÁ",
+   "detalhe": "kg",
+   "preco": 27.9,
+   "precoDe": 37.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "LINGUIÇA DE PERNIL PERDIGÃO",
+   "detalhe": "kg",
+   "preco": 14.99,
+   "precoDe": 19.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "PALETA OU MÚSCULO BOVINO",
+   "detalhe": "(pedaço ou moído) kg",
+   "preco": 36.98,
+   "precoDe": 42.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "FILÉ OU FILEZINHO DE PEITO DE FRANGO SEARA",
+   "detalhe": "bdj/iqf/zip cong. 1kg",
+   "preco": 19.99,
+   "precoDe": null,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "SALSICHA HOT DOG PERDIGÃO",
+   "detalhe": "kg",
+   "preco": 8.99,
+   "precoDe": 11.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "ÁGUA DE COCO PURI",
+   "detalhe": "natural 1l",
+   "preco": 15.99,
+   "precoDe": 19.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "LEITE UHT PIRACANJUBA OU GLÓRIA",
+   "detalhe": "(tipos) 1l",
+   "preco": 5.69,
+   "precoDe": 6.49,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "LEITE EM PÓ NINHO INTEGRAL OU MOLICO",
+   "detalhe": "380g/ 280g",
+   "preco": 16.99,
+   "precoDe": 19.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "CAFÉ EM PÓ PILÃO OU PIMPINELA GOLDEN",
+   "detalhe": "(tipos) 500g",
+   "preco": 23.98,
+   "precoDe": 32.98,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "AZEITE DE OLIVA FILIPPO BERIO, RAFAEL SALGADO, CUISINE&CO OU O-LIVE",
+   "detalhe": "(extravirgem) 500ml/450ml",
+   "preco": 29.9,
+   "precoDe": null,
+   "limite": "Limite por cliente de"
+  },
+  {
+   "pagina": 1,
+   "nome": "LAVA-ROUPAS EM PÓ ACE",
+   "detalhe": "sachê 1,5kg",
+   "preco": 9.99,
+   "precoDe": 13.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "PAPEL HIGIÊNICO NEVE",
+   "detalhe": "leve 16 pague 15 folha dupla ou tripla",
+   "preco": 29.99,
+   "precoDe": null,
+   "limite": "Limite por cliente de 10 UN."
+  }
+ ]
+}

@@ -1679,6 +1679,16 @@
   "fonte": "encartes do site do Prezunic (robô, 2026-12-29)"
  },
  {
+  "id": "prezunic-encarte-950ac0b3-60b9",
+  "mercado": "prezunic",
+  "titulo": "Oferta 2ª do Laticínio",
+  "inicio": "2027-01-04",
+  "fim": "2027-01-04",
+  "lojas": [],
+  "lojasIds": [],
+  "fonte": "encartes do site do Prezunic (robô, 2026-12-31)"
+ },
+ {
   "id": "prezunic-encarte-4c6184a5-e44f",
   "mercado": "prezunic",
   "titulo": "Ofertas válidas",
