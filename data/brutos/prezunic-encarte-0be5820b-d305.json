@@ -1,0 +1,135 @@
+{
+ "fonte": "prezunic-site",
+ "coletadoEm": "2026-12-31T01:03:03.809Z",
+ "encarte": {
+  "titulo": "Oferta Fim de Semana",
+  "textoValidade": "Válidas de 02 e 03/01/2027",
+  "estado": "RJ",
+  "pdf": "https://prezunic.vtexassets.com/assets/vtex.file-manager-graphql/images/0be5820b-d305-436b-a4f8-9d854d24e749___fddf6bdf104279d3c819d154c691e8fa.pdf",
+  "inicio": "2027-01-03",
+  "fim": "2027-01-03",
+  "lojas": []
+ },
+ "itens": [
+  {
+   "pagina": 1,
+   "nome": "PALETA OU MÚSCULO BOVINO",
+   "detalhe": "(pedaço ou moído) kg",
+   "preco": 36.98,
+   "precoDe": 42.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "PICANHA MATURATTA",
+   "detalhe": "(peça) kg",
+   "preco": 89.98,
+   "precoDe": 99.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "CONTRAFILÉ OU CORAÇÃO DE ALCATRA MATURATTA",
+   "detalhe": "(peça) kg",
+   "preco": 59.98,
+   "precoDe": 69.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "FILÉ OU FILEZINHO DE PEITO DE FRANGO SEARA",
+   "detalhe": "bdj/iqf/zip cong. 1kg",
+   "preco": 19.99,
+   "precoDe": null,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "FILÉ DE COXA E SOBRECOXA SUPERFRANGO",
+   "detalhe": "bdj 1kg",
+   "preco": 14.98,
+   "precoDe": 16.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "LINGUIÇA DE PERNIL PERDIGÃO",
+   "detalhe": "kg",
+   "preco": 14.99,
+   "precoDe": 19.99,
+   "limite": "Limite por cliente de 10 Kg"
+  },
+  {
+   "pagina": 1,
+   "nome": "ARROZ PALMARES OU BELO SABOR",
+   "detalhe": "5kg",
+   "preco": 18.99,
+   "precoDe": 23.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "CAFÉ EM PÓ PILÃO OU PIMPINELA GOLDEN",
+   "detalhe": "(tipos) 500g",
+   "preco": 23.98,
+   "precoDe": 32.98,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "SUCO DE UVA INTEGRAL PREZUNIC",
+   "detalhe": "PET 1,35l",
+   "preco": 14.99,
+   "precoDe": 19.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "CERVEJA BRAHMA CHOPP",
+   "detalhe": "latão 473ml c/ 12 un.",
+   "preco": 52.68,
+   "precoDe": 55.08,
+   "limite": null
+  },
+  {
+   "pagina": 1,
+   "nome": "CERVEJA HEINEKEN",
+   "detalhe": "latão 473ml",
+   "preco": 5.99,
+   "precoDe": 7.29,
+   "limite": "Limite por cliente de 48 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "AZEITE DE OLIVA FILIPPO BERIO, RAFAEL SALGADO, CUISINE&CO OU O-LIVE",
+   "detalhe": "(extravirgem) 500ml/450ml",
+   "preco": 29.9,
+   "precoDe": null,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "ÓLEO DE SOJA LIZA OU SOYA",
+   "detalhe": "PET 900ml",
+   "preco": 8.69,
+   "precoDe": null,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "LAVA-ROUPAS EM PÓ ACE",
+   "detalhe": "sachê 1,5kg",
+   "preco": 9.99,
+   "precoDe": 12.99,
+   "limite": "Limite por cliente de 10 UN."
+  },
+  {
+   "pagina": 1,
+   "nome": "PAPEL HIGIÊNICO NEVE",
+   "detalhe": "leve 16 pague 15 folha dupla ou tripla",
+   "preco": 25.99,
+   "precoDe": 32.99,
+   "limite": "Limite por cliente de 10 UN."
+  }
+ ]
+}

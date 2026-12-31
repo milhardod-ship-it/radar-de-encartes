@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-30",
+ "geradoEm": "2026-12-31",
  "erros": [],
  "alertas": [
   {
@@ -7,8 +7,8 @@
    "regra": "diferenca-suspeita",
    "produto": "espumante__freixenet__750ml",
    "ofertas": [
-    "atacadao-folheto-1mfzbpA45UUzbmUj4dfBkUc22fc-3O65S#810",
-    "prezunic-encarte-0869f73e-14de#977"
+    "atacadao-folheto-1mfzbpA45UUzbmUj4dfBkUc22fc-3O65S#805",
+    "prezunic-encarte-0869f73e-14de#972"
    ],
    "detalhe": "Espumante Freixenet: R$ 49,90 (atacadao) × R$ 119,90 (prezunic)"
   },
@@ -17,8 +17,8 @@
    "regra": "diferenca-suspeita",
    "produto": "espumante__casa-perini__750ml",
    "ofertas": [
-    "atacadao-folheto-1mfzbpA45UUzbmUj4dfBkUc22fc-3O65S#806",
-    "prezunic-encarte-0869f73e-14de#965"
+    "atacadao-folheto-1mfzbpA45UUzbmUj4dfBkUc22fc-3O65S#801",
+    "prezunic-encarte-0869f73e-14de#960"
    ],
    "detalhe": "Espumante Casa Perini: R$ 34,90 (atacadao) × R$ 69,90 (prezunic)"
   },
@@ -27,8 +27,8 @@
    "regra": "diferenca-suspeita",
    "produto": "limpador-multiuso__veja__500ml",
    "ofertas": [
-    "prezunic-encarte-4c6184a5-e44f#1351",
-    "mundial-site-2026-12-30#232"
+    "prezunic-encarte-4c6184a5-e44f#1365",
+    "mundial-site-2026-12-30#230"
    ],
    "detalhe": "Limpador Multiúso Cozinha + Banheiro Veja: R$ 13,99 (prezunic) × R$ 28,98 (mundial)"
   },
@@ -37,8 +37,8 @@
    "regra": "diferenca-suspeita",
    "produto": "mortadela-defumada__sadia__1000g",
    "ofertas": [
-    "assai-ia-38481#1892",
-    "mundial-site-2026-12-30#291"
+    "assai-ia-38481#1906",
+    "mundial-site-2026-12-30#289"
    ],
    "detalhe": "Mortadela Defumada Sadia: R$ 12,90 (assai) × R$ 21,50 (mundial)"
   },
@@ -47,28 +47,18 @@
    "regra": "diferenca-suspeita",
    "produto": "waffle__waaw__210g",
    "ofertas": [
-    "guanabara-ia-2026-11-26#4198",
-    "mundial-site-2026-12-30#401"
+    "guanabara-ia-2026-11-26#4212",
+    "mundial-site-2026-12-30#394"
    ],
    "detalhe": "Waffle Tipo Americano !waaw!: R$ 7,90 (guanabara) × R$ 12,90 (mundial)"
   },
   {
    "nivel": "alerta",
    "regra": "diferenca-suspeita",
-   "produto": "manga-palmer__sem-marca__1000g",
-   "ofertas": [
-    "assai-ia-176697-538#1686",
-    "mundial-site-2026-12-30#405"
-   ],
-   "detalhe": "Manga Palmer : R$ 3,99 (assai) × R$ 9,45 (mundial)"
-  },
-  {
-   "nivel": "alerta",
-   "regra": "diferenca-suspeita",
    "produto": "acucar__uniao__1000g",
    "ofertas": [
-    "dom-ia-401#3230",
-    "mundial-site-2026-12-30#429"
+    "dom-ia-401#3244",
+    "mundial-site-2026-12-30#421"
    ],
    "detalhe": "Açúcar Doçúcar União: R$ 2,99 (dom) × R$ 7,85 (mundial)"
   },
@@ -77,8 +67,8 @@
    "regra": "diferenca-suspeita",
    "produto": "bombom__garoto__220g",
    "ofertas": [
-    "dom-ia-364#2133",
-    "prezunic-encarte-0869f73e-14de#893"
+    "dom-ia-364#2147",
+    "prezunic-encarte-0869f73e-14de#888"
    ],
    "detalhe": "Bombom Garoto: R$ 9,79 (dom) × R$ 17,99 (prezunic)"
   },
@@ -87,8 +77,8 @@
    "regra": "diferenca-suspeita",
    "produto": "espumante__salton__750ml",
    "ofertas": [
-    "atacadao-folheto-1mfzbpA45UUzbmUj4dfBkUc22fc-3O65S#807",
-    "prezunic-encarte-15e34151-15fe#1132"
+    "atacadao-folheto-1mfzbpA45UUzbmUj4dfBkUc22fc-3O65S#802",
+    "prezunic-encarte-15e34151-15fe#1146"
    ],
    "detalhe": "Espumante Classic Salton: R$ 24,90 (atacadao) × R$ 49,99 (prezunic)"
   },
@@ -97,8 +87,8 @@
    "regra": "diferenca-suspeita",
    "produto": "achocolatado__nescau__350g",
    "ofertas": [
-    "dom-ia-392#2803",
-    "prezunic-encarte-0869f73e-14de#877"
+    "dom-ia-392#2817",
+    "prezunic-encarte-0869f73e-14de#872"
    ],
    "detalhe": "Achocolatado em Pó Nescau: R$ 9,99 (dom) × R$ 16,99 (prezunic)"
   },
@@ -107,8 +97,8 @@
    "regra": "diferenca-suspeita",
    "produto": "tirinha__perdigao__1000g",
    "ofertas": [
-    "dom-ia-364#2186",
-    "prezunic-encarte-0869f73e-14de#943"
+    "dom-ia-364#2200",
+    "prezunic-encarte-0869f73e-14de#938"
    ],
    "detalhe": "Frango Perdigão: R$ 15,90 (dom) × R$ 52,48 (prezunic)"
   },
@@ -117,8 +107,8 @@
    "regra": "diferenca-suspeita",
    "produto": "feijao-fradinho__chinezinho__500g",
    "ofertas": [
-    "dom-ia-437#3688",
-    "prezunic-encarte-15e34151-15fe#1059"
+    "dom-ia-437#3702",
+    "prezunic-encarte-15e34151-15fe#1073"
    ],
    "detalhe": "Feijão Fradinho Combrasil Chinezinho: R$ 3,99 (dom) × R$ 6,99 (prezunic)"
   },
@@ -127,8 +117,8 @@
    "regra": "diferenca-suspeita",
    "produto": "cha-ice-tea__lipton__1500ml",
    "ofertas": [
-    "assai-ia-176547-538#1621",
-    "prezunic-encarte-15e34151-15fe#1113"
+    "assai-ia-176547-538#1635",
+    "prezunic-encarte-15e34151-15fe#1127"
    ],
    "detalhe": "Chá Ice Tea Lipton: R$ 4,99 (assai) × R$ 7,99 (prezunic)"
   },
@@ -137,8 +127,8 @@
    "regra": "diferenca-suspeita",
    "produto": "banana-prata__sem-marca__1000g",
    "ofertas": [
-    "assai-ia-176697-538#1690",
-    "prezunic-encarte-4c6184a5-e44f#1273"
+    "assai-ia-176697-538#1704",
+    "prezunic-encarte-4c6184a5-e44f#1287"
    ],
    "detalhe": "Banana-prata : R$ 5,90 (assai) × R$ 9,99 (prezunic)"
   },
@@ -147,8 +137,8 @@
    "regra": "diferenca-suspeita",
    "produto": "achocolatado-po__toddy__370g",
    "ofertas": [
-    "assai-ia-176547-538#1605",
-    "prezunic-encarte-4c6184a5-e44f#1274"
+    "assai-ia-176547-538#1619",
+    "prezunic-encarte-4c6184a5-e44f#1288"
    ],
    "detalhe": "Achocolatado em Pó Toddy: R$ 8,89 (assai) × R$ 15,99 (prezunic)"
   },
@@ -157,8 +147,8 @@
    "regra": "diferenca-suspeita",
    "produto": "bis__lacta__100.8g",
    "ofertas": [
-    "prezunic-encarte-4c6184a5-e44f#1312",
-    "guanabara-ia-2026-11-26#4241"
+    "prezunic-encarte-4c6184a5-e44f#1326",
+    "guanabara-ia-2026-11-26#4255"
    ],
    "detalhe": "Bis Wafer Lacta: R$ 9,99 (prezunic) × R$ 16,99 (guanabara)"
   },
@@ -167,8 +157,8 @@
    "regra": "diferenca-suspeita",
    "produto": "bebida-lactea__piracanjuba__250ml",
    "ofertas": [
-    "dom-ia-402#3438",
-    "prezunic-encarte-4c6184a5-e44f#1325"
+    "dom-ia-402#3452",
+    "prezunic-encarte-4c6184a5-e44f#1339"
    ],
    "detalhe": "Bebida Láctea Piracanjuba: R$ 5,98 (dom) × R$ 9,99 (prezunic)"
   },
@@ -177,8 +167,8 @@
    "regra": "diferenca-suspeita",
    "produto": "fralda-rapida-absorcao__huggies__sem-tamanho",
    "ofertas": [
-    "assai-ia-38480#1822",
-    "dom-ia-392#2826"
+    "assai-ia-38480#1836",
+    "dom-ia-392#2840"
    ],
    "detalhe": "Fralda Rápida Absorção Huggies: R$ 46,89 (assai) × R$ 81,99 (dom)"
   }

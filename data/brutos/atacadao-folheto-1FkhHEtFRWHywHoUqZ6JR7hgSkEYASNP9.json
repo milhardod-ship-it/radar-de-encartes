@@ -41,14 +41,6 @@
     "lon": null
    },
    {
-    "id": 291,
-    "nome": "Nova Iguaçu Comendador Soares",
-    "bairro": "Comendador Soares",
-    "cidade": "Nova Iguaçu",
-    "lat": null,
-    "lon": null
-   },
-   {
     "id": 67,
     "nome": "Nova Iguaçu Maria da Luz",
     "bairro": "Maria da Luz",
@@ -57,36 +49,20 @@
     "lon": -43.43141051
    },
    {
+    "id": 291,
+    "nome": "Nova Iguaçu Comendador Soares",
+    "bairro": "Comendador Soares",
+    "cidade": "Nova Iguaçu",
+    "lat": null,
+    "lon": null
+   },
+   {
     "id": 207,
     "nome": "Resende",
     "bairro": "Jardim Aliança",
     "cidade": "Resende",
     "lat": -22.47413245,
     "lon": -44.5078324
-   },
-   {
-    "id": 247,
-    "nome": "Realengo",
-    "bairro": "Realengo",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.87611969,
-    "lon": -43.42760452
-   },
-   {
-    "id": 699,
-    "nome": "Bangu",
-    "bairro": "Bangu",
-    "cidade": "Rio de Janeiro",
-    "lat": -22.8765669,
-    "lon": -43.46765093
-   },
-   {
-    "id": 210,
-    "nome": "Jacarepaguá",
-    "bairro": "Jacarepaguá",
-    "cidade": "Rio de Janeiro",
-    "lat": null,
-    "lon": null
    },
    {
     "id": 65,
@@ -105,10 +81,42 @@
     "lon": -43.67765
    },
    {
+    "id": 210,
+    "nome": "Jacarepaguá",
+    "bairro": "Jacarepaguá",
+    "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 699,
+    "nome": "Bangu",
+    "bairro": "Bangu",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.8765669,
+    "lon": -43.46765093
+   },
+   {
+    "id": 247,
+    "nome": "Realengo",
+    "bairro": "Realengo",
+    "cidade": "Rio de Janeiro",
+    "lat": -22.87611969,
+    "lon": -43.42760452
+   },
+   {
     "id": 691,
     "nome": "Pilares",
     "bairro": "Cachambi",
     "cidade": "Rio de Janeiro",
+    "lat": null,
+    "lon": null
+   },
+   {
+    "id": 202,
+    "nome": "São Gonçalo",
+    "bairro": "Alcântara",
+    "cidade": "São Gonçalo",
     "lat": null,
     "lon": null
    },
@@ -119,14 +127,6 @@
     "cidade": "São Gonçalo",
     "lat": -22.85264227,
     "lon": -43.10065268
-   },
-   {
-    "id": 202,
-    "nome": "São Gonçalo",
-    "bairro": "Alcântara",
-    "cidade": "São Gonçalo",
-    "lat": null,
-    "lon": null
    },
    {
     "id": 157,
