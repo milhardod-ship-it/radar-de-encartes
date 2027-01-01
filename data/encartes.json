@@ -1405,22 +1405,13 @@
   "fonte": "PDF do encarte do site do Guanabara, lido pelo Claude em conversa com o dono em 2026-12-30 (sem a chave da IA)"
  },
  {
-  "id": "mundial-site-2026-12-31",
+  "id": "mundial-site-2027-01-01",
   "mercado": "mundial",
-  "titulo": "Lâmina de Bebidas - Ofertas 18.12 a 31.12.2026 + Ofertas 18/12 a 31/12/2026",
-  "inicio": "2026-12-18",
+  "titulo": "Ofertas do site",
+  "inicio": "2027-01-01",
   "fim": "2027-01-03",
   "lojas": [],
-  "fonte": "site do Mundial (robô, 2026-12-31)"
- },
- {
-  "id": "mundial-site-2026-12-31-imperdivel",
-  "mercado": "mundial",
-  "titulo": "Imperdível (oferta relâmpago)",
-  "inicio": "2026-12-31",
-  "fim": "2026-12-31",
-  "lojas": [],
-  "fonte": "seção \"Imperdível\" do site do Mundial (robô, 2026-12-31)"
+  "fonte": "site do Mundial (robô, 2027-01-01)"
  },
  {
   "id": "prezunic-encarte-c99c651e-d063",
