@@ -1,6 +1,6 @@
 {
  "fonte": "mundial-site",
- "coletadoEm": "2027-01-01T06:49:08.874Z",
+ "coletadoEm": "2027-01-01T16:40:40.749Z",
  "encartes": [],
  "ofertas": [
   {
@@ -1494,7 +1494,7 @@
    "percent": 0,
    "description": null,
    "price": "R$ 39,50",
-   "oldPrice": "R$ 59,90",
+   "oldPrice": null,
    "unpublishedIn": "2027-01-03T23:59:00.000Z",
    "product": {
     "sku": "004908",

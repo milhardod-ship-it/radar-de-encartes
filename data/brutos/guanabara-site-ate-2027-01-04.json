@@ -1,12 +1,9 @@
 {
  "fonte": "guanabara-site",
- "coletadoEm": "2027-01-01T06:48:51.738Z",
+ "coletadoEm": "2027-01-01T16:40:23.681Z",
  "inicio": "2026-12-29",
  "fim": "2027-01-04",
- "encarteDoSite": {
-  "inicio": "2026-12-29",
-  "fim": "2027-01-04"
- },
+ "encarteDoSite": null,
  "itens": [
   {
    "categoria": "Cereais e farináceos",

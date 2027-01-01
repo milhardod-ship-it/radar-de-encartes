@@ -120231,15 +120231,8 @@
   "porKg": true,
   "precos": [
    {
-    "valor": 59.9,
-    "exige": []
-   },
-   {
     "valor": 39.5,
-    "exige": [
-     "mundial-total"
-    ],
-    "condicao": "no app Mundial Total"
+    "exige": []
    }
   ],
   "fim": "2027-01-03",
