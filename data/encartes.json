@@ -1405,13 +1405,13 @@
   "fonte": "PDF do encarte do site do Guanabara, lido pelo Claude em conversa com o dono em 2026-12-30 (sem a chave da IA)"
  },
  {
-  "id": "mundial-site-2027-01-01",
+  "id": "mundial-site-2027-01-02",
   "mercado": "mundial",
   "titulo": "Ofertas do site",
-  "inicio": "2027-01-01",
+  "inicio": "2027-01-02",
   "fim": "2027-01-03",
   "lojas": [],
-  "fonte": "site do Mundial (robô, 2027-01-01)"
+  "fonte": "site do Mundial (robô, 2027-01-02)"
  },
  {
   "id": "prezunic-encarte-c99c651e-d063",
