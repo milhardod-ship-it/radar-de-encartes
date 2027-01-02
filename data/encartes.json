@@ -1414,6 +1414,15 @@
   "fonte": "site do Mundial (robô, 2027-01-02)"
  },
  {
+  "id": "mundial-site-2027-01-02-imperdivel",
+  "mercado": "mundial",
+  "titulo": "Imperdível (oferta relâmpago)",
+  "inicio": "2027-01-02",
+  "fim": "2027-01-03",
+  "lojas": [],
+  "fonte": "seção \"Imperdível\" do site do Mundial (robô, 2027-01-02)"
+ },
+ {
   "id": "prezunic-encarte-c99c651e-d063",
   "mercado": "prezunic",
   "titulo": "Natal frescatto",
